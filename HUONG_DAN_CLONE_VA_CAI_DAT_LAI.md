@@ -40,12 +40,14 @@ py -3.11 -m pip install -r ai_backend/requirements.txt
 ---
 
 ## 4. Thiết lập cấu hình môi trường (`.env`)
-1. Sao chép file mẫu `.env.example` thành `.env`:
+1. Sao chép các file mẫu thành `.env`:
    ```powershell
    Copy-Item .env.example .env
+   Copy-Item backend/.env.example backend/.env
    ```
-2. Mở `.env` và điền `GEMINI_API_KEY` (nếu muốn AI sinh câu trả lời bằng Gemini và Vision OCR ảnh hiện trường).
+2. Mở `.env` ở thư mục gốc và điền `GEMINI_API_KEY` (nếu muốn AI sinh câu trả lời bằng Gemini và Vision OCR ảnh hiện trường).
    - Nếu **chưa điền** `GEMINI_API_KEY`, hệ thống vẫn hoạt động bình thường ở chế độ **RAG-Grounded Official Fallback** (truy xuất trực tiếp từ 6.075 vector chính thống trong `data/09_chromadb/`).
+3. Nếu chạy thêm **Node.js Backend** (cổng `3000`), cấu hình thông số PostgreSQL/JWT trong `backend/.env` theo hướng dẫn chi tiết trong `SETUP.md`.
 
 ---
 
@@ -77,6 +79,7 @@ Nhấp đúp **`start_ai_dev.bat`** hoặc chạy:
 ### Cách 2: Chạy thêm Node.js Backend API (cổng 3000)
 ```bash
 cd backend
+# Tạo database PostgreSQL & chạy schema/migration (xem SETUP.md), sau đó:
 npm start
 ```
 
@@ -88,7 +91,7 @@ docker compose up -d --build
 ---
 
 ## 7. Kiểm tra lại toàn bộ sau khi clone
-Chạy 3 lệnh kiểm thử sau để xác nhận hệ thống hoạt động 100%:
+Cài thêm `pytest` nếu máy mới chưa có (`py -3.11 -m pip install pytest`), rồi chạy 3 lệnh kiểm thử sau để xác nhận hệ thống hoạt động 100%:
 ```powershell
 node tests/ai-frontend.test.js
 py -3.11 -m pytest tests/test_sosmap_ai_rag.py -v
