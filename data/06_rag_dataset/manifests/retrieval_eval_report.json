@@ -1,0 +1,247 @@
+{
+  "total_queries": 10,
+  "hit_at_1_rate": 1.0,
+  "hit_at_3_rate": 1.0,
+  "details": [
+    {
+      "id": "Q01",
+      "query": "Sơ cứu người bị đuối nước ngừng thở",
+      "expected_category": "03_so_cap_cuu_y_te",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "top_sources": [
+        {
+          "source": "d6b3c2e365022cb575807206d4f4be20Huong-dan-chan-doan-va-xu-tri-Ngo-doc.pdf",
+          "category": "03_so_cap_cuu_y_te",
+          "score": 0.865
+        },
+        {
+          "source": "tai-lieu-huong-dan-so-cap-cuu-ban-dau.pdf",
+          "category": "03_so_cap_cuu_y_te",
+          "score": 0.686
+        },
+        {
+          "source": "tai-lieu-huong-dan-so-cap-cuu-ban-dau.pdf",
+          "category": "03_so_cap_cuu_y_te",
+          "score": 0.7358
+        }
+      ]
+    },
+    {
+      "id": "Q02",
+      "query": "Xử trí ngộ độc thực phẩm và hóa chất cấp cứu",
+      "expected_category": "03_so_cap_cuu_y_te",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "top_sources": [
+        {
+          "source": "d6b3c2e365022cb575807206d4f4be20Huong-dan-chan-doan-va-xu-tri-Ngo-doc.pdf",
+          "category": "03_so_cap_cuu_y_te",
+          "score": 0.925
+        },
+        {
+          "source": "d6b3c2e365022cb575807206d4f4be20Huong-dan-chan-doan-va-xu-tri-Ngo-doc.pdf",
+          "category": "03_so_cap_cuu_y_te",
+          "score": 0.94
+        },
+        {
+          "source": "d6b3c2e365022cb575807206d4f4be20Huong-dan-chan-doan-va-xu-tri-Ngo-doc.pdf",
+          "category": "03_so_cap_cuu_y_te",
+          "score": 0.91
+        }
+      ]
+    },
+    {
+      "id": "Q03",
+      "query": "Sơ cứu người bị điện giật và gãy xương",
+      "expected_category": "03_so_cap_cuu_y_te",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "top_sources": [
+        {
+          "source": "d6b3c2e365022cb575807206d4f4be20Huong-dan-chan-doan-va-xu-tri-Ngo-doc.pdf",
+          "category": "03_so_cap_cuu_y_te",
+          "score": 0.895
+        },
+        {
+          "source": "tai-lieu-huong-dan-so_cuu_ban_dau_tntt_cua_hs_161202414.pdf",
+          "category": "03_so_cap_cuu_y_te",
+          "score": 0.7125
+        },
+        {
+          "source": "tai-lieu-huong-dan-so-cap-cuu-ban-dau.pdf",
+          "category": "03_so_cap_cuu_y_te",
+          "score": 0.7137
+        }
+      ]
+    },
+    {
+      "id": "Q04",
+      "query": "Ứng phó bão ngập lụt và sạt lở đất",
+      "expected_category": "01_phong_chong_thien_tai",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "top_sources": [
+        {
+          "source": "34-vbhn-bnnmt.pdf",
+          "category": "01_phong_chong_thien_tai",
+          "score": 0.5677
+        },
+        {
+          "source": "34-vbhn-bnnmt.pdf",
+          "category": "01_phong_chong_thien_tai",
+          "score": 0.865
+        },
+        {
+          "source": "402_2026_ndcp_06112026_5-signed.pdf",
+          "category": "01_phong_chong_thien_tai",
+          "score": 0.6144
+        }
+      ]
+    },
+    {
+      "id": "Q05",
+      "query": "Quy định luật phòng cháy chữa cháy cứu nạn cứu hộ 55/2024",
+      "expected_category": "05_luat_quy_chuan_vietnam",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "top_sources": [
+        {
+          "source": "30-vbhn-bnnmt.pdf",
+          "category": "05_luat_quy_chuan_vietnam",
+          "score": 0.94
+        },
+        {
+          "source": "30-vbhn-bnnmt.pdf",
+          "category": "05_luat_quy_chuan_vietnam",
+          "score": 0.925
+        },
+        {
+          "source": "30-vbhn-bnnmt.pdf",
+          "category": "05_luat_quy_chuan_vietnam",
+          "score": 0.925
+        }
+      ]
+    },
+    {
+      "id": "Q06",
+      "query": "Home fire safety escape plan and smoke alarms",
+      "expected_category": "02_pccc_cuu_nan_cuu_ho",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "top_sources": [
+        {
+          "source": "home-fire-safety-poster-brochure-press.pdf",
+          "category": "02_pccc_cuu_nan_cuu_ho",
+          "score": 0.6836
+        },
+        {
+          "source": "home-fire-safety-poster-brochure-press.pdf",
+          "category": "02_pccc_cuu_nan_cuu_ho",
+          "score": 0.7647
+        },
+        {
+          "source": "up_in_smoke_home_checklist.pdf",
+          "category": "02_pccc_cuu_nan_cuu_ho",
+          "score": 0.7078
+        }
+      ]
+    },
+    {
+      "id": "Q07",
+      "query": "Wildfire evacuation checklist and lithium battery safety",
+      "expected_category": "02_pccc_cuu_nan_cuu_ho",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "top_sources": [
+        {
+          "source": "wildfire_evacuation_flyer.pdf",
+          "category": "02_pccc_cuu_nan_cuu_ho",
+          "score": 0.6507
+        },
+        {
+          "source": "lithium-ion-battery-safety-handout.pdf",
+          "category": "02_pccc_cuu_nan_cuu_ho",
+          "score": 0.5858
+        },
+        {
+          "source": "ready.gov_wildfire_hazard-info-sheet.pdf",
+          "category": "02_pccc_cuu_nan_cuu_ho",
+          "score": 0.5787
+        }
+      ]
+    },
+    {
+      "id": "Q08",
+      "query": "Earthquake drop cover hold on preparedness guide",
+      "expected_category": "01_phong_chong_thien_tai",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "top_sources": [
+        {
+          "source": "are-you-ready-guide.pdf",
+          "category": "01_phong_chong_thien_tai",
+          "score": 0.5634
+        },
+        {
+          "source": "fema_full-suite-hazard-info-sheets.pdf",
+          "category": "01_phong_chong_thien_tai",
+          "score": 0.6816
+        },
+        {
+          "source": "are-you-ready-guide.pdf",
+          "category": "01_phong_chong_thien_tai",
+          "score": 0.85
+        }
+      ]
+    },
+    {
+      "id": "Q09",
+      "query": "Flood safety preparedness and emergency supply kit",
+      "expected_category": "01_phong_chong_thien_tai",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "top_sources": [
+        {
+          "source": "are-you-ready-guide.pdf",
+          "category": "01_phong_chong_thien_tai",
+          "score": 0.5872
+        },
+        {
+          "source": "are-you-ready-guide.pdf",
+          "category": "01_phong_chong_thien_tai",
+          "score": 0.5786
+        },
+        {
+          "source": "are-you-ready-guide.pdf",
+          "category": "01_phong_chong_thien_tai",
+          "score": 0.895
+        }
+      ]
+    },
+    {
+      "id": "Q10",
+      "query": "WHO drowning prevention guideline and first aid resuscitation",
+      "expected_category": "03_so_cap_cuu_y_te",
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "top_sources": [
+        {
+          "source": "IFRC_FirstAIdVision2030_EN_LR.pdf",
+          "category": "03_so_cap_cuu_y_te",
+          "score": 0.88
+        },
+        {
+          "source": "WHO_Guideline_Prevention_of_Drowning.pdf",
+          "category": "03_so_cap_cuu_y_te",
+          "score": 0.88
+        },
+        {
+          "source": "IFRC_FirstAIdVision2030_EN_LR.pdf",
+          "category": "03_so_cap_cuu_y_te",
+          "score": 0.88
+        }
+      ]
+    }
+  ]
+}
