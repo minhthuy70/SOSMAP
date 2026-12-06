@@ -82,6 +82,24 @@ services:
       - sosmap-network
     restart: unless-stopped
 
+  # AI Multimodal RAG Service (FastAPI + ChromaDB)
+  ai_backend:
+    build:
+      context: .
+      dockerfile: ai_backend/Dockerfile
+    container_name: sosmap-ai-backend
+    environment:
+      ENVIRONMENT: production
+      GEMINI_API_KEY: ${GEMINI_API_KEY:-}
+      GEMINI_MODEL: ${GEMINI_MODEL:-gemini-2.5-flash}
+      CHROMA_DB_DIR: data/09_chromadb
+      RAG_TOP_K: 4
+    ports:
+      - "8000:8000"
+    networks:
+      - sosmap-network
+    restart: unless-stopped
+
   # Nginx (optional - for reverse proxy)
   nginx:
     image: nginx:alpine
@@ -94,6 +112,24 @@ services:
       - ./nginx/ssl:/etc/nginx/ssl:ro
     depends_on:
       - backend
+    networks:
+      - sosmap-network
+    restart: unless-stopped
+
+  # AI Multimodal RAG Service (FastAPI + ChromaDB)
+  ai_backend:
+    build:
+      context: .
+      dockerfile: ai_backend/Dockerfile
+    container_name: sosmap-ai-backend
+    environment:
+      ENVIRONMENT: production
+      GEMINI_API_KEY: ${GEMINI_API_KEY:-}
+      GEMINI_MODEL: ${GEMINI_MODEL:-gemini-2.5-flash}
+      CHROMA_DB_DIR: data/09_chromadb
+      RAG_TOP_K: 4
+    ports:
+      - "8000:8000"
     networks:
       - sosmap-network
     restart: unless-stopped
