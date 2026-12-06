@@ -1,10 +1,14 @@
 // Service Worker for SOS MAP PWA
-const CACHE_NAME = 'sosmap-v1';
+const CACHE_NAME = 'sosmap-v2';
 const urlsToCache = [
   '/',
   '/index.html',
   '/style.css',
+  '/ai-assistant.css',
+  '/config.js',
   '/script.js',
+  '/ai-engine.js',
+  '/ai-assistant.js',
   '/manifest.json',
   'https://unpkg.com/leaflet/dist/leaflet.css',
   'https://unpkg.com/leaflet/dist/leaflet.js'

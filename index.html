@@ -18,6 +18,7 @@
   <meta name="csrf-token" content="">
   <title>SOS Map</title>
   <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="ai-assistant.css">
   <!-- PWA Manifest -->
   <link rel="manifest" href="manifest.json">
   <!-- Apple Touch Icon -->
@@ -89,6 +90,12 @@
     </svg>
   </button>
 
+  <!-- AI Assistant Quick Launcher -->
+  <button class="ai-floating-btn" id="aiFloatingBtn" aria-label="Trợ lý AI Khẩn cấp" title="Mở Trợ lý AI Khẩn cấp (RAG)">
+    <span class="ai-fab-icon">🤖</span>
+    <span class="ai-fab-text">AI</span>
+  </button>
+
   <!-- SOS/Panic button -->
   <button class="sos-button" id="sosButton" aria-label="SOS Emergency" title="SOS Khẩn cấp">
     <span class="sos-icon">🆘</span>
@@ -113,6 +120,7 @@
       <a href="#report" class="nav-link" data-section="report">Phản ánh</a>
       <a href="#admin" class="nav-link admin-only" data-section="admin" style="display: none;">Quản trị</a>
       <a href="#dashboard" class="nav-link dashboard-only" data-section="dashboard" style="display: none;">Dashboard</a>
+      <a href="#ai-assistant" class="nav-link" data-section="ai-assistant">🤖 Trợ lý AI</a>
       <a href="#about" class="nav-link" data-section="about">Giới thiệu</a>
     </nav>
     <div class="auth-section" id="authSection">
@@ -439,6 +447,7 @@
           <a class="mobile-nav-link" data-section="map-section">🗺️ Bản đồ</a>
           <a class="mobile-nav-link" data-section="report-section">📝 Phản ánh</a>
           <a class="mobile-nav-link" data-section="admin-section">⚙️ Quản trị</a>
+          <a class="mobile-nav-link" data-section="ai-section">🤖 Trợ lý AI</a>
           <a class="mobile-nav-link" data-section="about-section">ℹ️ Giới thiệu</a>
         </nav>
       </div>
@@ -9075,12 +9084,261 @@ div class="summary-label">Sự cố tháng này</div>
         </div>
       </div>
     </div>
+
+    <!-- Trợ lý AI Khẩn cấp (Multimodal RAG Workspace) -->
+    <section id="ai-section" class="content-section" aria-label="Trợ lý AI Khẩn cấp SOSMAP">
+      <div class="ai-workspace">
+        <!-- Left Conversation Sidebar -->
+        <aside class="ai-sidebar" id="aiSidebar">
+          <div class="ai-sidebar-top">
+            <button type="button" class="ai-new-chat-btn" id="aiNewChatBtn">
+              <span>＋</span><span>Cuộc trò chuyện mới</span>
+            </button>
+            <div class="ai-sidebar-search">
+              <span class="ai-sidebar-search-icon">🔍</span>
+              <input type="text" id="aiConvSearchInput" placeholder="Tìm lịch sử trò chuyện...">
+            </div>
+          </div>
+
+          <div class="ai-conv-list" id="aiConvList"></div>
+
+          <div class="ai-sidebar-footer">
+            <div class="ai-kb-badge-card">
+              <span><span class="ai-kb-dot"></span><strong id="aiKbCountLabel">Kho tri thức chính thống</strong></span>
+            </div>
+            <div class="ai-sidebar-footer-btns">
+              <button type="button" class="ai-btn-outline-sm" id="aiSidebarKnowledgeBtn">📚 Nạp PDF</button>
+              <button type="button" class="ai-btn-outline-sm" id="aiTemplatesBtn">💡 Mẫu hỏi</button>
+            </div>
+          </div>
+        </aside>
+
+        <!-- Main Chat Panel -->
+        <div class="ai-main" id="aiMainPanel">
+          <div class="ai-drop-overlay" id="aiDropOverlay">
+            <div class="ai-drop-box">
+              <div style="font-size:32px;margin-bottom:8px;">📎</div>
+              <div style="font-weight:700;font-size:15px;">Thả ảnh hiện trường hoặc tài liệu vào đây</div>
+              <div style="font-size:12px;color:var(--ai-text-muted);margin-top:4px;">Hỗ trợ PNG, JPG, WEBP, PDF, TXT, MD, CSV, JSON</div>
+            </div>
+          </div>
+
+          <header class="ai-header">
+            <div class="ai-header-left">
+              <button type="button" class="ai-header-btn" id="aiToggleSidebarBtn" title="Ẩn/Hiện danh sách (Ctrl+B)">☰</button>
+              <div class="ai-header-title-wrap">
+                <span class="ai-header-title" id="aiHeaderTitle">Cuộc trò chuyện mới</span>
+              </div>
+            </div>
+            <div class="ai-header-right">
+              <select class="ai-persona-select" id="aiPersonaSelect" title="Chọn vai trò Trợ lý AI">
+                <option value="emergency_rag">🛡️ Trợ lý Khẩn cấp (RAG)</option>
+                <option value="first_aid">🏥 Sơ cấp cứu Y tế (115)</option>
+                <option value="fire_rescue">🔥 PCCC & Cứu nạn (114)</option>
+                <option value="disaster_ops">🌊 Ứng phó Thiên tai (112)</option>
+              </select>
+              <button type="button" class="ai-header-btn primary" id="aiKnowledgeBtn" title="Quản lý & Nạp tài liệu chính thống">📚 Kho Tài liệu</button>
+              <button type="button" class="ai-header-btn" id="aiSearchChatBtn" title="Tìm trong hội thoại (Ctrl+F)">🔍</button>
+              <button type="button" class="ai-header-btn" id="aiSettingsBtn" title="Cấu hình AI & API">⚙️</button>
+              <button type="button" class="ai-header-btn" id="aiShortcutsBtn" title="Phím tắt">?</button>
+              <button type="button" class="ai-header-btn" id="aiBackToMapBtn" title="Quay lại Bản đồ">🗺️ Bản đồ</button>
+            </div>
+          </header>
+
+          <div class="ai-inchat-search" id="aiInChatSearchBar">
+            <input type="text" id="aiInChatSearchInput" placeholder="Tìm kiếm nội dung trong cuộc trò chuyện hiện tại...">
+            <button type="button" class="ai-header-btn" onclick="document.getElementById('aiSearchChatBtn').click()">Đóng</button>
+          </div>
+
+          <div class="ai-messages-container" id="aiMessagesContainer">
+            <div class="ai-messages-inner" id="aiMessagesInner"></div>
+          </div>
+
+          <div class="ai-composer-wrap">
+            <div class="ai-composer-inner">
+              <div class="ai-validation-alert" id="aiValidationAlert" style="display:none;"></div>
+              <div class="ai-attachments-row" id="aiStagedAttachments" style="display:none;"></div>
+
+              <div class="ai-composer-toolbar">
+                <button type="button" class="ai-context-toggle" id="aiMapContextToggle">📍 Kèm ngữ cảnh Bản đồ</button>
+                <div class="ai-quick-pills">
+                  <button type="button" class="ai-quick-pill" data-quick-pill="Quy trình thoát nạn khi cháy nhà cao tầng (114)?">🔥 Thoát nạn cháy</button>
+                  <button type="button" class="ai-quick-pill" data-quick-pill="Cách sơ cứu người bị đuối nước đúng chuẩn y tế (115)?">🏥 Sơ cứu đuối nước</button>
+                  <button type="button" class="ai-quick-pill" data-quick-pill="Hướng dẫn ứng phó ngập lụt và sạt lở đất (112)?">🌊 Ngập lụt & Sạt lở</button>
+                  <button type="button" class="ai-quick-pill" data-quick-pill="Xử lý hiện trường tai nạn giao thông an toàn?">🚗 Tai nạn GT</button>
+                </div>
+              </div>
+
+              <div class="ai-input-box">
+                <input type="file" id="aiFileInput" multiple accept=".png,.jpg,.jpeg,.webp,.bmp,.gif,.pdf,.txt,.md,.docx,.doc,.csv,.json,.xml,.yaml,.yml,.log" style="display:none;">
+                <button type="button" class="ai-tool-btn" id="aiAttachBtn" title="Đính kèm ảnh hiện trường hoặc tài liệu">📎</button>
+                <button type="button" class="ai-tool-btn" id="aiMicBtn" title="Nhập câu hỏi bằng giọng nói (Tiếng Việt)">🎤</button>
+                <textarea id="aiPromptInput" rows="1" placeholder="Hỏi SOSMAP AI về sơ cứu, PCCC, thiên tai... (Enter để gửi, Ctrl+V để dán ảnh)"></textarea>
+                <button type="button" class="ai-send-btn" id="aiSendBtn" disabled>Gửi ➤</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
   </main>
   </div> <!-- End main-content -->
 
+  <!-- Toast Stack -->
+  <div class="sos-ai-toast-stack" id="aiToastStack"></div>
+
+  <!-- AI Settings Modal -->
+  <div class="sos-ai-modal" id="aiSettingsModal">
+    <div class="sos-ai-modal-dialog">
+      <div class="sos-ai-modal-head">
+        <h3>⚙️ Cấu hình SOSMAP AI & RAG</h3>
+        <button type="button" class="ai-icon-btn-xs" data-close-ai-modal="aiSettingsModal">✕</button>
+      </div>
+      <div class="sos-ai-modal-body">
+        <div class="sos-ai-field">
+          <label for="aiSetProvider">Nhà cung cấp AI</label>
+          <select id="aiSetProvider">
+            <option value="backend_rag">Backend Multimodal RAG (ChromaDB + LLM — Khuyên dùng)</option>
+            <option value="gemini">Google Gemini API trực tiếp (Cần API Key)</option>
+            <option value="ollama">Ollama Local (Chạy Offline trên máy)</option>
+            <option value="built_in_official">Bộ hướng dẫn Khẩn cấp Chính thống (Offline)</option>
+          </select>
+        </div>
+        <div class="sos-ai-field">
+          <label for="aiSetBackendUrl">Địa chỉ Backend RAG Server</label>
+          <input type="text" id="aiSetBackendUrl" placeholder="http://localhost:8000">
+        </div>
+        <div class="sos-ai-field">
+          <label for="aiSetGeminiKey">Google Gemini API Key (tuỳ chọn, lưu cục bộ trên trình duyệt)</label>
+          <input type="password" id="aiSetGeminiKey" placeholder="AIzaSy...">
+        </div>
+        <div class="sos-ai-field">
+          <label for="aiSetGeminiModel">Gemini Model</label>
+          <input type="text" id="aiSetGeminiModel" placeholder="gemini-3-flash-preview">
+        </div>
+        <div class="sos-ai-field">
+          <label for="aiSetOllamaUrl">Ollama Base URL</label>
+          <input type="text" id="aiSetOllamaUrl" placeholder="http://localhost:11434">
+        </div>
+        <div class="sos-ai-field">
+          <label for="aiSetTemp">Temperature (<span id="aiSetTempVal">0.3</span>)</label>
+          <input type="range" id="aiSetTemp" min="0" max="1" step="0.1" value="0.3">
+        </div>
+        <div class="sos-ai-field">
+          <label for="aiSetMaxTokens">Max Output Tokens</label>
+          <input type="number" id="aiSetMaxTokens" min="256" max="4096" step="128" value="2048">
+        </div>
+        <button type="button" class="ai-new-chat-btn" id="aiSaveSettingsBtn">Lưu cấu hình</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- AI Knowledge Management Modal -->
+  <div class="sos-ai-modal" id="aiKnowledgeModal">
+    <div class="sos-ai-modal-dialog">
+      <div class="sos-ai-modal-head">
+        <h3>📚 Kho Tri thức Chính thống (RAG Knowledge Base)</h3>
+        <button type="button" class="ai-icon-btn-xs" data-close-ai-modal="aiKnowledgeModal">✕</button>
+      </div>
+      <div class="sos-ai-modal-body">
+        <div class="sos-ai-stats-grid">
+          <div class="sos-ai-stat-box">
+            <div class="sos-ai-stat-val" id="aiStatTotal">0</div>
+            <div class="sos-ai-stat-lbl">Tổng Vector Chunks</div>
+          </div>
+          <div class="sos-ai-stat-box">
+            <div class="sos-ai-stat-val" id="aiStatText">0</div>
+            <div class="sos-ai-stat-lbl">Tài liệu Chính thống</div>
+          </div>
+          <div class="sos-ai-stat-box">
+            <div class="sos-ai-stat-val" id="aiStatCode">0</div>
+            <div class="sos-ai-stat-lbl">Quy trình / Kịch bản</div>
+          </div>
+        </div>
+        <div class="sos-ai-dropzone" id="aiKbDropzone">
+          <input type="file" id="aiKbFileInput" accept=".pdf,.txt,.md,.docx,.json" style="display:none;">
+          <div style="font-size:26px;">📄</div>
+          <div style="font-weight:700;font-size:13.5px;margin-top:4px;">Chọn tài liệu chính thống (.pdf, .txt, .md, .docx)</div>
+          <div id="aiKbSelectedName" style="font-size:12px;color:var(--ai-text-muted);margin-top:4px;">Chưa chọn tệp nào</div>
+        </div>
+        <div class="sos-ai-field">
+          <label for="aiKbLang">Ngôn ngữ tài liệu</label>
+          <select id="aiKbLang">
+            <option value="vi">Tiếng Việt</option>
+            <option value="en">English</option>
+          </select>
+        </div>
+        <div class="sos-ai-field">
+          <label for="aiKbTopic">Chủ đề / Cơ quan ban hành</label>
+          <input type="text" id="aiKbTopic" placeholder="VD: Phòng chống thiên tai - Bộ NN&PTNT / PCCC / Bộ Y tế">
+        </div>
+        <div id="aiKbResult" style="display:none;padding:10px;border-radius:8px;background:var(--ai-surface-muted);font-size:12.5px;"></div>
+        <button type="button" class="ai-new-chat-btn" id="aiKbUploadBtn">Nạp vào Kho Tri thức RAG</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Prompt Templates Modal -->
+  <div class="sos-ai-modal" id="aiTemplatesModal">
+    <div class="sos-ai-modal-dialog">
+      <div class="sos-ai-modal-head">
+        <h3>💡 Mẫu câu hỏi Khẩn cấp SOSMAP</h3>
+        <button type="button" class="ai-icon-btn-xs" data-close-ai-modal="aiTemplatesModal">✕</button>
+      </div>
+      <div class="sos-ai-modal-body" id="aiTemplatesBody"></div>
+    </div>
+  </div>
+
+  <!-- Shortcuts Modal -->
+  <div class="sos-ai-modal" id="aiShortcutsModal">
+    <div class="sos-ai-modal-dialog" style="max-width:460px;">
+      <div class="sos-ai-modal-head">
+        <h3>⌨️ Phím tắt Trợ lý AI</h3>
+        <button type="button" class="ai-icon-btn-xs" data-close-ai-modal="aiShortcutsModal">✕</button>
+      </div>
+      <div class="sos-ai-modal-body" style="font-size:13px;">
+        <div><strong>Enter</strong>: Gửi câu hỏi</div>
+        <div><strong>Shift + Enter</strong>: Xuống dòng</div>
+        <div><strong>Ctrl + V</strong>: Dán ảnh chụp màn hình / hiện trường</div>
+        <div><strong>Ctrl + B</strong>: Ẩn / Hiện thanh lịch sử</div>
+        <div><strong>Ctrl + F</strong>: Tìm kiếm trong cuộc trò chuyện</div>
+        <div><strong>Ctrl + Shift + O</strong>: Tạo cuộc trò chuyện mới</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Image Lightbox Modal -->
+  <div class="sos-ai-modal" id="aiImageLightboxModal">
+    <div class="sos-ai-modal-dialog" style="max-width:860px;">
+      <div class="sos-ai-modal-head">
+        <h3 id="aiLightboxTitle">Xem ảnh đính kèm</h3>
+        <button type="button" class="ai-icon-btn-xs" data-close-ai-modal="aiImageLightboxModal">✕</button>
+      </div>
+      <div class="sos-ai-modal-body" style="align-items:center;">
+        <img id="aiLightboxImg" src="" alt="Preview" style="max-width:100%;max-height:70vh;border-radius:10px;">
+      </div>
+    </div>
+  </div>
+
+  <!-- Document Viewer Modal -->
+  <div class="sos-ai-modal" id="aiDocViewerModal">
+    <div class="sos-ai-modal-dialog">
+      <div class="sos-ai-modal-head">
+        <h3 id="aiDocViewerTitle">Nội dung tệp đính kèm</h3>
+        <button type="button" class="ai-icon-btn-xs" data-close-ai-modal="aiDocViewerModal">✕</button>
+      </div>
+      <div class="sos-ai-modal-body">
+        <pre id="aiDocViewerBody" style="white-space:pre-wrap;font-size:12.5px;line-height:1.5;margin:0;"></pre>
+      </div>
+    </div>
+  </div>
+
   <!-- Leaflet JS -->
   <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+  <script src="config.js"></script>
   <script src="script.js"></script>
+  <script src="ai-engine.js"></script>
+  <script src="ai-assistant.js"></script>
 
   <!-- PWA Service Worker Registration -->
   <script>

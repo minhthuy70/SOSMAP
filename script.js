@@ -6518,9 +6518,10 @@ navLinks.forEach(link => {
     // Get section name
     const sectionName = this.getAttribute('data-section');
 
-    // Hide all content sections
+    // Hide all content sections cleanly
     contentSections.forEach(section => {
       section.classList.remove('active');
+      section.style.display = '';
     });
 
     // Show the appropriate section
@@ -6549,6 +6550,14 @@ navLinks.forEach(link => {
       if (adminSection) {
         adminSection.classList.add('active');
         initializeAdminPanel();
+      }
+    } else if (sectionName === 'ai-assistant' || sectionName === 'ai-section') {
+      const aiSection = document.getElementById('ai-section');
+      if (aiSection) {
+        aiSection.classList.add('active');
+        if (window.SOSMAP_AI && typeof window.SOSMAP_AI.onActivate === 'function') {
+          window.SOSMAP_AI.onActivate();
+        }
       }
     } else if (sectionName === 'about') {
       const aboutSection = document.getElementById('about-section');
@@ -22518,6 +22527,25 @@ function initializeMobileMenu() {
     }
   });
 
+  // Helper to resolve section ID from nav data-section attribute
+  function resolveSectionByAttr(attr) {
+    var mapIds = {
+      'home': 'home-section',
+      'map': 'home-section',
+      'map-section': 'home-section',
+      'report': 'report-section',
+      'report-section': 'report-section',
+      'admin': 'admin-section',
+      'admin-section': 'admin-section',
+      'ai-assistant': 'ai-section',
+      'ai-section': 'ai-section',
+      'about': 'about-section',
+      'about-section': 'about-section'
+    };
+    var resolvedId = mapIds[attr] || attr;
+    return document.getElementById(resolvedId);
+  }
+
   // Handle mobile nav link clicks
   mobileNavLinks.forEach(function(link) {
     link.addEventListener('click', function(e) {
@@ -22526,13 +22554,17 @@ function initializeMobileMenu() {
       
       // Hide all sections
       document.querySelectorAll('.content-section').forEach(function(sec) {
-        sec.style.display = 'none';
+        sec.classList.remove('active');
+        sec.style.display = '';
       });
       
       // Show selected section
-      var targetSection = document.getElementById(section);
+      var targetSection = resolveSectionByAttr(section);
       if (targetSection) {
-        targetSection.style.display = 'block';
+        targetSection.classList.add('active');
+        if (targetSection.id === 'ai-section' && window.SOSMAP_AI) {
+          window.SOSMAP_AI.onActivate();
+        }
       }
       
       // Update active state
@@ -22584,15 +22616,27 @@ function initializeNavigationActiveState() {
       e.preventDefault();
       var section = this.getAttribute('data-section');
       
-      // Hide all sections
+      // Hide all sections cleanly (CSS .active controls display)
       document.querySelectorAll('.content-section').forEach(function(sec) {
-        sec.style.display = 'none';
+        sec.classList.remove('active');
+        sec.style.display = '';
       });
       
       // Show selected section
-      var targetSection = document.getElementById(section);
+      var targetMap = {
+        'home': 'home-section',
+        'map': 'home-section',
+        'report': 'report-section',
+        'admin': 'admin-section',
+        'ai-assistant': 'ai-section',
+        'about': 'about-section'
+      };
+      var targetSection = document.getElementById(targetMap[section] || section);
       if (targetSection) {
-        targetSection.style.display = 'block';
+        targetSection.classList.add('active');
+        if (targetSection.id === 'ai-section' && window.SOSMAP_AI) {
+          window.SOSMAP_AI.onActivate();
+        }
       }
       
       // Update active state
