@@ -22,7 +22,23 @@ var FEATURE_FLAGS = {
   ENABLE_OFFLINE_MODE: true,
   ENABLE_PWA: true,
   ENABLE_ANALYTICS: true,
-  ENABLE_NOTIFICATIONS: true
+  ENABLE_NOTIFICATIONS: true,
+  ENABLE_AI_ASSISTANT: true
+};
+
+// AI Assistant Configuration (Multimodal RAG + LLM)
+var AI_CONFIG = {
+  BACKEND_RAG_URL: 'http://localhost:8000',
+  CHAT_ENDPOINT: '/api/tutor/chat',
+  MULTIMODAL_ENDPOINT: '/api/tutor/multimodal-chat',
+  KNOWLEDGE_STATS_ENDPOINT: '/api/knowledge/stats',
+  KNOWLEDGE_UPLOAD_ENDPOINT: '/api/knowledge/upload-curriculum',
+  DEFAULT_PROVIDER: 'backend_rag',
+  DEFAULT_PERSONA: 'emergency_rag',
+  DEFAULT_MODEL: 'gemini-3-flash-preview',
+  MAX_IMAGE_SIZE_BYTES: 10 * 1024 * 1024,
+  MAX_DOC_SIZE_BYTES: 20 * 1024 * 1024,
+  TIMEOUT_MS: 45000
 };
 
 // Incident Types
@@ -80,6 +96,7 @@ if (typeof module !== 'undefined' && module.exports) {
     API_CONFIG,
     MAP_CONFIG,
     FEATURE_FLAGS,
+    AI_CONFIG,
     INCIDENT_TYPES,
     SEVERITY_LEVELS,
     INCIDENT_STATUS,
