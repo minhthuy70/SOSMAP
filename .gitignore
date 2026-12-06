@@ -3,6 +3,12 @@
 .~lock*
 
 .vscode
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.venv/
+.env
 dataset-generation-scripts/output/*
 # Large GIS SQL files
 dataset-generation-scripts/resources/gis/exported/*.sql
