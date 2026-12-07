@@ -7,9 +7,10 @@ from __future__ import annotations
 
 import logging
 import sys
-import types
+import warnings
 from pathlib import Path
 from typing import Dict, List, Optional
+from unittest.mock import MagicMock
 
 from .config import CollectionConfig, VectorStoreConfig
 
@@ -19,14 +20,18 @@ logger = logging.getLogger("sosmap.chroma_manager")
 def _install_windows_grpc_guard() -> None:
     """Bypass import lỗi `grpc._cython.cygrpc` do Windows Smart App Control khi chạy local ChromaDB."""
     if "grpc" not in sys.modules:
-        dummy_grpc = types.ModuleType("grpc")
-        dummy_grpc.RpcError = Exception
-        dummy_grpc.Channel = object
-        dummy_grpc.StatusCode = types.SimpleNamespace(OK=0, UNAVAILABLE=14)
-        dummy_grpc.__path__ = []
-        sys.modules["grpc"] = dummy_grpc
+        try:
+            import grpc  # noqa: F401
+        except (ImportError, OSError):
+            dummy_grpc = MagicMock()
+            dummy_grpc.__version__ = "1.85.3"
+            sys.modules["grpc"] = dummy_grpc
+            sys.modules["grpc._compression"] = dummy_grpc
+            sys.modules["grpc._cython"] = dummy_grpc
+            sys.modules["grpc._cython.cygrpc"] = dummy_grpc
 
 
+warnings.filterwarnings("ignore", category=RuntimeWarning, module="opentelemetry")
 _install_windows_grpc_guard()
 
 import chromadb  # noqa: E402
@@ -36,10 +41,15 @@ from chromadb.config import Settings  # noqa: E402
 class ChromaManager:
     """Quản lý kết nối Persistent ChromaDB và các collection (`qwen3_text`, `e5_protocols`, `book_images`)."""
 
-    def __init__(self, config: Optional[VectorStoreConfig] = None, db_dir: Optional[Path] = None):
+    def __init__(
+        self,
+        config: Optional[VectorStoreConfig] = None,
+        db_dir: Optional[Path] = None,
+        client=None,
+    ):
         self.config = config or VectorStoreConfig()
         self.db_dir = Path(db_dir or self.config.chroma_db_dir)
-        self._client = None
+        self._client = client
 
     @property
     def client(self):

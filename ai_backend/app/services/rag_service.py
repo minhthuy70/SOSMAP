@@ -1,24 +1,28 @@
 # -*- coding: utf-8 -*-
 """
-Dual-Collection Hybrid RAG Service for SOSMAP Emergency AI
-Combines:
-  - Dense cosine similarity search across sosmap_text (1024-dim) & sosmap_protocols (768-dim)
-  - Lexical keyword match boost (where_document $contains) for exact Vietnamese/English legal & medical terms
-  - Reciprocal Rank Fusion (RRF) + optional category/language filtering with relaxed fallback
+Multimodal Dual-Collection Hybrid RAG Service cho SOSMAP Emergency AI
+Kiến trúc đồng bộ với ai-coding-tutor:
+  - Collections ChromaDB: `qwen3_text` (1024-dim), `e5_protocols` (768-dim), `book_images` (1024-dim)
+  - Dense Cosine Search + Lexical TF-IDF Index -> Weighted RRF Fusion
+  - Hỗ trợ inject query embedders hoặc bật `ENABLE_LOCAL_QUERY_MODELS` trong .env
 """
-import sys
-import re
+
+from __future__ import annotations
+
 import logging
+import re
+import sys
 from pathlib import Path
-from typing import List, Dict, Any, Optional
+from typing import Any, Callable, Dict, List, Optional
 
 ROOT_DIR = Path(__file__).resolve().parent.parent.parent.parent
 if str(ROOT_DIR) not in sys.path:
     sys.path.insert(0, str(ROOT_DIR))
 
-from src.vector_store.chroma_manager import get_chroma_client
-from src.embedding.embedder import generate_dense_embedding, normalize_text_tokens
 from app.core.config import settings
+from src.vector_store.chroma_manager import ChromaManager
+from src.vector_store.config import VectorStoreConfig
+from src.vector_store.retriever import ChromaRetriever, LexicalTfidfIndex, RetrievalResult, weighted_rrf_fuse
 
 logger = logging.getLogger("SOSMAPRAGService")
 
@@ -39,7 +43,6 @@ EMERGENCY_EXPANSIONS = {
     "sạt lở": "sạt lở đất lũ quét vết nứt đất nước đục sơ tán khẩn cấp",
     "động đất": "earthquake drop cover hold on động đất trú ẩn an toàn",
     "tai nạn": "tai nạn giao thông bảo vệ hiện trường 113 115 chấn thương cột sống",
-    "giao thông": "trật tự an toàn giao thông đường bộ đường sắt đường thủy cứu nạn",
     "fire": "home fire escape smoke alarm evacuation wildfire USFA",
     "flood": "flood safety evacuation turn around don't drown Ready.gov",
     "drowning": "drowning prevention resuscitation water safety CPR WHO",
@@ -47,80 +50,56 @@ EMERGENCY_EXPANSIONS = {
 }
 
 
-def extract_keywords(query: str) -> tuple[List[str], List[str]]:
-    """Return (compound_phrases, unigram_keywords) prioritizing domain-salient terms."""
-    tokens = normalize_text_tokens(query)
-    stop_extra = {"người", "đúng", "chuẩn", "cách", "làm", "sao", "nào", "nên", "cần", "phải", "hướng", "dẫn", "quy", "trình", "bị"}
-    phrases: List[str] = []
-    unigrams: List[str] = []
-    seen_p, seen_u = set(), set()
-    for t in tokens:
-        if "_" in t:
-            phrase = t.replace("_", " ")
-            parts = phrase.split()
-            if all(p not in stop_extra and len(p) >= 2 for p in parts) and phrase not in seen_p:
-                seen_p.add(phrase)
-                phrases.append(phrase)
-        elif len(t) >= 3 and t not in stop_extra and t not in seen_u:
-            seen_u.add(t)
-            unigrams.append(t)
-    return phrases[:5], unigrams[:6]
-
-
 class RAGService:
-    def __init__(self, chroma_dir: Optional[str] = None):
+    def __init__(
+        self,
+        chroma_dir: Optional[str] = None,
+        qwen3_query_fn: Optional[Callable[[str], List[float]]] = None,
+        e5_query_fn: Optional[Callable[[str], List[float]]] = None,
+    ):
         self.base_dir = ROOT_DIR
         dir_setting = chroma_dir or settings.CHROMA_DB_DIR
         path_obj = Path(dir_setting)
         self.chroma_dir = path_obj.resolve() if path_obj.is_absolute() else (self.base_dir / path_obj).resolve()
 
-        self.text_collection_name = "sosmap_text"
-        self.proto_collection_name = "sosmap_protocols"
-        self._client = None
-        self._coll_text = None
-        self._coll_proto = None
+        self.vs_config = VectorStoreConfig(
+            chroma_db_dir=self.chroma_dir,
+            all_chunks_path=(self.base_dir / "data" / "06_rag_dataset" / "chunks" / "all_chunks.json").resolve(),
+            image_chunks_path=(self.base_dir / "data" / "06_rag_dataset" / "chunks" / "image_chunks.json").resolve(),
+        )
+        self.manager = ChromaManager(self.vs_config, db_dir=self.chroma_dir)
+        self.retriever = ChromaRetriever(self.manager, self.vs_config)
 
-    def _get_client(self):
-        if self._client is None:
-            self._client = get_chroma_client(self.chroma_dir)
-        return self._client
+        self.text_collection_name = self.vs_config.qwen3.name
+        self.proto_collection_name = self.vs_config.e5_protocols.name
+        self.images_collection_name = self.vs_config.book_images.name
 
-    def _get_collections(self):
-        if self._coll_text is not None or self._coll_proto is not None:
-            return self._coll_text, self._coll_proto
-        client = self._get_client()
-        try:
-            self._coll_text = client.get_collection(self.text_collection_name)
-        except Exception as e:
-            logger.warning(f"Collection '{self.text_collection_name}' not ready: {e}")
-            self._coll_text = None
-        try:
-            self._coll_proto = client.get_collection(self.proto_collection_name)
-        except Exception as e:
-            logger.warning(f"Collection '{self.proto_collection_name}' not ready: {e}")
-            self._coll_proto = None
-        return self._coll_text, self._coll_proto
+        self._qwen3_query_fn = qwen3_query_fn
+        self._e5_query_fn = e5_query_fn
+        self._qwen_embedder = None
+        self._e5_embedder = None
+        self._db_lexical_index: Optional[LexicalTfidfIndex] = None
 
     def reload_collections(self):
-        self._coll_text = None
-        self._coll_proto = None
-        return self._get_collections()
+        self._db_lexical_index = None
+        self.retriever._lexical_index = None
 
     def get_stats(self) -> Dict[str, Any]:
-        coll_text, coll_proto = self._get_collections()
-        text_count = coll_text.count() if coll_text else 0
-        proto_count = coll_proto.count() if coll_proto else 0
-        total = text_count + proto_count
+        qwen_count = self.manager.count(self.text_collection_name)
+        e5_count = self.manager.count(self.proto_collection_name)
+        img_count = self.manager.count(self.images_collection_name)
+        total = qwen_count + e5_count
         return {
             "status": "ready" if total > 0 else "empty",
             "db_path": str(self.chroma_dir),
             "total_records": total,
+            "total_images": img_count,
             "collections": {
-                "sosmap_text": text_count,
-                "sosmap_protocols": proto_count,
-                # Compatibility aliases with ai-coding-tutor frontend
-                "qwen3_text": text_count,
-                "jina_code": proto_count,
+                "qwen3_text": qwen_count,
+                "e5_protocols": e5_count,
+                "book_images": img_count,
+                # Compatibility aliases cho frontend widget hiện tại
+                "jina_code": e5_count,
             },
         }
 
@@ -138,14 +117,91 @@ class RAGService:
         if any(k in ql for k in ["cháy", "khói", "pccc", "bình chữa cháy", "fire", "smoke", "wildfire"]):
             return ["02_pccc_cuu_nan_cuu_ho", "05_luat_quy_chuan_vietnam"]
         if any(k in ql for k in ["sơ cứu", "cấp cứu", "đuối nước", "bỏng", "ngộ độc", "điện giật", "gãy xương", "chảy máu", "cpr", "first aid", "drowning"]):
-            return ["03_so_cap_cuu_y_te"]
-        if any(k in ql for k in ["tai nạn giao thông", "đường bộ", "đường sắt", "đường thủy", "traffic"]):
-            return ["04_an_toan_giao_thong"]
-        if any(k in ql for k in ["luật ", "nghị định", "thông tư", "phòng thủ dân sự"]):
-            return ["05_luat_quy_chuan_vietnam", "04_an_toan_giao_thong"]
+            return ["01_y_te_so_cuu", "03_so_cap_cuu_y_te"]
+        if any(k in ql for k in ["tai nạn giao thông", "đường bộ", "đường sắt", "đường thủy", "traffic", "hóa chất"]):
+            return ["04_tai_nan_giao_thong_hoa_chat", "04_an_toan_giao_thong"]
+        if any(k in ql for k in ["luật ", "nghị định", "thông tư", "phòng thủ dân sự", "tcvn", "qcvn"]):
+            return ["05_luat_quy_chuan_vietnam"]
         if any(k in ql for k in ["bão", "lũ", "ngập", "sạt lở", "động đất", "thiên tai", "flood", "hurricane", "earthquake", "landslide"]):
-            return ["01_phong_chong_thien_tai", "05_luat_quy_chuan_vietnam"]
+            return ["03_thien_tai_mua_lu", "01_phong_chong_thien_tai", "05_luat_quy_chuan_vietnam"]
         return None
+
+    def _encode_queries(self, expanded_query: str) -> tuple[Optional[List[float]], Optional[List[float]]]:
+        qwen_vec = self._qwen3_query_fn(expanded_query) if self._qwen3_query_fn else None
+        e5_vec = self._e5_query_fn(expanded_query) if self._e5_query_fn else None
+
+        if settings.ENABLE_LOCAL_QUERY_MODELS:
+            if qwen_vec is None:
+                try:
+                    if self._qwen_embedder is None:
+                        from src.embedding.text_embedder import Qwen3TextEmbedder
+
+                        self._qwen_embedder = Qwen3TextEmbedder()
+                    qwen_vec = self._qwen_embedder.embed_query(expanded_query)
+                except Exception as exc:
+                    logger.warning("Local Qwen3 query encoder unavailable: %s", exc)
+            if e5_vec is None:
+                try:
+                    if self._e5_embedder is None:
+                        from src.embedding.protocol_embedder import E5ProtocolEmbedder
+
+                        self._e5_embedder = E5ProtocolEmbedder()
+                    e5_vec = self._e5_embedder.embed_query(expanded_query)
+                except Exception as exc:
+                    logger.warning("Local E5 query encoder unavailable: %s", exc)
+        return qwen_vec, e5_vec
+
+    def _get_live_lexical_index(self) -> LexicalTfidfIndex:
+        """Tạo Lexical index từ `all_chunks.json` hoặc trực tiếp từ các collection đang có trong ChromaDB."""
+        if self._db_lexical_index is not None:
+            return self._db_lexical_index
+        if self.vs_config.all_chunks_path.exists():
+            self._db_lexical_index = LexicalTfidfIndex(chunks_path=self.vs_config.all_chunks_path)
+            return self._db_lexical_index
+
+        docs_for_index: List[Dict[str, Any]] = []
+        for cname in (self.text_collection_name, self.proto_collection_name):
+            if self.manager.collection_exists(cname) and self.manager.count(cname) > 0:
+                dump = self.manager.get_collection(cname).get(include=["documents", "metadatas"])
+                for cid, doc, meta in zip(dump.get("ids", []), dump.get("documents", []), dump.get("metadatas", [])):
+                    docs_for_index.append({"id": cid, "text": doc or "", "metadata": meta or {}})
+        self._db_lexical_index = LexicalTfidfIndex(chunks=docs_for_index)
+        return self._db_lexical_index
+
+    def _query_lexical_and_contains(self, query: str, expanded_query: str, eff_cats: Optional[List[str]], language: Optional[str], top_k: int) -> List[RetrievalResult]:
+        lex_idx = self._get_live_lexical_index()
+        allowed_langs = [language] if language in ("vi", "en") else None
+        lex_hits = lex_idx.search(expanded_query, top_k=max(20, top_k * 5), allowed_languages=allowed_langs)
+        if not lex_hits and allowed_langs:
+            lex_hits = lex_idx.search(expanded_query, top_k=max(20, top_k * 5))
+        if eff_cats:
+            prioritized = [h for h in lex_hits if h.metadata.get("category") in eff_cats]
+            others = [h for h in lex_hits if h.metadata.get("category") not in eff_cats]
+            return prioritized + others
+        return lex_hits
+
+    @staticmethod
+    def _to_frontend_chunk(rank: int, item: RetrievalResult) -> Dict[str, Any]:
+        meta = dict(item.metadata or {})
+        rel_img = meta.get("image_rel_path", "")
+        return {
+            "rank": rank,
+            "chunk_id": item.chunk_id,
+            "content": item.document,
+            "source": meta.get("source_file") or meta.get("source") or meta.get("title") or "Tài liệu chính thống",
+            "institution": meta.get("institution", ""),
+            "section": meta.get("section_path") or meta.get("section_title") or f"Trang {meta.get('page_idx', meta.get('page_start', 1))}",
+            "page_start": meta.get("page_start", meta.get("page_idx", 1)),
+            "page_end": meta.get("page_end", meta.get("page_idx", 1)),
+            "language": meta.get("language", "vi"),
+            "category": meta.get("category", ""),
+            "source_url": meta.get("source_url", ""),
+            "image_url": f"/static/mineru/{rel_img}" if rel_img else "",
+            "caption": meta.get("caption", ""),
+            "similarity_score": round(max(0.0, min(1.0, item.similarity)), 4),
+            "rrf_score": round(item.rrf_score or item.final_score, 5),
+            "collection": item.collection_name,
+        }
 
     def search(
         self,
@@ -153,20 +209,15 @@ class RAGService:
         domain_category: Optional[str] = None,
         language: Optional[str] = None,
         top_k: int = 4,
-        k0: int = 60,
+        k0: int = 40,
     ) -> List[Dict[str, Any]]:
         if not query or not query.strip():
             return []
 
-        coll_text, coll_proto = self._get_collections()
-        if not coll_text and not coll_proto:
-            return []
-
         expanded = self.expand_query(query)
-        vec_text = generate_dense_embedding(expanded, dim=1024, seed_salt="sosmap_qwen_text")
-        vec_proto = generate_dense_embedding(expanded, dim=768, seed_salt="sosmap_jina_proto")
-
+        qwen_vec, e5_vec = self._encode_queries(expanded)
         eff_cats = [domain_category] if domain_category else self.detect_domain_categories(query)
+
         where_filter = None
         if eff_cats and language in ("vi", "en"):
             where_filter = {"$and": [{"category": {"$in": eff_cats}}, {"language": language}]}
@@ -176,107 +227,34 @@ class RAGService:
             where_filter = {"language": language}
 
         cand_k = max(20, top_k * 5)
-        scores: Dict[str, float] = {}
-        doc_map: Dict[str, Dict[str, Any]] = {}
+        qwen_hits = self.retriever._safe_query(self.text_collection_name, qwen_vec, cand_k, where=where_filter)
+        e5_hits = self.retriever._safe_query(self.proto_collection_name, e5_vec, cand_k, where=where_filter)
+        lex_hits = self._query_lexical_and_contains(query, expanded, eff_cats, language, top_k=top_k)
 
-        def _query_coll(coll, vec, coll_name: str, use_filter):
-            if not coll:
-                return
-            try:
-                kw = {"query_embeddings": [vec], "n_results": cand_k, "include": ["documents", "metadatas", "distances"]}
-                if use_filter:
-                    kw["where"] = use_filter
-                res = coll.query(**kw)
-                if use_filter and (not res.get("ids") or not res["ids"][0]):
-                    kw.pop("where", None)
-                    res = coll.query(**kw)
-            except Exception:
-                res = coll.query(query_embeddings=[vec], n_results=cand_k, include=["documents", "metadatas", "distances"])
+        fused = weighted_rrf_fuse(
+            channels=[
+                (self.text_collection_name, qwen_hits, self.vs_config.dense_weight),
+                (self.proto_collection_name, e5_hits, self.vs_config.dense_weight),
+                ("lexical_tfidf", lex_hits, self.vs_config.lexical_weight),
+            ],
+            k0=k0,
+            top_k=top_k,
+        )
+        return [self._to_frontend_chunk(idx, item) for idx, item in enumerate(fused, start=1)]
 
-            for rank, (cid, doc, meta, dist) in enumerate(
-                zip(
-                    res.get("ids", [[]])[0],
-                    res.get("documents", [[]])[0],
-                    res.get("metadatas", [[]])[0],
-                    res.get("distances", [[]])[0],
-                ),
-                start=1,
-            ):
-                scores[cid] = scores.get(cid, 0.0) + (1.0 / (k0 + rank))
-                if cid not in doc_map:
-                    doc_map[cid] = {
-                        "chunk_id": cid,
-                        "content": doc or "",
-                        "metadata": meta or {},
-                        "best_distance": float(dist),
-                        "collection": coll_name,
-                    }
-                else:
-                    doc_map[cid]["best_distance"] = min(doc_map[cid]["best_distance"], float(dist))
+    def search_images(self, query: str, top_k: int = 2) -> List[Dict[str, Any]]:
+        if not query or not query.strip():
+            return []
+        expanded = self.expand_query(query)
+        qwen_vec, _ = self._encode_queries(expanded)
+        hits = self.retriever.query_images(qwen_vec, top_k=top_k) if qwen_vec else []
+        if not hits and self.vs_config.image_chunks_path.exists():
+            import json
 
-        _query_coll(coll_text, vec_text, self.text_collection_name, where_filter)
-        _query_coll(coll_proto, vec_proto, self.proto_collection_name, where_filter)
-
-        # Hybrid Lexical Boost: prioritize exact compound phrases & domain-filtered keyword hits
-        phrases, kws = extract_keywords(query)
-        contains_op = "$contains"
-        if coll_text and (phrases or kws):
-            lex_terms = phrases + kws[:4]
-            for term in lex_terms:
-                try:
-                    lex_kw = {"where_document": {contains_op: term}, "limit": 12, "include": ["documents", "metadatas"]}
-                    if eff_cats and language in ("vi", "en"):
-                        lex_kw["where"] = {"$and": [{"category": {"$in": eff_cats}}, {"language": language}]}
-                    elif eff_cats:
-                        lex_kw["where"] = {"category": {"$in": eff_cats}}
-                    elif language in ("vi", "en"):
-                        lex_kw["where"] = {"language": language}
-                    lr = coll_text.get(**lex_kw)
-                    if not lr.get("ids") and "where" in lex_kw:
-                        lex_kw.pop("where")
-                        lr = coll_text.get(**lex_kw)
-                    for cid, cdoc, cm in zip(lr.get("ids", []), lr.get("documents", []), lr.get("metadatas", [])):
-                        doc_l = (cdoc or "").lower()
-                        phrase_hits = sum(1 for p in phrases if p in doc_l)
-                        uni_hits = sum(1 for k in kws if k in doc_l)
-                        cat_bonus = 0.015 if (eff_cats and (cm or {}).get("category") in eff_cats) else 0.0
-                        lex_boost = (0.025 * phrase_hits) + (0.008 * uni_hits) + cat_bonus
-                        scores[cid] = scores.get(cid, 0.0) + lex_boost
-                        if cid not in doc_map:
-                            doc_map[cid] = {
-                                "chunk_id": cid,
-                                "content": cdoc or "",
-                                "metadata": cm or {},
-                                "best_distance": max(0.12, 0.42 - 0.06 * phrase_hits - 0.03 * uni_hits),
-                                "collection": self.text_collection_name,
-                            }
-                except Exception:
-                    pass
-
-        sorted_cids = sorted(scores.keys(), key=lambda c: (-scores[c], doc_map[c]["best_distance"], c))
-        results: List[Dict[str, Any]] = []
-        for rank, cid in enumerate(sorted_cids[:top_k], start=1):
-            item = doc_map[cid]
-            meta = item["metadata"]
-            cos_dist = item["best_distance"]
-            sim = max(0.0, min(1.0, 1.0 - (cos_dist / 2.0)))
-            results.append({
-                "rank": rank,
-                "chunk_id": cid,
-                "content": item["content"],
-                "source": meta.get("source_file") or meta.get("title") or "Tài liệu chính thống",
-                "institution": meta.get("institution", ""),
-                "section": meta.get("section_title") or f"Trang {meta.get('page_start', 1)}",
-                "page_start": meta.get("page_start", 1),
-                "page_end": meta.get("page_end", 1),
-                "language": meta.get("language", "vi"),
-                "category": meta.get("category", ""),
-                "source_url": meta.get("source_url", ""),
-                "similarity_score": round(sim, 4),
-                "rrf_score": round(scores[cid], 5),
-                "collection": item["collection"],
-            })
-        return results
+            img_records = json.loads(self.vs_config.image_chunks_path.read_text(encoding="utf-8"))
+            idx = LexicalTfidfIndex(chunks=img_records)
+            hits = idx.search(expanded, top_k=top_k)
+        return [self._to_frontend_chunk(i, h) for i, h in enumerate(hits, start=1)]
 
     @staticmethod
     def format_rag_context_for_prompt(retrieved_chunks: List[Dict[str, Any]]) -> str:

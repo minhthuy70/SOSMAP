@@ -34,8 +34,10 @@ class Settings(BaseSettings):
     GEMINI_API_KEY: str = ""
     GEMINI_MODEL: str = "gemini-2.5-flash"
     CHROMA_DB_DIR: str = "data/09_chromadb"
+    MINERU_STATIC_DIR: str = "data/03_parser_outputs/mineru"
+    ENABLE_LOCAL_QUERY_MODELS: bool = False
     RAG_TOP_K: int = 4
-    RAG_RRF_K0: int = 60
+    RAG_RRF_K0: int = 40
 
     @field_validator("BACKEND_CORS_ORIGINS", mode="before")
     @classmethod

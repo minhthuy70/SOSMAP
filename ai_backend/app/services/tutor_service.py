@@ -84,8 +84,9 @@ class TutorService:
 
     @staticmethod
     def _format_sources(rag_chunks: List[Dict[str, Any]]) -> List[Dict[str, Any]]:
-        return [
-            {
+        formatted = []
+        for c in rag_chunks:
+            item = {
                 "content": c.get("content", ""),
                 "source": c.get("source", "Tài liệu chính thống"),
                 "institution": c.get("institution", ""),
@@ -94,8 +95,11 @@ class TutorService:
                 "similarity_score": c.get("similarity_score", 0.85),
                 "source_url": c.get("source_url", ""),
             }
-            for c in rag_chunks
-        ]
+            if c.get("image_url"):
+                item["image_url"] = c["image_url"]
+                item["caption"] = c.get("caption", "")
+            formatted.append(item)
+        return formatted
 
     def _build_rag_grounded_fallback(
         self,
@@ -166,8 +170,14 @@ class TutorService:
             query=search_q,
             language=lang_hint,
             top_k=settings.RAG_TOP_K or 4,
-            k0=settings.RAG_RRF_K0 or 60,
+            k0=settings.RAG_RRF_K0 or 40,
         )
+        image_hits = await asyncio.to_thread(
+            rag_service.search_images,
+            query=search_q,
+            top_k=2,
+        )
+        all_sources = rag_chunks + image_hits
 
         payload = query_synthesizer.build_unified_payload(
             prompt=prompt,
@@ -196,7 +206,7 @@ class TutorService:
                     )
                     return {
                         "reply": reply_text,
-                        "sources": self._format_sources(rag_chunks),
+                        "sources": self._format_sources(all_sources),
                         "follow_ups": [
                             "Các bước xử lý chi tiết tiếp theo theo tài liệu chuẩn?",
                             "Những sai lầm thường gặp cần tránh trong tình huống này?",
@@ -206,7 +216,7 @@ class TutorService:
                 except Exception as e:
                     logger.warning(f"Gemini model {m_name} failed ({e}), trying fallback...")
 
-        return self._build_rag_grounded_fallback(prompt, rag_chunks, files_data, images_data)
+        return self._build_rag_grounded_fallback(prompt, all_sources, files_data, images_data)
 
 
 tutor_service = TutorService()
