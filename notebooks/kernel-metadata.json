@@ -1,0 +1,15 @@
+{
+  "id": "minhthuy70/sosmap-rag-embedding-gpu",
+  "title": "SOSMAP Emergency RAG Dual-Model Embedding",
+  "code_file": "Kaggle_Embedding_Pipeline_GPU.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_internet": true,
+  "dataset_sources": [
+    "minhthuy70/sosmap-rag-chunks"
+  ],
+  "competition_sources": [],
+  "kernel_sources": []
+}
