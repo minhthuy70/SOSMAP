@@ -1,0 +1,777 @@
+{
+  "metadata": {
+    "file_suffix": "pdf",
+    "producer": {
+      "name": "mineru",
+      "version": "4.4.0"
+    },
+    "document": {
+      "created_at": "2024-05-28T16:51:42+02:00",
+      "creator_application": "Inkscape 1.2.2 (https://inkscape.org)",
+      "producer_application": "cairo 1.17.7 (https://cairographics.org)",
+      "page_count": 2,
+      "page_count_kind": "physical"
+    }
+  },
+  "extensions": {
+    "mineru": {
+      "tier": "standard",
+      "parse_mode": "txt"
+    },
+    "docvortex_layout": {
+      "version": 1,
+      "pages": [
+        {
+          "page_idx": 0,
+          "width_pt": 870,
+          "height_pt": 624
+        },
+        {
+          "page_idx": 1,
+          "width_pt": 870,
+          "height_pt": 624
+        }
+      ]
+    }
+  },
+  "pages": [
+    {
+      "page_idx": 0,
+      "blocks": [
+        {
+          "type": "paragraph_title",
+          "index": 0,
+          "bbox": [
+            0.077,
+            0.099,
+            0.198,
+            0.122
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Teaching methods"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.082,
+            0.137,
+            0.342,
+            0.156
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "This course uses the following main teaching strategies:"
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 2,
+          "bbox": [
+            0.084,
+            0.186,
+            0.433,
+            0.391
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 2,
+              "bbox": [
+                0.084,
+                0.186,
+                0.433,
+                0.391
+              ],
+              "image_path": "images/page_0_image_2.jpg",
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 3,
+          "bbox": [
+            0.065,
+            0.464,
+            0.185,
+            0.486
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Implementation"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.079,
+            0.501,
+            0.427,
+            0.556
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "The BEC package is designed to support the efforts of governments, educational institutions, professional societies, and others to train emergency care providers to act within their designated scope of practice."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.079,
+            0.569,
+            0.428,
+            0.641
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Sponsoring organizations such as national professional societies, Ministry of Health designees, hospitals, universities, and non-governmental organizations should register the BEC courses with regional or international professional emergency care societies."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 6,
+          "bbox": [
+            0.065,
+            0.709,
+            0.195,
+            0.731
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "More information"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.079,
+            0.747,
+            0.322,
+            0.87
+          ],
+          "content": [
+            {
+              "type": "hyperlink",
+              "url": "https://bit.ly/who-bec",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Details and course materials may be found at: https://bit.ly/who-becFurther technical support is available by contacting: emergencycare@who.int"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 8,
+          "bbox": [
+            0.341,
+            0.732,
+            0.426,
+            0.849
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 8,
+              "bbox": [
+                0.341,
+                0.732,
+                0.426,
+                0.849
+              ],
+              "image_path": "images/page_0_image_8.jpg",
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "footer",
+          "index": 9,
+          "bbox": [
+            0.289,
+            0.912,
+            0.433,
+            0.93
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Cover photo: WHO/Jayme Gershen"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 10,
+          "bbox": [
+            0.563,
+            0.173,
+            0.778,
+            0.324
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "BASIC EMERGENCY CARE"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.563,
+            0.37,
+            0.752,
+            0.434
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Approach to the acutely ill and injured"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.667,
+            0.551,
+            0.816,
+            0.684
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "A course for first-contact providers who manage acute lifethreatening conditions with limited resources",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 13,
+          "bbox": [
+            0.885,
+            0.563,
+            0.935,
+            0.623
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 13,
+              "bbox": [
+                0.885,
+                0.563,
+                0.935,
+                0.623
+              ],
+              "image_path": "images/page_0_image_13.jpg",
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 14,
+          "bbox": [
+            0.867,
+            0.625,
+            0.955,
+            0.673
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "World Health Organization"
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 15,
+          "bbox": [
+            0.88,
+            0.707,
+            0.942,
+            0.796
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 15,
+              "bbox": [
+                0.88,
+                0.707,
+                0.942,
+                0.796
+              ],
+              "image_path": "images/page_0_image_15.jpg",
+              "content": ""
+            },
+            {
+              "type": "image_footnote",
+              "index": 16,
+              "bbox": [
+                0.593,
+                0.879,
+                0.888,
+                0.932
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Developed by the World Health Organization and the International Committee of the Red Cross in collaboration with the International Federation for Emergency Medicine"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 1,
+      "blocks": [
+        {
+          "type": "paragraph_title",
+          "index": 0,
+          "bbox": [
+            0.079,
+            0.102,
+            0.201,
+            0.125
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Purpose and scope"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.079,
+            0.14,
+            0.431,
+            0.175
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "A systematic approach to emergency conditions saves lives, even when specialised care is not available."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.079,
+            0.19,
+            0.432,
+            0.261
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "The Basic Emergency Care (BEC) course specifically addresses the gaps in emergency care in resource-limited settings. It promotes universal health coverage and protection from health emergencies by strengthening health worker capacity to deliver emergency care."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.079,
+            0.275,
+            0.432,
+            0.329
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "The central aim of the BEC course is to enhance the ability of first-contact health workers to provide quality care using a standardized approach to the recognition and management of emergency conditions."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 4,
+          "bbox": [
+            0.096,
+            0.369,
+            0.229,
+            0.388
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "The course teaches how to:"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.097,
+            0.398,
+            0.395,
+            0.433
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "● assess patients with emergency conditions using a systematic approach"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.098,
+            0.436,
+            0.366,
+            0.455
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "identify and provide key interventions and treatments"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.097,
+            0.458,
+            0.341,
+            0.476
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "know when and how to refer for additional care"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 8,
+          "bbox": [
+            0.081,
+            0.517,
+            0.313,
+            0.537
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "The BEC course integrates clinical guidance from:"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.082,
+            0.549,
+            0.261,
+            0.567
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "WHO IMAI District Clinician Manual"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.083,
+            0.572,
+            0.317,
+            0.59
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "WHO Pocket Book of Hospital Care for Children"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.083,
+            0.594,
+            0.332,
+            0.613
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "WHO Emergency Triage Assessment and Treatment"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.082,
+            0.617,
+            0.369,
+            0.636
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "WHO Integrated Management of Pregnancy and Childbirth"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 13,
+          "bbox": [
+            0.079,
+            0.691,
+            0.18,
+            0.711
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Course content"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 14,
+          "bbox": [
+            0.08,
+            0.728,
+            0.432,
+            0.765
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "The BEC course uses a practical and systematic approach according to the presenting condition of the patient. The course consists of five modules:"
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 15,
+          "bbox": [
+            0.082,
+            0.777,
+            0.434,
+            0.875
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 15,
+              "bbox": [
+                0.082,
+                0.777,
+                0.434,
+                0.875
+              ],
+              "image_path": "images/page_1_image_15.jpg",
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 16,
+          "bbox": [
+            0.08,
+            0.89,
+            0.434,
+            0.91
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "BEC extended modules are available to guide care for conflict-related injury."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 17,
+          "bbox": [
+            0.561,
+            0.103,
+            0.668,
+            0.126
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Target audience"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 18,
+          "bbox": [
+            0.563,
+            0.14,
+            0.916,
+            0.211
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "The target audience for the course includes all professionally trained firstcontact health workers such as nurses, midwives, prehospital providers, mid-level providers, and doctors who are working in prehospital or facilitybased settings."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 19,
+          "bbox": [
+            0.563,
+            0.224,
+            0.916,
+            0.279
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "The BEC course has been implemented in over 60 countries in all regions and has been incorporated successfully into pre-service and in-service training."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 20,
+          "bbox": [
+            0.551,
+            0.353,
+            0.749,
+            0.377
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Duration and delivery modes"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "paragraph_title",
+          "index": 21,
+          "bbox": [
+            0.621,
+            0.511,
+            0.673,
+            0.53
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "In-person"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "image",
+          "index": 22,
+          "bbox": [
+            0.541,
+            0.387,
+            0.918,
+            0.902
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 22,
+              "bbox": [
+                0.541,
+                0.387,
+                0.918,
+                0.902
+              ],
+              "image_path": "images/page_1_image_22.jpg",
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 23,
+          "bbox": [
+            0.683,
+            0.663,
+            0.8,
+            0.684
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Online refresher training"
+            }
+          ],
+          "level": 2
+        }
+      ]
+    }
+  ],
+  "is_full_document": true,
+  "schema": "docvortex.middle",
+  "schema_version": "2.0"
+}

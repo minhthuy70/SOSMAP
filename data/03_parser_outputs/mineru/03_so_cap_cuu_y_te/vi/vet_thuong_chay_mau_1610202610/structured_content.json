@@ -1,0 +1,443 @@
+{
+  "pages": [
+    {
+      "page_idx": 0,
+      "blocks": [
+        {
+          "type": "image",
+          "bbox": [
+            0.037,
+            0.018,
+            0.462,
+            0.141
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_0_image_0.jpg"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.496,
+            0.017,
+            0.927,
+            0.14
+          ],
+          "level": 2,
+          "content": "6 Bước sơ cấp cứu VÊT THUONG CHÁY MÁU"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.083,
+            0.196,
+            0.187,
+            0.231
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_0_image_2.jpg"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.276,
+            0.19,
+            0.712,
+            0.207
+          ],
+          "content": "Kiểm tra, phân loại vết thương"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.03,
+            0.237,
+            0.132,
+            0.272
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_0_image_4.jpg"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.138,
+            0.237,
+            0.254,
+            0.273
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_0_image_5.jpg"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.277,
+            0.207,
+            0.71,
+            0.237
+          ],
+          "content": "Vết thương trầy xước nhẹ, rửa sạch"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.277,
+            0.237,
+            0.701,
+            0.271
+          ],
+          "content": "Gọi người hỗ trợ trong trường hợp chảy máu động mạch"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.741,
+            0.203,
+            0.884,
+            0.243
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_0_image_8.jpg"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.12,
+            0.333,
+            0.258,
+            0.372
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_0_image_9.jpg"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.291,
+            0.31,
+            0.706,
+            0.329
+          ],
+          "level": 2,
+          "content": "Máu động mạch chảy xối xả:"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.291,
+            0.328,
+            0.698,
+            0.391
+          ],
+          "content": "ấn chặn động mạch Máu chảy liên tục dùng khăn sạch đè ép trực tiếp lên vết thương"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.726,
+            0.291,
+            0.986,
+            0.4
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_0_image_12.jpg"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.013,
+            0.43,
+            0.319,
+            0.532
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_0_image_13.jpg"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.119,
+            0.586,
+            0.259,
+            0.624
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_0_image_14.jpg"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.291,
+            0.449,
+            0.717,
+            0.5
+          ],
+          "content": "**Nạn nhân tỉnh:** Tiến hành chăm sóc vết thương **Tư thế:** nằm đầu thấp, chân cao"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.742,
+            0.451,
+            0.884,
+            0.489
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_0_image_16.jpg"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.291,
+            0.555,
+            0.604,
+            0.572
+          ],
+          "level": 2,
+          "content": "Chăm sóc vết thương:"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.31,
+            0.571,
+            0.708,
+            0.619
+          ],
+          "content": "**Vết thương dơ:** rửa bằng nước muối hoặc nước sạch; băng chặt lại"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.313,
+            0.619,
+            0.662,
+            0.651
+          ],
+          "content": "**Vết thương sạch:** băng chặt lại là đủ"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.716,
+            0.537,
+            0.99,
+            0.651
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_0_image_20.jpg"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.021,
+            0.667,
+            0.269,
+            0.786
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_0_image_21.jpg"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.291,
+            0.688,
+            0.718,
+            0.769
+          ],
+          "content": "Nếu vết thương động mạch vẫn chảy máu sau khi băng ép, thì đặt Garo Lập phiếu Garo ghi ngày giờ đặt Garo"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.742,
+            0.707,
+            0.884,
+            0.747
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_0_image_23.jpg"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.119,
+            0.82,
+            0.26,
+            0.859
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_0_image_24.jpg"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.29,
+            0.803,
+            0.719,
+            0.868
+          ],
+          "content": "Nếu vết thương không đặt Garo được (nách, cổ) dùng ngón tay ấn chặt liên tục lên động mạch giữa tim và vết thương"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.738,
+            0.785,
+            0.969,
+            0.875
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_0_image_26.jpg"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.048,
+            0.922,
+            0.26,
+            0.957
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_0_image_27.jpg"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.349,
+            0.896,
+            0.472,
+            0.915
+          ],
+          "level": 2,
+          "content": "LƯU Ý:"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.345,
+            0.92,
+            0.932,
+            0.969
+          ],
+          "content": "**Nhanh chóng chuyển nạn nhân đến cơ sở y tế gần nhất. Tuyệt đối không rút dị vật ra khỏi vết thương.**"
+        },
+        {
+          "type": "footer",
+          "bbox": [
+            0.031,
+            0.981,
+            0.224,
+            0.996
+          ],
+          "content": "H C D C . V N"
+        },
+        {
+          "type": "footer",
+          "bbox": [
+            0.391,
+            0.982,
+            0.525,
+            0.995
+          ],
+          "content": "hcdc.vn/f"
+        },
+        {
+          "type": "footer",
+          "bbox": [
+            0.566,
+            0.982,
+            0.701,
+            0.996
+          ],
+          "content": "hcdc.vn/y"
+        },
+        {
+          "type": "footer",
+          "bbox": [
+            0.733,
+            0.982,
+            0.866,
+            0.995
+          ],
+          "content": "hcdc.vn/t"
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "file_suffix": "pdf",
+    "producer": {
+      "name": "mineru",
+      "version": "4.4.0"
+    },
+    "document": {
+      "title": "Yellow and Black Illustration Digital Marketing Infographic",
+      "authors": [
+        "Thao Merry"
+      ],
+      "keywords": [
+        "DAGCHS1PH-4,BAF34DYv_zI"
+      ],
+      "languages": [
+        "vi-VN"
+      ],
+      "created_at": "2024-05-07T01:47:02+00:00",
+      "modified_at": "2024-05-07T01:47:01+00:00",
+      "creator_application": "Canva",
+      "producer_application": "Canva",
+      "page_count": 1,
+      "page_count_kind": "physical"
+    }
+  },
+  "extensions": {
+    "mineru": {
+      "tier": "standard",
+      "parse_mode": "txt"
+    },
+    "docvortex_layout": {
+      "version": 1,
+      "pages": [
+        {
+          "page_idx": 0,
+          "width_pt": 600,
+          "height_pt": 1500
+        }
+      ]
+    }
+  },
+  "is_full_document": true
+}

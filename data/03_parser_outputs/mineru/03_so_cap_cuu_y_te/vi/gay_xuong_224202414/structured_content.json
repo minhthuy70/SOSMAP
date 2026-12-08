@@ -1,0 +1,282 @@
+{
+  "pages": [
+    {
+      "page_idx": 0,
+      "blocks": [
+        {
+          "type": "image",
+          "bbox": [
+            0.447,
+            0.355,
+            0.54,
+            0.389
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_0_image_0.jpg"
+        },
+        {
+          "type": "doc_title",
+          "bbox": [
+            0.056,
+            0.015,
+            0.883,
+            0.133
+          ],
+          "level": 1,
+          "content": "5 bước sơ cấp cứu GÃY XU'ONG"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.101,
+            0.207,
+            0.389,
+            0.255
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_0_image_2.jpg"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.134,
+            0.302,
+            0.37,
+            0.337
+          ],
+          "content": "**Cố định xương cánh tay**"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.096,
+            0.344,
+            0.411,
+            0.447
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_0_image_4.jpg"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.168,
+            0.503,
+            0.338,
+            0.538
+          ],
+          "content": "**Cố định xương đùi**"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.062,
+            0.552,
+            0.444,
+            0.651
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_0_image_6.jpg"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.572,
+            0.204,
+            0.923,
+            0.323
+          ],
+          "content": "**Nạn nhân tỉnh:** Cố định xương gãy, đưa đến cơ sở y tế gần nhất **Nạn nhân bất tỉnh:** Đánh giá nhịp thở, nếu không thở tiến hành hồi sức tim phổi ngay"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.629,
+            0.401,
+            0.866,
+            0.437
+          ],
+          "level": 2,
+          "content": "Cố định xương cẳng chân"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.08,
+            0.704,
+            0.425,
+            0.738
+          ],
+          "level": 2,
+          "content": "Gọi cấp cứu 115, cơ sở y tế gần nhất đến hỗ trợ"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.559,
+            0.449,
+            0.942,
+            0.55
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_0_image_10.jpg"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.629,
+            0.601,
+            0.866,
+            0.637
+          ],
+          "level": 2,
+          "content": "Cố định xương cẳng tay"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.564,
+            0.643,
+            0.945,
+            0.751
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_0_image_12.jpg"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.114,
+            0.75,
+            0.389,
+            0.851
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_0_image_13.jpg"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.444,
+            0.756,
+            0.543,
+            0.791
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_0_image_14.jpg"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.056,
+            0.875,
+            0.634,
+            0.959
+          ],
+          "content": "**Lưu ý:** Cố định xương gãy trước khi vận chuyển nạn nhân. Đối với trường hợp gãy di lệch nhiều, cố định nguyên tư thế gãy và chờ xe cấp cứu đến, tuyệt đối không nắn chỉnh về tư thế ban đầu."
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.647,
+            0.836,
+            0.953,
+            0.942
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_0_image_16.jpg"
+        },
+        {
+          "type": "footer",
+          "bbox": [
+            0.031,
+            0.981,
+            0.221,
+            0.996
+          ],
+          "content": "1 H C D C . V N"
+        },
+        {
+          "type": "footer",
+          "bbox": [
+            0.384,
+            0.982,
+            0.526,
+            0.996
+          ],
+          "content": "hcdc.vn/f"
+        },
+        {
+          "type": "footer",
+          "bbox": [
+            0.57,
+            0.982,
+            0.883,
+            0.996
+          ],
+          "content": "hcdc.vn/y hcdc.vn/t"
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "file_suffix": "pdf",
+    "producer": {
+      "name": "mineru",
+      "version": "4.4.0"
+    },
+    "document": {
+      "title": "Yellow and Black Illustration Digital Marketing Infographic",
+      "authors": [
+        "Thao Merry"
+      ],
+      "keywords": [
+        "DAGCHS1PH-4,BAF34DYv_zI"
+      ],
+      "languages": [
+        "vi-VN"
+      ],
+      "created_at": "2024-04-19T12:19:27+00:00",
+      "modified_at": "2024-04-19T12:19:25+00:00",
+      "creator_application": "Canva",
+      "producer_application": "Canva",
+      "page_count": 1,
+      "page_count_kind": "physical"
+    }
+  },
+  "extensions": {
+    "mineru": {
+      "tier": "standard",
+      "parse_mode": "txt"
+    },
+    "docvortex_layout": {
+      "version": 1,
+      "pages": [
+        {
+          "page_idx": 0,
+          "width_pt": 600,
+          "height_pt": 1500
+        }
+      ]
+    }
+  },
+  "is_full_document": true
+}
