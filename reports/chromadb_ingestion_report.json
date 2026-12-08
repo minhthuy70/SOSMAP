@@ -1,0 +1,28 @@
+{
+  "collections": {
+    "qwen3_text": {
+      "collection": "qwen3_text",
+      "ingested_new": 1817,
+      "skipped_existing": 0,
+      "failed": 0,
+      "total_in_collection": 1817,
+      "elapsed_sec": 18.59
+    },
+    "e5_protocols": {
+      "collection": "e5_protocols",
+      "ingested_new": 5086,
+      "skipped_existing": 0,
+      "failed": 0,
+      "total_in_collection": 5086,
+      "elapsed_sec": 32.14
+    },
+    "book_images": {
+      "collection": "book_images",
+      "ingested_new": 2171,
+      "skipped_existing": 0,
+      "failed": 0,
+      "total_in_collection": 2171,
+      "elapsed_sec": 1.97
+    }
+  }
+}

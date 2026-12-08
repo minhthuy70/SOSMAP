@@ -56,15 +56,25 @@ class RAGService:
         chroma_dir: Optional[str] = None,
         qwen3_query_fn: Optional[Callable[[str], List[float]]] = None,
         e5_query_fn: Optional[Callable[[str], List[float]]] = None,
+        all_chunks_path: Optional[str] = None,
     ):
         self.base_dir = ROOT_DIR
         dir_setting = chroma_dir or settings.CHROMA_DB_DIR
         path_obj = Path(dir_setting)
         self.chroma_dir = path_obj.resolve() if path_obj.is_absolute() else (self.base_dir / path_obj).resolve()
 
+        default_chunks = (self.base_dir / "data" / "06_rag_dataset" / "chunks" / "all_chunks.json").resolve()
+        if all_chunks_path:
+            eff_chunks_path = Path(all_chunks_path).resolve()
+        elif chroma_dir is not None:
+            # Isolated Chroma directory (e.g. tests): index its own collections unless overridden
+            eff_chunks_path = (self.chroma_dir / "all_chunks.json").resolve()
+        else:
+            eff_chunks_path = default_chunks
+
         self.vs_config = VectorStoreConfig(
             chroma_db_dir=self.chroma_dir,
-            all_chunks_path=(self.base_dir / "data" / "06_rag_dataset" / "chunks" / "all_chunks.json").resolve(),
+            all_chunks_path=eff_chunks_path,
             image_chunks_path=(self.base_dir / "data" / "06_rag_dataset" / "chunks" / "image_chunks.json").resolve(),
         )
         self.manager = ChromaManager(self.vs_config, db_dir=self.chroma_dir)
