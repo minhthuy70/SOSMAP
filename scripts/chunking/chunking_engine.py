@@ -317,12 +317,14 @@ def chunk_markdown_document(
     filename: str,
     category: str = "00_general_emergency",
     language: str | None = None,
+    extra_meta: Dict[str, Any] | None = None,
 ) -> List[Dict[str, Any]]:
     """Tách 1 tài liệu Markdown đã làm sạch thành danh sách chunk chuẩn RAG."""
     lang = language or detect_language_from_filename(filename)
     sections = split_by_headings_with_path(content)
     doc_chunks: List[Dict[str, Any]] = []
     chunk_counter = 0
+    extra = extra_meta or {}
 
     for sec in sections:
         chunks = recursive_token_aware_split(sec["content"], max_tokens=EFFECTIVE_BODY_TOKENS)
@@ -338,6 +340,29 @@ def chunk_markdown_document(
             has_equation = bool(re.search(r"\$[^\$\n]+\$|\$\$[\s\S]+?\$\$", clean_body))
             chunk_id = f"{Path(filename).stem}_c{chunk_counter:04d}"
 
+            meta = {
+                "chunk_id": chunk_id,
+                "source": filename,
+                "source_file": filename,
+                "category": category,
+                "topic": sec["section_path"],
+                "section_title": sec["title"],
+                "section_path": sec["section_path"],
+                "section_depth": sec["section_depth"],
+                "content_type": ctype,
+                "language": lang,
+                "token_count": token_count,
+                "length_chars": len(full_text),
+                "has_table": has_table,
+                "has_equation": has_equation,
+            }
+            if extra.get("institution"):
+                meta["institution"] = extra["institution"]
+            if extra.get("source_url"):
+                meta["source_url"] = extra["source_url"]
+            if extra.get("title"):
+                meta["title"] = extra["title"]
+
             doc_chunks.append(
                 {
                     "id": chunk_id,
@@ -349,39 +374,28 @@ def chunk_markdown_document(
                     "topic": sec["section_path"],
                     "section_title": sec["title"],
                     "token_count": token_count,
-                    "metadata": {
-                        "chunk_id": chunk_id,
-                        "source": filename,
-                        "source_file": filename,
-                        "category": category,
-                        "topic": sec["section_path"],
-                        "section_title": sec["title"],
-                        "section_path": sec["section_path"],
-                        "section_depth": sec["section_depth"],
-                        "content_type": ctype,
-                        "language": lang,
-                        "token_count": token_count,
-                        "length_chars": len(full_text),
-                        "has_table": has_table,
-                        "has_equation": has_equation,
-                    },
+                    "metadata": meta,
                 }
             )
     return doc_chunks
 
 
-def _load_catalog_categories() -> Dict[str, Dict[str, str]]:
-    info: Dict[str, Dict[str, str]] = {}
+def _load_catalog_categories() -> Dict[str, Dict[str, Any]]:
+    info: Dict[str, Dict[str, Any]] = {}
     if not CATALOG_PATH.exists():
         return info
     try:
-        data = json.loads(CATALOG_PATH.read_text(encoding="utf-8"))
-        for doc in data.get("documents", []):
+        raw = json.loads(CATALOG_PATH.read_text(encoding="utf-8"))
+        docs = raw.get("documents", []) if isinstance(raw, dict) else (raw if isinstance(raw, list) else [])
+        for doc in docs:
             fname = doc.get("file_name") or doc.get("filename") or ""
             if fname:
                 info[Path(fname).stem] = {
                     "category": doc.get("category", "00_general_emergency"),
                     "language": doc.get("language", detect_language_from_filename(fname)),
+                    "institution": doc.get("institution", ""),
+                    "source_url": doc.get("source_url", ""),
+                    "title": doc.get("title", ""),
                 }
     except Exception:
         pass
@@ -401,10 +415,11 @@ def process_chunking(input_dir: Path = INPUT_DIR, output_dir: Path = OUTPUT_DIR)
     for file_path in md_files:
         stem = file_path.stem
         rel_cat = file_path.parent.name if file_path.parent != input_dir else "00_general_emergency"
-        cat = catalog_info.get(stem, {}).get("category", rel_cat)
-        lang = catalog_info.get(stem, {}).get("language", detect_language_from_filename(file_path.name))
+        cmeta = catalog_info.get(stem, {})
+        cat = cmeta.get("category", rel_cat)
+        lang = cmeta.get("language", detect_language_from_filename(file_path.name))
         content = file_path.read_text(encoding="utf-8", errors="ignore")
-        doc_chunks = chunk_markdown_document(content, file_path.name, category=cat, language=lang)
+        doc_chunks = chunk_markdown_document(content, file_path.name, category=cat, language=lang, extra_meta=cmeta)
         all_chunks.extend(doc_chunks)
         logger.info("📄 %s [%s/%s] -> %d chunks", file_path.name, cat, lang, len(doc_chunks))
 

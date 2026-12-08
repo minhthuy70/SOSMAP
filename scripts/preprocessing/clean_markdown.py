@@ -166,8 +166,9 @@ def _load_catalog_categories() -> Dict[str, str]:
     if not CATALOG_PATH.exists():
         return mapping
     try:
-        catalog = json.loads(CATALOG_PATH.read_text(encoding="utf-8"))
-        for doc in catalog.get("documents", []):
+        raw = json.loads(CATALOG_PATH.read_text(encoding="utf-8"))
+        docs = raw.get("documents", []) if isinstance(raw, dict) else (raw if isinstance(raw, list) else [])
+        for doc in docs:
             cat = doc.get("category") or ""
             fname = doc.get("file_name") or doc.get("filename") or ""
             if cat and fname:
