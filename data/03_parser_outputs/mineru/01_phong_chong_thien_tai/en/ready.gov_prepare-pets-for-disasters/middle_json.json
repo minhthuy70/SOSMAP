@@ -1,0 +1,827 @@
+{
+  "metadata": {
+    "file_suffix": "pdf",
+    "producer": {
+      "name": "mineru",
+      "version": "4.4.0"
+    },
+    "document": {
+      "title": "Prepare Your Pets for Disasters",
+      "languages": [
+        "en-US"
+      ],
+      "created_at": "2021-06-14T11:47:44-04:00",
+      "modified_at": "2023-06-16T09:29:34-04:00",
+      "creator_application": "Adobe InDesign 16.2 (Windows)",
+      "producer_application": "Adobe PDF Library 15.0",
+      "page_count": 2,
+      "page_count_kind": "physical"
+    }
+  },
+  "extensions": {
+    "mineru": {
+      "tier": "standard",
+      "parse_mode": "txt"
+    },
+    "docvortex_layout": {
+      "version": 1,
+      "pages": [
+        {
+          "page_idx": 0,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 1,
+          "width_pt": 612,
+          "height_pt": 792
+        }
+      ]
+    }
+  },
+  "pages": [
+    {
+      "page_idx": 0,
+      "blocks": [
+        {
+          "type": "image",
+          "index": 0,
+          "bbox": [
+            0.032,
+            0.02,
+            0.958,
+            0.24
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 0,
+              "bbox": [
+                0.032,
+                0.02,
+                0.958,
+                0.24
+              ],
+              "image_path": "images/page_0_image_0.jpg",
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 1,
+          "bbox": [
+            0.059,
+            0.261,
+            0.938,
+            0.309
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Prepare Your Pets for Disasters"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.054,
+            0.327,
+            0.935,
+            0.345
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Your pets are important member of your family! This is why they should be included in your family’s emergency plan."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.054,
+            0.36,
+            0.655,
+            0.377
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "To prepare for the unexpected, keep your pets in mind as you follow these tips:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.062,
+            0.382,
+            0.196,
+            0.398
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "1. Make a plan."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.061,
+            0.404,
+            0.276,
+            0.42
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2. Build an emergency kit."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.061,
+            0.425,
+            0.208,
+            0.441
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "3. Stay informed."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 7,
+          "bbox": [
+            0.055,
+            0.46,
+            0.184,
+            0.478
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Make a Plan"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.054,
+            0.483,
+            0.92,
+            0.52
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "If you have a plan in place for you and your pets, you will likely encounter less difficulty, stress and worry when you need to make a decision during an emergency."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 9,
+          "bbox": [
+            0.055,
+            0.536,
+            0.362,
+            0.554
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "THINGS TO INCLUDE IN YOUR PLAN:"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "image",
+          "index": 10,
+          "bbox": [
+            0.057,
+            0.561,
+            0.138,
+            0.615
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 10,
+              "bbox": [
+                0.057,
+                0.561,
+                0.138,
+                0.615
+              ],
+              "image_path": "images/page_0_image_10.jpg",
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.138,
+            0.561,
+            0.936,
+            0.595
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Know what to do with your pet during an evacuation . Many public shelters and hotels do not allow pets inside. Know a safe place where you can take your pets before disasters and emergencies happen."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.081,
+            0.606,
+            0.905,
+            0.64
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Develop a buddy system. Plan with neighbors, friends or relatives to make sure that someone is available to care for or evacuate your pets if you are unable to do so."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 13,
+          "bbox": [
+            0.054,
+            0.65,
+            0.929,
+            0.685
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "■ Have copies of your pet’s vaccination record, and make sure your pet is microchipped. Keep your address and phone number up-to-date and include an emergency contact outside of your immediate area."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 14,
+          "bbox": [
+            0.054,
+            0.695,
+            0.941,
+            0.729
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Keep contact information for your local emergency management office or animal control office and shelters on hand in case you become separated from your pet."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 15,
+          "bbox": [
+            0.055,
+            0.744,
+            0.282,
+            0.763
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Build a Kit for your Pet"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 16,
+          "bbox": [
+            0.054,
+            0.767,
+            0.769,
+            0.785
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Just as you do with your family’s emergency supply kit, think first about the basics for survival."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 17,
+          "bbox": [
+            0.054,
+            0.8,
+            0.541,
+            0.817
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Review your kit regularly to ensure that their contents are fresh."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 18,
+          "bbox": [
+            0.054,
+            0.835,
+            0.694,
+            0.853
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "HERE ARE SOME ITEMS TO INCLUDE IN AN EMERGENCY KIT FOR YOUR PET:"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 19,
+          "bbox": [
+            0.054,
+            0.863,
+            0.478,
+            0.88
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "■ Food and Water. Keep several days’ supply of both."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 20,
+          "bbox": [
+            0.054,
+            0.892,
+            0.472,
+            0.929
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Keep food in an airtight, waterproof container, and have a water bowl to use."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 21,
+          "bbox": [
+            0.288,
+            0.915,
+            0.373,
+            0.951
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 21,
+              "bbox": [
+                0.288,
+                0.915,
+                0.373,
+                0.951
+              ],
+              "image_path": "images/page_0_image_21.jpg",
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 22,
+          "bbox": [
+            0.479,
+            0.854,
+            0.954,
+            0.959
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 22,
+              "bbox": [
+                0.479,
+                0.854,
+                0.954,
+                0.959
+              ],
+              "image_path": "images/page_0_image_22.jpg",
+              "content": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 1,
+      "blocks": [
+        {
+          "type": "image",
+          "index": 0,
+          "bbox": [
+            0.01,
+            0.0,
+            0.998,
+            0.295
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 0,
+              "bbox": [
+                0.01,
+                0.0,
+                0.998,
+                0.295
+              ],
+              "image_path": "images/page_1_image_0.jpg",
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.054,
+            0.331,
+            0.898,
+            0.348
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "■ Medicine. Keep an extra supply of the medicine your pet takes on a regular basis in a waterproof container."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.054,
+            0.359,
+            0.691,
+            0.376
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "■ First aid kit. Include items appropriate for your pet’s emergency medical needs."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.054,
+            0.387,
+            0.842,
+            0.421
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "■ Backup collar with ID tag and a harness or leash. Have copies of your pet’s registration information in a waterproof container and available electronically."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 4,
+          "bbox": [
+            0.854,
+            0.384,
+            0.928,
+            0.422
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 4,
+              "bbox": [
+                0.854,
+                0.384,
+                0.928,
+                0.422
+              ],
+              "image_path": "images/page_1_image_4.jpg",
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.054,
+            0.432,
+            0.466,
+            0.449
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "■ Traveling bag, crate or sturdy carrier for each pet."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.054,
+            0.46,
+            0.769,
+            0.477
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "■ Grooming items. Pet shampoo and other items, in case your pet needs some cleaning up."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 7,
+          "bbox": [
+            0.773,
+            0.434,
+            0.806,
+            0.483
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 7,
+              "bbox": [
+                0.773,
+                0.434,
+                0.806,
+                0.483
+              ],
+              "image_path": "images/page_1_image_7.jpg",
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.055,
+            0.488,
+            0.934,
+            0.522
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "A picture of you and your pet together. If you become separated from your pet, a picture will help you document ownership and allow others to assist you in identifying your pet."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.055,
+            0.532,
+            0.931,
+            0.565
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "■ Sanitation needs. Include pet litter and litter box, trash bags and other items to provide for your pet’s sanitation needs."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.054,
+            0.577,
+            0.777,
+            0.595
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "■ Familiar items. Put favorite toys, treats or bedding in your kit to reduce stress for your pets."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 11,
+          "bbox": [
+            0.784,
+            0.561,
+            0.858,
+            0.598
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 11,
+              "bbox": [
+                0.784,
+                0.561,
+                0.858,
+                0.598
+              ],
+              "image_path": "images/page_1_image_11.jpg",
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 12,
+          "bbox": [
+            0.055,
+            0.613,
+            0.199,
+            0.631
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Stay Informed"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 13,
+          "bbox": [
+            0.054,
+            0.632,
+            0.804,
+            0.65
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Stay informed of current conditions and know how you will receive emergency alerts and warnings."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 14,
+          "bbox": [
+            0.054,
+            0.665,
+            0.882,
+            0.682
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Download the FEMA app to get weather alerts for up to five different locations anywhere in the United States."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 15,
+          "bbox": [
+            0.053,
+            0.698,
+            0.815,
+            0.733
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Always bring your pets indoors at the first sign or waring of a storm. For more information about how to prepare your pets, visit "
+            },
+            {
+              "type": "text",
+              "content": "Ready.gov/pets",
+              "styles": [
+                "underline"
+              ]
+            },
+            {
+              "type": "text",
+              "content": "."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 16,
+          "bbox": [
+            0.824,
+            0.71,
+            0.949,
+            0.764
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 16,
+              "bbox": [
+                0.824,
+                0.71,
+                0.949,
+                0.764
+              ],
+              "image_path": "images/page_1_image_16.jpg",
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 17,
+          "bbox": [
+            0.824,
+            0.737,
+            0.919,
+            0.763
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Ready"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "image",
+          "index": 18,
+          "bbox": [
+            0.058,
+            0.77,
+            0.94,
+            0.954
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 18,
+              "bbox": [
+                0.058,
+                0.77,
+                0.94,
+                0.954
+              ],
+              "image_path": "images/page_1_image_18.jpg",
+              "content": ""
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "is_full_document": true,
+  "schema": "docvortex.middle",
+  "schema_version": "2.0"
+}

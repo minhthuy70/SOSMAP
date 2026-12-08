@@ -1,0 +1,1266 @@
+{
+  "metadata": {
+    "file_suffix": "pdf",
+    "producer": {
+      "name": "mineru",
+      "version": "4.4.0"
+    },
+    "document": {
+      "title": "BE PREPARED FOR A WINTER STORM",
+      "authors": [
+        "FEMA ICPD"
+      ],
+      "languages": [
+        "en-US"
+      ],
+      "created_at": "2023-06-21T14:12:12-04:00",
+      "modified_at": "2023-06-21T16:13:56-04:00",
+      "creator_application": "Adobe InDesign 18.3 (Macintosh)",
+      "producer_application": "Adobe PDF Library 17.0",
+      "page_count": 2,
+      "page_count_kind": "physical"
+    }
+  },
+  "extensions": {
+    "mineru": {
+      "tier": "standard",
+      "parse_mode": "txt"
+    },
+    "docvortex_layout": {
+      "version": 1,
+      "pages": [
+        {
+          "page_idx": 0,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 1,
+          "width_pt": 612,
+          "height_pt": 792
+        }
+      ]
+    }
+  },
+  "pages": [
+    {
+      "page_idx": 0,
+      "blocks": [
+        {
+          "type": "image",
+          "index": 0,
+          "bbox": [
+            0.001,
+            0.0,
+            0.431,
+            0.271
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 0,
+              "bbox": [
+                0.001,
+                0.0,
+                0.431,
+                0.271
+              ],
+              "image_path": "images/page_0_image_0.jpg",
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 1,
+          "bbox": [
+            0.057,
+            0.324,
+            0.118,
+            0.371
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 1,
+              "bbox": [
+                0.057,
+                0.324,
+                0.118,
+                0.371
+              ],
+              "image_path": "images/page_0_image_1.jpg",
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.122,
+            0.333,
+            0.225,
+            0.362
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "FEMA"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.121,
+            0.379,
+            0.288,
+            0.394
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "FEMA V-1014/June 2018"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.448,
+            0.035,
+            0.865,
+            0.068
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "BE PREPARED FOR A",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.495,
+            0.076,
+            0.809,
+            0.195
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "WINTER STORM",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.077,
+            0.447,
+            0.246,
+            0.513
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Winter storms and blizzards can bring extreme cold, freezing rain, snow, ice, and high winds.",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.445,
+            0.246,
+            0.865,
+            0.384
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Winter storms create a higher risk of car accidents, hypothermia, frostbite, carbon monoxide poisoning, and heart attacks from overexertion.",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 8,
+          "bbox": [
+            0.274,
+            0.416,
+            0.43,
+            0.516
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 8,
+              "bbox": [
+                0.274,
+                0.416,
+                0.43,
+                0.516
+              ],
+              "image_path": "images/page_0_image_8.jpg",
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.307,
+            0.502,
+            0.399,
+            0.517
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Greater risk",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 10,
+          "bbox": [
+            0.5,
+            0.418,
+            0.621,
+            0.498
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 10,
+              "bbox": [
+                0.5,
+                0.418,
+                0.621,
+                0.498
+              ],
+              "image_path": "images/page_0_image_10.jpg",
+              "content": ""
+            },
+            {
+              "type": "image_footnote",
+              "index": 11,
+              "bbox": [
+                0.483,
+                0.502,
+                0.636,
+                0.53
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Can last a few hours or several days"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 12,
+          "bbox": [
+            0.739,
+            0.417,
+            0.879,
+            0.497
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 12,
+              "bbox": [
+                0.739,
+                0.417,
+                0.879,
+                0.497
+              ],
+              "image_path": "images/page_0_image_12.jpg",
+              "content": ""
+            },
+            {
+              "type": "image_footnote",
+              "index": 13,
+              "bbox": [
+                0.703,
+                0.502,
+                0.917,
+                0.53
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Can knock out heat, power, and communication services"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 14,
+          "bbox": [
+            0.066,
+            0.557,
+            0.931,
+            0.621
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "IF YOU ARE UNDER A WINTER STORM WARNING, FIND SHELTER RIGHT AWAY"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 15,
+          "bbox": [
+            0.225,
+            0.681,
+            0.368,
+            0.7
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Stay off roads.",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 16,
+          "bbox": [
+            0.385,
+            0.654,
+            0.471,
+            0.719
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 16,
+              "bbox": [
+                0.385,
+                0.654,
+                0.471,
+                0.719
+              ],
+              "image_path": "images/page_0_image_16.jpg",
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 17,
+          "bbox": [
+            0.524,
+            0.653,
+            0.611,
+            0.719
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 17,
+              "bbox": [
+                0.524,
+                0.653,
+                0.611,
+                0.719
+              ],
+              "image_path": "images/page_0_image_17.jpg",
+              "content": ""
+            },
+            {
+              "type": "image_footnote",
+              "index": 18,
+              "bbox": [
+                0.626,
+                0.671,
+                0.779,
+                0.709
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Use generators outside only."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 19,
+          "bbox": [
+            0.203,
+            0.752,
+            0.369,
+            0.79
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Stay indoors and dress warmly.",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 20,
+          "bbox": [
+            0.384,
+            0.734,
+            0.471,
+            0.799
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 20,
+              "bbox": [
+                0.384,
+                0.734,
+                0.471,
+                0.799
+              ],
+              "image_path": "images/page_0_image_20.jpg",
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 21,
+          "bbox": [
+            0.524,
+            0.734,
+            0.61,
+            0.8
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 21,
+              "bbox": [
+                0.524,
+                0.734,
+                0.61,
+                0.8
+              ],
+              "image_path": "images/page_0_image_21.jpg",
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 22,
+          "bbox": [
+            0.626,
+            0.743,
+            0.852,
+            0.798
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Pay attention to emergency information and alerts.",
+              "styles": [
+                "bold"
+              ]
+            }
+          ],
+          "continues_prev": true
+        },
+        {
+          "type": "text",
+          "index": 23,
+          "bbox": [
+            0.215,
+            0.832,
+            0.369,
+            0.87
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Prepare for power outages.",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 24,
+          "bbox": [
+            0.384,
+            0.814,
+            0.472,
+            0.88
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 24,
+              "bbox": [
+                0.384,
+                0.814,
+                0.472,
+                0.88
+              ],
+              "image_path": "images/page_0_image_24.jpg",
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 25,
+          "bbox": [
+            0.524,
+            0.813,
+            0.611,
+            0.879
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 25,
+              "bbox": [
+                0.524,
+                0.813,
+                0.611,
+                0.879
+              ],
+              "image_path": "images/page_0_image_25.jpg",
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 26,
+          "bbox": [
+            0.455,
+            0.883,
+            0.543,
+            0.95
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 26,
+              "bbox": [
+                0.455,
+                0.883,
+                0.543,
+                0.95
+              ],
+              "image_path": "images/page_0_image_26.jpg",
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 27,
+          "bbox": [
+            0.626,
+            0.831,
+            0.915,
+            0.869
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Look for signs of hypothermia and frostbite.",
+              "styles": [
+                "bold"
+              ]
+            }
+          ],
+          "continues_prev": true
+        },
+        {
+          "type": "text",
+          "index": 28,
+          "bbox": [
+            0.56,
+            0.91,
+            0.76,
+            0.93
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Check on neighbors.",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 1,
+      "blocks": [
+        {
+          "type": "doc_title",
+          "index": 0,
+          "bbox": [
+            0.049,
+            0.066,
+            0.949,
+            0.164
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "HOW TO STAY SAFE WHEN A WINTER STORM THREATENS"
+            }
+          ],
+          "level": 1
+        },
+        {
+          "type": "image",
+          "index": 1,
+          "bbox": [
+            0.088,
+            0.19,
+            0.304,
+            0.373
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 1,
+              "bbox": [
+                0.088,
+                0.19,
+                0.304,
+                0.373
+              ],
+              "image_path": "images/page_1_image_1.jpg",
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 2,
+          "bbox": [
+            0.391,
+            0.19,
+            0.608,
+            0.373
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 2,
+              "bbox": [
+                0.391,
+                0.19,
+                0.608,
+                0.373
+              ],
+              "image_path": "images/page_1_image_2.jpg",
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.054,
+            0.395,
+            0.329,
+            0.466
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Know your area’s risk for winter storms.",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " Extreme winter weather can leave communities without utilities or other services for long periods of time."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.054,
+            0.475,
+            0.339,
+            0.561
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Prepare your home to keep out the cold with insulation, caulking, and weather stripping.",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " Learn how to keep pipes from freezing. Install and test smoke alarms and carbon monoxide detectors with battery backups."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.053,
+            0.57,
+            0.332,
+            0.684
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Pay attention to weather reports and warnings of freezing weather and winter storms.",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " Sign up for your community’s warning system. The Emergency Alert System (EAS) and National Oceanic and Atmospheric Administration (NOAA) Weather Radio also provide emergency alerts."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.053,
+            0.693,
+            0.331,
+            0.792
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Gather supplies in case you need to stay home for several days without power.",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " Keep in mind each person’s specific needs, including medication. Do not forget the needs of pets. Have extra batteries for radios and flashlights."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.053,
+            0.801,
+            0.338,
+            0.874
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Create an emergency supply kit for your car.",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " Include jumper cables, sand, a flashlight, warm clothes, blankets, bottled water, and non-perishable snacks. Keep the gas tank full."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 8,
+          "bbox": [
+            0.452,
+            0.858,
+            0.549,
+            0.955
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 8,
+              "bbox": [
+                0.452,
+                0.858,
+                0.549,
+                0.955
+              ],
+              "image_path": "images/page_1_image_8.jpg",
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.053,
+            0.882,
+            0.334,
+            0.954
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Learn to identify the signs of and basic treatments for frostbite and hypothermia.",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " For more information, visit: "
+            },
+            {
+              "type": "hyperlink",
+              "url": "http://www.cdc.gov/disasters/winter/staysafe/index.html",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "www.cdc.gov/disasters/winter/staysafe/index.html"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": "."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 10,
+          "bbox": [
+            0.693,
+            0.19,
+            0.909,
+            0.374
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 10,
+              "bbox": [
+                0.693,
+                0.19,
+                0.909,
+                0.374
+              ],
+              "image_path": "images/page_1_image_10.jpg",
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.355,
+            0.394,
+            0.612,
+            0.425
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Stay off roads if at all possible.",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " If trapped in your car, stay inside."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.355,
+            0.434,
+            0.633,
+            0.492
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Limit your time outside.",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " If you need to go outside, wear layers of warm clothing. Watch for signs of frostbite and hypothermia."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 13,
+          "bbox": [
+            0.356,
+            0.501,
+            0.626,
+            0.573
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Avoid carbon monoxide poisoning. Only use generators and grills outdoors and away from windows.",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " Never heat your home with a gas stovetop or oven."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 14,
+          "bbox": [
+            0.356,
+            0.581,
+            0.611,
+            0.625
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Reduce the risk of a heart attack. Avoid overexertion when shoveling snow.",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 15,
+          "bbox": [
+            0.355,
+            0.635,
+            0.619,
+            0.679
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Watch for signs of frostbite and hypothermia and begin treatment right away.",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 16,
+          "bbox": [
+            0.355,
+            0.687,
+            0.625,
+            0.731
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Check on neighbors.",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " Older adults and young children are more at risk in extreme cold."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 17,
+          "bbox": [
+            0.657,
+            0.394,
+            0.926,
+            0.438
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Frostbite",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " causes loss of feeling and color around the face, fingers, and toes."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 18,
+          "bbox": [
+            0.659,
+            0.448,
+            0.938,
+            0.477
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• Signs:",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " Numbness, white or grayishyellow skin, and firm or waxy skin"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 19,
+          "bbox": [
+            0.659,
+            0.482,
+            0.927,
+            0.539
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• Actions:",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " Go to a warm room. Soak in warm water. Use body heat to warm. Do not massage or use a heating pad."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 20,
+          "bbox": [
+            0.658,
+            0.543,
+            0.925,
+            0.586
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Hypothermia",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " is an unusually low body temperature. A temperature below 95 degrees is an emergency."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 21,
+          "bbox": [
+            0.659,
+            0.595,
+            0.926,
+            0.653
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• Signs:",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " Shivering, exhaustion, confusion, fumbling hands, memory loss, slurred speech, and drowsiness."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 22,
+          "bbox": [
+            0.659,
+            0.657,
+            0.941,
+            0.729
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• Actions:",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " Go to a warm room. Warm the center of the body first—chest, neck, head, and groin. Keep dry and wrapped up in warm blankets, including the head and neck."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 23,
+          "bbox": [
+            0.682,
+            0.804,
+            0.921,
+            0.845
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Take an Active Role in Your Safety",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 24,
+          "bbox": [
+            0.694,
+            0.85,
+            0.909,
+            0.942
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Go to "
+            },
+            {
+              "type": "hyperlink",
+              "url": "https://www.ready.gov/winter-weather",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Ready.gov/winterweather",
+                  "styles": [
+                    "bold"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": ".",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " Download the "
+            },
+            {
+              "type": "text",
+              "content": "FEMA app",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " to get more information about preparing for a "
+            },
+            {
+              "type": "text",
+              "content": "winter storm.",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "is_full_document": true,
+  "schema": "docvortex.middle",
+  "schema_version": "2.0"
+}

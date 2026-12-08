@@ -1,0 +1,710 @@
+{
+  "pages": [
+    {
+      "page_idx": 0,
+      "blocks": [
+        {
+          "type": "doc_title",
+          "bbox": [
+            0.302,
+            0.064,
+            0.894,
+            0.168
+          ],
+          "level": 1,
+          "content": "BE PREPARED FOR A HURRICANE"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.0,
+            0.154,
+            0.431,
+            0.321
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_0_image_1.jpg"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.057,
+            0.327,
+            0.116,
+            0.371
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_0_image_2.jpg"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.12,
+            0.335,
+            0.338,
+            0.392
+          ],
+          "content": "FEMA FEMA V-1006/September 2023"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.463,
+            0.245,
+            0.846,
+            0.4
+          ],
+          "content": "**Threats from hurricanes include powerful winds, heavy rainfall, storm surges, coastal and inland flooding, rip currents, tornadoes and landslides.**"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.085,
+            0.434,
+            0.265,
+            0.514
+          ],
+          "content": "**Hurricanes (also called typhoons and cyclones) are massive storm systems that form over warm ocean waters and move toward land.**"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.086,
+            0.524,
+            0.199,
+            0.539
+          ],
+          "content": "**Hurricanes . . .**"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.355,
+            0.431,
+            0.5,
+            0.503
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [
+            {
+              "bbox": [
+                0.327,
+                0.511,
+                0.525,
+                0.539
+              ],
+              "content": "can happen along any U.S. coast or territory."
+            }
+          ],
+          "image_source": "images/page_0_image_7.jpg"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.558,
+            0.429,
+            0.714,
+            0.504
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [
+            {
+              "bbox": [
+                0.555,
+                0.511,
+                0.721,
+                0.539
+              ],
+              "content": "can affect areas more than 100 miles inland."
+            }
+          ],
+          "image_source": "images/page_0_image_9.jpg"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.781,
+            0.427,
+            0.895,
+            0.5
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [
+            {
+              "bbox": [
+                0.772,
+                0.511,
+                0.906,
+                0.539
+              ],
+              "content": "are most active in September."
+            }
+          ],
+          "image_source": "images/page_0_image_11.jpg"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.156,
+            0.592,
+            0.842,
+            0.621
+          ],
+          "level": 2,
+          "content": "PROTECT YOURSELF FROM A HURRICANE"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.153,
+            0.669,
+            0.374,
+            0.725
+          ],
+          "content": "Know your evacuation zone and consider your personal risk."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.143,
+            0.749,
+            0.374,
+            0.805
+          ],
+          "content": "**Make a plan to evacuate AND be ready to shelter in place.**"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.129,
+            0.829,
+            0.374,
+            0.885
+          ],
+          "content": "**Monitor communications and follow instructions from local authorities.**"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.384,
+            0.66,
+            0.474,
+            0.727
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_0_image_17.jpg"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.385,
+            0.74,
+            0.474,
+            0.808
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_0_image_18.jpg"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.524,
+            0.659,
+            0.615,
+            0.728
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_0_image_19.jpg"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.627,
+            0.659,
+            0.946,
+            0.732
+          ],
+          "content": "**Evacuate immediately if told to do so. If not, take shelter from high winds in a designated storm shelter or an interior room.**"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.525,
+            0.74,
+            0.615,
+            0.807
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [
+            {
+              "bbox": [
+                0.626,
+                0.749,
+                0.879,
+                0.805
+              ],
+              "content": "Turn around, don’t drown! Do not walk, swim or drive through floodwaters."
+            }
+          ],
+          "image_source": "images/page_0_image_21.jpg"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.385,
+            0.82,
+            0.474,
+            0.886
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_0_image_23.jpg"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.525,
+            0.82,
+            0.614,
+            0.887
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_0_image_24.jpg"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.627,
+            0.829,
+            0.826,
+            0.884
+          ],
+          "content": "**Only use generators outdoors and away from windows.**"
+        }
+      ]
+    },
+    {
+      "page_idx": 1,
+      "blocks": [
+        {
+          "type": "doc_title",
+          "bbox": [
+            0.095,
+            0.05,
+            0.903,
+            0.146
+          ],
+          "level": 1,
+          "content": "HOW TO STAY SAFE WHEN A HURRICANE THREATENS"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.089,
+            0.166,
+            0.304,
+            0.347
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_1_image_1.jpg"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.054,
+            0.356,
+            0.341,
+            0.394
+          ],
+          "content": "**Know your area’s risk** of hurricanes and consider your personal risk of experiencing impacts."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.054,
+            0.397,
+            0.329,
+            0.46
+          ],
+          "content": "**Review your insurance policy** for hurricane-related hazard coverage. Standard insurance policies do not cover flooding — you may need to purchase additional policies."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.054,
+            0.462,
+            0.332,
+            0.524
+          ],
+          "content": "**Sign up to receive emergency alerts and notifications** from your local emergency management office. Learn what common alerts and warnings mean before you are impacted by a hurricane."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.054,
+            0.527,
+            0.336,
+            0.565
+          ],
+          "content": "**Monitor weather reports** and updates from the National Hurricane Center. Be on alert for heavy rain."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.054,
+            0.568,
+            0.341,
+            0.655
+          ],
+          "content": "**Practice going to a safe shelter** for high winds, such as a FEMA safe room, an International Code Council (ICC) 500 storm shelter or a small, interior windowless room in a sturdy building. Make sure your safe shelter is on the lowest level that will not be affected by floodwater."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.054,
+            0.658,
+            0.34,
+            0.72
+          ],
+          "content": "**Develop an emergency communication plan** that you can use to contact family, friends and neighbors during a hurricane. Plan to text or message because you may not be able to make or receive phone calls."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.054,
+            0.723,
+            0.321,
+            0.785
+          ],
+          "content": "**Develop an evacuation plan based on your evacuation zone.** Consider where you will evacuate to and how you will get there. Practice your plan using your evacuation route."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.054,
+            0.8,
+            0.332,
+            0.85
+          ],
+          "content": "**emergency supplies** to last you several days. Keep in mind each person’s specific needs, including medication. Don’t forget the needs of pets."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.054,
+            0.853,
+            0.332,
+            0.903
+          ],
+          "content": "**Keep important documents in a dry, safe place** such as a fireproof and waterproof box, and create password-protected digital copies."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.054,
+            0.906,
+            0.329,
+            0.956
+          ],
+          "content": "**Protect your property.** Install hurricane shutters or reinforce windows. Declutter drains and gutters. Secure outdoor items and furniture or move them indoors."
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.392,
+            0.165,
+            0.607,
+            0.347
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_1_image_12.jpg"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.348,
+            0.356,
+            0.679,
+            0.419
+          ],
+          "content": "**Evacuate immediately if ordered to do so.** Take critical supplies and documents with you. Follow evacuation routes and directions from local officials. Do not drive around barricades. Drive carefully and be cautious of strong winds and heavy rain."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.348,
+            0.421,
+            0.669,
+            0.447
+          ],
+          "content": "**If you do not evacuate, take shelter indoors and stay away from windows and doors.**"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.349,
+            0.45,
+            0.68,
+            0.524
+          ],
+          "content": "**• If there is no flooding, make sure your safe shelter is on the lowest level** that will not be affected by floodwater. Take shelter in a FEMA safe room, an International Code Council (ICC) 500 storm shelter or a small, interior windowless room in a sturdy building."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.349,
+            0.527,
+            0.679,
+            0.577
+          ],
+          "content": "**• If you experience flooding, go to the highest level of the building** to avoid becoming trapped by rising floodwater but do not climb into a closed attic."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.348,
+            0.58,
+            0.675,
+            0.63
+          ],
+          "content": "**Get inside a safe shelter or a sturdy building as soon as possible** if you are outdoors, in a vehicle, in a manufactured or mobile home, or in a temporary structure during a hurricane."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.348,
+            0.633,
+            0.671,
+            0.683
+          ],
+          "content": "**Pay attention to updates from weather stations and news sources to stay informed.** Follow advice from local authorities. Take action when advised to do so."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.348,
+            0.686,
+            0.678,
+            0.737
+          ],
+          "content": "**Use a generator, grill or camp stove ONLY outdoors** and at least 20 feet away from any building openings like windows, doors or garages to avoid carbon monoxide poisoning."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.348,
+            0.739,
+            0.672,
+            0.79
+          ],
+          "content": "**Turn around, don’t drown!** Do not walk, swim or drive through floodwaters. Just six inches of fastmoving water can knock you down and one foot of moving water can sweep your vehicle away."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.348,
+            0.792,
+            0.674,
+            0.83
+          ],
+          "content": "**Do not drive during a hurricane.** Wind gusts can overturn vehicles and roads and bridges could collapse."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.348,
+            0.833,
+            0.678,
+            0.858
+          ],
+          "content": "**Conserve mobile device batteries** for emergency use."
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.468,
+            0.859,
+            0.532,
+            0.905
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_1_image_23.jpg"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.453,
+            0.911,
+            0.546,
+            0.954
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_1_image_24.jpg"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.694,
+            0.166,
+            0.909,
+            0.347
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_1_image_25.jpg"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.688,
+            0.355,
+            0.934,
+            0.405
+          ],
+          "content": "**Follow reentry guidance from local authorities** and return home from an evacuation only when it is safe to do so."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.688,
+            0.409,
+            0.944,
+            0.471
+          ],
+          "content": "**Have a professional inspect your damaged property** before attempting to clean up or repair any damage. Wear protective clothing and use caution during cleanup."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.688,
+            0.486,
+            0.942,
+            0.537
+          ],
+          "content": "Floodwater can contain a variety of hazards, including sharp objects, downed power lines, sewage, bacteria, chemicals and wild or stray animals."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.688,
+            0.54,
+            0.941,
+            0.602
+          ],
+          "content": "**Save phone calls for emergencies.** Phone systems are often down or busy after a disaster. Use text messages or social media to communicate with family and friends."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.688,
+            0.605,
+            0.944,
+            0.666
+          ],
+          "content": "**Document any property damage** with photographs. Contact your insurance company to file an insurance claim. Register with FEMA for additional assistance."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.688,
+            0.67,
+            0.945,
+            0.733
+          ],
+          "content": "**You are the help until help arrives.** Be careful when helping people who may be trapped or injured. Floodwaters may contain hazards and buildings may be unstable."
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.727,
+            0.748,
+            0.906,
+            0.805
+          ],
+          "level": 2,
+          "content": "Take an Active Role in Your Safety"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.712,
+            0.81,
+            0.922,
+            0.948
+          ],
+          "content": "Go to [**Ready.gov/ hurricanes**](https://www.ready.gov/hurricanes) and use FEMA’s [**Guide for Alerts and Warnings**](https://www.ready.gov/sites/default/files/2022-02/fema_guide-for-alerts-and-warnings_2021.pdf.pdf) to learn more about hurricane watches and warnings. Download the **FEMA app** to get more information about how to prepare."
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "file_suffix": "pdf",
+    "producer": {
+      "name": "mineru",
+      "version": "4.4.0"
+    },
+    "document": {
+      "title": "BE PREPARED FOR A HURRICANE",
+      "authors": [
+        "FEMA ICPD"
+      ],
+      "languages": [
+        "en-US"
+      ],
+      "created_at": "2023-09-20T10:23:23-04:00",
+      "modified_at": "2023-09-20T10:25:03-04:00",
+      "creator_application": "Adobe InDesign 18.5 (Macintosh)",
+      "producer_application": "Adobe PDF Library 17.0",
+      "page_count": 2,
+      "page_count_kind": "physical"
+    }
+  },
+  "extensions": {
+    "mineru": {
+      "tier": "standard",
+      "parse_mode": "txt"
+    },
+    "docvortex_layout": {
+      "version": 1,
+      "pages": [
+        {
+          "page_idx": 0,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 1,
+          "width_pt": 612,
+          "height_pt": 792
+        }
+      ]
+    }
+  },
+  "is_full_document": true
+}

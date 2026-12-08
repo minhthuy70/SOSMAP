@@ -1,0 +1,448 @@
+{
+  "pages": [
+    {
+      "page_idx": 0,
+      "blocks": [
+        {
+          "type": "header",
+          "bbox": [
+            0.111,
+            0.064,
+            0.511,
+            0.164
+          ],
+          "content": "Fire Safety Checklist for Homeowners and Renters"
+        },
+        {
+          "type": "header",
+          "bbox": [
+            0.574,
+            0.075,
+            0.915,
+            0.16
+          ],
+          "content": "If there is a fire, you may have less than 3 minutes to get out of your home. Talk about what you should do to be safe. Make sure everyone in your home knows what to do if there is a fire."
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.049,
+            0.21,
+            0.083,
+            0.239
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_0_image_2.jpg"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.085,
+            0.218,
+            0.825,
+            0.24
+          ],
+          "content": "**Put a check in front of each statement that is true for your home.**"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.055,
+            0.29,
+            0.223,
+            0.31
+          ],
+          "level": 2,
+          "content": "Smoke Alarms"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.052,
+            0.321,
+            0.454,
+            0.339
+          ],
+          "content": "{ Smoke alarms are on every level of the home."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.052,
+            0.34,
+            0.484,
+            0.358
+          ],
+          "content": "{ Smoke alarms are inside and outside sleeping areas."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.053,
+            0.36,
+            0.392,
+            0.377
+          ],
+          "content": "{{ Smoke alarms are tested each month."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.053,
+            0.379,
+            0.468,
+            0.396
+          ],
+          "content": "{{ Smoke alarm batteries are changed as needed."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.052,
+            0.399,
+            0.414,
+            0.416
+          ],
+          "content": "{ Smoke alarms are less than 10 years old."
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.028,
+            0.439,
+            0.179,
+            0.575
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_0_image_10.jpg"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.191,
+            0.471,
+            0.447,
+            0.49
+          ],
+          "level": 2,
+          "content": "Test your alarm regularly."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.19,
+            0.493,
+            0.455,
+            0.545
+          ],
+          "content": "Your smoke alarm is working if it makes a noise when you press the “test” button."
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.055,
+            0.598,
+            0.238,
+            0.619
+          ],
+          "level": 2,
+          "content": "Cooking Safety"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.052,
+            0.629,
+            0.451,
+            0.646
+          ],
+          "content": "{{ The cooking area has no items that can burn."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.052,
+            0.648,
+            0.465,
+            0.683
+          ],
+          "content": "People stay in the kitchen when they are frying, grilling, boiling, or broiling food."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.053,
+            0.685,
+            0.486,
+            0.718
+          ],
+          "content": "{ Pot handles are always turned toward the back of the stove."
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.055,
+            0.731,
+            0.197,
+            0.751
+          ],
+          "level": 2,
+          "content": "Escape Plan"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.053,
+            0.761,
+            0.482,
+            0.796
+          ],
+          "content": "There is a fire escape plan that shows 2 ways out of every room."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.052,
+            0.798,
+            0.479,
+            0.832
+          ],
+          "content": "{ Everyone knows where the safe meeting place is outside the home."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.052,
+            0.835,
+            0.482,
+            0.87
+          ],
+          "content": "Everyone living in the house practices the escape plan 2 times a year."
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.509,
+            0.29,
+            0.797,
+            0.31
+          ],
+          "level": 2,
+          "content": "Carbon Monoxide Alarms"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.508,
+            0.321,
+            0.951,
+            0.355
+          ],
+          "content": "Carbon monoxide alarms are located on each level of the home."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.508,
+            0.357,
+            0.947,
+            0.375
+          ],
+          "content": "{{ Carbon monoxide alarms are less than 7 years old."
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.508,
+            0.387,
+            0.874,
+            0.408
+          ],
+          "level": 2,
+          "content": "Electrical and Appliance Safety"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.508,
+            0.418,
+            0.93,
+            0.452
+          ],
+          "content": "{ All electrical cords are in good condition and not broken or cut."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.508,
+            0.454,
+            0.899,
+            0.472
+          ],
+          "content": "{{ People clean the dryer of lint after every use."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.508,
+            0.474,
+            0.953,
+            0.525
+          ],
+          "content": "{ All plug outlets are safe and do not feel warm when you touch them. (If they are warm, call the landlord or an electrician.)"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.509,
+            0.537,
+            0.679,
+            0.558
+          ],
+          "level": 2,
+          "content": "Candle Safety"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.508,
+            0.568,
+            0.915,
+            0.602
+          ],
+          "content": "{ Candles are in sturdy fire-proof containers that won’t be tipped over."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.508,
+            0.605,
+            0.944,
+            0.639
+          ],
+          "content": "{ Adults blow out all candles when leaving the room or going to bed."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.508,
+            0.641,
+            0.948,
+            0.659
+          ],
+          "content": "{{ Candles are kept out of reach from children and pets."
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.51,
+            0.696,
+            0.675,
+            0.831
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [
+            {
+              "bbox": [
+                0.687,
+                0.697,
+                0.92,
+                0.732
+              ],
+              "content": "Children are sometimes curious about fire."
+            },
+            {
+              "bbox": [
+                0.686,
+                0.735,
+                0.948,
+                0.836
+              ],
+              "content": "If you have children in your home, lock up any items that can start a fire (matches, lighters, cigarettes, etc.) and make sure children cannot reach candles."
+            }
+          ],
+          "image_source": "images/page_0_image_32.jpg"
+        },
+        {
+          "type": "footer",
+          "bbox": [
+            0.14,
+            0.934,
+            0.506,
+            0.968
+          ],
+          "content": "Learn more about fire prevention: U.S. Fire [www.usfa.fema.gov](http://www.usfa.fema.gov) Administration"
+        },
+        {
+          "type": "footer",
+          "bbox": [
+            0.537,
+            0.925,
+            0.72,
+            0.975
+          ],
+          "content": "PART FEMA"
+        },
+        {
+          "type": "footer",
+          "bbox": [
+            0.742,
+            0.93,
+            0.858,
+            0.972
+          ],
+          "content": "X Fire is Everyone's Fight"
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "file_suffix": "pdf",
+    "producer": {
+      "name": "mineru",
+      "version": "4.4.0"
+    },
+    "document": {
+      "title": "Fire Safety Checklist for Homeowners and Renters",
+      "authors": [
+        "U.S. Fire Administration"
+      ],
+      "subject": "Fire Safety Checklist for Homeowners and Renters",
+      "keywords": [
+        "U.S. Fire Administration ; Fire is Everyone's Fight. ; Fire Safety Checklis; Homeowners and Renters ; Escape Plan ; Cooking Safety ; Smoke Alarms; Carbon Monoxide Alarms; Electrical and Appliance Safety; Candle Safety; Test your alarm regularly; Children are sometimes curious about fire; U.S. Fire Administration; FEMA; Federal Emergency Management Agency; USFA; Up In Smoke-Checklist;"
+      ],
+      "description": "Fire Safety Checklist for Homeowners and Renters",
+      "languages": [
+        "en"
+      ],
+      "created_at": "2015-05-15T13:48:29-04:00",
+      "modified_at": "2015-06-25T16:44:22+02:00",
+      "creator_application": "Adobe InDesign CS6 (Macintosh)",
+      "producer_application": "Adobe PDF Library 10.0.1",
+      "page_count": 1,
+      "page_count_kind": "physical"
+    }
+  },
+  "extensions": {
+    "mineru": {
+      "tier": "standard",
+      "parse_mode": "txt"
+    },
+    "docvortex_layout": {
+      "version": 1,
+      "pages": [
+        {
+          "page_idx": 0,
+          "width_pt": 612,
+          "height_pt": 792
+        }
+      ]
+    }
+  },
+  "is_full_document": true
+}

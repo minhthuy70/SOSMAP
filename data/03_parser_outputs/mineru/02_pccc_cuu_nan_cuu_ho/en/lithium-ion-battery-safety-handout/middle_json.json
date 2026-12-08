@@ -1,0 +1,478 @@
+{
+  "metadata": {
+    "file_suffix": "pdf",
+    "producer": {
+      "name": "mineru",
+      "version": "4.4.0"
+    },
+    "document": {
+      "title": "Lithium-Ion Battery Safety for Electronic Devices",
+      "authors": [
+        "U.S. Fire Administration"
+      ],
+      "languages": [
+        "en-US"
+      ],
+      "created_at": "2024-10-30T16:36:51-04:00",
+      "modified_at": "2024-10-31T09:26:46-04:00",
+      "creator_application": "Adobe InDesign 20.0 (Windows)",
+      "producer_application": "Adobe PDF Library 17.0",
+      "page_count": 1,
+      "page_count_kind": "physical"
+    }
+  },
+  "extensions": {
+    "mineru": {
+      "tier": "standard",
+      "parse_mode": "txt"
+    },
+    "docvortex_layout": {
+      "version": 1,
+      "pages": [
+        {
+          "page_idx": 0,
+          "width_pt": 612,
+          "height_pt": 792
+        }
+      ]
+    }
+  },
+  "pages": [
+    {
+      "page_idx": 0,
+      "blocks": [
+        {
+          "type": "doc_title",
+          "index": 0,
+          "bbox": [
+            0.072,
+            0.068,
+            0.578,
+            0.226
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Lithium-Ion Battery Safety for Electronic Devices"
+            }
+          ],
+          "level": 1
+        },
+        {
+          "type": "image",
+          "index": 1,
+          "bbox": [
+            0.665,
+            0.038,
+            1.0,
+            0.257
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 1,
+              "bbox": [
+                0.665,
+                0.038,
+                1.0,
+                0.257
+              ],
+              "image_path": "images/page_0_image_1.jpg",
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 2,
+          "bbox": [
+            0.074,
+            0.301,
+            0.186,
+            0.433
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 2,
+              "bbox": [
+                0.074,
+                0.301,
+                0.186,
+                0.433
+              ],
+              "image_path": "images/page_0_image_2.jpg",
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 3,
+          "bbox": [
+            0.201,
+            0.309,
+            0.371,
+            0.33
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Before purchasing"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.2,
+            0.334,
+            0.91,
+            0.367
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "1. Review the Consumer Product Safety Commission website ("
+            },
+            {
+              "type": "hyperlink",
+              "url": "http://www.saferproducts.gov",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "www.saferproducts.gov"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": ") for any recall information on the products you are considering."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.199,
+            0.367,
+            0.873,
+            0.418
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2. Look for a Nationally Recognized Testing Laboratory stamp on the packaging and product. Examples can be found on this link: "
+            },
+            {
+              "type": "hyperlink",
+              "url": "http://www.osha.gov/nationally-recognized-testing-laboratory-program/current-list-of-nrtls",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "www.osha.gov/nationally-recognized-testing-laboratory-program/current-list-of-nrtls"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": "."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 6,
+          "bbox": [
+            0.074,
+            0.473,
+            0.184,
+            0.611
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 6,
+              "bbox": [
+                0.074,
+                0.473,
+                0.184,
+                0.611
+              ],
+              "image_path": "images/page_0_image_6.jpg",
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 7,
+          "bbox": [
+            0.2,
+            0.483,
+            0.491,
+            0.503
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "How to stay safe when charging"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.2,
+            0.507,
+            0.877,
+            0.524
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "1. Always use the charger provided by the manufacturer for the device being charged."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.199,
+            0.525,
+            0.878,
+            0.557
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2. Do not overload outlets. Using multiplug adapters or power strips on an outlet may result in overheating and a potential fire hazard."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.199,
+            0.557,
+            0.907,
+            0.59
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "3. Charging devices should be plugged directly into an outlet and not into extension cords or multiplug adapters."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.199,
+            0.589,
+            0.888,
+            0.623
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "4. When in doubt, have a professionally licensed electrician test your existing circuits to ensure safe use."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 12,
+          "bbox": [
+            0.071,
+            0.678,
+            0.189,
+            0.858
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 12,
+              "bbox": [
+                0.071,
+                0.678,
+                0.189,
+                0.858
+              ],
+              "image_path": "images/page_0_image_12.jpg",
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 13,
+          "bbox": [
+            0.201,
+            0.676,
+            0.455,
+            0.695
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Proper disposal of batteries"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 14,
+          "bbox": [
+            0.201,
+            0.7,
+            0.629,
+            0.734
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "1. Place tape over battery ends and terminals to help prevent accidental discharges and potential fires."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 15,
+          "bbox": [
+            0.2,
+            0.734,
+            0.638,
+            0.767
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2. Repairs to any lithium-ion battery packs should only be performed by a certified repair facility."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 16,
+          "bbox": [
+            0.2,
+            0.767,
+            0.636,
+            0.85
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "3. Do not place lithium-ion batteries in trash or recycle bins as they have the potential to ignite. Locate collection sites in your community and check with your local authorities to determine proper recycling methods for used batteries."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 17,
+          "bbox": [
+            0.735,
+            0.732,
+            0.901,
+            0.8
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "To learn more, visit "
+            },
+            {
+              "type": "hyperlink",
+              "url": "http://www.usfa.fema.gov.",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "usfa.fema.gov",
+                  "styles": [
+                    "bold"
+                  ]
+                },
+                {
+                  "type": "text",
+                  "content": "."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "footer",
+          "index": 18,
+          "bbox": [
+            0.121,
+            0.909,
+            0.184,
+            0.956
+          ],
+          "content": []
+        },
+        {
+          "type": "footer",
+          "index": 19,
+          "bbox": [
+            0.108,
+            0.961,
+            0.196,
+            0.985
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "FEMA"
+            }
+          ]
+        },
+        {
+          "type": "footer",
+          "index": 20,
+          "bbox": [
+            0.263,
+            0.909,
+            0.357,
+            0.985
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "U.S. Fire Administration"
+            }
+          ]
+        },
+        {
+          "type": "footer",
+          "index": 21,
+          "bbox": [
+            0.764,
+            0.916,
+            0.924,
+            0.975
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "X Fire is Everyone's Fight®"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "is_full_document": true,
+  "schema": "docvortex.middle",
+  "schema_version": "2.0"
+}

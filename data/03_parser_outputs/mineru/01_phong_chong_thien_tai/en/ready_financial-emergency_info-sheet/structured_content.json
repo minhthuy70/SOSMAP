@@ -1,0 +1,616 @@
+{
+  "pages": [
+    {
+      "page_idx": 0,
+      "blocks": [
+        {
+          "type": "image",
+          "bbox": [
+            0.0,
+            0.012,
+            0.384,
+            0.392
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_0_image_0.jpg"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.119,
+            0.333,
+            0.238,
+            0.365
+          ],
+          "content": "FEMA"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.12,
+            0.375,
+            0.299,
+            0.391
+          ],
+          "content": "FEMA P-2142/August 2019"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.078,
+            0.441,
+            0.215,
+            0.529
+          ],
+          "content": "**Financial emergencies may include car damage, unemployment, medical treatment, property damage, or family emergencies.**"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.438,
+            0.045,
+            0.946,
+            0.207
+          ],
+          "content": "**BE PREPARED FOR A FINANCIAL EMERGENCY**"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.457,
+            0.236,
+            0.912,
+            0.39
+          ],
+          "content": "**You’ve worked hard to care for your home and save for the future, but disasters can lead to financial emergencies. A financial emergency is any expense or loss of income you do not plan for, like a missed paycheck, a damaged roof, a flat tire, or medical bill.**"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.316,
+            0.419,
+            0.425,
+            0.5
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_0_image_6.jpg"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.267,
+            0.507,
+            0.474,
+            0.547
+          ],
+          "content": "**6 out of 10 households in America experience at least one financial emergency in a year.**"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.554,
+            0.419,
+            0.669,
+            0.504
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [
+            {
+              "bbox": [
+                0.538,
+                0.506,
+                0.682,
+                0.546
+              ],
+              "content": "About 1/3 of American families do not have any savings."
+            }
+          ],
+          "image_source": "images/page_0_image_8.jpg"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.747,
+            0.432,
+            0.903,
+            0.491
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_0_image_10.jpg"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.722,
+            0.507,
+            0.932,
+            0.547
+          ],
+          "content": "**Almost half of Americans would struggle to come up with \\$400 to help cover an emergency.**"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.204,
+            0.585,
+            0.794,
+            0.638
+          ],
+          "level": 2,
+          "content": "TAKE ACTION TO PROTECT YOURSELF IN THE EVENT OF A FINANCIAL EMERGENCY"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.08,
+            0.663,
+            0.332,
+            0.732
+          ],
+          "content": "**Start an emergency savings account to prepare for unexpected financial emergencies or disasters.**"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.125,
+            0.769,
+            0.332,
+            0.821
+          ],
+          "content": "**Protect important records and document your possessions.**"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.348,
+            0.664,
+            0.436,
+            0.73
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_0_image_15.jpg"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.348,
+            0.759,
+            0.436,
+            0.825
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_0_image_16.jpg"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.108,
+            0.87,
+            0.332,
+            0.922
+          ],
+          "content": "**After a disaster, contact your insurance company as soon as possible.**"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.348,
+            0.859,
+            0.436,
+            0.925
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_0_image_18.jpg"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.518,
+            0.664,
+            0.606,
+            0.731
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_0_image_19.jpg"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.627,
+            0.675,
+            0.948,
+            0.728
+          ],
+          "content": "**Review insurance policies regularly. Ensure you have the right types and amounts of coverage.**"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.518,
+            0.759,
+            0.606,
+            0.825
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [
+            {
+              "bbox": [
+                0.628,
+                0.777,
+                0.837,
+                0.814
+              ],
+              "content": "Create and update your emergency plan."
+            }
+          ],
+          "image_source": "images/page_0_image_21.jpg"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.518,
+            0.858,
+            0.606,
+            0.925
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_0_image_23.jpg"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.626,
+            0.851,
+            0.894,
+            0.971
+          ],
+          "content": "**Look into assistance options after the disaster by logging on to** [**DisasterAssistance.gov,**](https://www.disasterassistance.gov/) **visiting a Disaster Recovery Center in your community, or dialing 211 for a referral for community-based resources.**"
+        }
+      ]
+    },
+    {
+      "page_idx": 1,
+      "blocks": [
+        {
+          "type": "doc_title",
+          "bbox": [
+            0.119,
+            0.048,
+            0.882,
+            0.136
+          ],
+          "level": 1,
+          "content": "HOW TO PREPARE FOR A FINANCIAL EMERGENCY"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.089,
+            0.165,
+            0.304,
+            0.348
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_1_image_1.jpg"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.391,
+            0.166,
+            0.608,
+            0.348
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_1_image_2.jpg"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.055,
+            0.361,
+            0.308,
+            0.479
+          ],
+          "content": "**Start an emergency savings account.** Saving even small amounts like \\$5 or \\$10 a week is a good place to start. Make a budget to estimate monthly income and expenses. Reduce debt by making regular payments of at least the minimum due and pay your bills on time to maintain a good credit rating."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.055,
+            0.487,
+            0.321,
+            0.565
+          ],
+          "content": "**Review your insurance coverage** including flood, health, and homeowners or renters insurance. Remember, flood insurance typically takes 30 days to go into effect. You’ll want to renew your insurance every year."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.055,
+            0.573,
+            0.299,
+            0.652
+          ],
+          "content": "**Create and update your emergency plan.** Consider using the Emergency Financial First Aid Kit (EFFAK) as a guide. By having a plan in place, you will be better prepared in case of an emergency."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.056,
+            0.66,
+            0.286,
+            0.715
+          ],
+          "content": "**Keep important records safe** and save important receipts. Store them digitally and in a waterproof, fireproof container."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.055,
+            0.722,
+            0.319,
+            0.775
+          ],
+          "content": "**Protect your property** by taking photos and videos of household items in case you need to repair, replace, or rebuild after a disaster."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.055,
+            0.785,
+            0.294,
+            0.837
+          ],
+          "content": "**Keep cash in a secure place** so that you are able to access it in case of an emergency and Automatic Teller Machines (ATMs) are not available."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.055,
+            0.845,
+            0.318,
+            0.937
+          ],
+          "content": "**Contact a qualified financial counselor or coach.** Contact local organizations and non-profits that employ qualified and nationally certified counselors or coaches to receive guidance on how to organize your finances before and after an emergency."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.368,
+            0.361,
+            0.575,
+            0.403
+          ],
+          "content": "**Use emergency savings** for purchasing essentials like food, gas, and temporary lodging."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.368,
+            0.411,
+            0.609,
+            0.477
+          ],
+          "content": "**Contact credit card companies and lenders** to learn about payment options to avoid late penalties, interest charges, and damages to your credit."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.368,
+            0.485,
+            0.615,
+            0.513
+          ],
+          "content": "**List current expenses** and negotiate with lenders for extensions."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.367,
+            0.521,
+            0.617,
+            0.588
+          ],
+          "content": "**Reach out for assistance** by logging on to [DisasterAssistance.gov,](https://www.disasterassistance.gov/) visiting a Disaster Recovery Center in your community, or dialing 211 for a referral for community-based resources."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.367,
+            0.596,
+            0.612,
+            0.663
+          ],
+          "content": "**Contact community organizations,** like food banks and faith-based organizations, for assistance to help cover daily essentials and to connect you with additional resources."
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.694,
+            0.165,
+            0.91,
+            0.349
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_1_image_15.jpg"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.452,
+            0.867,
+            0.549,
+            0.96
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_1_image_16.jpg"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.66,
+            0.362,
+            0.946,
+            0.441
+          ],
+          "content": "**Log onto** [DisasterAssistance.gov](https://www.disasterassistance.gov/) to find out if you qualify for financial disaster relief. Visit a Disaster Recovery Center in your community for important resources for relief by FEMA and community and faith-based organizations."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.661,
+            0.449,
+            0.904,
+            0.49
+          ],
+          "content": "**Make a list of all property damage** and contact your insurance company as soon as you can."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.661,
+            0.497,
+            0.888,
+            0.552
+          ],
+          "content": "**File a flood insurance claim** and work with your insurance adjuster and insurance agent to receive guidance through the process."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.661,
+            0.56,
+            0.905,
+            0.6
+          ],
+          "content": "**Be cautious of scams** after disasters. Don’t give out your personal identification numbers."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.661,
+            0.609,
+            0.917,
+            0.675
+          ],
+          "content": "**Prioritize your spending** and take inventory of your credit cards. Create a list to get all of your information in one place, understand your spending needs, and protect your credit."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.661,
+            0.683,
+            0.898,
+            0.711
+          ],
+          "content": "**Research tax breaks** you might qualify for based on your situation."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.661,
+            0.72,
+            0.912,
+            0.748
+          ],
+          "content": "**Turn off utilities** to save on expenses if you are unable to live in your home."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.696,
+            0.824,
+            0.914,
+            0.861
+          ],
+          "content": "**Take an Active Role in Your Safety**"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.698,
+            0.863,
+            0.911,
+            0.947
+          ],
+          "content": "Go to [Ready.gov/financialpreparedness](https://www.ready.gov/financial-preparedness) to receive more information on how to prepare for a financial emergency."
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "file_suffix": "pdf",
+    "producer": {
+      "name": "mineru",
+      "version": "4.4.0"
+    },
+    "document": {
+      "title": "Be Prepared for a Financial Emergency",
+      "authors": [
+        "FEMA"
+      ],
+      "subject": "Financial preparedness",
+      "keywords": [
+        "savings; emergency; insurance; plan; records"
+      ],
+      "description": "Financial preparedness",
+      "languages": [
+        "en-US"
+      ],
+      "created_at": "2019-09-27T15:05:38-04:00",
+      "modified_at": "2021-01-13T13:23:09-08:00",
+      "creator_application": "Microsoft Word",
+      "page_count": 2,
+      "page_count_kind": "physical"
+    }
+  },
+  "extensions": {
+    "mineru": {
+      "tier": "standard",
+      "parse_mode": "txt"
+    },
+    "docvortex_layout": {
+      "version": 1,
+      "pages": [
+        {
+          "page_idx": 0,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 1,
+          "width_pt": 612,
+          "height_pt": 792
+        }
+      ]
+    }
+  },
+  "is_full_document": true
+}

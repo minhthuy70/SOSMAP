@@ -1,0 +1,195 @@
+{
+  "pages": [
+    {
+      "page_idx": 0,
+      "blocks": [
+        {
+          "type": "header",
+          "bbox": [
+            0.055,
+            0.033,
+            0.288,
+            0.092
+          ],
+          "content": "Ready Business®"
+        },
+        {
+          "type": "header",
+          "bbox": [
+            0.628,
+            0.067,
+            0.944,
+            0.089
+          ],
+          "content": "Insurance Discussion Form"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.296,
+            0.113,
+            0.703,
+            0.157
+          ],
+          "level": 2,
+          "content": "Open for Business Worksheet Insurance Coverage Discussion Form"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.053,
+            0.177,
+            0.911,
+            0.215
+          ],
+          "content": "Use this form to discuss your insurance coverage with your agent. Having adequate coverage now will help you recover more rapidly from a catastrophe."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.099,
+            0.232,
+            0.882,
+            0.251
+          ],
+          "content": "Insurance Agent: \\_\\_\\_\\_"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.099,
+            0.251,
+            0.884,
+            0.269
+          ],
+          "content": "Address: \\_\\_\\_\\_"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.099,
+            0.269,
+            0.885,
+            0.288
+          ],
+          "content": "Phone: \\_\\_\\_\\_ Fax: \\_\\_\\_\\_ Email: \\_\\_\\_\\_"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.311,
+            0.308,
+            0.688,
+            0.328
+          ],
+          "level": 2,
+          "content": "INSURANCE POLICY INFORMATION"
+        },
+        {
+          "type": "table",
+          "bbox": [
+            0.058,
+            0.339,
+            0.944,
+            0.767
+          ],
+          "content": "| Type of Insurance | Policy No. | Deductibles | Policy Limits | Coverage(General Description) |\n| --- | --- | --- | --- | --- |\n|  |  |  |  |  |\n|  |  |  |  |  |\n|  |  |  |  |  |\n|  |  |  |  |  |\n|  |  |  |  |  |\n|  |  |  |  |  |\n|  |  |  |  |  |",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_0_table_8.jpg"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.099,
+            0.781,
+            0.879,
+            0.801
+          ],
+          "content": "Do you need Flood Insurance?\nYes \\_\\_\\_\\_ No \\_\\_\\_\\_"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.099,
+            0.8,
+            0.879,
+            0.819
+          ],
+          "content": "Do you need Earthquake Insurance? Yes \\_\\_\\_\\_ No \\_\\_\\_\\_"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.099,
+            0.819,
+            0.879,
+            0.839
+          ],
+          "content": "Do you need Business Income and Extra Expense Insurance? Yes \\_\\_\\_\\_ No \\_\\_\\_\\_"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.055,
+            0.855,
+            0.945,
+            0.94
+          ],
+          "content": "Other disaster-related insurance questions:"
+        },
+        {
+          "type": "footer",
+          "bbox": [
+            0.356,
+            0.94,
+            0.642,
+            0.959
+          ],
+          "content": "http://www.ready.gov/business"
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "file_suffix": "pdf",
+    "producer": {
+      "name": "mineru",
+      "version": "4.4.0"
+    },
+    "document": {
+      "title": "Insurance Coverage Discussion Form",
+      "authors": [
+        "Ready / Ad Council"
+      ],
+      "subject": "Insurance Coverage Discussion Form",
+      "description": "Insurance Coverage Discussion Form",
+      "languages": [
+        "en"
+      ],
+      "created_at": "2014-01-06T08:44:29-05:00",
+      "modified_at": "2020-07-28T16:45:20-07:00",
+      "creator_application": "Adobe InDesign CS6 (Macintosh)",
+      "producer_application": "Adobe PDF Library 10.0.1",
+      "page_count": 1,
+      "page_count_kind": "physical"
+    }
+  },
+  "extensions": {
+    "mineru": {
+      "tier": "standard",
+      "parse_mode": "ocr"
+    },
+    "docvortex_layout": {
+      "version": 1,
+      "pages": [
+        {
+          "page_idx": 0,
+          "width_pt": 612,
+          "height_pt": 792
+        }
+      ]
+    }
+  },
+  "is_full_document": true
+}

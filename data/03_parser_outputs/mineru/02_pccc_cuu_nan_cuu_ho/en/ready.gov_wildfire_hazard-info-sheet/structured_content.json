@@ -1,0 +1,574 @@
+{
+  "pages": [
+    {
+      "page_idx": 0,
+      "blocks": [
+        {
+          "type": "image",
+          "bbox": [
+            0.008,
+            0.0,
+            0.344,
+            0.33
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_0_image_0.jpg"
+        },
+        {
+          "type": "doc_title",
+          "bbox": [
+            0.448,
+            0.071,
+            0.864,
+            0.17
+          ],
+          "level": 1,
+          "content": "BE PREPARED FOR A WILDFIRE"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.056,
+            0.326,
+            0.117,
+            0.37
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_0_image_2.jpg"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.454,
+            0.251,
+            0.855,
+            0.371
+          ],
+          "content": "**Wildfires can ruin homes and cause injuries or death to people and animals.**"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.122,
+            0.335,
+            0.225,
+            0.363
+          ],
+          "content": "FEMA"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.121,
+            0.376,
+            0.282,
+            0.391
+          ],
+          "content": "FEMA V-1013/May 2018"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.065,
+            0.445,
+            0.19,
+            0.536
+          ],
+          "content": "**A wildfire is an unplanned fire that burns in a natural area such as a forest, grassland, or prairie.**"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.23,
+            0.42,
+            0.325,
+            0.491
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_0_image_7.jpg"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.227,
+            0.495,
+            0.331,
+            0.535
+          ],
+          "content": "**Often caused by humans or lightning.**"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.391,
+            0.425,
+            0.515,
+            0.49
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_0_image_9.jpg"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.351,
+            0.495,
+            0.554,
+            0.548
+          ],
+          "content": "**Can cause flooding or create problems with transportation, gas, power, and communications.**"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.6,
+            0.418,
+            0.708,
+            0.487
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_0_image_11.jpg"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.586,
+            0.495,
+            0.729,
+            0.549
+          ],
+          "content": "**Can damage your property. Set up defense zones to protect your home.**"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.789,
+            0.418,
+            0.917,
+            0.49
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_0_image_13.jpg"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.761,
+            0.494,
+            0.938,
+            0.548
+          ],
+          "content": "**Can happen anywhere, anytime. Risk increases with little rain and high winds.**"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.155,
+            0.581,
+            0.842,
+            0.643
+          ],
+          "level": 2,
+          "content": "IF YOU ARE UNDER A WILDFIRE WARNING, GET TO SAFETY RIGHT AWAY"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.162,
+            0.707,
+            0.371,
+            0.725
+          ],
+          "content": "**Leave if told to do so.**"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.385,
+            0.678,
+            0.474,
+            0.746
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_0_image_17.jpg"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.169,
+            0.792,
+            0.37,
+            0.811
+          ],
+          "content": "**If trapped, call 9-1-1.**"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.386,
+            0.765,
+            0.473,
+            0.832
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_0_image_19.jpg"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.526,
+            0.679,
+            0.614,
+            0.746
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_0_image_20.jpg"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.628,
+            0.698,
+            0.846,
+            0.735
+          ],
+          "content": "**Listen for emergency information and alerts.**"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.526,
+            0.765,
+            0.614,
+            0.831
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_0_image_22.jpg"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.628,
+            0.784,
+            0.942,
+            0.821
+          ],
+          "content": "**Use N95 masks to keep particles out of the air you breathe.**"
+        }
+      ]
+    },
+    {
+      "page_idx": 1,
+      "blocks": [
+        {
+          "type": "doc_title",
+          "bbox": [
+            0.115,
+            0.067,
+            0.886,
+            0.164
+          ],
+          "level": 1,
+          "content": "HOW TO STAY SAFE WHEN A WILDFIRE THREATENS"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.089,
+            0.188,
+            0.304,
+            0.371
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_1_image_1.jpg"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.391,
+            0.189,
+            0.608,
+            0.371
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_1_image_2.jpg"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.694,
+            0.188,
+            0.91,
+            0.372
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_1_image_3.jpg"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.053,
+            0.394,
+            0.334,
+            0.481
+          ],
+          "content": "**Sign up for your community’s warning system.** The Emergency Alert System (EAS) and National Oceanic and Atmospheric Administration (NOAA) Weather Radio also provide emergency alerts."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.053,
+            0.49,
+            0.34,
+            0.562
+          ],
+          "content": "**Know your community’s evacuation routes** and find several ways to leave the area. Drive the evacuation routes and find shelter locations. Have a plan for pets and livestock."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.053,
+            0.57,
+            0.331,
+            0.656
+          ],
+          "content": "**Gather emergency supplies, including N95 respirator masks** that filter out particles in the air you breathe. Keep in mind each person’s specific needs, including medication. Don’t forget the needs of pets."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.054,
+            0.665,
+            0.299,
+            0.71
+          ],
+          "content": "**Keep important documents** in a fireproof safe. Create passwordprotected digital copies."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.054,
+            0.717,
+            0.33,
+            0.748
+          ],
+          "content": "**Use fire-resistant materials to build**, renovate, or make repairs."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.054,
+            0.757,
+            0.334,
+            0.802
+          ],
+          "content": "**Find an outdoor water source with a hose** that can reach any area of your property."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.054,
+            0.81,
+            0.319,
+            0.869
+          ],
+          "content": "**Create a fire-resistant zone** that is free of leaves, debris, or flammable materials for at least 30 feet from your home."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.054,
+            0.877,
+            0.306,
+            0.921
+          ],
+          "content": "**Review insurance coverage** to make sure it is enough to replace your property."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.355,
+            0.395,
+            0.595,
+            0.425
+          ],
+          "content": "**Evacuate.** Leave immediately if authorities tell you to do so."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.355,
+            0.434,
+            0.634,
+            0.507
+          ],
+          "content": "**If trapped, call 9-1-1** and give your location, but be aware that emergency response could be delayed or impossible. Turn on lights to help people find you."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.355,
+            0.515,
+            0.621,
+            0.573
+          ],
+          "content": "**Listen to EAS, NOAA Weather Radio, or local alerting systems** for current emergency information and instructions."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.355,
+            0.581,
+            0.627,
+            0.612
+          ],
+          "content": "**Use an N95 masks** to keep particles out of the air you breathe."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.657,
+            0.394,
+            0.939,
+            0.439
+          ],
+          "content": "**Listen to authorities** to find out if it is safe to return and whether water is safe to drink."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.657,
+            0.447,
+            0.945,
+            0.535
+          ],
+          "content": "**Avoid hot ash, charred trees, smoldering debris, and live embers.** The ground may contain heat pockets that can burn you or spark another fire. Consider the danger to pets and livestock walking the ground."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.657,
+            0.542,
+            0.945,
+            0.615
+          ],
+          "content": "**Send text messages or use social media** to reach out to family and friends. Phone systems are often busy following a disaster. Make calls only in emergencies."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.657,
+            0.623,
+            0.939,
+            0.681
+          ],
+          "content": "**Document property damage with photographs.** Conduct an inventory and contact your insurance company for assistance."
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.452,
+            0.858,
+            0.548,
+            0.955
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_1_image_20.jpg"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.682,
+            0.834,
+            0.921,
+            0.876
+          ],
+          "level": 2,
+          "content": "Take an Active Role in Your Safety"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.684,
+            0.88,
+            0.919,
+            0.944
+          ],
+          "content": "Go to [**Ready.gov/wildfires**](https://www.ready.gov/wildfires)**.** Download the **FEMA app** to get more information about preparing for a **wildfire.**"
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "file_suffix": "pdf",
+    "producer": {
+      "name": "mineru",
+      "version": "4.4.0"
+    },
+    "document": {
+      "title": "BE PREPARED FOR A WILDFIRE",
+      "authors": [
+        "FEMA ICPD"
+      ],
+      "languages": [
+        "en-US"
+      ],
+      "created_at": "2023-06-21T14:11:51-04:00",
+      "modified_at": "2023-06-21T16:11:26-04:00",
+      "creator_application": "Adobe InDesign 18.3 (Macintosh)",
+      "producer_application": "Adobe PDF Library 17.0",
+      "page_count": 2,
+      "page_count_kind": "physical"
+    }
+  },
+  "extensions": {
+    "mineru": {
+      "tier": "standard",
+      "parse_mode": "txt"
+    },
+    "docvortex_layout": {
+      "version": 1,
+      "pages": [
+        {
+          "page_idx": 0,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 1,
+          "width_pt": 612,
+          "height_pt": 792
+        }
+      ]
+    }
+  },
+  "is_full_document": true
+}

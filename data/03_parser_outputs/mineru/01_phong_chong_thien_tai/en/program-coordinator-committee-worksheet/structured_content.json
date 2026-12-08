@@ -1,0 +1,210 @@
+{
+  "pages": [
+    {
+      "page_idx": 0,
+      "blocks": [
+        {
+          "type": "header",
+          "bbox": [
+            0.056,
+            0.034,
+            0.288,
+            0.092
+          ],
+          "content": "Ready Business"
+        },
+        {
+          "type": "header",
+          "bbox": [
+            0.376,
+            0.066,
+            0.944,
+            0.09
+          ],
+          "content": "Program Coordinator and Committee Worksheet"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.053,
+            0.135,
+            0.901,
+            0.192
+          ],
+          "content": "Use the following table to identify members of your program committee and compile their contact information. Use the list to prepare a distribution list for communicating with committee members and distribution of program documentation."
+        },
+        {
+          "type": "table",
+          "bbox": [
+            0.075,
+            0.284,
+            0.922,
+            0.725
+          ],
+          "content": "| Department/Business Function | Name | Contact Information |\n| --- | --- | --- |\n|  |  |  |\n|  |  |  |\n|  |  |  |\n|  |  |  |\n|  |  |  |\n|  |  |  |\n|  |  |  |\n|  |  |  |\n|  |  |  |\n|  |  |  |",
+          "captions": [
+            {
+              "bbox": [
+                0.38,
+                0.233,
+                0.618,
+                0.256
+              ],
+              "content": "Program Committee"
+            }
+          ],
+          "footnotes": [],
+          "image_source": "images/page_0_table_4.jpg"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.053,
+            0.776,
+            0.924,
+            0.871
+          ],
+          "content": "**Instructions:** Members of the Program Committee should include management and representatives from departments and business functions such as Legal, Human Resources, Public Relations or Public Afairs, Regulatory Afairs, Risk Management, Environmental Health & Safety (EHS), Finance, Labor Relations, Operations, Facilities or Property Management, Engineering, Security, Medical, Information Technology, Purchasing, Supply Chain, and Distribution, and Quality."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.053,
+            0.885,
+            0.902,
+            0.924
+          ],
+          "content": "**Appoint a Program Coordinator to coordinate the development, implementation, evaluation, and maintenance of the program.**"
+        },
+        {
+          "type": "footer",
+          "bbox": [
+            0.412,
+            0.94,
+            0.587,
+            0.959
+          ],
+          "content": "[ready.gov/business](https://ready.gov/business)"
+        }
+      ]
+    },
+    {
+      "page_idx": 1,
+      "blocks": [
+        {
+          "type": "header",
+          "bbox": [
+            0.055,
+            0.033,
+            0.289,
+            0.093
+          ],
+          "content": "Ready Business"
+        },
+        {
+          "type": "header",
+          "bbox": [
+            0.375,
+            0.065,
+            0.945,
+            0.091
+          ],
+          "content": "Program Coordinator and Committee Worksheet"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.352,
+            0.142,
+            0.647,
+            0.166
+          ],
+          "level": 2,
+          "content": "External Representatives"
+        },
+        {
+          "type": "table",
+          "bbox": [
+            0.057,
+            0.2,
+            0.943,
+            0.832
+          ],
+          "content": "| External Agency/Contractor or Vendor | Agency or Company NameContact Person's Name | Contact Information(Telephone/Email) |\n| --- | --- | --- |\n| Fire Department (firefighting, rescue, hazardous materials) |  |  |\n| Emergency Medical Services |  |  |\n| Public Health |  |  |\n| Emergency Management Agency |  |  |\n| Local Emergency Planning Committee (LEPC) |  |  |\n| Law Enforcement(local, county or state police) |  |  |\n| Public Works |  |  |\n| Vendors |  |  |\n| Customers |  |  |",
+          "captions": [],
+          "footnotes": [
+            {
+              "bbox": [
+                0.054,
+                0.856,
+                0.878,
+                0.896
+              ],
+              "content": "Instructions: Solicit representation from public agencies, contractors, vendors, and others who can provide input into the program. Include their contact information in the table above."
+            }
+          ],
+          "image_source": "images/page_1_table_3.jpg"
+        },
+        {
+          "type": "footer",
+          "bbox": [
+            0.412,
+            0.94,
+            0.587,
+            0.959
+          ],
+          "content": "[ready.gov/business](https://ready.gov/business)"
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "file_suffix": "pdf",
+    "producer": {
+      "name": "mineru",
+      "version": "4.4.0"
+    },
+    "document": {
+      "title": "Program Coordinator and Committee Worksheet",
+      "authors": [
+        "Ready/Ad Council"
+      ],
+      "subject": "Program Coordinator and Committee Worksheet",
+      "keywords": [
+        "program, coordinator, committee"
+      ],
+      "description": "Program Coordinator and Committee Worksheet",
+      "languages": [
+        "en"
+      ],
+      "created_at": "2014-01-03T14:23:44-05:00",
+      "modified_at": "2020-04-06T11:15:59-07:00",
+      "creator_application": "Adobe InDesign CS6 (Macintosh)",
+      "producer_application": "Adobe Acrobat Pro DC 20 Paper Capture Plug-in",
+      "page_count": 2,
+      "page_count_kind": "physical"
+    }
+  },
+  "extensions": {
+    "mineru": {
+      "tier": "standard",
+      "parse_mode": "txt"
+    },
+    "docvortex_layout": {
+      "version": 1,
+      "pages": [
+        {
+          "page_idx": 0,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 1,
+          "width_pt": 612,
+          "height_pt": 792
+        }
+      ]
+    }
+  },
+  "is_full_document": true
+}

@@ -1,0 +1,279 @@
+{
+  "pages": [
+    {
+      "page_idx": 0,
+      "blocks": [
+        {
+          "type": "image",
+          "bbox": [
+            0.835,
+            0.225,
+            0.934,
+            0.303
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_0_image_0.jpg"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.055,
+            0.044,
+            0.468,
+            0.11
+          ],
+          "level": 2,
+          "content": "Hear th BEEP"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.455,
+            0.098,
+            0.945,
+            0.17
+          ],
+          "level": 2,
+          "content": "where you SLEEP"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.435,
+            0.223,
+            0.746,
+            0.305
+          ],
+          "content": "Install smoke alarms in every bedroom, outside each separate sleeping area, and on every level of the home, including the basement. Larger homes may need more alarms."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.531,
+            0.546,
+            0.788,
+            0.612
+          ],
+          "content": "For the best protection, install interconnected smoke alarms in your home. When one sounds, they all sound."
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.058,
+            0.663,
+            0.808,
+            0.698
+          ],
+          "level": 2,
+          "content": "Every bedroom needs a working smoke alarm!"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.058,
+            0.7,
+            0.899,
+            0.724
+          ],
+          "content": "**Half of home fire deaths happen between 11 p.m. and 7 a.m., when most people are asleep.**"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.052,
+            0.733,
+            0.102,
+            0.773
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_0_image_7.jpg"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.109,
+            0.733,
+            0.323,
+            0.784
+          ],
+          "content": "Test alarms at least once a month by pushing the test button."
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.052,
+            0.794,
+            0.102,
+            0.833
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_0_image_9.jpg"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.109,
+            0.793,
+            0.339,
+            0.862
+          ],
+          "content": "Replace all smoke alarms when they are 10 years old or if they do not sound when tested."
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.359,
+            0.734,
+            0.408,
+            0.771
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_0_image_11.jpg"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.363,
+            0.827,
+            0.404,
+            0.868
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_0_image_12.jpg"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.41,
+            0.733,
+            0.671,
+            0.818
+          ],
+          "content": "Some people, especially children and older adults, may need help to wake up. Make sure someone will wake them if the smoke alarm sounds."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.411,
+            0.826,
+            0.668,
+            0.88
+          ],
+          "content": "When the smoke alarm sounds, get outside and stay outside. Go to your outside meeting place."
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.695,
+            0.731,
+            0.747,
+            0.771
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_0_image_15.jpg"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.752,
+            0.733,
+            0.944,
+            0.835
+          ],
+          "content": "Call the fire department from a cellphone or a neighbor’s phone. Stay outside until the fire department says it’s safe to go back inside."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.266,
+            0.897,
+            0.732,
+            0.915
+          ],
+          "content": "**For more information and resources, visit** [**usfa.fema.gov**](https://usfa.fema.gov)**.**"
+        },
+        {
+          "type": "footer",
+          "bbox": [
+            0.055,
+            0.933,
+            0.235,
+            0.984
+          ],
+          "content": "FEMA SEC"
+        },
+        {
+          "type": "footer",
+          "bbox": [
+            0.267,
+            0.929,
+            0.49,
+            0.988
+          ],
+          "content": "★ U.S. Fire Administration"
+        },
+        {
+          "type": "footer",
+          "bbox": [
+            0.824,
+            0.936,
+            0.945,
+            0.981
+          ],
+          "content": "X Fire is Everyone's Fight"
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "file_suffix": "pdf",
+    "producer": {
+      "name": "mineru",
+      "version": "4.4.0"
+    },
+    "document": {
+      "title": "Hear the Beep Where You Sleep",
+      "authors": [
+        "U.S. Fire Administration"
+      ],
+      "languages": [
+        "en"
+      ],
+      "created_at": "2025-09-30T09:38:00-04:00",
+      "modified_at": "2025-11-20T15:26:21-05:00",
+      "creator_application": "Adobe Illustrator 29.8 (Windows)",
+      "producer_application": "Adobe PDF library 17.00",
+      "page_count": 1,
+      "page_count_kind": "physical"
+    }
+  },
+  "extensions": {
+    "mineru": {
+      "tier": "standard",
+      "parse_mode": "txt"
+    },
+    "docvortex_layout": {
+      "version": 1,
+      "pages": [
+        {
+          "page_idx": 0,
+          "width_pt": 612,
+          "height_pt": 792
+        }
+      ]
+    }
+  },
+  "is_full_document": true
+}

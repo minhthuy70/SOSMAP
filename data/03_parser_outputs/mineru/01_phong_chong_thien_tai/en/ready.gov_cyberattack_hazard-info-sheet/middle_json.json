@@ -1,0 +1,1314 @@
+{
+  "metadata": {
+    "file_suffix": "pdf",
+    "producer": {
+      "name": "mineru",
+      "version": "4.4.0"
+    },
+    "document": {
+      "title": "BE PREPARED FOR A CYBERATTACK",
+      "authors": [
+        "FEMA ICPD"
+      ],
+      "languages": [
+        "en-US"
+      ],
+      "created_at": "2023-06-21T14:05:10-04:00",
+      "modified_at": "2023-06-21T15:59:35-04:00",
+      "creator_application": "Adobe InDesign 18.3 (Macintosh)",
+      "producer_application": "Adobe PDF Library 17.0",
+      "page_count": 2,
+      "page_count_kind": "physical"
+    }
+  },
+  "extensions": {
+    "mineru": {
+      "tier": "standard",
+      "parse_mode": "txt"
+    },
+    "docvortex_layout": {
+      "version": 1,
+      "pages": [
+        {
+          "page_idx": 0,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 1,
+          "width_pt": 612,
+          "height_pt": 792
+        }
+      ]
+    }
+  },
+  "pages": [
+    {
+      "page_idx": 0,
+      "blocks": [
+        {
+          "type": "image",
+          "index": 0,
+          "bbox": [
+            0.0,
+            0.002,
+            0.431,
+            0.399
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 0,
+              "bbox": [
+                0.0,
+                0.002,
+                0.431,
+                0.399
+              ],
+              "image_path": "images/page_0_image_0.jpg",
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "doc_title",
+          "index": 1,
+          "bbox": [
+            0.364,
+            0.069,
+            0.948,
+            0.162
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "BE PREPARED FOR A CYBERATTACK"
+            }
+          ],
+          "level": 1
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.462,
+            0.245,
+            0.848,
+            0.385
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Cyberattacks can lead to loss of money, theft of personal information, and damage to your reputation and safety.",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.055,
+            0.456,
+            0.192,
+            0.535
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Cyberattacks are malicious attempts to access or damage a computer system."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 4,
+          "bbox": [
+            0.216,
+            0.42,
+            0.335,
+            0.493
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 4,
+              "bbox": [
+                0.216,
+                0.42,
+                0.335,
+                0.493
+              ],
+              "image_path": "images/page_0_image_4.jpg",
+              "content": ""
+            },
+            {
+              "type": "image_footnote",
+              "index": 5,
+              "bbox": [
+                0.2,
+                0.499,
+                0.359,
+                0.551
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Can use computers, mobile phones, gaming systems, and other devices"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 6,
+          "bbox": [
+            0.375,
+            0.419,
+            0.462,
+            0.492
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 6,
+              "bbox": [
+                0.375,
+                0.419,
+                0.462,
+                0.492
+              ],
+              "image_path": "images/page_0_image_6.jpg",
+              "content": ""
+            },
+            {
+              "type": "image_footnote",
+              "index": 7,
+              "bbox": [
+                0.369,
+                0.499,
+                0.469,
+                0.539
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Can include fraud or identity theft"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 8,
+          "bbox": [
+            0.509,
+            0.43,
+            0.623,
+            0.49
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 8,
+              "bbox": [
+                0.509,
+                0.43,
+                0.623,
+                0.49
+              ],
+              "image_path": "images/page_0_image_8.jpg",
+              "content": ""
+            },
+            {
+              "type": "image_footnote",
+              "index": 9,
+              "bbox": [
+                0.485,
+                0.499,
+                0.647,
+                0.552
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Can block your access or delete your personal documents and pictures"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 10,
+          "bbox": [
+            0.652,
+            0.426,
+            0.759,
+            0.495
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 10,
+              "bbox": [
+                0.652,
+                0.426,
+                0.759,
+                0.495
+              ],
+              "image_path": "images/page_0_image_10.jpg",
+              "content": ""
+            },
+            {
+              "type": "image_footnote",
+              "index": 11,
+              "bbox": [
+                0.664,
+                0.498,
+                0.751,
+                0.525
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "May target children"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 12,
+          "bbox": [
+            0.78,
+            0.419,
+            0.908,
+            0.494
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 12,
+              "bbox": [
+                0.78,
+                0.419,
+                0.908,
+                0.494
+              ],
+              "image_path": "images/page_0_image_12.jpg",
+              "content": ""
+            },
+            {
+              "type": "image_footnote",
+              "index": 13,
+              "bbox": [
+                0.761,
+                0.498,
+                0.937,
+                0.551
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "May cause problems with business services, transportation, and power"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 14,
+          "bbox": [
+            0.111,
+            0.59,
+            0.888,
+            0.619
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "PROTECT YOURSELF AGAINST A CYBERATTACK"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 15,
+          "bbox": [
+            0.093,
+            0.658,
+            0.376,
+            0.696
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Keep software and operating systems up to date."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 16,
+          "bbox": [
+            0.092,
+            0.73,
+            0.376,
+            0.785
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Use strong passwords and two-factor authentication (two methods of verification).",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 17,
+          "bbox": [
+            0.389,
+            0.64,
+            0.479,
+            0.707
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 17,
+              "bbox": [
+                0.389,
+                0.64,
+                0.479,
+                0.707
+              ],
+              "image_path": "images/page_0_image_17.jpg",
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 18,
+          "bbox": [
+            0.528,
+            0.64,
+            0.618,
+            0.706
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 18,
+              "bbox": [
+                0.528,
+                0.64,
+                0.618,
+                0.706
+              ],
+              "image_path": "images/page_0_image_18.jpg",
+              "content": ""
+            },
+            {
+              "type": "image_footnote",
+              "index": 19,
+              "bbox": [
+                0.63,
+                0.657,
+                0.878,
+                0.695
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Use encrypted (secure) internet communications."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 20,
+          "bbox": [
+            0.389,
+            0.72,
+            0.478,
+            0.786
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 20,
+              "bbox": [
+                0.389,
+                0.72,
+                0.478,
+                0.786
+              ],
+              "image_path": "images/page_0_image_20.jpg",
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 21,
+          "bbox": [
+            0.528,
+            0.72,
+            0.616,
+            0.786
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 21,
+              "bbox": [
+                0.528,
+                0.72,
+                0.616,
+                0.786
+              ],
+              "image_path": "images/page_0_image_21.jpg",
+              "content": ""
+            },
+            {
+              "type": "image_footnote",
+              "index": 22,
+              "bbox": [
+                0.631,
+                0.746,
+                0.826,
+                0.766
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Create backup files."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 23,
+          "bbox": [
+            0.057,
+            0.808,
+            0.377,
+            0.864
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Watch for suspicious activity. When in doubt, don’t click. Do not provide personal information.",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 24,
+          "bbox": [
+            0.389,
+            0.799,
+            0.478,
+            0.865
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 24,
+              "bbox": [
+                0.389,
+                0.799,
+                0.478,
+                0.865
+              ],
+              "image_path": "images/page_0_image_24.jpg",
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 25,
+          "bbox": [
+            0.528,
+            0.8,
+            0.617,
+            0.865
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 25,
+              "bbox": [
+                0.528,
+                0.8,
+                0.617,
+                0.865
+              ],
+              "image_path": "images/page_0_image_25.jpg",
+              "content": ""
+            },
+            {
+              "type": "image_footnote",
+              "index": 26,
+              "bbox": [
+                0.63,
+                0.818,
+                0.814,
+                0.854
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Protect your home Wi-Fi network."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 1,
+      "blocks": [
+        {
+          "type": "doc_title",
+          "index": 0,
+          "bbox": [
+            0.061,
+            0.066,
+            0.936,
+            0.164
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "HOW TO STAY SAFE WHEN A CYBERATTACK THREATENS"
+            }
+          ],
+          "level": 1
+        },
+        {
+          "type": "image",
+          "index": 1,
+          "bbox": [
+            0.088,
+            0.19,
+            0.305,
+            0.373
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 1,
+              "bbox": [
+                0.088,
+                0.19,
+                0.305,
+                0.373
+              ],
+              "image_path": "images/page_1_image_1.jpg",
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.054,
+            0.395,
+            0.349,
+            0.41
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Keep your anti-virus software updated.",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.054,
+            0.415,
+            0.349,
+            0.485
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Use strong passwords",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " that are 12 characters or longer. Use upper and lowercase letters, numbers, and special characters. Change passwords monthly. Use a password manager."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.054,
+            0.49,
+            0.374,
+            0.561
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Use a stronger authentication",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " such as a PIN or password that only "
+            },
+            {
+              "type": "text",
+              "content": "you would know.",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " Consider using a separate device that can receive a code or uses a "
+            },
+            {
+              "type": "text",
+              "content": "biometric scan",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " (e.g., fingerprint scanner)."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.054,
+            0.565,
+            0.376,
+            0.636
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Watch for suspicious activity",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " that asks you to do something right away, offers something that sounds too good to be true, or needs your personal information. "
+            },
+            {
+              "type": "text",
+              "content": "Think before you click.",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.054,
+            0.64,
+            0.371,
+            0.67
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Check your account statements",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " and credit reports regularly."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.054,
+            0.674,
+            0.369,
+            0.758
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Use secure internet communications.",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " Use sites that use “HTTPS” if you will access or provide any personal information. Don’t use sites with invalid certificates. Use a Virtual Private Network (VPN) that creates a secure connection."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.054,
+            0.762,
+            0.335,
+            0.791
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Use antivirus solutions, malware, and firewalls",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " to block threats."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 9,
+          "bbox": [
+            0.391,
+            0.19,
+            0.608,
+            0.373
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 9,
+              "bbox": [
+                0.391,
+                0.19,
+                0.608,
+                0.373
+              ],
+              "image_path": "images/page_1_image_9.jpg",
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.054,
+            0.795,
+            0.376,
+            0.825
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Regularly back up your files",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " in an encrypted file or encrypted file storage device."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.054,
+            0.829,
+            0.372,
+            0.873
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Limit the personal information you share online.",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " Change privacy settings and do not use location features."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.054,
+            0.876,
+            0.358,
+            0.976
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Protect your home network",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " by changing the administrative and Wi-Fi passwords regularly. When configuring your router, choose the Wi-Fi Protected Access 2 (WPA2) Advanced Encryption Standard (AES) setting, which is the strongest encryption option."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 13,
+          "bbox": [
+            0.394,
+            0.395,
+            0.638,
+            0.508
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Limit the damage.",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " Look for unexplained charges, strange accounts on your credit report, unexpected denial of your credit card, posts you did not make showing up on your social networks, and people receiving emails you never sent."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 14,
+          "bbox": [
+            0.394,
+            0.511,
+            0.638,
+            0.541
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Immediately change passwords for all of your online accounts.",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 15,
+          "bbox": [
+            0.694,
+            0.19,
+            0.911,
+            0.374
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 15,
+              "bbox": [
+                0.694,
+                0.19,
+                0.911,
+                0.374
+              ],
+              "image_path": "images/page_1_image_15.jpg",
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 16,
+          "bbox": [
+            0.395,
+            0.545,
+            0.611,
+            0.56
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Scan and clean your device.",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 17,
+          "bbox": [
+            0.395,
+            0.565,
+            0.61,
+            0.608
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Consider turning off the device. Take it to a professional",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " to scan and fix."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 18,
+          "bbox": [
+            0.394,
+            0.612,
+            0.634,
+            0.684
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Let work, school, or other system owners know.",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " Information Technology (IT) departments may need to warn others and upgrade systems."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 19,
+          "bbox": [
+            0.394,
+            0.687,
+            0.634,
+            0.801
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Contact banks, credit card companies, and other financial accounts.",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " You may need to place holds on accounts that have been attacked. Close any unauthorized credit or charge accounts. Report that someone may be using your identity."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 20,
+          "bbox": [
+            0.452,
+            0.858,
+            0.548,
+            0.955
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 20,
+              "bbox": [
+                0.452,
+                0.858,
+                0.548,
+                0.955
+              ],
+              "image_path": "images/page_1_image_20.jpg",
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 21,
+          "bbox": [
+            0.658,
+            0.395,
+            0.937,
+            0.48
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "File a report with the "
+            },
+            {
+              "type": "text",
+              "content": "Office of the Inspector General (OIG)",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " if you think someone is illegally using your Social Security number. "
+            },
+            {
+              "type": "text",
+              "content": "OIG reviews cases of waste, fraud, and abuse.",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " To file a report, visit "
+            },
+            {
+              "type": "hyperlink",
+              "url": "http://www.idtheft.gov",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "www.idtheft.gov"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": "."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 22,
+          "bbox": [
+            0.658,
+            0.484,
+            0.939,
+            0.555
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "You can also call the Social Security Administration hotline at 1-800-269-0271. For additional resources and more information, visit http://oig.ssa.gov/report."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 23,
+          "bbox": [
+            0.658,
+            0.559,
+            0.944,
+            0.631
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "File a complaint with the FBI",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " Internet Crime Complaint Center (IC3) at "
+            },
+            {
+              "type": "hyperlink",
+              "url": "http://www.IC3.gov",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "www.IC3.gov"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": ". They will review the complaint and refer it to the appropriate agency."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 24,
+          "bbox": [
+            0.658,
+            0.634,
+            0.931,
+            0.664
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Learn tips, tools, and more",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " at "
+            },
+            {
+              "type": "hyperlink",
+              "url": "https://www.stopthinkconnect.org/",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "www.stopthinkconnect.org"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": "."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 25,
+          "bbox": [
+            0.706,
+            0.801,
+            0.898,
+            0.86
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Take an Active Role in Your Safety"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 26,
+          "bbox": [
+            0.682,
+            0.865,
+            0.921,
+            0.942
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Go to "
+            },
+            {
+              "type": "hyperlink",
+              "url": "https://www.ready.gov/cybersecurity",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Ready.gov/ cybersecurity",
+                  "styles": [
+                    "bold"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": ".",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " Download the "
+            },
+            {
+              "type": "text",
+              "content": "FEMA app",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " to get more information about preparing for a "
+            },
+            {
+              "type": "text",
+              "content": "cyberattack.",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "is_full_document": true,
+  "schema": "docvortex.middle",
+  "schema_version": "2.0"
+}

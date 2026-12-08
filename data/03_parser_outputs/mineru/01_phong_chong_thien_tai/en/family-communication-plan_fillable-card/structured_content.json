@@ -1,0 +1,145 @@
+{
+  "pages": [
+    {
+      "page_idx": 0,
+      "blocks": [
+        {
+          "type": "index",
+          "bbox": [
+            0.02,
+            0.175,
+            0.974,
+            0.822
+          ],
+          "content": "- HOUSEHOLD INFORMATION\n- Home #: .....\n- Address: .....\n- Name: ............Mobile #: .....\n- Other # or social media: ............ Email: .....\n- Important medical or other information: .....\n- Name: ............Mobile #: .....\n- Other # or social media: ............ Email: .....\n- Important medical or other information .....\n- Name: ............Mobile #: .....\n- Other # or social media: ............ Email: .....\n- Important medical or other information: .....\n- Name: ............Mobile #: .....\n- Other # or social media: ............ Email: .....\n- Important medical or other information: .....\n- SCHOOL, CHILDCARE, CAREGIVER, AND WORKPLACE EMERGENCY PLANS\n- Name: .....\n- Address: .....\n- Emergency/Hotline #: ............Website: .....\n- Emergency Plan/Pick-Up: .....\n- Name: .....\n- Address: .....\n- Emergency/Hotline #: ............Website: .....\n- Emergency Plan/Pick-Up: .....\n- Name: .....\n- Address: .....\n- Emergency/Hotline #: ............Website: .....\n- Emergency Plan/Pick-Up: .....\n- Name: .....\n- Address: .....\n- Emergency/Hotline #: ............Website: .....\n- Emergency Plan/Pick-Up: ...."
+        },
+        {
+          "type": "header",
+          "bbox": [
+            0.313,
+            0.018,
+            0.684,
+            0.081
+          ],
+          "content": "Ready"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.171,
+            0.113,
+            0.829,
+            0.18
+          ],
+          "level": 2,
+          "content": "Write your family's name above Family Emergency Communication Plan FEMA P-1095/July 2017 HOUSEHOLD INFORMATION"
+        },
+        {
+          "type": "footer",
+          "bbox": [
+            0.42,
+            0.874,
+            0.594,
+            0.923
+          ],
+          "content": "U.S. DEPARTMENT OF HOMELAND SECURITY"
+        },
+        {
+          "type": "footer",
+          "bbox": [
+            0.377,
+            0.925,
+            0.623,
+            0.97
+          ],
+          "content": "FEMA\nFEMA P-1095\nCatalog No. 17166-3"
+        }
+      ]
+    },
+    {
+      "page_idx": 1,
+      "blocks": [
+        {
+          "type": "footer",
+          "bbox": [
+            0.291,
+            0.896,
+            0.709,
+            0.941
+          ],
+          "content": "LEARN MORE AT\nready.gov/plan"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.254,
+            0.007,
+            0.744,
+            0.021
+          ],
+          "level": 2,
+          "content": "IN CASE OF EMERGENCY (ICE) CONTACT"
+        },
+        {
+          "type": "index",
+          "bbox": [
+            0.024,
+            0.022,
+            0.983,
+            0.83
+          ],
+          "content": "- Name: .... Mobile #: ....\n- Home #: .... Email: ....\n- Address: ....\n- OUT-OF-TOWN CONTACT\n- Name: .... Mobile #: ....\n- Home #: .... Email: ....\n- Address: ....\n- EMERGENCY MEETING PLACES\n- Indoor: ....\n- Instructions: ....\n- ....\n- Neighborhood: ....\n- Instructions: ....\n- ....\n- Out-of-Neighborhood: ....\n- Address: ....\n- Instructions: ....\n- ....\n- Out-of-Town: ....\n- Address: ....\n- Instructions: ....\n- ....\n- IMPORTANT NUMBERS OR INFORMATION\n- Police: .... Dial 911 or #: ....\n- Fire: .... Dial 911 or #: ....\n- Poison Control: .... #: ....\n- Doctor: .... #: ....\n- Doctor: .... #: ....\n- Pediatrician: .... #: ....\n- Dentist: .... #: ....\n- Medical Insurance: .... #: ....\n- Policy #: ....\n- Medical Insurance: .... #: ....\n- Policy #: ....\n- Hospital/Clinic: .... #: ....\n- Pharmacy: .... #: ....\n- Homeowner/Rental Insurance: .... #: ....\n- Policy #: ....\n- Flood Insurance: .... #: ....\n- Policy #: ....\n- Veterinarian: .... #: ....\n- Kennel: .... #: ....\n- Electric Company: .... #: ....\n- Gas Company: .... #: ....\n- Water Company: .... #: ....\n- Alternate/Accessible Transportation: .... #: ....\n- Other: ....\n- Other: ...."
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "file_suffix": "pdf",
+    "producer": {
+      "name": "mineru",
+      "version": "4.4.0"
+    },
+    "document": {
+      "title": "Family Emergency Communication Plan",
+      "authors": [
+        "FEMA"
+      ],
+      "subject": "Fillable Card",
+      "keywords": [
+        "family, emergency, communication, household, school, childcare, caregiver, workplace, plan, out of town, meeting place, important numbers."
+      ],
+      "description": "Fillable Card",
+      "languages": [
+        "en-US"
+      ],
+      "created_at": "2017-06-26T10:11:06-04:00",
+      "modified_at": "2021-10-26T11:21:15-07:00",
+      "creator_application": "Adobe InDesign CC 2017 (Macintosh)",
+      "producer_application": "Adobe PDF Library 15.0",
+      "page_count": 2,
+      "page_count_kind": "physical"
+    }
+  },
+  "extensions": {
+    "mineru": {
+      "tier": "standard",
+      "parse_mode": "ocr"
+    },
+    "docvortex_layout": {
+      "version": 1,
+      "pages": [
+        {
+          "page_idx": 0,
+          "width_pt": 252,
+          "height_pt": 864
+        },
+        {
+          "page_idx": 1,
+          "width_pt": 252,
+          "height_pt": 864
+        }
+      ]
+    }
+  },
+  "is_full_document": true
+}

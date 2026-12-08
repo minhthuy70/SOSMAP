@@ -1,0 +1,916 @@
+{
+  "pages": [
+    {
+      "page_idx": 0,
+      "blocks": [
+        {
+          "type": "image",
+          "bbox": [
+            0.0,
+            0.008,
+            0.336,
+            0.609
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_0_image_0.jpg"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.03,
+            0.627,
+            0.304,
+            0.673
+          ],
+          "level": 2,
+          "content": "HÃY BÌNH TĨNH ỨNG PHÓ"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.002,
+            0.688,
+            0.333,
+            0.959
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_0_image_2.jpg"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.362,
+            0.099,
+            0.444,
+            0.127
+          ],
+          "level": 2,
+          "content": "TRƯỚC BÃO"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.365,
+            0.138,
+            0.494,
+            0.257
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_0_image_4.jpg"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.366,
+            0.263,
+            0.494,
+            0.381
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_0_image_5.jpg"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.365,
+            0.386,
+            0.494,
+            0.505
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_0_image_6.jpg"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.365,
+            0.512,
+            0.494,
+            0.628
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_0_image_7.jpg"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.502,
+            0.326,
+            0.647,
+            0.471
+          ],
+          "content": "\\- Gia có, chẳng chống nhà cửa, cất tĩa cảnh cây; xác định vị trí an toàn để trú ẩn; chủ động sơ tán khởi các nhà không đảm bảo an toàn, vùng ven biển, cửa sông đề phòng nước dâng."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.502,
+            0.24,
+            0.647,
+            0.323
+          ],
+          "content": "\\- Bảo vệ lòng, bè, tài sản, gia súc, gia cầm; tranh thủ thu hoạch các sản phẩm nông nghiệp."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.502,
+            0.14,
+            0.647,
+            0.239
+          ],
+          "content": "\\- Giữ liên lạc giữa tàu, thuyền và đất liền; đưa tàu, thuyền thoát khởi vùng nguy hiểm hoặc vào nơi trú tránh an toàn."
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.365,
+            0.645,
+            0.447,
+            0.671
+          ],
+          "level": 2,
+          "content": "TRONG BÃO"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.573,
+            0.01,
+            0.762,
+            0.056
+          ],
+          "level": 2,
+          "content": "BẠN PHẢI LÀM GÌ"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.503,
+            0.099,
+            0.646,
+            0.139
+          ],
+          "content": "\\- Thường xuyên theo dõi thông tin cảnh báo Bảo."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.503,
+            0.475,
+            0.646,
+            0.516
+          ],
+          "content": "\\- Đề phòng mưa, lǚ, lǚ quét trước, trong và sau bão."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.356,
+            0.677,
+            0.5,
+            0.768
+          ],
+          "content": "\\- Không ở trên tàu, thuyền đã neo đậu, lồng bè, chòi canh, khu nuôi trồng thủy sản. Nên ở trong nhà, nơi trú ẩn, không đi ra ngoài."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.502,
+            0.516,
+            0.646,
+            0.599
+          ],
+          "content": "\\- Dự trữ nước uống, lương thực thực phẩm, thuốc men, các vật dụng cần thiết đủ dùng ít nhất trong 7 ngày."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.356,
+            0.766,
+            0.499,
+            0.804
+          ],
+          "content": "\\- Không trú tránh dưới gốc cây, cột điện, vật dễ đồ."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.356,
+            0.804,
+            0.5,
+            0.86
+          ],
+          "content": "\\- Đề phòng tai nạn do đồ nhà, cây cối, cột điện, các vật bị gió thời bay, điện giật,..."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.356,
+            0.86,
+            0.5,
+            0.914
+          ],
+          "content": "\\- Thông tin kịp thời, chính xác vị trí, tình trạng nguy hiểm khi cần cứu hộ, cứu nạn."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.357,
+            0.914,
+            0.494,
+            0.95
+          ],
+          "content": "\\- Cháp hành sự chỉ đạo của chính quyền."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.503,
+            0.603,
+            0.646,
+            0.645
+          ],
+          "content": "-Chấp hành sự chỉ đạo của chính quyền."
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.51,
+            0.653,
+            0.638,
+            0.774
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_0_image_22.jpg"
+        },
+        {
+          "type": "footer",
+          "bbox": [
+            0.054,
+            0.969,
+            0.268,
+            0.993
+          ],
+          "content": "Website: phongchongthientai.vn"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.51,
+            0.806,
+            0.638,
+            0.93
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_0_image_24.jpg"
+        },
+        {
+          "type": "footer",
+          "bbox": [
+            0.371,
+            0.967,
+            0.639,
+            0.992
+          ],
+          "content": "CHUNG SÚC PHÒNG CHÔNG THIÊN TAI"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.694,
+            0.1,
+            0.757,
+            0.127
+          ],
+          "level": 2,
+          "content": "SAU BÃO"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.689,
+            0.14,
+            0.83,
+            0.183
+          ],
+          "content": "\\- Kiểm tra lại nhà ở, các thiết bị trước khi sử dụng."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.688,
+            0.188,
+            0.83,
+            0.25
+          ],
+          "content": "\\- Khẩn trương khác phục hậu quả ổn định đời sống, khối phục sản xuất."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.688,
+            0.255,
+            0.83,
+            0.318
+          ],
+          "content": "\\- Thông kê thiệt hại, báo cáo kịp thời đầy đủ, chính xác với chính quyền địa phương."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.688,
+            0.323,
+            0.83,
+            0.365
+          ],
+          "content": "\\- Tham gia dập dịch bệnh và xử lý môi trường."
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.846,
+            0.137,
+            0.977,
+            0.262
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_0_image_31.jpg"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.846,
+            0.269,
+            0.978,
+            0.393
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_0_image_32.jpg"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.747,
+            0.428,
+            0.92,
+            0.455
+          ],
+          "level": 2,
+          "content": "BẢNG CẤP GIÓ VÀ CẤP SÓNG"
+        },
+        {
+          "type": "table",
+          "bbox": [
+            0.673,
+            0.461,
+            0.993,
+            0.956
+          ],
+          "content": "<table><tr><td>Cấp gió</td><td colspan=\"2\">Tốc độ gió</td><td>Độ cao sóng trung bình</td><td>Mức độ nguy hại</td></tr><tr><td>Bô-pho</td><td>m/s</td><td>km/h</td><td>M</td><td></td></tr><tr><td>0</td><td>0 - 0,2</td><td>&lt; 1</td><td>-</td><td></td></tr><tr><td>1</td><td>0,3 - 1,5</td><td>1 - 5</td><td>0,1</td><td>Gió nhẹ</td></tr><tr><td>2</td><td>1,6 - 3,3</td><td>6 - 11</td><td>0,2</td><td>Không gây nguy hại</td></tr><tr><td>3</td><td>3,4 - 5,4</td><td>12 - 19</td><td>0,6</td><td></td></tr><tr><td>4</td><td>5,5 - 7,9</td><td>20 - 28</td><td>1,0</td><td>- Cây nhỏ có lá bắt đầu lay động, ảnh hưởng đến lúa đang phơi màu</td></tr><tr><td>5</td><td>8,0 - 10,7</td><td>29 - 38</td><td>2,0</td><td>- Biển hơi động. Thuyền đánh cá bị chao nghiềng, phải cuốn bột buồm</td></tr><tr><td>6</td><td>10,8 - 13,8</td><td>39 - 49</td><td>3,0</td><td>- Cây cối rung chuyển. Khó đi ngược gió</td></tr><tr><td>7</td><td>13,9 - 17,1</td><td>50 - 61</td><td>4,0</td><td>- Biển động. Nguy hiểm đối với tàu, thuyền</td></tr><tr><td>8</td><td>17,2 - 20,7</td><td>62 - 74</td><td>5,5</td><td>- Gió làm gây cảnh cây, tốc mái nhà gây thiệt hại về nhà cửa. Không thể đi ngược gió</td></tr><tr><td>9</td><td>20,8 - 24,4</td><td>75 - 88</td><td>7,0</td><td>- Biển động rất mạnh. Rất nguy hiểm đối với tàu, thuyền</td></tr><tr><td>10</td><td>24,5 - 28,4</td><td>89 - 102</td><td>9,0</td><td>- Làm đổ cây cối, nhà cửa, cột điện. Gây thiệt hai rất nặng</td></tr><tr><td>11</td><td>28,5 - 32,6</td><td>103 - 117</td><td>11,5</td><td>- Biển động dữ dôi. Làm đẩm tàu biển</td></tr><tr><td>12</td><td>32,7 - 36,9</td><td>118 - 133</td><td>14,0</td><td>- Sức phá hoại cực kỳ lớn</td></tr><tr><td>13</td><td>37,0 - 41,4</td><td>134 -149</td><td></td><td>- Sông biển cực kỳ mạnh. Đánh đẩm tàu biển có trọng tải lớn</td></tr><tr><td>14</td><td>41,5 - 46,1</td><td>150 - 166</td><td></td><td></td></tr><tr><td>15</td><td>46,2 - 50,9</td><td>167 - 183</td><td></td><td></td></tr><tr><td>16</td><td>51,0 - 56,0</td><td>184 - 201</td><td></td><td></td></tr><tr><td>17</td><td>56,1 - 61,2</td><td>202 - 220</td><td></td><td></td></tr></table>",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_0_table_34.jpg"
+        },
+        {
+          "type": "footer",
+          "bbox": [
+            0.733,
+            0.969,
+            0.932,
+            0.991
+          ],
+          "content": "Số 2 - Ngọc Hà - Ba Đình - Hà Nội"
+        }
+      ]
+    },
+    {
+      "page_idx": 1,
+      "blocks": [
+        {
+          "type": "header",
+          "bbox": [
+            0.012,
+            0.008,
+            0.073,
+            0.095
+          ],
+          "content": "BAN CHÍI ĐẠO TRƯNG UONG VỀ PHÒNG CHÓNG THIỂN TÀI"
+        },
+        {
+          "type": "header",
+          "bbox": [
+            0.08,
+            0.024,
+            0.316,
+            0.081
+          ],
+          "content": "BAN CHỈ ĐẠO TRUNG ƯƠNG\nVỀ PHÒNG, CHÔNG THIÊN TAI"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.0,
+            0.103,
+            0.337,
+            0.692
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_1_image_2.jpg"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.026,
+            0.706,
+            0.309,
+            0.754
+          ],
+          "level": 2,
+          "content": "KHÔNG NÊN HOẢNG LOẠN"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.069,
+            0.777,
+            0.265,
+            0.948
+          ],
+          "content": "BẠN CẦN BIẾT PHẢI LÀM GÌ\nTRƯỚC\nTRONG\n& SAU\nKHI XẢY RA LỮ, LỤT"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.364,
+            0.104,
+            0.433,
+            0.132
+          ],
+          "level": 2,
+          "content": "TRƯỚC LỮ"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.36,
+            0.142,
+            0.49,
+            0.201
+          ],
+          "content": "\\- Thường xuyên theo dõi thông tin cảnh báo mưa, lũ."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.36,
+            0.217,
+            0.49,
+            0.338
+          ],
+          "content": "\\- Chuẩn bị thuyền, phao, bè, màng, vật nổi; gia cố nhà làm gác lửng, lói thoát trên mái nhà để ở tạm, cất giữ đồ đạc đề phòng lũ."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.361,
+            0.352,
+            0.49,
+            0.415
+          ],
+          "content": "\\- Di chuyển gia súc, gia cảm, đồ đạc lên nơi cao để tránh ngập."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.36,
+            0.429,
+            0.491,
+            0.55
+          ],
+          "content": "\\- Bảo vệ nguồn nước sạch; dự trữ nước uống, lương thực, thực phẩm, thuốc men, các vật dụng cần thiết đủ dùng ít nhất trong 7 ngày."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.36,
+            0.563,
+            0.49,
+            0.645
+          ],
+          "content": "\\- Tranh thủ thu hoạch các sản phẩm nông nghiệp và nuôi trồng thuỷ sản."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.36,
+            0.659,
+            0.49,
+            0.74
+          ],
+          "content": "\\- Chủ động sơ tán khởi vùng bãi sông, vùng thấp trũng, vùng có nguy cơ sạt lở, lũ quét."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.36,
+            0.754,
+            0.49,
+            0.837
+          ],
+          "content": "\\- Lưu giữ các số điện thoại và địa chỉ liên lạc trong trường hợp khẩn cấp."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.36,
+            0.849,
+            0.489,
+            0.892
+          ],
+          "content": "\\- Đề phòng lũ xảy ra vào ban đêm."
+        },
+        {
+          "type": "footer",
+          "bbox": [
+            0.051,
+            0.966,
+            0.266,
+            0.99
+          ],
+          "content": "Website: phongchongthientai.vn"
+        },
+        {
+          "type": "header",
+          "bbox": [
+            0.573,
+            0.011,
+            0.762,
+            0.054
+          ],
+          "content": "BẠN PHẢI LÀM GÌ"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.508,
+            0.104,
+            0.639,
+            0.23
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_1_image_16.jpg"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.508,
+            0.273,
+            0.639,
+            0.397
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_1_image_17.jpg"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.509,
+            0.442,
+            0.637,
+            0.564
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_1_image_18.jpg"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.508,
+            0.607,
+            0.638,
+            0.732
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_1_image_19.jpg"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.691,
+            0.104,
+            0.821,
+            0.231
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_1_image_20.jpg"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.692,
+            0.274,
+            0.821,
+            0.396
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_1_image_21.jpg"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.692,
+            0.441,
+            0.821,
+            0.564
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [
+            {
+              "bbox": [
+                0.686,
+                0.575,
+                0.825,
+                0.653
+              ],
+              "content": "- Ăn uống hợp vệ sinh.\n- Hỗ trợ nhau theo truyền thống \"Lá lành dùm lá rách\"."
+            },
+            {
+              "bbox": [
+                0.687,
+                0.652,
+                0.824,
+                0.692
+              ],
+              "content": "- Bảo vệ người già, yếu, trẻ em, người khuyết tật,..."
+            }
+          ],
+          "image_source": "images/page_1_image_22.jpg"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.842,
+            0.104,
+            0.915,
+            0.132
+          ],
+          "level": 2,
+          "content": "TRONG LÛ"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.839,
+            0.157,
+            0.973,
+            0.197
+          ],
+          "content": "\\- Cất hết các nguồn điện sinh hoạt."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.839,
+            0.197,
+            0.973,
+            0.236
+          ],
+          "content": "\\- Di chuyển đến nơi cao ráo, an toàn."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.839,
+            0.236,
+            0.973,
+            0.275
+          ],
+          "content": "\\- Không chơi đùa, boi lội hoặc đi lại trong nước lũ."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.839,
+            0.275,
+            0.973,
+            0.313
+          ],
+          "content": "\\- Không vót củi, đồ vật trôi trên sông."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.839,
+            0.313,
+            0.973,
+            0.354
+          ],
+          "content": "\\- Không đi vào khu vực nguy hiểm."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.839,
+            0.36,
+            0.973,
+            0.419
+          ],
+          "content": "\\- Khi di chuyển phải sử dụng áo phao hoặc các đồ vật nổi khác."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.839,
+            0.419,
+            0.973,
+            0.498
+          ],
+          "content": "\\- Tham gia lực lượng xung kích phòng chống thiên tai, cứu hộ cứu nạn của địa phương."
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.845,
+            0.559,
+            0.973,
+            0.682
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_1_image_33.jpg"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.508,
+            0.776,
+            0.639,
+            0.9
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_1_image_34.jpg"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.706,
+            0.706,
+            0.759,
+            0.732
+          ],
+          "level": 2,
+          "content": "SAU LÜ"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.683,
+            0.738,
+            0.84,
+            0.797
+          ],
+          "content": "\\- Kiểm tra các trang thiết bị trước khi sử dụng để đảm bảo an toàn."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.683,
+            0.796,
+            0.84,
+            0.836
+          ],
+          "content": "\\- Khẩn trương khác phục hậu quả, khôi phục sản xuất."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.683,
+            0.835,
+            0.84,
+            0.894
+          ],
+          "content": "\\- Thông kê thiệt hại, báo cáo kịp thời, đầy đủ, chính xác với chính quyền địa phương."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.682,
+            0.893,
+            0.839,
+            0.933
+          ],
+          "content": "\\- Tham gia dập dịch bệnh và xử lý môi trường."
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.846,
+            0.776,
+            0.974,
+            0.899
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_1_image_40.jpg"
+        },
+        {
+          "type": "footer",
+          "bbox": [
+            0.368,
+            0.966,
+            0.636,
+            0.992
+          ],
+          "content": "CHUNG SÚC PHÒNG CHÔNG THIÊN TAI"
+        },
+        {
+          "type": "footer",
+          "bbox": [
+            0.723,
+            0.965,
+            0.936,
+            0.989
+          ],
+          "content": "Số 2 - Ngọc Hà - Ba Đình - Hà Nội"
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "file_suffix": "pdf",
+    "producer": {
+      "name": "mineru",
+      "version": "4.4.0"
+    },
+    "document": {
+      "created_at": "2018-03-03T16:08:17+07:00",
+      "modified_at": "2018-03-03T16:08:17+07:00",
+      "creator_application": "Adobe Acrobat 9.0",
+      "producer_application": "Adobe Acrobat 9.0 Image Conversion Plug-in",
+      "page_count": 2,
+      "page_count_kind": "physical"
+    }
+  },
+  "extensions": {
+    "mineru": {
+      "tier": "standard",
+      "parse_mode": "ocr"
+    },
+    "docvortex_layout": {
+      "version": 1,
+      "pages": [
+        {
+          "page_idx": 0,
+          "width_pt": 842,
+          "height_pt": 595
+        },
+        {
+          "page_idx": 1,
+          "width_pt": 842,
+          "height_pt": 595
+        }
+      ]
+    }
+  },
+  "is_full_document": true
+}

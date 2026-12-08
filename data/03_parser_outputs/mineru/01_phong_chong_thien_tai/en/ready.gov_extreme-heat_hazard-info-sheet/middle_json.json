@@ -1,0 +1,1362 @@
+{
+  "metadata": {
+    "file_suffix": "pdf",
+    "producer": {
+      "name": "mineru",
+      "version": "4.4.0"
+    },
+    "document": {
+      "title": "BE PREPARED FOR EXTREME HEAT",
+      "authors": [
+        "FEMA ICPD"
+      ],
+      "languages": [
+        "en-US"
+      ],
+      "created_at": "2023-06-21T14:05:50-04:00",
+      "modified_at": "2023-06-21T16:01:32-04:00",
+      "creator_application": "Adobe InDesign 18.3 (Macintosh)",
+      "producer_application": "Adobe PDF Library 17.0",
+      "page_count": 2,
+      "page_count_kind": "physical"
+    }
+  },
+  "extensions": {
+    "mineru": {
+      "tier": "standard",
+      "parse_mode": "txt"
+    },
+    "docvortex_layout": {
+      "version": 1,
+      "pages": [
+        {
+          "page_idx": 0,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 1,
+          "width_pt": 612,
+          "height_pt": 792
+        }
+      ]
+    }
+  },
+  "pages": [
+    {
+      "page_idx": 0,
+      "blocks": [
+        {
+          "type": "image",
+          "index": 0,
+          "bbox": [
+            0.0,
+            0.001,
+            0.435,
+            0.395
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 0,
+              "bbox": [
+                0.0,
+                0.001,
+                0.435,
+                0.395
+              ],
+              "image_path": "images/page_0_image_0.jpg",
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.12,
+            0.375,
+            0.291,
+            0.391
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "FEMA V-1004/June 2018"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 2,
+          "bbox": [
+            0.464,
+            0.034,
+            0.849,
+            0.195
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "BE PREPARED FOR EXTREME HEAT"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.077,
+            0.457,
+            0.295,
+            0.525
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "In most of the U.S., extreme heat is a long period (2 to 3 days) of high heat and humidity with temperatures above 90 degrees.",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.442,
+            0.245,
+            0.868,
+            0.374
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Extreme heat often results in the highest annual number of deaths among all weather-related disasters.",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 5,
+          "bbox": [
+            0.336,
+            0.424,
+            0.486,
+            0.521
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 5,
+              "bbox": [
+                0.336,
+                0.424,
+                0.486,
+                0.521
+              ],
+              "image_path": "images/page_0_image_5.jpg",
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 6,
+          "bbox": [
+            0.54,
+            0.42,
+            0.681,
+            0.5
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 6,
+              "bbox": [
+                0.54,
+                0.42,
+                0.681,
+                0.5
+              ],
+              "image_path": "images/page_0_image_6.jpg",
+              "content": ""
+            },
+            {
+              "type": "image_footnote",
+              "index": 7,
+              "bbox": [
+                0.526,
+                0.505,
+                0.693,
+                0.521
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Can happen anywhere"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 8,
+          "bbox": [
+            0.793,
+            0.421,
+            0.862,
+            0.501
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 8,
+              "bbox": [
+                0.793,
+                0.421,
+                0.862,
+                0.501
+              ],
+              "image_path": "images/page_0_image_8.jpg",
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.731,
+            0.505,
+            0.923,
+            0.547
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Humidity increases the feeling of heat as measured by a heat index",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 10,
+          "bbox": [
+            0.286,
+            0.574,
+            0.714,
+            0.635
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "IF YOU ARE UNDER AN EXTREME HEAT WARNING"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.065,
+            0.678,
+            0.377,
+            0.7
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Find air conditioning, if possible.",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 12,
+          "bbox": [
+            0.385,
+            0.655,
+            0.474,
+            0.722
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 12,
+              "bbox": [
+                0.385,
+                0.655,
+                0.474,
+                0.722
+              ],
+              "image_path": "images/page_0_image_12.jpg",
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 13,
+          "bbox": [
+            0.122,
+            0.757,
+            0.376,
+            0.778
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Avoid strenuous activities.",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 14,
+          "bbox": [
+            0.385,
+            0.732,
+            0.474,
+            0.799
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 14,
+              "bbox": [
+                0.385,
+                0.732,
+                0.474,
+                0.799
+              ],
+              "image_path": "images/page_0_image_14.jpg",
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 15,
+          "bbox": [
+            0.527,
+            0.654,
+            0.616,
+            0.721
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 15,
+              "bbox": [
+                0.527,
+                0.654,
+                0.616,
+                0.721
+              ],
+              "image_path": "images/page_0_image_15.jpg",
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 16,
+          "bbox": [
+            0.161,
+            0.833,
+            0.376,
+            0.852
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Watch for heat illness.",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 17,
+          "bbox": [
+            0.385,
+            0.807,
+            0.474,
+            0.874
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 17,
+              "bbox": [
+                0.385,
+                0.807,
+                0.474,
+                0.874
+              ],
+              "image_path": "images/page_0_image_17.jpg",
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 18,
+          "bbox": [
+            0.527,
+            0.73,
+            0.616,
+            0.798
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 18,
+              "bbox": [
+                0.527,
+                0.73,
+                0.616,
+                0.798
+              ],
+              "image_path": "images/page_0_image_18.jpg",
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 19,
+          "bbox": [
+            0.625,
+            0.67,
+            0.878,
+            0.709
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Check on family members and neighbors.",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 20,
+          "bbox": [
+            0.626,
+            0.755,
+            0.832,
+            0.776
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Drink plenty of fluids.",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 21,
+          "bbox": [
+            0.527,
+            0.806,
+            0.616,
+            0.872
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 21,
+              "bbox": [
+                0.527,
+                0.806,
+                0.616,
+                0.872
+              ],
+              "image_path": "images/page_0_image_21.jpg",
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 22,
+          "bbox": [
+            0.625,
+            0.822,
+            0.899,
+            0.86
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Watch for heat cramps, heat exhaustion, and heat stroke.",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 23,
+          "bbox": [
+            0.188,
+            0.904,
+            0.376,
+            0.925
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Wear light clothing.",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 24,
+          "bbox": [
+            0.385,
+            0.88,
+            0.474,
+            0.948
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 24,
+              "bbox": [
+                0.385,
+                0.88,
+                0.474,
+                0.948
+              ],
+              "image_path": "images/page_0_image_24.jpg",
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 25,
+          "bbox": [
+            0.527,
+            0.882,
+            0.614,
+            0.949
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 25,
+              "bbox": [
+                0.527,
+                0.882,
+                0.614,
+                0.949
+              ],
+              "image_path": "images/page_0_image_25.jpg",
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 26,
+          "bbox": [
+            0.625,
+            0.899,
+            0.883,
+            0.937
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Never leave people or pets in a closed car.",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 1,
+      "blocks": [
+        {
+          "type": "image",
+          "index": 0,
+          "bbox": [
+            0.452,
+            0.841,
+            0.548,
+            0.938
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 0,
+              "bbox": [
+                0.452,
+                0.841,
+                0.548,
+                0.938
+              ],
+              "image_path": "images/page_1_image_0.jpg",
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "doc_title",
+          "index": 1,
+          "bbox": [
+            0.115,
+            0.039,
+            0.886,
+            0.135
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "HOW TO STAY SAFE WHEN EXTREME HEAT THREATENS"
+            }
+          ],
+          "level": 1
+        },
+        {
+          "type": "image",
+          "index": 2,
+          "bbox": [
+            0.088,
+            0.154,
+            0.304,
+            0.337
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 2,
+              "bbox": [
+                0.088,
+                0.154,
+                0.304,
+                0.337
+              ],
+              "image_path": "images/page_1_image_2.jpg",
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 3,
+          "bbox": [
+            0.391,
+            0.155,
+            0.607,
+            0.337
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 3,
+              "bbox": [
+                0.391,
+                0.155,
+                0.607,
+                0.337
+              ],
+              "image_path": "images/page_1_image_3.jpg",
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 4,
+          "bbox": [
+            0.693,
+            0.155,
+            0.909,
+            0.338
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 4,
+              "bbox": [
+                0.693,
+                0.155,
+                0.909,
+                0.338
+              ],
+              "image_path": "images/page_1_image_4.jpg",
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.054,
+            0.36,
+            0.293,
+            0.391
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Find places in your community where you can go to get cool.",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.054,
+            0.4,
+            0.275,
+            0.415
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Try to keep your home cool:",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.055,
+            0.425,
+            0.282,
+            0.454
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• Cover windows with drapes or shades."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.055,
+            0.464,
+            0.329,
+            0.48
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• Weather-strip doors and windows."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.055,
+            0.49,
+            0.323,
+            0.533
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• Use window reflectors such as aluminum foil-covered cardboard to reflect heat back outside."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.055,
+            0.542,
+            0.339,
+            0.558
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• Add insulation to keep the heat out."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.055,
+            0.568,
+            0.331,
+            0.625
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• Use a powered attic ventilator, or attic fan, to regulate the heat level of a building’s attic by clearing hot air."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.055,
+            0.635,
+            0.332,
+            0.664
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• Install window air conditioners and insulate around them."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 13,
+          "bbox": [
+            0.054,
+            0.674,
+            0.312,
+            0.732
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Learn to recognize the signs of heat illness.",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " For more information visit: "
+            },
+            {
+              "type": "hyperlink",
+              "url": "http://www.cdc.gov/disasters/extremeheat/warning.html",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "www.cdc.gov/disasters/extremeheat/warning.html"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": "."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 14,
+          "bbox": [
+            0.355,
+            0.36,
+            0.641,
+            0.391
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Never leave a child, adult, or animal alone inside a vehicle on a warm day.",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 15,
+          "bbox": [
+            0.355,
+            0.4,
+            0.643,
+            0.458
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Find places with air conditioning.",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " Libraries, shopping malls, and community centers can provide a cool place to take a break from the heat."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 16,
+          "bbox": [
+            0.356,
+            0.467,
+            0.639,
+            0.497
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "If you’re outside, find shade.",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " Wear a hat wide enough to protect your face."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 17,
+          "bbox": [
+            0.356,
+            0.506,
+            0.591,
+            0.535
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Wear loose, lightweight, lightcolored clothing.",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 18,
+          "bbox": [
+            0.355,
+            0.545,
+            0.638,
+            0.602
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Drink plenty of fluids to stay hydrated.",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " If you or someone you care for is on a special diet, ask a doctor what would be best."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 19,
+          "bbox": [
+            0.355,
+            0.612,
+            0.642,
+            0.698
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Do not use electric fans when",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " the temperature outside is more than 95 degrees. You could increase the risk of heat-related illness. Fans create air flow and a false sense of comfort, but do not reduce body temperature."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 20,
+          "bbox": [
+            0.356,
+            0.706,
+            0.578,
+            0.722
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Avoid high-energy activities.",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 21,
+          "bbox": [
+            0.355,
+            0.732,
+            0.606,
+            0.775
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Check yourself, family members, and neighbors",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " for signs of heatrelated illness."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 22,
+          "bbox": [
+            0.078,
+            0.82,
+            0.318,
+            0.859
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Take an Active Role in Your Safety"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 23,
+          "bbox": [
+            0.079,
+            0.863,
+            0.317,
+            0.926
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Go to "
+            },
+            {
+              "type": "hyperlink",
+              "url": "https://www.ready.gov/heat",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Ready.gov/heat",
+                  "styles": [
+                    "bold"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": ".",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " Download the "
+            },
+            {
+              "type": "text",
+              "content": "FEMA app",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " to get more information about preparing for "
+            },
+            {
+              "type": "text",
+              "content": "extreme heat.",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 24,
+          "bbox": [
+            0.658,
+            0.36,
+            0.916,
+            0.39
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Know the signs and ways to treat heat-related illness.",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 25,
+          "bbox": [
+            0.659,
+            0.4,
+            0.763,
+            0.415
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Heat Cramps"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 26,
+          "bbox": [
+            0.659,
+            0.42,
+            0.919,
+            0.449
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• Signs:",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " Muscle pains or spasms in the stomach, arms, or legs."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 27,
+          "bbox": [
+            0.659,
+            0.459,
+            0.934,
+            0.53
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• Actions:",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " Go to a cooler location. Remove excess clothing. Take sips of cool sports drinks with salt and sugar. Get medical help if cramps last more than an hour."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 28,
+          "bbox": [
+            0.659,
+            0.539,
+            0.788,
+            0.554
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Heat Exhaustion"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 29,
+          "bbox": [
+            0.659,
+            0.559,
+            0.921,
+            0.617
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• Signs:",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " Heavy sweating, paleness, muscle cramps, tiredness, weakness, dizziness, headache, nausea or vomiting, fainting."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 30,
+          "bbox": [
+            0.659,
+            0.626,
+            0.939,
+            0.725
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• Actions:",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " Go to an air-conditioned place and lie down. Loosen or remove clothing. Take a cool bath. Take sips of cool sports drinks with salt and sugar. Get medical help if symptoms get worse or last more than an hour."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 31,
+          "bbox": [
+            0.659,
+            0.734,
+            0.755,
+            0.749
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Heat Stroke"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 32,
+          "bbox": [
+            0.659,
+            0.754,
+            0.945,
+            0.84
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• Signs:",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " Extremely high body temperature (above 103 degrees) indicated by an oral thermometer; red, hot, and dry skin with no sweat; rapid, strong pulse; dizziness; confusion; and unconsciousness."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 33,
+          "bbox": [
+            0.659,
+            0.849,
+            0.941,
+            0.907
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• Actions:",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " Call 9-1-1 or get the person to a hospital immediately. Cool down with whatever methods are available until medical help arrives."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "is_full_document": true,
+  "schema": "docvortex.middle",
+  "schema_version": "2.0"
+}

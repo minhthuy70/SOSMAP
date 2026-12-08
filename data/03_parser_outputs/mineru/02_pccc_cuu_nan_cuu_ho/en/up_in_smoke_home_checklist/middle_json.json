@@ -1,0 +1,711 @@
+{
+  "metadata": {
+    "file_suffix": "pdf",
+    "producer": {
+      "name": "mineru",
+      "version": "4.4.0"
+    },
+    "document": {
+      "title": "Fire Safety Checklist for Homeowners and Renters",
+      "authors": [
+        "U.S. Fire Administration"
+      ],
+      "subject": "Fire Safety Checklist for Homeowners and Renters",
+      "keywords": [
+        "U.S. Fire Administration ; Fire is Everyone's Fight. ; Fire Safety Checklis; Homeowners and Renters ; Escape Plan ; Cooking Safety ; Smoke Alarms; Carbon Monoxide Alarms; Electrical and Appliance Safety; Candle Safety; Test your alarm regularly; Children are sometimes curious about fire; U.S. Fire Administration; FEMA; Federal Emergency Management Agency; USFA; Up In Smoke-Checklist;"
+      ],
+      "description": "Fire Safety Checklist for Homeowners and Renters",
+      "languages": [
+        "en"
+      ],
+      "created_at": "2015-05-15T13:48:29-04:00",
+      "modified_at": "2015-06-25T16:44:22+02:00",
+      "creator_application": "Adobe InDesign CS6 (Macintosh)",
+      "producer_application": "Adobe PDF Library 10.0.1",
+      "page_count": 1,
+      "page_count_kind": "physical"
+    }
+  },
+  "extensions": {
+    "mineru": {
+      "tier": "standard",
+      "parse_mode": "txt"
+    },
+    "docvortex_layout": {
+      "version": 1,
+      "pages": [
+        {
+          "page_idx": 0,
+          "width_pt": 612,
+          "height_pt": 792
+        }
+      ]
+    }
+  },
+  "pages": [
+    {
+      "page_idx": 0,
+      "blocks": [
+        {
+          "type": "header",
+          "index": 0,
+          "bbox": [
+            0.111,
+            0.064,
+            0.511,
+            0.164
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Fire Safety Checklist for Homeowners and Renters"
+            }
+          ]
+        },
+        {
+          "type": "header",
+          "index": 1,
+          "bbox": [
+            0.574,
+            0.075,
+            0.915,
+            0.16
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "If there is a fire, you may have less than 3 minutes to get out of your home. Talk about what you should do to be safe. Make sure everyone in your home knows what to do if there is a fire."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 2,
+          "bbox": [
+            0.049,
+            0.21,
+            0.083,
+            0.239
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 2,
+              "bbox": [
+                0.049,
+                0.21,
+                0.083,
+                0.239
+              ],
+              "image_path": "images/page_0_image_2.jpg",
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.085,
+            0.218,
+            0.825,
+            0.24
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Put a check in front of each statement that is true for your home.",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 4,
+          "bbox": [
+            0.055,
+            0.29,
+            0.223,
+            0.31
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Smoke Alarms"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.052,
+            0.321,
+            0.454,
+            0.339
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "{ Smoke alarms are on every level of the home."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.052,
+            0.34,
+            0.484,
+            0.358
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "{ Smoke alarms are inside and outside sleeping areas."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.053,
+            0.36,
+            0.392,
+            0.377
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "{{ Smoke alarms are tested each month."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.053,
+            0.379,
+            0.468,
+            0.396
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "{{ Smoke alarm batteries are changed as needed."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.052,
+            0.399,
+            0.414,
+            0.416
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "{ Smoke alarms are less than 10 years old."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 10,
+          "bbox": [
+            0.028,
+            0.439,
+            0.179,
+            0.575
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 10,
+              "bbox": [
+                0.028,
+                0.439,
+                0.179,
+                0.575
+              ],
+              "image_path": "images/page_0_image_10.jpg",
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 11,
+          "bbox": [
+            0.191,
+            0.471,
+            0.447,
+            0.49
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Test your alarm regularly."
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.19,
+            0.493,
+            0.455,
+            0.545
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Your smoke alarm is working if it makes a noise when you press the “test” button."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 13,
+          "bbox": [
+            0.055,
+            0.598,
+            0.238,
+            0.619
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Cooking Safety"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 14,
+          "bbox": [
+            0.052,
+            0.629,
+            0.451,
+            0.646
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "{{ The cooking area has no items that can burn."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 15,
+          "bbox": [
+            0.052,
+            0.648,
+            0.465,
+            0.683
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "People stay in the kitchen when they are frying, grilling, boiling, or broiling food."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 16,
+          "bbox": [
+            0.053,
+            0.685,
+            0.486,
+            0.718
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "{ Pot handles are always turned toward the back of the stove."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 17,
+          "bbox": [
+            0.055,
+            0.731,
+            0.197,
+            0.751
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Escape Plan"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 18,
+          "bbox": [
+            0.053,
+            0.761,
+            0.482,
+            0.796
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "There is a fire escape plan that shows 2 ways out of every room."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 19,
+          "bbox": [
+            0.052,
+            0.798,
+            0.479,
+            0.832
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "{ Everyone knows where the safe meeting place is outside the home."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 20,
+          "bbox": [
+            0.052,
+            0.835,
+            0.482,
+            0.87
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Everyone living in the house practices the escape plan 2 times a year."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 21,
+          "bbox": [
+            0.509,
+            0.29,
+            0.797,
+            0.31
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Carbon Monoxide Alarms"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 22,
+          "bbox": [
+            0.508,
+            0.321,
+            0.951,
+            0.355
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Carbon monoxide alarms are located on each level of the home."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 23,
+          "bbox": [
+            0.508,
+            0.357,
+            0.947,
+            0.375
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "{{ Carbon monoxide alarms are less than 7 years old."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 24,
+          "bbox": [
+            0.508,
+            0.387,
+            0.874,
+            0.408
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Electrical and Appliance Safety"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 25,
+          "bbox": [
+            0.508,
+            0.418,
+            0.93,
+            0.452
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "{ All electrical cords are in good condition and not broken or cut."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 26,
+          "bbox": [
+            0.508,
+            0.454,
+            0.899,
+            0.472
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "{{ People clean the dryer of lint after every use."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 27,
+          "bbox": [
+            0.508,
+            0.474,
+            0.953,
+            0.525
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "{ All plug outlets are safe and do not feel warm when you touch them. (If they are warm, call the landlord or an electrician.)"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 28,
+          "bbox": [
+            0.509,
+            0.537,
+            0.679,
+            0.558
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Candle Safety"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 29,
+          "bbox": [
+            0.508,
+            0.568,
+            0.915,
+            0.602
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "{ Candles are in sturdy fire-proof containers that won’t be tipped over."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 30,
+          "bbox": [
+            0.508,
+            0.605,
+            0.944,
+            0.639
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "{ Adults blow out all candles when leaving the room or going to bed."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 31,
+          "bbox": [
+            0.508,
+            0.641,
+            0.948,
+            0.659
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "{{ Candles are kept out of reach from children and pets."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 32,
+          "bbox": [
+            0.51,
+            0.696,
+            0.675,
+            0.831
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 32,
+              "bbox": [
+                0.51,
+                0.696,
+                0.675,
+                0.831
+              ],
+              "image_path": "images/page_0_image_32.jpg",
+              "content": ""
+            },
+            {
+              "type": "image_footnote",
+              "index": 33,
+              "bbox": [
+                0.687,
+                0.697,
+                0.92,
+                0.732
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Children are sometimes curious about fire."
+                }
+              ]
+            },
+            {
+              "type": "image_footnote",
+              "index": 34,
+              "bbox": [
+                0.686,
+                0.735,
+                0.948,
+                0.836
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "If you have children in your home, lock up any items that can start a fire (matches, lighters, cigarettes, etc.) and make sure children cannot reach candles."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "footer",
+          "index": 35,
+          "bbox": [
+            0.14,
+            0.934,
+            0.506,
+            0.968
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Learn more about fire prevention: U.S. Fire "
+            },
+            {
+              "type": "hyperlink",
+              "url": "http://www.usfa.fema.gov",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "www.usfa.fema.gov"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": " Administration"
+            }
+          ]
+        },
+        {
+          "type": "footer",
+          "index": 36,
+          "bbox": [
+            0.537,
+            0.925,
+            0.72,
+            0.975
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "PART FEMA"
+            }
+          ]
+        },
+        {
+          "type": "footer",
+          "index": 37,
+          "bbox": [
+            0.742,
+            0.93,
+            0.858,
+            0.972
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "X Fire is Everyone's Fight"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "is_full_document": true,
+  "schema": "docvortex.middle",
+  "schema_version": "2.0"
+}

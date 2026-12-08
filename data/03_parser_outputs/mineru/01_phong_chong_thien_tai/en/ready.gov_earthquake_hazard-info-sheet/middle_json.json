@@ -1,0 +1,1275 @@
+{
+  "metadata": {
+    "file_suffix": "pdf",
+    "producer": {
+      "name": "mineru",
+      "version": "4.4.0"
+    },
+    "document": {
+      "title": "BE PREPARED FOR AN EARTHQUAKE",
+      "authors": [
+        "FEMA ICPD"
+      ],
+      "languages": [
+        "en-US"
+      ],
+      "created_at": "2023-06-21T14:05:35-04:00",
+      "modified_at": "2023-06-21T16:00:29-04:00",
+      "creator_application": "Adobe InDesign 18.3 (Macintosh)",
+      "producer_application": "Adobe PDF Library 17.0",
+      "page_count": 2,
+      "page_count_kind": "physical"
+    }
+  },
+  "extensions": {
+    "mineru": {
+      "tier": "standard",
+      "parse_mode": "txt"
+    },
+    "docvortex_layout": {
+      "version": 1,
+      "pages": [
+        {
+          "page_idx": 0,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 1,
+          "width_pt": 612,
+          "height_pt": 792
+        }
+      ]
+    }
+  },
+  "pages": [
+    {
+      "page_idx": 0,
+      "blocks": [
+        {
+          "type": "doc_title",
+          "index": 0,
+          "bbox": [
+            0.385,
+            0.077,
+            0.928,
+            0.175
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "BE PREPARED FOR AN EARTHQUAKE"
+            }
+          ],
+          "level": 1
+        },
+        {
+          "type": "image",
+          "index": 1,
+          "bbox": [
+            0.001,
+            0.157,
+            0.39,
+            0.311
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 1,
+              "bbox": [
+                0.001,
+                0.157,
+                0.39,
+                0.311
+              ],
+              "image_path": "images/page_0_image_1.jpg",
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 2,
+          "bbox": [
+            0.055,
+            0.326,
+            0.118,
+            0.372
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 2,
+              "bbox": [
+                0.055,
+                0.326,
+                0.118,
+                0.372
+              ],
+              "image_path": "images/page_0_image_2.jpg",
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.121,
+            0.336,
+            0.225,
+            0.364
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "FEMA"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.436,
+            0.245,
+            0.871,
+            0.366
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Earthquakes can collapse buildings and cause heavy items to fall, resulting in injuries and property damage.",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.121,
+            0.376,
+            0.287,
+            0.391
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "FEMA V-1003/May 2018"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.073,
+            0.453,
+            0.259,
+            0.52
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Earthquakes are the sudden, rapid shaking of the earth, caused by the breaking and shifting of underground rock."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 7,
+          "bbox": [
+            0.324,
+            0.418,
+            0.485,
+            0.497
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 7,
+              "bbox": [
+                0.324,
+                0.418,
+                0.485,
+                0.497
+              ],
+              "image_path": "images/page_0_image_7.jpg",
+              "content": ""
+            },
+            {
+              "type": "image_footnote",
+              "index": 8,
+              "bbox": [
+                0.284,
+                0.502,
+                0.524,
+                0.543
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Can happen anywhere. Higher risk areas are California, Alaska, and the Mississippi Valley"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 9,
+          "bbox": [
+            0.543,
+            0.439,
+            0.627,
+            0.498
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 9,
+              "bbox": [
+                0.543,
+                0.439,
+                0.627,
+                0.498
+              ],
+              "image_path": "images/page_0_image_9.jpg",
+              "content": ""
+            },
+            {
+              "type": "image_footnote",
+              "index": 10,
+              "bbox": [
+                0.552,
+                0.502,
+                0.616,
+                0.53
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Give no warning"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 11,
+          "bbox": [
+            0.664,
+            0.431,
+            0.761,
+            0.499
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 11,
+              "bbox": [
+                0.664,
+                0.431,
+                0.761,
+                0.499
+              ],
+              "image_path": "images/page_0_image_11.jpg",
+              "content": ""
+            },
+            {
+              "type": "image_footnote",
+              "index": 12,
+              "bbox": [
+                0.655,
+                0.502,
+                0.773,
+                0.53
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Cause fires and damage roads"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 13,
+          "bbox": [
+            0.819,
+            0.437,
+            0.909,
+            0.497
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 13,
+              "bbox": [
+                0.819,
+                0.437,
+                0.909,
+                0.497
+              ],
+              "image_path": "images/page_0_image_13.jpg",
+              "content": ""
+            },
+            {
+              "type": "image_footnote",
+              "index": 14,
+              "bbox": [
+                0.802,
+                0.502,
+                0.927,
+                0.542
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Cause tsunamis, landslides, and avalanches"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 15,
+          "bbox": [
+            0.222,
+            0.566,
+            0.779,
+            0.628
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "IF AN EARTHQUAKE HAPPENS, PROTECT YOURSELF RIGHT AWAY"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "image",
+          "index": 16,
+          "bbox": [
+            0.292,
+            0.646,
+            0.416,
+            0.741
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 16,
+              "bbox": [
+                0.292,
+                0.646,
+                0.416,
+                0.741
+              ],
+              "image_path": "images/page_0_image_16.jpg",
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 17,
+          "bbox": [
+            0.438,
+            0.646,
+            0.562,
+            0.74
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 17,
+              "bbox": [
+                0.438,
+                0.646,
+                0.562,
+                0.74
+              ],
+              "image_path": "images/page_0_image_17.jpg",
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 18,
+          "bbox": [
+            0.584,
+            0.646,
+            0.708,
+            0.74
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 18,
+              "bbox": [
+                0.584,
+                0.646,
+                0.708,
+                0.74
+              ],
+              "image_path": "images/page_0_image_18.jpg",
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 19,
+          "bbox": [
+            0.126,
+            0.802,
+            0.218,
+            0.871
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 19,
+              "bbox": [
+                0.126,
+                0.802,
+                0.218,
+                0.871
+              ],
+              "image_path": "images/page_0_image_19.jpg",
+              "content": ""
+            },
+            {
+              "type": "image_footnote",
+              "index": 20,
+              "bbox": [
+                0.089,
+                0.885,
+                0.254,
+                0.917
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "If in a vehicle, pull over and stop."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 21,
+          "bbox": [
+            0.29,
+            0.801,
+            0.382,
+            0.871
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 21,
+              "bbox": [
+                0.29,
+                0.801,
+                0.382,
+                0.871
+              ],
+              "image_path": "images/page_0_image_21.jpg",
+              "content": ""
+            },
+            {
+              "type": "image_footnote",
+              "index": 22,
+              "bbox": [
+                0.288,
+                0.885,
+                0.383,
+                0.916
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "If in bed, stay there."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 23,
+          "bbox": [
+            0.454,
+            0.803,
+            0.548,
+            0.873
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 23,
+              "bbox": [
+                0.454,
+                0.803,
+                0.548,
+                0.873
+              ],
+              "image_path": "images/page_0_image_23.jpg",
+              "content": ""
+            },
+            {
+              "type": "image_footnote",
+              "index": 24,
+              "bbox": [
+                0.435,
+                0.885,
+                0.564,
+                0.916
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "If outdoors, stay outdoors."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 25,
+          "bbox": [
+            0.618,
+            0.803,
+            0.711,
+            0.872
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 25,
+              "bbox": [
+                0.618,
+                0.803,
+                0.711,
+                0.872
+              ],
+              "image_path": "images/page_0_image_25.jpg",
+              "content": ""
+            },
+            {
+              "type": "image_footnote",
+              "index": 26,
+              "bbox": [
+                0.611,
+                0.885,
+                0.726,
+                0.916
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Do not get in a doorway."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 27,
+          "bbox": [
+            0.784,
+            0.804,
+            0.874,
+            0.873
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 27,
+              "bbox": [
+                0.784,
+                0.804,
+                0.874,
+                0.873
+              ],
+              "image_path": "images/page_0_image_27.jpg",
+              "content": ""
+            },
+            {
+              "type": "image_footnote",
+              "index": 28,
+              "bbox": [
+                0.783,
+                0.885,
+                0.879,
+                0.915
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Do not run outside."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 1,
+      "blocks": [
+        {
+          "type": "doc_title",
+          "index": 0,
+          "bbox": [
+            0.053,
+            0.066,
+            0.946,
+            0.164
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "HOW TO STAY SAFE WHEN AN EARTHQUAKE THREATENS"
+            }
+          ],
+          "level": 1
+        },
+        {
+          "type": "image",
+          "index": 1,
+          "bbox": [
+            0.089,
+            0.19,
+            0.304,
+            0.373
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 1,
+              "bbox": [
+                0.089,
+                0.19,
+                0.304,
+                0.373
+              ],
+              "image_path": "images/page_1_image_1.jpg",
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 2,
+          "bbox": [
+            0.391,
+            0.19,
+            0.609,
+            0.373
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 2,
+              "bbox": [
+                0.391,
+                0.19,
+                0.609,
+                0.373
+              ],
+              "image_path": "images/page_1_image_2.jpg",
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 3,
+          "bbox": [
+            0.694,
+            0.19,
+            0.909,
+            0.374
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 3,
+              "bbox": [
+                0.694,
+                0.19,
+                0.909,
+                0.374
+              ],
+              "image_path": "images/page_1_image_3.jpg",
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.054,
+            0.394,
+            0.335,
+            0.452
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Secure items such as televisions and objects that hang on walls.",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " Store heavy and breakable objects on low shelves."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.053,
+            0.461,
+            0.334,
+            0.575
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Practice Drop, Cover, and Hold On",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " with family and coworkers. Drop to your hands and knees. Cover your head and neck with your arms. Crawl only as far as needed to reach cover from falling materials. Hold on to any sturdy furniture until the shaking stops."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.053,
+            0.585,
+            0.321,
+            0.642
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Create a family emergency communication plan",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " that has an out-of-state contact. Plan where to meet if you get separated."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.053,
+            0.651,
+            0.335,
+            0.779
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Make a supply kit that includes enough",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " food and water for several days, a flashlight, a fire extinguisher, and a whistle. Consider each person’s specific needs, including medication. Do not forget the needs of pets. Have extra batteries and charging devices for phones and other critical equipment."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.054,
+            0.787,
+            0.299,
+            0.846
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Consider earthquake insurance policies.",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " Standard homeowner’s insurance does not cover earthquake damage."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.054,
+            0.854,
+            0.324,
+            0.912
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Consider a retrofit of your building if it has structural issues",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " that make it vulnerable to collapse during an earthquake."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.356,
+            0.395,
+            0.628,
+            0.509
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Drop, Cover, and Hold On like you practiced.",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " Drop to your hands and knees. Cover your head and neck with your arms. Hold on to any sturdy furniture until the shaking stops. Crawl only if you can reach better cover without going through an area with more debris."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.358,
+            0.517,
+            0.629,
+            0.547
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "If in bed, stay there",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " and cover your head and neck with a pillow."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.357,
+            0.556,
+            0.638,
+            0.586
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "If inside, stay there until the shaking stops.",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " DO NOT run outside."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 13,
+          "bbox": [
+            0.357,
+            0.595,
+            0.618,
+            0.653
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "If in a vehicle, stop in a clear area",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " that is away from buildings, trees, overpasses, underpasses, or utility wires."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 14,
+          "bbox": [
+            0.358,
+            0.662,
+            0.624,
+            0.707
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "If you are in a high-rise building,",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " expect fire alarms and sprinklers to go off. Do not use elevators."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 15,
+          "bbox": [
+            0.357,
+            0.715,
+            0.623,
+            0.759
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "If near slopes, cliffs, or mountains,",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " be alert for falling rocks and landslides."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 16,
+          "bbox": [
+            0.452,
+            0.858,
+            0.548,
+            0.955
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 16,
+              "bbox": [
+                0.452,
+                0.858,
+                0.548,
+                0.955
+              ],
+              "image_path": "images/page_1_image_16.jpg",
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 17,
+          "bbox": [
+            0.661,
+            0.394,
+            0.911,
+            0.438
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Expect aftershocks",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " to follow the largest shock of an earthquake sequence."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 18,
+          "bbox": [
+            0.662,
+            0.447,
+            0.858,
+            0.464
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Check yourself for injury.",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 19,
+          "bbox": [
+            0.661,
+            0.473,
+            0.903,
+            0.517
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "If in a damaged building, go outside",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " and quickly move away from the building."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 20,
+          "bbox": [
+            0.661,
+            0.526,
+            0.916,
+            0.541
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Do not enter damaged buildings.",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 21,
+          "bbox": [
+            0.661,
+            0.551,
+            0.934,
+            0.61
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "If you are trapped, send a text or bang on a pipe or wall.",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " Cover your mouth for protection and instead of shouting, use a whistle."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 22,
+          "bbox": [
+            0.661,
+            0.618,
+            0.939,
+            0.676
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "If you are in an area that may experience tsunamis",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": ", go inland or to higher ground immediately after the shaking stops."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 23,
+          "bbox": [
+            0.661,
+            0.685,
+            0.926,
+            0.701
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Save phone calls for emergencies.",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 24,
+          "bbox": [
+            0.662,
+            0.71,
+            0.942,
+            0.726
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Wear sturdy shoes and work gloves.",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 25,
+          "bbox": [
+            0.688,
+            0.806,
+            0.919,
+            0.846
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Take an Active Role in Your Safety",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 26,
+          "bbox": [
+            0.701,
+            0.85,
+            0.907,
+            0.943
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Go to "
+            },
+            {
+              "type": "hyperlink",
+              "url": "https://www.ready.gov/earthquakes",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Ready.gov/ earthquakes",
+                  "styles": [
+                    "bold"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": ".",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " Download the "
+            },
+            {
+              "type": "text",
+              "content": "FEMA app",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " to get more information about preparing for an "
+            },
+            {
+              "type": "text",
+              "content": "earthquake.",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "is_full_document": true,
+  "schema": "docvortex.middle",
+  "schema_version": "2.0"
+}

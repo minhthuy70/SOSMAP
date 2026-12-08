@@ -1,0 +1,694 @@
+{
+  "pages": [
+    {
+      "page_idx": 0,
+      "blocks": [
+        {
+          "type": "image",
+          "bbox": [
+            0.008,
+            0.016,
+            0.43,
+            0.31
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_0_image_0.jpg"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.446,
+            0.035,
+            0.865,
+            0.194
+          ],
+          "content": "**BE PREPARED FOR A POWER OUTAGE**"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.059,
+            0.327,
+            0.117,
+            0.371
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_0_image_2.jpg"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.122,
+            0.336,
+            0.226,
+            0.364
+          ],
+          "content": "FEMA"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.451,
+            0.247,
+            0.857,
+            0.393
+          ],
+          "content": "**Power outages are more likely to occur during severe weather events, such as strong thunderstorms, hurricanes and winter storms, or other natural disasters, such as wildfires.**"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.121,
+            0.376,
+            0.331,
+            0.391
+          ],
+          "content": "FEMA V-1008/December 2023"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.054,
+            0.444,
+            0.164,
+            0.523
+          ],
+          "content": "**A power outage is when the electrical power is lost unexpectedly.**"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.055,
+            0.531,
+            0.147,
+            0.56
+          ],
+          "content": "**Power outages . . .**"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.219,
+            0.422,
+            0.406,
+            0.498
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_0_image_8.jpg"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.239,
+            0.506,
+            0.388,
+            0.572
+          ],
+          "content": "**may disrupt communications, water utilities, and transportation for a long time.**"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.451,
+            0.422,
+            0.6,
+            0.498
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_0_image_10.jpg"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.435,
+            0.505,
+            0.608,
+            0.571
+          ],
+          "content": "**may cause businesses, stores, gas stations, ATMs, banks, schools and other services to close.**"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.64,
+            0.429,
+            0.775,
+            0.494
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_0_image_12.jpg"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.655,
+            0.507,
+            0.769,
+            0.56
+          ],
+          "content": "**may cause food spoilage and water contamination.**"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.822,
+            0.43,
+            0.913,
+            0.5
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_0_image_14.jpg"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.804,
+            0.507,
+            0.932,
+            0.572
+          ],
+          "content": "**may cause injuries, disease or death, or prevent use of medical devices.**"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.085,
+            0.604,
+            0.914,
+            0.635
+          ],
+          "level": 2,
+          "content": "PROTECT YOURSELF FROM A POWER OUTAGE"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.174,
+            0.671,
+            0.372,
+            0.709
+          ],
+          "content": "**Keep freezers and refrigerators closed.**"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.129,
+            0.741,
+            0.374,
+            0.798
+          ],
+          "content": "**Use generators outdoors and at least 20 feet away from building openings.**"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.385,
+            0.652,
+            0.474,
+            0.719
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_0_image_19.jpg"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.385,
+            0.732,
+            0.474,
+            0.8
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_0_image_20.jpg"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.092,
+            0.831,
+            0.373,
+            0.869
+          ],
+          "content": "**Stay fire safe. Do not use a gas stove to heat your home.**"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.385,
+            0.812,
+            0.474,
+            0.88
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_0_image_22.jpg"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.525,
+            0.652,
+            0.614,
+            0.719
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_0_image_23.jpg"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.525,
+            0.732,
+            0.614,
+            0.8
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_0_image_24.jpg"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.627,
+            0.662,
+            0.901,
+            0.718
+          ],
+          "continues_prev": true,
+          "content": "**Unplug appliances and electronics to avoid damage from electrical surges.**"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.627,
+            0.742,
+            0.939,
+            0.796
+          ],
+          "content": "**Make a plan for refrigerating medicines and powering medical devices.**"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.525,
+            0.812,
+            0.614,
+            0.88
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_0_image_27.jpg"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.455,
+            0.888,
+            0.544,
+            0.955
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_0_image_28.jpg"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.627,
+            0.831,
+            0.894,
+            0.869
+          ],
+          "content": "**If safe, go to an alternate location for heat or cooling.**"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.558,
+            0.9,
+            0.848,
+            0.956
+          ],
+          "content": "**Keep mobile phones and electronic equipment charged before a power outage.**"
+        }
+      ]
+    },
+    {
+      "page_idx": 1,
+      "blocks": [
+        {
+          "type": "doc_title",
+          "bbox": [
+            0.115,
+            0.067,
+            0.885,
+            0.167
+          ],
+          "level": 1,
+          "content": "HOW TO STAY SAFE FROM A POWER OUTAGE"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.089,
+            0.19,
+            0.304,
+            0.373
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_1_image_1.jpg"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.391,
+            0.19,
+            0.608,
+            0.373
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_1_image_2.jpg"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.694,
+            0.19,
+            0.91,
+            0.374
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_1_image_3.jpg"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.054,
+            0.393,
+            0.331,
+            0.42
+          ],
+          "content": "**Create a communications plan and keep a paper copy.**"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.054,
+            0.428,
+            0.345,
+            0.492
+          ],
+          "content": "**Install smoke and carbon monoxide alarms with battery backup (if hardwired) on every level of your home and near sleeping areas.** Learn the signs of carbon monoxide poisoning, which include flu-like symptoms."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.054,
+            0.5,
+            0.344,
+            0.552
+          ],
+          "content": "**Talk to your doctor to make a plan** for how you will use your medical devices that need electricity, store your medications and stay safe during a power outage."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.054,
+            0.56,
+            0.334,
+            0.636
+          ],
+          "content": "**Gather supplies to last for several days.** Check your supplies regularly and before predicted extreme weather events. If you aren’t able to build a separate emergency supply kit, make sure you know where items that you already have are located."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.054,
+            0.644,
+            0.339,
+            0.696
+          ],
+          "content": "**Keep mobile phones and other electronic equipment charged before a power outage.** Plan for alternative power sources that you can use to charge devices."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.054,
+            0.704,
+            0.335,
+            0.767
+          ],
+          "content": "**Determine whether your phone will work in a power outage and how long your battery backup (if applicable) will last.** Remember that landline phones will not work if the lines are damaged."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.054,
+            0.776,
+            0.344,
+            0.815
+          ],
+          "content": "**Make sure your vehicle’s gas tank has plenty of fuel before predicted extreme weather events** in case there’s a power outage."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.054,
+            0.884,
+            0.344,
+            0.959
+          ],
+          "content": "**Prepare to keep the refrigerator and freezer cold with ice.** Keep a thermometer in the refrigerator and freezer so that you can make sure food stays at a safe temperature. Be prepared to throw away food that’s no longer at a safe temperature."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.356,
+            0.393,
+            0.637,
+            0.469
+          ],
+          "content": "**Avoid carbon monoxide poisoning.** Use generators, camp stoves or charcoal grills outdoors, at least 20 feet away from any building openings like windows, doors or garages. Never use a gas stovetop, oven, grill or dryer to heat your home."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.356,
+            0.477,
+            0.64,
+            0.54
+          ],
+          "content": "**Stay fire safe.** Use flashlights, lanterns and other battery-powered lights. Don’t use gas stoves or candles to heat your home. Always use fireplaces, portable heaters and wood-burning stoves safely."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.355,
+            0.549,
+            0.64,
+            0.612
+          ],
+          "content": "**Don’t leave a vehicle running inside a garage,** even if the garage door is left open. If you use your vehicle as a source of power or warmth, make sure to run it in a well-ventilated place outside."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.054,
+            0.824,
+            0.345,
+            0.875
+          ],
+          "content": "**Install and use your generator safely.** Store fuel safely. Plan to prioritize the things you will need to plug in. You may not be able to power all appliances at one time."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.355,
+            0.62,
+            0.638,
+            0.697
+          ],
+          "content": "**Keep freezers and refrigerators closed.** A refrigerator will keep food cold for **about 4 hours.** A full freezer will stay a safe temperature for **about 48 hours.** Do not store food in the outside or in the snow during cold weather."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.356,
+            0.705,
+            0.615,
+            0.756
+          ],
+          "content": "**Unplug appliances, equipment and electronics** to avoid damage from electrical surges. Use surge protection devices."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.356,
+            0.765,
+            0.618,
+            0.804
+          ],
+          "content": "**Pay attention to water advisories.** Boil water or use bottled water from your emergency supply kit, if needed."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.658,
+            0.393,
+            0.936,
+            0.469
+          ],
+          "content": "**When in doubt, throw it out!** Throw away any refrigerated food that has been exposed to temperatures 40 degrees Fahrenheit or higher for more than 4 hours. Throw away refrigerated food that has an unusual odor, color or texture."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.658,
+            0.477,
+            0.945,
+            0.565
+          ],
+          "content": "**Replace refrigerated medications if the power is out for a day or more, unless the drug’s label says otherwise.** Call your doctor or pharmacist if you depend on refrigerated medications that have been at room temperature. Only use the medicine until you have a new supply."
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.67,
+            0.579,
+            0.934,
+            0.61
+          ],
+          "level": 2,
+          "content": "Be Prepared. Multiple Disasters May Happen at the Same Time."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.676,
+            0.625,
+            0.914,
+            0.712
+          ],
+          "content": "**Know how to stay cool in extreme heat, even when the power is out.** Find places with air conditioning that you can go to. Find shade, wet your skin with water, avoid high-energy activities and wear lightweight, light-colored clothing."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.676,
+            0.714,
+            0.925,
+            0.801
+          ],
+          "content": "**Make a plan to stay warm if a power outage happens in the winter.** Evaluate your safety before leaving your home. Consider spending the coldest parts of the day in a location with heat. Check on family members and neighbors if it is safe to do so."
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.452,
+            0.858,
+            0.548,
+            0.955
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_1_image_24.jpg"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.631,
+            0.834,
+            0.9,
+            0.875
+          ],
+          "level": 2,
+          "content": "Take an Active Role in Your Safety"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.609,
+            0.88,
+            0.922,
+            0.943
+          ],
+          "content": "Go to [**Ready.gov/power-outages**](https://www.ready.gov/power-outages)**.** Download the **FEMA app** to get more information about preparing for a **power outage.**"
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "file_suffix": "pdf",
+    "producer": {
+      "name": "mineru",
+      "version": "4.4.0"
+    },
+    "document": {
+      "title": "BE PREPARED FOR A POWER OUTAGE",
+      "authors": [
+        "FEMA ICPD"
+      ],
+      "languages": [
+        "en-US"
+      ],
+      "created_at": "2023-12-29T10:53:43-05:00",
+      "modified_at": "2024-01-08T10:57:23-05:00",
+      "creator_application": "Adobe InDesign 19.0 (Macintosh)",
+      "producer_application": "Adobe PDF Library 17.0",
+      "page_count": 2,
+      "page_count_kind": "physical"
+    }
+  },
+  "extensions": {
+    "mineru": {
+      "tier": "standard",
+      "parse_mode": "txt"
+    },
+    "docvortex_layout": {
+      "version": 1,
+      "pages": [
+        {
+          "page_idx": 0,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 1,
+          "width_pt": 612,
+          "height_pt": 792
+        }
+      ]
+    }
+  },
+  "is_full_document": true
+}

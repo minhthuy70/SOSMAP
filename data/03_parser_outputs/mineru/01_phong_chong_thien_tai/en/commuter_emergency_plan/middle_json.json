@@ -1,0 +1,359 @@
+{
+  "metadata": {
+    "file_suffix": "pdf",
+    "producer": {
+      "name": "mineru",
+      "version": "4.4.0"
+    },
+    "document": {
+      "title": "Community Emergency Plan",
+      "authors": [
+        "Ready. FEMA"
+      ],
+      "subject": "Emergency Plan",
+      "keywords": [
+        "travel, home, work, emergency, alternate routes, disaster."
+      ],
+      "description": "Emergency Plan",
+      "languages": [
+        "en"
+      ],
+      "created_at": "2013-04-24T15:56:10-07:00",
+      "modified_at": "2020-03-20T15:43:42-07:00",
+      "creator_application": "Adobe InDesign CS5.5 (7.5.3)",
+      "producer_application": "Adobe PDF Library 9.9",
+      "page_count": 1,
+      "page_count_kind": "physical"
+    }
+  },
+  "extensions": {
+    "mineru": {
+      "tier": "standard",
+      "parse_mode": "txt"
+    },
+    "docvortex_layout": {
+      "version": 1,
+      "pages": [
+        {
+          "page_idx": 0,
+          "width_pt": 612,
+          "height_pt": 792
+        }
+      ]
+    }
+  },
+  "pages": [
+    {
+      "page_idx": 0,
+      "blocks": [
+        {
+          "type": "header",
+          "index": 0,
+          "bbox": [
+            0.18,
+            0.025,
+            0.248,
+            0.058
+          ],
+          "content": []
+        },
+        {
+          "type": "header",
+          "index": 1,
+          "bbox": [
+            0.085,
+            0.06,
+            0.211,
+            0.093
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Ready"
+            }
+          ]
+        },
+        {
+          "type": "header",
+          "index": 2,
+          "bbox": [
+            0.085,
+            0.095,
+            0.262,
+            0.11
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Prepare. Plan. Stay Informed."
+            }
+          ]
+        },
+        {
+          "type": "header",
+          "index": 3,
+          "bbox": [
+            0.362,
+            0.052,
+            0.637,
+            0.115
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Commuter Emergency Plan"
+            }
+          ]
+        },
+        {
+          "type": "header",
+          "index": 4,
+          "bbox": [
+            0.731,
+            0.057,
+            0.912,
+            0.108
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "PART FEMA"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.083,
+            0.123,
+            0.892,
+            0.166
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Make sure you have a plan for traveling between work and home, and other commonly visited locations, in case of an emergency. Before an emergency happens, list your normal and some alternative routes you can use to get to your destinations. Keep a copy of this plan in your wallet or another safe place where you can access it in the event of a disaster."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 6,
+          "bbox": [
+            0.085,
+            0.176,
+            0.475,
+            0.193
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Public transportation mode (bus, train, ferry, etc.):"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "table",
+          "index": 7,
+          "bbox": [
+            0.085,
+            0.199,
+            0.912,
+            0.302
+          ],
+          "content": [
+            {
+              "type": "table_body",
+              "index": 7,
+              "bbox": [
+                0.085,
+                0.199,
+                0.912,
+                0.302
+              ],
+              "image_path": "images/page_0_table_7.jpg",
+              "content": "<table><tbody><tr><td>Mode:</td><td>Line:</td><td>StoP:</td><td>Fare: $</td></tr><tr><td>Mode:</td><td>Line:</td><td>StoP:</td><td>Fare: $</td></tr><tr><td>Mode:</td><td>Line:</td><td>StoP:</td><td>Fare: $</td></tr><tr><td>Mode:</td><td>Line:</td><td>StoP:</td><td>Fare: $ totaL Fare: $</td></tr></tbody></table>"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 8,
+          "bbox": [
+            0.085,
+            0.309,
+            0.719,
+            0.325
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "daily driving directions and alternative routes to and from work or other location:"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "paragraph_title",
+          "index": 9,
+          "bbox": [
+            0.085,
+            0.333,
+            0.171,
+            0.347
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "daiLy route"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "table",
+          "index": 10,
+          "bbox": [
+            0.085,
+            0.35,
+            0.914,
+            0.624
+          ],
+          "content": [
+            {
+              "type": "table_body",
+              "index": 10,
+              "bbox": [
+                0.085,
+                0.35,
+                0.914,
+                0.624
+              ],
+              "image_path": "images/page_0_table_10.jpg",
+              "content": "<table><tr><td>TO:</td></tr><tr><td></td></tr><tr><td></td></tr><tr><td>FROM:</td></tr><tr><td></td></tr><tr><td>ALTERNATIVE ROUTE</td></tr><tr><td>TO:</td></tr><tr><td></td></tr><tr><td></td></tr><tr><td>FROM:</td></tr><tr><td></td></tr><tr><td>ALTERNATIVE ROUTE</td></tr><tr><td>TO:</td></tr><tr><td></td></tr><tr><td></td></tr><tr><td>FROM:</td></tr></table>"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 11,
+          "bbox": [
+            0.085,
+            0.644,
+            0.315,
+            0.66
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "other transportation options:"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "table",
+          "index": 12,
+          "bbox": [
+            0.086,
+            0.666,
+            0.912,
+            0.785
+          ],
+          "content": [
+            {
+              "type": "table_body",
+              "index": 12,
+              "bbox": [
+                0.086,
+                0.666,
+                0.912,
+                0.785
+              ],
+              "image_path": "images/page_0_table_12.jpg",
+              "content": "<table><tr><td></td><td>PHONE NUMBER</td><td>NOTES</td></tr><tr><td>LOCAL TAXI COMPANY:</td><td></td><td></td></tr><tr><td>COMMUTER RAIL:</td><td></td><td></td></tr><tr><td>LOCAL BUS LINE:</td><td></td><td></td></tr><tr><td>OTHER:</td><td></td><td></td></tr><tr><td>OTHER:</td><td></td><td></td></tr></table>"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 13,
+          "bbox": [
+            0.085,
+            0.8,
+            0.494,
+            0.817
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Links to local traffic and transportation information:"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 14,
+          "bbox": [
+            0.084,
+            0.817,
+            0.901,
+            0.846
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Visit http://www.fhwa.dot.gov/trafficinfo/511.htm to see if your jurisdiction participates in the Department of Transportation’s traveler information program."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "index": 15,
+          "bbox": [
+            0.086,
+            0.855,
+            0.912,
+            0.925
+          ],
+          "content": [
+            {
+              "type": "table_body",
+              "index": 15,
+              "bbox": [
+                0.086,
+                0.855,
+                0.912,
+                0.925
+              ],
+              "image_path": "images/page_0_table_15.jpg",
+              "content": "<table><tbody><tr><td>LocaL Link 1:</td><td></td></tr><tr><td>LocaL Link 2:</td><td></td></tr><tr><td>LocaL Link 3:</td><td></td></tr></tbody></table>"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 16,
+          "bbox": [
+            0.085,
+            0.94,
+            0.855,
+            0.958
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "be informed, Make a Plan, build a kit, and Get involved. For more information, visit www.ready.gov."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "is_full_document": true,
+  "schema": "docvortex.middle",
+  "schema_version": "2.0"
+}

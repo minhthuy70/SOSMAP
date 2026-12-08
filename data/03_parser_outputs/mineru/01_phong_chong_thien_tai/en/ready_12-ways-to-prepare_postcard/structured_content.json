@@ -1,0 +1,424 @@
+{
+  "pages": [
+    {
+      "page_idx": 0,
+      "blocks": [
+        {
+          "type": "image",
+          "bbox": [
+            0.676,
+            0.35,
+            0.704,
+            0.389
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_0_image_0.jpg"
+        },
+        {
+          "type": "doc_title",
+          "bbox": [
+            0.045,
+            0.089,
+            0.962,
+            0.227
+          ],
+          "level": 1,
+          "content": "12 WAYS TO PREPARE"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.035,
+            0.376,
+            0.128,
+            0.509
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_0_image_2.jpg"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.014,
+            0.525,
+            0.143,
+            0.641
+          ],
+          "content": "**Sign up for Alerts and Warnings**"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.201,
+            0.378,
+            0.294,
+            0.509
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [
+            {
+              "bbox": [
+                0.191,
+                0.524,
+                0.307,
+                0.559
+              ],
+              "content": "Make a Plan"
+            }
+          ],
+          "image_source": "images/page_0_image_4.jpg"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.368,
+            0.377,
+            0.46,
+            0.51
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [
+            {
+              "bbox": [
+                0.368,
+                0.524,
+                0.463,
+                0.602
+              ],
+              "content": "Save for a Rainy Day"
+            }
+          ],
+          "image_source": "images/page_0_image_6.jpg"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.534,
+            0.376,
+            0.627,
+            0.51
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [
+            {
+              "bbox": [
+                0.528,
+                0.526,
+                0.631,
+                0.637
+              ],
+              "content": "Practice Emergency Drills"
+            }
+          ],
+          "image_source": "images/page_0_image_8.jpg"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.701,
+            0.378,
+            0.793,
+            0.51
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [
+            {
+              "bbox": [
+                0.677,
+                0.524,
+                0.82,
+                0.637
+              ],
+              "content": "Test Family Communication Plan"
+            }
+          ],
+          "image_source": "images/page_0_image_10.jpg"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.867,
+            0.376,
+            0.959,
+            0.509
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_0_image_12.jpg"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.864,
+            0.524,
+            0.967,
+            0.599
+          ],
+          "content": "**Safeguard Documents**"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.035,
+            0.715,
+            0.126,
+            0.849
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_0_image_14.jpg"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.201,
+            0.715,
+            0.294,
+            0.849
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [
+            {
+              "bbox": [
+                0.033,
+                0.864,
+                0.13,
+                0.94
+              ],
+              "content": "Plan with Neighbors"
+            },
+            {
+              "bbox": [
+                0.195,
+                0.864,
+                0.298,
+                0.976
+              ],
+              "content": "Make Your Home Safer"
+            }
+          ],
+          "image_source": "images/page_0_image_15.jpg"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.702,
+            0.715,
+            0.791,
+            0.848
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_0_image_18.jpg"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.368,
+            0.715,
+            0.46,
+            0.849
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [
+            {
+              "bbox": [
+                0.364,
+                0.865,
+                0.467,
+                0.976
+              ],
+              "content": "Know Evacuation Routes"
+            }
+          ],
+          "image_source": "images/page_0_image_19.jpg"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.535,
+            0.715,
+            0.625,
+            0.849
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [
+            {
+              "bbox": [
+                0.673,
+                0.864,
+                0.82,
+                0.94
+              ],
+              "content": "Get Involved in Your Communit"
+            },
+            {
+              "bbox": [
+                0.522,
+                0.865,
+                0.635,
+                0.981
+              ],
+              "content": "Assemble or Update Supplies"
+            }
+          ],
+          "image_source": "images/page_0_image_21.jpg"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.867,
+            0.715,
+            0.958,
+            0.849
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [
+            {
+              "bbox": [
+                0.846,
+                0.865,
+                0.985,
+                0.941
+              ],
+              "content": "Document and Insure Property"
+            }
+          ],
+          "image_source": "images/page_0_image_24.jpg"
+        }
+      ]
+    },
+    {
+      "page_idx": 1,
+      "blocks": [
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.002,
+            0.042,
+            1.0,
+            0.729
+          ],
+          "level": 2,
+          "content": "孔 1 O 1 ● C ● TAKE ACTION AND PREPARE C"
+        },
+        {
+          "type": "footer",
+          "bbox": [
+            0.044,
+            0.754,
+            0.149,
+            0.983
+          ],
+          "content": "FEMA FEMA V-1021 Catalog No. 1872-3 April 2018"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.204,
+            0.79,
+            0.772,
+            0.949
+          ],
+          "content": "**There are many ways to take action and prepare before a disaster occurs. The actions on this card include some of the most important ways to help yourself, your family, and your community increase your preparedness. Simple actions at home and in your neighborhood can make a big difference!**"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.838,
+            0.771,
+            0.97,
+            0.82
+          ],
+          "content": "**@Readygov** [Twitter.com/readygov](https://Twitter.com/readygov)"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.805,
+            0.824,
+            0.983,
+            0.874
+          ],
+          "content": "**@Readygov** [Facebook.com/readygov](https://Facebook.com/readygov)"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.804,
+            0.878,
+            0.966,
+            0.921
+          ],
+          "content": "[Fema.gov/mobile-app](https://Fema.gov/mobile-app)"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.807,
+            0.929,
+            0.951,
+            0.969
+          ],
+          "content": "[Ready.gov/prepare](https://Ready.gov/prepare)"
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "file_suffix": "pdf",
+    "producer": {
+      "name": "mineru",
+      "version": "4.4.0"
+    },
+    "document": {
+      "title": "12 Ways to Prepare",
+      "languages": [
+        "en"
+      ],
+      "created_at": "2021-06-21T08:40:39-04:00",
+      "modified_at": "2021-06-21T12:04:12-07:00",
+      "creator_application": "Adobe Illustrator 25.2 (Windows)",
+      "producer_application": "Adobe PDF library 15.00",
+      "page_count": 2,
+      "page_count_kind": "physical"
+    }
+  },
+  "extensions": {
+    "mineru": {
+      "tier": "standard",
+      "parse_mode": "txt"
+    },
+    "docvortex_layout": {
+      "version": 1,
+      "pages": [
+        {
+          "page_idx": 0,
+          "width_pt": 648,
+          "height_pt": 432
+        },
+        {
+          "page_idx": 1,
+          "width_pt": 648,
+          "height_pt": 432
+        }
+      ]
+    }
+  },
+  "is_full_document": true
+}

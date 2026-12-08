@@ -1,0 +1,3954 @@
+{
+  "metadata": {
+    "file_suffix": "pdf",
+    "producer": {
+      "name": "mineru",
+      "version": "4.4.0"
+    },
+    "document": {
+      "title": "FEMA Disaster Preparedness Guide for Older Adults",
+      "languages": [
+        "en-US"
+      ],
+      "created_at": "2023-09-14T13:29:21-04:00",
+      "modified_at": "2023-09-14T14:36:30-04:00",
+      "creator_application": "Adobe InDesign 18.5 (Windows)",
+      "producer_application": "Adobe PDF Library 17.0",
+      "page_count": 20,
+      "page_count_kind": "physical"
+    }
+  },
+  "extensions": {
+    "mineru": {
+      "tier": "standard",
+      "parse_mode": "ocr"
+    },
+    "docvortex_layout": {
+      "version": 1,
+      "pages": [
+        {
+          "page_idx": 0,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 1,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 2,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 3,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 4,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 5,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 6,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 7,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 8,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 9,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 10,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 11,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 12,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 13,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 14,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 15,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 16,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 17,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 18,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 19,
+          "width_pt": 612,
+          "height_pt": 792
+        }
+      ]
+    }
+  },
+  "pages": [
+    {
+      "page_idx": 0,
+      "blocks": [
+        {
+          "type": "paragraph_title",
+          "index": 0,
+          "bbox": [
+            0.061,
+            0.121,
+            0.726,
+            0.297
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "TAKE CONTROL IN"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.786,
+            0.605,
+            0.905,
+            0.716
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "3"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.066,
+            0.77,
+            0.925,
+            0.805
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Disaster Preparedness Guide for Older Adults"
+            }
+          ]
+        },
+        {
+          "type": "footer",
+          "index": 3,
+          "bbox": [
+            0.29,
+            0.901,
+            0.482,
+            0.96
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "DEPARTMENT OF\nHOMELAND SECURITY\nFEMA"
+            }
+          ]
+        },
+        {
+          "type": "footer",
+          "index": 4,
+          "bbox": [
+            0.551,
+            0.887,
+            0.721,
+            0.962
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Ready®"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 1,
+      "blocks": [
+        {
+          "type": "header",
+          "index": 0,
+          "bbox": [
+            0.043,
+            0.038,
+            0.086,
+            0.083
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "#"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 1,
+          "bbox": [
+            0.111,
+            0.046,
+            0.729,
+            0.087
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "STEP 1 | ASSESS YOUR NEEDS"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.109,
+            0.162,
+            0.936,
+            0.249
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "First, know your risk. Then, understand your needs during emergencies. This section guides you through a self-assessment process to identify your specific needs so that you can create a personalized emergency plan."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 3,
+          "bbox": [
+            0.038,
+            0.382,
+            0.089,
+            0.429
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 3,
+              "bbox": [
+                0.038,
+                0.382,
+                0.089,
+                0.429
+              ],
+              "image_path": "images/page_1_image_3.jpg",
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 4,
+          "bbox": [
+            0.035,
+            0.383,
+            0.595,
+            0.432
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "STEP 2 | MAKE A PLAN"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.11,
+            0.503,
+            0.876,
+            0.59
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Develop a comprehensive emergency plan and emergency preparedness kit tailored to your unique needs. This section ensures you are well prepared to respond to various emergency scenarios."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 6,
+          "bbox": [
+            0.034,
+            0.728,
+            0.094,
+            0.778
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 6,
+              "bbox": [
+                0.034,
+                0.728,
+                0.094,
+                0.778
+              ],
+              "image_path": "images/page_1_image_6.jpg",
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 7,
+          "bbox": [
+            0.11,
+            0.738,
+            0.966,
+            0.779
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "STEP 3 | ENGAGE YOUR SUPPORT NETWORK"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.109,
+            0.85,
+            0.934,
+            0.967
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Build a strong support network and include them in your emergency planning. This section provides recommendations for how you can engage your family, friends, caregivers, neighbors, fellow congregants from your place of worship, and others who can assist you during an emergency."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 2,
+      "blocks": [
+        {
+          "type": "paragraph_title",
+          "index": 0,
+          "bbox": [
+            0.211,
+            0.099,
+            0.79,
+            0.521
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "GET PREPARED TODAY in three SIMPLE and straightforward STEPS!"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "paragraph_title",
+          "index": 1,
+          "bbox": [
+            0.01,
+            0.595,
+            0.983,
+            0.893
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "The image contains no text. It is a non-textual illustration of a group of people, which consists of several connected figures and two children, with some individuals in the background and others in the interior. Therefore, no OCR output can be generated."
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "page_number",
+          "index": 2,
+          "bbox": [
+            0.949,
+            0.963,
+            0.969,
+            0.983
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "3"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 3,
+      "blocks": [
+        {
+          "type": "paragraph_title",
+          "index": 0,
+          "bbox": [
+            0.11,
+            0.053,
+            0.832,
+            0.15
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "STEP 1 ASSESS YOUR NEEDS"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.109,
+            0.245,
+            0.844,
+            0.392
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "An important first step in preparedness is understanding the risks you may encounter—big and small. While it may seem daunting, there are many ways to learn about common disasters in your community. Knowing what you may face will help you assess your needs and get you started on your preparedness journey."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 2,
+          "bbox": [
+            0.112,
+            0.427,
+            0.699,
+            0.453
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "KNOW YOUR RISKS AND GET INFORMED"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.108,
+            0.47,
+            0.818,
+            0.525
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "☐ Learn about the types of disasters that could happen in your community."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.205,
+            0.533,
+            0.842,
+            0.587
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Ask friends and family who have lived in the area about past disasters and their impact."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.206,
+            0.594,
+            0.836,
+            0.647
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Read local newspapers or community message boards to learn more about your area."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.206,
+            0.655,
+            0.839,
+            0.768
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Once you understand the types of disasters you may face in your community, learn more about how to prepare through FEMA's Ready.gov Hazard Information Sheets."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.107,
+            0.774,
+            0.821,
+            0.83
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "☐ Sign up for alerts and warnings to receive information during an emergency."
+            }
+          ]
+        },
+        {
+          "type": "page_number",
+          "index": 8,
+          "bbox": [
+            0.949,
+            0.964,
+            0.969,
+            0.982
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "4"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 4,
+      "blocks": [
+        {
+          "type": "paragraph_title",
+          "index": 0,
+          "bbox": [
+            0.112,
+            0.056,
+            0.831,
+            0.115
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "QUESTIONS TO ASK YOURSELF WHEN ASSESSING YOUR NEEDS"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "paragraph_title",
+          "index": 1,
+          "bbox": [
+            0.113,
+            0.135,
+            0.4,
+            0.158
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "General Considerations"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.116,
+            0.171,
+            0.915,
+            0.225
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Do I have any medical conditions or dietary requirements that require specific care or medication?"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.116,
+            0.232,
+            0.824,
+            0.255
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• What mobility challenges or disabilities do I need to plan for?"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.116,
+            0.262,
+            0.935,
+            0.286
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• How will I ensure the safety and well-being of my pet or service animal?"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.116,
+            0.293,
+            0.924,
+            0.345
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Have I established communication strategies with neighbors and local emergency services?"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.116,
+            0.353,
+            0.736,
+            0.377
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Will I need help to transport my emergency supplies?"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.116,
+            0.384,
+            0.76,
+            0.437
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Will I need help to put together my emergency plan and preparedness kit?"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.117,
+            0.444,
+            0.527,
+            0.467
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Will I require translation services?"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.117,
+            0.475,
+            0.455,
+            0.497
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Do I have a completed will?"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.116,
+            0.505,
+            0.885,
+            0.589
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- How could my day-to-day routine be disrupted during an emergency —what is the worst that could happen and do I have a plan to cope or adjust?"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 11,
+          "bbox": [
+            0.112,
+            0.621,
+            0.561,
+            0.648
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "ADDITIONAL CONSIDERATIONS"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "paragraph_title",
+          "index": 12,
+          "bbox": [
+            0.113,
+            0.689,
+            0.461,
+            0.713
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Older Adults with Disabilities"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 13,
+          "bbox": [
+            0.116,
+            0.726,
+            0.825,
+            0.78
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- What specific accommodations or assistive devices do I need during an emergency?"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 14,
+          "bbox": [
+            0.116,
+            0.787,
+            0.822,
+            0.81
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Have I identified an accessible evacuation route and shelter?"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 15,
+          "bbox": [
+            0.116,
+            0.817,
+            0.818,
+            0.84
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Are my caregivers aware of my emergency plans and needs?"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 16,
+          "bbox": [
+            0.116,
+            0.847,
+            0.787,
+            0.902
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- What assistive aids for routine or daily living will I need if I am displaced longer than expected?"
+            }
+          ]
+        },
+        {
+          "type": "page_number",
+          "index": 17,
+          "bbox": [
+            0.949,
+            0.964,
+            0.968,
+            0.982
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 5,
+      "blocks": [
+        {
+          "type": "paragraph_title",
+          "index": 0,
+          "bbox": [
+            0.113,
+            0.063,
+            0.551,
+            0.086
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Older Adults with Limited Resources"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.116,
+            0.1,
+            0.834,
+            0.154
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- What resources do I already have access to that I could use in an emergency or if I need to evacuate?"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.116,
+            0.161,
+            0.776,
+            0.214
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Have I explored community resources that can assist me during emergencies?"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.116,
+            0.221,
+            0.874,
+            0.244
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Do I know what affordable transportation options exist if needed?"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.116,
+            0.251,
+            0.903,
+            0.306
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- How do I currently address my basic needs (food, water, shelter, etc.) and how will this change during an emergency?"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 5,
+          "bbox": [
+            0.113,
+            0.328,
+            0.518,
+            0.352
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Older Adults Living in Rural Areas"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.116,
+            0.365,
+            0.876,
+            0.419
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- What community resources are available to me that I can leverage before an emergency?"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.116,
+            0.426,
+            0.859,
+            0.479
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- What is my communications plan if I lose access to cell phone or internet reception?"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.116,
+            0.486,
+            0.786,
+            0.54
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Do I have a reliable means of transportation if evacuation becomes necessary?"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.116,
+            0.547,
+            0.804,
+            0.6
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Do I have enough supplies at home in case I cannot access services for a while?"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.116,
+            0.607,
+            0.861,
+            0.663
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Where do I go now for support or assistance and are they able to support me during an emergency?"
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 11,
+          "bbox": [
+            0.402,
+            0.691,
+            0.624,
+            0.915
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 11,
+              "bbox": [
+                0.402,
+                0.691,
+                0.624,
+                0.915
+              ],
+              "image_path": "images/page_5_image_11.jpg",
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "page_number",
+          "index": 12,
+          "bbox": [
+            0.949,
+            0.964,
+            0.968,
+            0.982
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "6"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 6,
+      "blocks": [
+        {
+          "type": "paragraph_title",
+          "index": 0,
+          "bbox": [
+            0.112,
+            0.053,
+            0.579,
+            0.15
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "STEP 2 MAKE A PLAN"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.11,
+            0.245,
+            0.893,
+            0.424
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Now that you have assessed your needs, it is time to make a plan and build a kit. Sometimes disasters strike with little to no warning, so it is important to have a plan and be prepared for a sudden emergency. Be sure to review your plan regularly and share it with neighbors, friends, family, and caregivers. Follow the steps below to create your plan and build your emergency preparedness kit:"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 2,
+          "bbox": [
+            0.111,
+            0.457,
+            0.6,
+            0.484
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "STEPS FOR CREATING YOUR PLAN"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.113,
+            0.502,
+            0.871,
+            0.588
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "1. Create a support network of family, friends, caregivers, and others who can assist you during an emergency. Make an emergency plan and practice it with them."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.112,
+            0.605,
+            0.879,
+            0.691
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2. Make sure at least one person in your support network has an extra key to your home, knows where you keep your emergency supplies, and knows how to use lifesaving equipment or administer medicine."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.112,
+            0.706,
+            0.822,
+            0.793
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "3. If you undergo routine treatments administered by a clinic or hospital, find out their emergency plans and work with them to identify backup service providers."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.112,
+            0.809,
+            0.872,
+            0.896
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "4. Don’t forget your pets or service animals. Not all shelters accept pets, so plan for alternatives. Consider asking loved ones or friends outside of your immediate area if they can help with your animals."
+            }
+          ]
+        },
+        {
+          "type": "page_number",
+          "index": 7,
+          "bbox": [
+            0.95,
+            0.964,
+            0.967,
+            0.983
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "7"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 7,
+      "blocks": [
+        {
+          "type": "doc_title",
+          "index": 0,
+          "bbox": [
+            0.111,
+            0.05,
+            0.686,
+            0.11
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "STOCK YOUR EMERGENCY KIT WITH THE FOLLOWING ITEMS:"
+            }
+          ],
+          "level": 1
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.108,
+            0.126,
+            0.514,
+            0.217
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "☐ Water (one gallon per person per day for several days, for drinking and sanitation)"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.108,
+            0.228,
+            0.487,
+            0.29
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "☐ Food (at least a several-day supply of non-perishable food)"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.108,
+            0.3,
+            0.518,
+            0.391
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "☐ Family photos, family mementos, and other keepsakes to take with you if you need to evacuate"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.108,
+            0.401,
+            0.263,
+            0.432
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "□ Flashlight"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.108,
+            0.444,
+            0.278,
+            0.473
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "□ First aid kit"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.108,
+            0.485,
+            0.315,
+            0.515
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "□ Extra batteries"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.108,
+            0.527,
+            0.44,
+            0.557
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "☐ Whistle (to signal for help)"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.108,
+            0.568,
+            0.486,
+            0.629
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "□ Copies of Medicare, Medicaid, and insurance policies"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.108,
+            0.64,
+            0.386,
+            0.67
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "□ Copies of trust or will"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.108,
+            0.684,
+            0.51,
+            0.743
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "□ Copies of homeowner's or rental insurance and car insurance"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.534,
+            0.198,
+            0.84,
+            0.258
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "☐ Dust mask (to help filter contaminated air)"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.534,
+            0.27,
+            0.944,
+            0.33
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "☐ Plastic sheeting and duct tape (to shelter in place)"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 13,
+          "bbox": [
+            0.534,
+            0.341,
+            0.865,
+            0.402
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "□ Wrench or pliers (to turn off utilities)"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 14,
+          "bbox": [
+            0.534,
+            0.414,
+            0.896,
+            0.443
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "☐ Manual can opener (for food)"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 15,
+          "bbox": [
+            0.534,
+            0.455,
+            0.704,
+            0.485
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "□ Local maps"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 16,
+          "bbox": [
+            0.533,
+            0.496,
+            0.916,
+            0.557
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "□ Cell phone with chargers and a backup battery"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 17,
+          "bbox": [
+            0.534,
+            0.569,
+            0.815,
+            0.599
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "□ Pet food and supplies"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 18,
+          "bbox": [
+            0.534,
+            0.613,
+            0.945,
+            0.671
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "□ Medicine and medical supplies (a few days worth if possible)"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 19,
+          "bbox": [
+            0.534,
+            0.684,
+            0.941,
+            0.744
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "□ A complete list of medications and your doctors' phone numbers"
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 20,
+          "bbox": [
+            0.0,
+            0.786,
+            1.0,
+            0.927
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 20,
+              "bbox": [
+                0.0,
+                0.786,
+                1.0,
+                0.927
+              ],
+              "image_path": "images/page_7_image_20.jpg",
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "page_number",
+          "index": 21,
+          "bbox": [
+            0.948,
+            0.963,
+            0.969,
+            0.983
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "8"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 8,
+      "blocks": [
+        {
+          "type": "paragraph_title",
+          "index": 0,
+          "bbox": [
+            0.112,
+            0.051,
+            0.816,
+            0.109
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "ADDITIONAL PREPAREDNESS KIT CHECKLIST FOR SPECIFIC GROUPS:"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "paragraph_title",
+          "index": 1,
+          "bbox": [
+            0.113,
+            0.133,
+            0.461,
+            0.156
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Older Adults with Disabilities"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.109,
+            0.167,
+            0.783,
+            0.223
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "☐ Include assistive devices (hearing aids, mobility aids) and spare batteries."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.109,
+            0.229,
+            0.869,
+            0.254
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "☐ Keep a list of your support network and their contact information."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.109,
+            0.259,
+            0.658,
+            0.284
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "☐ Include food and supplies for service animals."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.109,
+            0.287,
+            0.91,
+            0.315
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "□ ____"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.109,
+            0.318,
+            0.91,
+            0.345
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "□ ____"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 7,
+          "bbox": [
+            0.113,
+            0.368,
+            0.551,
+            0.391
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Older Adults with Limited Resources"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.109,
+            0.4,
+            0.915,
+            0.429
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "☐ Look for discounted or free resources for building your emergency kit."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.109,
+            0.431,
+            0.941,
+            0.459
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "☐ Explore community resources that offer assistance during emergencies."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.109,
+            0.462,
+            0.866,
+            0.52
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "☐ Organize key financial and insurance documents in a water proof container that is easily accessible and portable."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.109,
+            0.525,
+            0.91,
+            0.552
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "□ ____"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.109,
+            0.556,
+            0.91,
+            0.583
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "□ ____"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 13,
+          "bbox": [
+            0.113,
+            0.603,
+            0.448,
+            0.626
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Older Adults in Rural Areas:"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 14,
+          "bbox": [
+            0.109,
+            0.637,
+            0.832,
+            0.693
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "☐ Stock up on essential supplies that might be difficult to obtain during emergencies."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 15,
+          "bbox": [
+            0.109,
+            0.698,
+            0.791,
+            0.724
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "☐ Create a network of neighbors who can help during crises."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 16,
+          "bbox": [
+            0.109,
+            0.729,
+            0.898,
+            0.754
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "☐ Have a backup power source and reliable means of communication."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 17,
+          "bbox": [
+            0.109,
+            0.756,
+            0.909,
+            0.783
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "□ ____"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 18,
+          "bbox": [
+            0.322,
+            0.82,
+            0.678,
+            0.939
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "“FACE DISASTERS armed WITH A PLAN”"
+            }
+          ]
+        },
+        {
+          "type": "page_number",
+          "index": 19,
+          "bbox": [
+            0.949,
+            0.964,
+            0.968,
+            0.982
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "9"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 9,
+      "blocks": [
+        {
+          "type": "doc_title",
+          "index": 0,
+          "bbox": [
+            0.111,
+            0.051,
+            0.798,
+            0.208
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "STEP 3 ENGAGE YOUR SUPPORT NETWORK"
+            }
+          ],
+          "level": 1
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.11,
+            0.295,
+            0.893,
+            0.443
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Now that you have assessed your needs, made your plan, and built your preparedness kit, it is time to engage your support network. It is crucial that you create a support network of family, friends, caregivers, neighbors, and others who can assist you during an emergency and engage them in your preparedness planning."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 2,
+          "bbox": [
+            0.111,
+            0.475,
+            0.669,
+            0.534
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "USE THIS CHECKLIST TO ENGAGE YOUR SUPPORT NETWORK"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.108,
+            0.55,
+            0.888,
+            0.638
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "☐ I have created a support network of family, friends, caregivers, fellow congregants at my place of worship, and others who can assist me during an emergency."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.108,
+            0.652,
+            0.848,
+            0.708
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "☐ I have shared and practiced my emergency plan with my support network."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.108,
+            0.723,
+            0.769,
+            0.751
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "☐ My support network is aware of any specific needs I have."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.108,
+            0.765,
+            0.876,
+            0.854
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "☐ Someone in my support network has an extra key to my home, knows where I keep my emergency supplies, and knows how to use lifesaving equipment and administer medicine."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.113,
+            0.872,
+            0.346,
+            0.895
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Continued on next page"
+            }
+          ]
+        },
+        {
+          "type": "page_number",
+          "index": 8,
+          "bbox": [
+            0.942,
+            0.963,
+            0.975,
+            0.983
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "10"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 10,
+      "blocks": [
+        {
+          "type": "text",
+          "index": 0,
+          "bbox": [
+            0.108,
+            0.05,
+            0.838,
+            0.108
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "□ I know my clinic/hospital's emergency plans and have identified backup service providers."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.108,
+            0.121,
+            0.824,
+            0.18
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "☐ My support network and I are informed about local emergency alerts and updates."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.108,
+            0.193,
+            0.862,
+            0.251
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "☐ I have or will try to participate in a community preparedness event or initiative."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 3,
+          "bbox": [
+            0.112,
+            0.309,
+            0.818,
+            0.37
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "WEATHERING THE STORM TOGETHER: The Profound Impact of a Strong Support Network"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.112,
+            0.385,
+            0.864,
+            0.624
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "During the severe tornado outbreak that swept through the lower Mississippi Valley between March 24–27, 2023, three remarkable older women living alone in a rural community demonstrated the power of a strong support network. Seeking safety, each of the three women moved to their closets, maintaining their connection through a three-way phone call. When the tornado had passed, two of the three women found their homes severely damaged and uninhabitable. However, the strength of their bond shone brightly in"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.111,
+            0.628,
+            0.721,
+            0.898
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "their time of need. The third friend, fortunate to have a structurally sound home, offered immediate shelter to her companions. This heartwarming story exemplifies the profound impact of knowing and engaging with neighbors and cultivating a robust support network. As we build our own emergency preparedness plans, their experience serves as a poignant reminder that fostering connection can make all the difference in navigating life’s unexpected challenges."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 6,
+          "bbox": [
+            0.745,
+            0.66,
+            0.98,
+            0.947
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 6,
+              "bbox": [
+                0.745,
+                0.66,
+                0.98,
+                0.947
+              ],
+              "image_path": "images/page_10_image_6.jpg",
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "page_number",
+          "index": 7,
+          "bbox": [
+            0.942,
+            0.963,
+            0.975,
+            0.984
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "11"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 11,
+      "blocks": [
+        {
+          "type": "doc_title",
+          "index": 0,
+          "bbox": [
+            0.216,
+            0.075,
+            0.879,
+            0.117
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Frequently Asked Questions"
+            }
+          ],
+          "level": 1
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.106,
+            0.184,
+            0.901,
+            0.269
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "The following is a list of frequently asked questions about older adult preparedness. Please reference the responses provided here or access the links provided for additional information."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 2,
+          "bbox": [
+            0.091,
+            0.31,
+            0.183,
+            0.387
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 2,
+              "bbox": [
+                0.091,
+                0.31,
+                0.183,
+                0.387
+              ],
+              "image_path": "images/page_11_image_2.jpg",
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 3,
+          "bbox": [
+            0.243,
+            0.305,
+            0.795,
+            0.331
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "1. How do I create a communication plan?"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.247,
+            0.349,
+            0.939,
+            0.434
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Before disaster strikes, have a conversation with your family and others in your support network so they know you are thinking about preparedness."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.247,
+            0.451,
+            0.943,
+            0.506
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Arrange for a family member, caregiver, or neighbor to check on you by phone or in person at the time of a disaster."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.247,
+            0.523,
+            0.943,
+            0.637
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Carry important information, such as family contacts, medical insurance, or veterinary information, in your wallet. Alternatively, fill out Ready.gov's Make a Plan Form and print it out."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.247,
+            0.656,
+            0.864,
+            0.71
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Post important emergency contact numbers near the phones in your home."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.247,
+            0.728,
+            0.943,
+            0.783
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- If you are able to travel or evacuate, identify a meeting place with your support network in case you become separated."
+            }
+          ]
+        },
+        {
+          "type": "page_number",
+          "index": 9,
+          "bbox": [
+            0.942,
+            0.963,
+            0.976,
+            0.983
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "12"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 12,
+      "blocks": [
+        {
+          "type": "image",
+          "index": 0,
+          "bbox": [
+            0.069,
+            0.056,
+            0.219,
+            0.17
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 0,
+              "bbox": [
+                0.069,
+                0.056,
+                0.219,
+                0.17
+              ],
+              "image_path": "images/page_12_image_0.jpg",
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 1,
+          "bbox": [
+            0.238,
+            0.06,
+            0.851,
+            0.086
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2. What should I do if I am unable to evacuate?"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.237,
+            0.104,
+            0.922,
+            0.16
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "In general, you should plan to get inside, find a safe spot, and stay put until local officials say the threat has passed."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.242,
+            0.176,
+            0.923,
+            0.262
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Identify a safe spot in your home to shelter in place with members of your household and your pets. The safest spot will depend on the type of disaster."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.242,
+            0.279,
+            0.883,
+            0.333
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- If you are able, let your support network outside of your household know what is happening."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.242,
+            0.35,
+            0.921,
+            0.406
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Make sure you have a radio, television, or phone to receive updates from local officials and emergency contacts."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 6,
+          "bbox": [
+            0.057,
+            0.429,
+            0.22,
+            0.555
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 6,
+              "bbox": [
+                0.057,
+                0.429,
+                0.22,
+                0.555
+              ],
+              "image_path": "images/page_12_image_6.jpg",
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 7,
+          "bbox": [
+            0.238,
+            0.443,
+            0.894,
+            0.469
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "3. How can I stay informed without a smartphone?"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.242,
+            0.487,
+            0.939,
+            0.572
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Certain radio and television stations will broadcast emergency messages from local authorities during disasters through the Emergency Alert System."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.242,
+            0.59,
+            0.915,
+            0.675
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- If you are able, connect with local community groups, such as Community Emergency Response Teams (CERTS), neighborhood watches, or houses of worship."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.242,
+            0.691,
+            0.901,
+            0.777
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- The National Weather Service broadcasts weather and emergency warnings specific to your community. You can purchase a special receiver to access these alerts."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.242,
+            0.794,
+            0.928,
+            0.88
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- If you live in an assisted living community, talk with your community management or resident council about how you can prepare and stay informed during a disaster."
+            }
+          ]
+        },
+        {
+          "type": "page_number",
+          "index": 12,
+          "bbox": [
+            0.942,
+            0.963,
+            0.975,
+            0.983
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "13"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 13,
+      "blocks": [
+        {
+          "type": "image",
+          "index": 0,
+          "bbox": [
+            0.069,
+            0.046,
+            0.218,
+            0.169
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 0,
+              "bbox": [
+                0.069,
+                0.046,
+                0.218,
+                0.169
+              ],
+              "image_path": "images/page_13_image_0.jpg",
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 1,
+          "bbox": [
+            0.238,
+            0.06,
+            0.899,
+            0.118
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "4. After I have taken control with steps 1, 2, and 3, how else can I get prepared or engaged?"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.243,
+            0.135,
+            0.895,
+            0.19
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Attend preparedness events at community centers, local government meetings, social clubs, or senior centers."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.242,
+            0.206,
+            0.923,
+            0.353
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Join or contact your local Community Emergency Response Team (CERT) to gain community-specific insights and valuable skills to help you and your community prepare. Visit FEMA’s CERT Homepage to learn more and find your local program."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.111,
+            0.571,
+            0.888,
+            0.813
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "This year's Ready Campaign theme, Take Control in 1, 2, 3, is based on extensive market and focus group research on engaging older adults. The information and resources in this guide were informed by FEMA's Disaster Preparedness and Older Adults National Summit, held in Philadelphia, PA, in July 2023, with leaders who support older adults. FEMA learned from experts what preparedness information and resources older adults need and how to deliver these messages effectively."
+            }
+          ]
+        },
+        {
+          "type": "page_number",
+          "index": 5,
+          "bbox": [
+            0.941,
+            0.963,
+            0.976,
+            0.984
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "14"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 14,
+      "blocks": [
+        {
+          "type": "header",
+          "index": 0,
+          "bbox": [
+            0.116,
+            0.062,
+            0.18,
+            0.123
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "#"
+            }
+          ]
+        },
+        {
+          "type": "header",
+          "index": 1,
+          "bbox": [
+            0.221,
+            0.079,
+            0.467,
+            0.112
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Resources"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 2,
+          "bbox": [
+            0.109,
+            0.184,
+            0.324,
+            0.207
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Useful Websites"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.112,
+            0.228,
+            0.368,
+            0.25
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• AARP: www.aarp.org"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.111,
+            0.269,
+            0.806,
+            0.291
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- All Healer’s Mental Health Alliance: www.allhealersmha.com"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.112,
+            0.311,
+            0.551,
+            0.333
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Alzheimer’s Association: www.alz.org"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.112,
+            0.353,
+            0.575,
+            0.375
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• American Red Cross: www.redcross.org"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.112,
+            0.394,
+            0.577,
+            0.417
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• FEMA Ready Campaign: www.ready.gov"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.112,
+            0.435,
+            0.851,
+            0.46
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• Federal Emergency Management Agency (FEMA): www.fema.gov"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.111,
+            0.478,
+            0.851,
+            0.501
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Rosalynn Carter Institute for Caregivers: www.rosalynncarter.org"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 10,
+          "bbox": [
+            0.109,
+            0.54,
+            0.456,
+            0.564
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Other Information Sources"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.112,
+            0.584,
+            0.841,
+            0.636
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Contact your local emergency management office for additional information."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.112,
+            0.655,
+            0.885,
+            0.71
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Local community centers, senior centers, or assisted living facilities may be able to provide you with support and information."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 13,
+          "bbox": [
+            0.112,
+            0.727,
+            0.853,
+            0.781
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Local television and radio stations broadcast information before, during, and after disasters."
+            }
+          ]
+        },
+        {
+          "type": "page_number",
+          "index": 14,
+          "bbox": [
+            0.942,
+            0.964,
+            0.976,
+            0.983
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "15"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 15,
+      "blocks": [
+        {
+          "type": "paragraph_title",
+          "index": 0,
+          "bbox": [
+            0.113,
+            0.062,
+            0.652,
+            0.124
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "+ Blank Worksheets"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "paragraph_title",
+          "index": 1,
+          "bbox": [
+            0.112,
+            0.169,
+            0.735,
+            0.193
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Other Emergency Kit Items and Preparedness Actions"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "page_number",
+          "index": 2,
+          "bbox": [
+            0.941,
+            0.963,
+            0.976,
+            0.984
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "16"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 16,
+      "blocks": [
+        {
+          "type": "header",
+          "index": 0,
+          "bbox": [
+            0.114,
+            0.062,
+            0.195,
+            0.124
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "+"
+            }
+          ]
+        },
+        {
+          "type": "header",
+          "index": 1,
+          "bbox": [
+            0.218,
+            0.074,
+            0.652,
+            0.115
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Blank Worksheets"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 2,
+          "bbox": [
+            0.112,
+            0.17,
+            0.346,
+            0.193
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Important Numbers"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.111,
+            0.211,
+            0.939,
+            0.327
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Record important phone numbers here or in your phone contact list. If you don’t have these numbers already, look on your city or town’s website, in a local phone book, search the internet, or ask a neighbor. Remember, if you are facing a life-threatening emergency, dial 911."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.112,
+            0.343,
+            0.931,
+            0.367
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Police: ____"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.112,
+            0.384,
+            0.931,
+            0.41
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Fire: ____"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.111,
+            0.426,
+            0.931,
+            0.451
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Ambulance Agency: ____"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.112,
+            0.467,
+            0.932,
+            0.493
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Family Doctor: ____"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.111,
+            0.509,
+            0.932,
+            0.535
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Specialists: ____"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.112,
+            0.551,
+            0.932,
+            0.577
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Pharmacy:____"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.112,
+            0.593,
+            0.932,
+            0.618
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Other: ____"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.112,
+            0.634,
+            0.932,
+            0.66
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Other: ____"
+            }
+          ]
+        },
+        {
+          "type": "page_number",
+          "index": 12,
+          "bbox": [
+            0.942,
+            0.963,
+            0.975,
+            0.983
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "17"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 17,
+      "blocks": [
+        {
+          "type": "doc_title",
+          "index": 0,
+          "bbox": [
+            0.112,
+            0.056,
+            0.681,
+            0.135
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Emergency Contact Information"
+            }
+          ],
+          "level": 1
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.11,
+            0.17,
+            0.941,
+            0.286
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Emergency contacts are people you want or need to be connected to during an emergency. It’s important to let your emergency contacts know that you have them listed before an emergency happens. Doing this can help you start a tangible and actionable conversation about preparedness."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.112,
+            0.302,
+            0.932,
+            0.326
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Name: ____"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.112,
+            0.343,
+            0.932,
+            0.367
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Home Address: ____"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.111,
+            0.384,
+            0.932,
+            0.41
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Family Members' Contact Info: ____"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.111,
+            0.426,
+            0.932,
+            0.451
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Out-of-Town Contact Info:____"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.111,
+            0.467,
+            0.933,
+            0.493
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Family Meeting Place: ____"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.112,
+            0.51,
+            0.932,
+            0.534
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Name: ____"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.112,
+            0.551,
+            0.933,
+            0.576
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Home Address: ____"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.111,
+            0.592,
+            0.934,
+            0.618
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Family Members' Contact Info: ____"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.111,
+            0.634,
+            0.933,
+            0.66
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Out-of-Town Contact Info:____"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.111,
+            0.675,
+            0.933,
+            0.702
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Family Meeting Place: ____"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.111,
+            0.717,
+            0.933,
+            0.742
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Name: ____"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 13,
+          "bbox": [
+            0.111,
+            0.759,
+            0.933,
+            0.785
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Home Address: ____"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 14,
+          "bbox": [
+            0.111,
+            0.8,
+            0.933,
+            0.826
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Family Members' Contact Info: ____"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 15,
+          "bbox": [
+            0.112,
+            0.842,
+            0.932,
+            0.867
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Out-of-Town Contact Info:____"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 16,
+          "bbox": [
+            0.112,
+            0.884,
+            0.932,
+            0.91
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Family Meeting Place: ____"
+            }
+          ]
+        },
+        {
+          "type": "page_number",
+          "index": 17,
+          "bbox": [
+            0.941,
+            0.963,
+            0.976,
+            0.983
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "18"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 18,
+      "blocks": [
+        {
+          "type": "paragraph_title",
+          "index": 0,
+          "bbox": [
+            0.111,
+            0.052,
+            0.266,
+            0.077
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Medications"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.111,
+            0.093,
+            0.932,
+            0.12
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Medication Name: ____"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.111,
+            0.134,
+            0.934,
+            0.161
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Dose: ____"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.111,
+            0.175,
+            0.934,
+            0.203
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Medication Name: ____"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.111,
+            0.217,
+            0.934,
+            0.244
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Dose: ____"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.111,
+            0.259,
+            0.934,
+            0.286
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Medication Name: ____"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.112,
+            0.3,
+            0.933,
+            0.328
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Dose: ____"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.111,
+            0.342,
+            0.933,
+            0.37
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Medication Name: ____"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.111,
+            0.384,
+            0.933,
+            0.411
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Dose: ____"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.112,
+            0.425,
+            0.933,
+            0.453
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Medication Name: ____"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.112,
+            0.468,
+            0.933,
+            0.495
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Dose: ____"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.112,
+            0.509,
+            0.933,
+            0.536
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Medication Name: ____"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.112,
+            0.551,
+            0.932,
+            0.578
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Dose: ____"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 13,
+          "bbox": [
+            0.111,
+            0.594,
+            0.934,
+            0.83
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Other Local Information, Websites, and Addresses"
+            }
+          ]
+        },
+        {
+          "type": "page_number",
+          "index": 14,
+          "bbox": [
+            0.941,
+            0.963,
+            0.977,
+            0.984
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "19"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 19,
+      "blocks": [
+        {
+          "type": "footer",
+          "index": 0,
+          "bbox": [
+            0.552,
+            0.888,
+            0.721,
+            0.962
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Ready®"
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 1,
+          "bbox": [
+            0.179,
+            0.159,
+            0.437,
+            0.415
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 1,
+              "bbox": [
+                0.179,
+                0.159,
+                0.437,
+                0.415
+              ],
+              "image_path": "images/page_19_image_1.jpg",
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "header",
+          "index": 2,
+          "bbox": [
+            0.192,
+            0.19,
+            0.365,
+            0.237
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "TAKE\nCONTROL IN"
+            }
+          ]
+        },
+        {
+          "type": "header",
+          "index": 3,
+          "bbox": [
+            0.374,
+            0.31,
+            0.408,
+            0.34
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "3"
+            }
+          ]
+        },
+        {
+          "type": "header",
+          "index": 4,
+          "bbox": [
+            0.465,
+            0.199,
+            0.835,
+            0.378
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Use the worksheets and checklists in this guide to create your plan, then add it to your emergency kit or put it on your refrigerator as a visible reminder that you are prepared."
+            }
+          ]
+        },
+        {
+          "type": "header",
+          "index": 5,
+          "bbox": [
+            0.249,
+            0.38,
+            0.363,
+            0.404
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "FEMA Ready"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 6,
+          "bbox": [
+            0.029,
+            0.757,
+            0.971,
+            0.822
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Take Control in 1, 2, 3–Disaster Preparedness Guide for Older Adults www.ready.gov"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "footer",
+          "index": 7,
+          "bbox": [
+            0.289,
+            0.901,
+            0.482,
+            0.96
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "U.S DEPARTMENT OF HOMELAND SECURITY\nFEMA"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "is_full_document": true,
+  "schema": "docvortex.middle",
+  "schema_version": "2.0"
+}

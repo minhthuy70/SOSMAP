@@ -1,0 +1,1209 @@
+{
+  "metadata": {
+    "file_suffix": "pdf",
+    "producer": {
+      "name": "mineru",
+      "version": "4.4.0"
+    },
+    "document": {
+      "title": "BE PREPARED FOR A TORNADO",
+      "authors": [
+        "FEMA ICPD"
+      ],
+      "languages": [
+        "en-US"
+      ],
+      "created_at": "2023-06-21T14:10:53-04:00",
+      "modified_at": "2023-06-21T16:08:17-04:00",
+      "creator_application": "Adobe InDesign 18.3 (Macintosh)",
+      "producer_application": "Adobe PDF Library 17.0",
+      "page_count": 2,
+      "page_count_kind": "physical"
+    }
+  },
+  "extensions": {
+    "mineru": {
+      "tier": "standard",
+      "parse_mode": "txt"
+    },
+    "docvortex_layout": {
+      "version": 1,
+      "pages": [
+        {
+          "page_idx": 0,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 1,
+          "width_pt": 612,
+          "height_pt": 792
+        }
+      ]
+    }
+  },
+  "pages": [
+    {
+      "page_idx": 0,
+      "blocks": [
+        {
+          "type": "doc_title",
+          "index": 0,
+          "bbox": [
+            0.449,
+            0.066,
+            0.865,
+            0.165
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "BE PREPARED FOR A TORNADO"
+            }
+          ],
+          "level": 1
+        },
+        {
+          "type": "image",
+          "index": 1,
+          "bbox": [
+            0.0,
+            0.002,
+            0.349,
+            0.394
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 1,
+              "bbox": [
+                0.0,
+                0.002,
+                0.349,
+                0.394
+              ],
+              "image_path": "images/page_0_image_1.jpg",
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.121,
+            0.376,
+            0.297,
+            0.391
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "FEMA V-1010/March 2018"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.458,
+            0.245,
+            0.85,
+            0.387
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Tornadoes can destroy buildings, flip cars, and create deadly flying debris.",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.081,
+            0.437,
+            0.212,
+            0.515
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Tornadoes are violently rotating columns of air that extend from a thunderstorm to the ground.",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 5,
+          "bbox": [
+            0.27,
+            0.422,
+            0.378,
+            0.495
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 5,
+              "bbox": [
+                0.27,
+                0.422,
+                0.378,
+                0.495
+              ],
+              "image_path": "images/page_0_image_5.jpg",
+              "content": ""
+            },
+            {
+              "type": "image_footnote",
+              "index": 6,
+              "bbox": [
+                0.246,
+                0.5,
+                0.401,
+                0.515
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Can happen anytime"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 7,
+          "bbox": [
+            0.435,
+            0.425,
+            0.565,
+            0.495
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 7,
+              "bbox": [
+                0.435,
+                0.425,
+                0.565,
+                0.495
+              ],
+              "image_path": "images/page_0_image_7.jpg",
+              "content": ""
+            },
+            {
+              "type": "image_footnote",
+              "index": 8,
+              "bbox": [
+                0.425,
+                0.5,
+                0.575,
+                0.516
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Bring intense winds"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 9,
+          "bbox": [
+            0.601,
+            0.42,
+            0.752,
+            0.494
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 9,
+              "bbox": [
+                0.601,
+                0.42,
+                0.752,
+                0.494
+              ],
+              "image_path": "images/page_0_image_9.jpg",
+              "content": ""
+            },
+            {
+              "type": "image_footnote",
+              "index": 10,
+              "bbox": [
+                0.592,
+                0.5,
+                0.76,
+                0.516
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Can happen anywhere"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 11,
+          "bbox": [
+            0.803,
+            0.423,
+            0.9,
+            0.496
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 11,
+              "bbox": [
+                0.803,
+                0.423,
+                0.9,
+                0.496
+              ],
+              "image_path": "images/page_0_image_11.jpg",
+              "content": ""
+            },
+            {
+              "type": "image_footnote",
+              "index": 12,
+              "bbox": [
+                0.788,
+                0.5,
+                0.917,
+                0.515
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Look like funnels"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 13,
+          "bbox": [
+            0.151,
+            0.548,
+            0.848,
+            0.609
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "IF YOU ARE UNDER A TORNADO WARNING, FIND SAFE SHELTER RIGHT AWAY"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 14,
+          "bbox": [
+            0.127,
+            0.64,
+            0.381,
+            0.675
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Go to a safe room, basement, or storm cellar.",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 15,
+          "bbox": [
+            0.112,
+            0.713,
+            0.38,
+            0.767
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "If there is no basement, get to a small, interior room on the lowest level.",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 16,
+          "bbox": [
+            0.132,
+            0.803,
+            0.379,
+            0.839
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Stay away from windows, doors, and outside walls.",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 17,
+          "bbox": [
+            0.386,
+            0.622,
+            0.475,
+            0.689
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 17,
+              "bbox": [
+                0.386,
+                0.622,
+                0.475,
+                0.689
+              ],
+              "image_path": "images/page_0_image_17.jpg",
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 18,
+          "bbox": [
+            0.386,
+            0.705,
+            0.475,
+            0.772
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 18,
+              "bbox": [
+                0.386,
+                0.705,
+                0.475,
+                0.772
+              ],
+              "image_path": "images/page_0_image_18.jpg",
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 19,
+          "bbox": [
+            0.386,
+            0.785,
+            0.475,
+            0.852
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 19,
+              "bbox": [
+                0.386,
+                0.785,
+                0.475,
+                0.852
+              ],
+              "image_path": "images/page_0_image_19.jpg",
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 20,
+          "bbox": [
+            0.529,
+            0.622,
+            0.618,
+            0.689
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 20,
+              "bbox": [
+                0.529,
+                0.622,
+                0.618,
+                0.689
+              ],
+              "image_path": "images/page_0_image_20.jpg",
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 21,
+          "bbox": [
+            0.529,
+            0.705,
+            0.616,
+            0.772
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 21,
+              "bbox": [
+                0.529,
+                0.705,
+                0.616,
+                0.772
+              ],
+              "image_path": "images/page_0_image_21.jpg",
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 22,
+          "bbox": [
+            0.529,
+            0.79,
+            0.616,
+            0.856
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 22,
+              "bbox": [
+                0.529,
+                0.79,
+                0.616,
+                0.856
+              ],
+              "image_path": "images/page_0_image_22.jpg",
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 23,
+          "bbox": [
+            0.626,
+            0.714,
+            0.934,
+            0.767
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Do not get under an overpas or bridge. You’re safer in a low, flat location.",
+              "styles": [
+                "bold"
+              ]
+            }
+          ],
+          "continues_prev": true
+        },
+        {
+          "type": "text",
+          "index": 24,
+          "bbox": [
+            0.626,
+            0.639,
+            0.926,
+            0.676
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "If you can safely get to a sturdy building, do so immediately.",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 25,
+          "bbox": [
+            0.455,
+            0.87,
+            0.542,
+            0.937
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 25,
+              "bbox": [
+                0.455,
+                0.87,
+                0.542,
+                0.937
+              ],
+              "image_path": "images/page_0_image_25.jpg",
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 26,
+          "bbox": [
+            0.626,
+            0.806,
+            0.924,
+            0.843
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Watch out for flying debris that can cause injury or death.",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 27,
+          "bbox": [
+            0.552,
+            0.887,
+            0.794,
+            0.923
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Use your arms to protect your head and neck.",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 1,
+      "blocks": [
+        {
+          "type": "doc_title",
+          "index": 0,
+          "bbox": [
+            0.115,
+            0.039,
+            0.886,
+            0.136
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "HOW TO STAY SAFE WHEN A TORNADO THREATENS"
+            }
+          ],
+          "level": 1
+        },
+        {
+          "type": "image",
+          "index": 1,
+          "bbox": [
+            0.089,
+            0.155,
+            0.304,
+            0.339
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 1,
+              "bbox": [
+                0.089,
+                0.155,
+                0.304,
+                0.339
+              ],
+              "image_path": "images/page_1_image_1.jpg",
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 2,
+          "bbox": [
+            0.391,
+            0.155,
+            0.608,
+            0.339
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 2,
+              "bbox": [
+                0.391,
+                0.155,
+                0.608,
+                0.339
+              ],
+              "image_path": "images/page_1_image_2.jpg",
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.054,
+            0.36,
+            0.336,
+            0.405
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Know your area’s tornado risk.",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " In the U.S., the Midwest and the Southeast have a greater risk for tornadoes."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 4,
+          "bbox": [
+            0.694,
+            0.155,
+            0.91,
+            0.34
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 4,
+              "bbox": [
+                0.694,
+                0.155,
+                0.91,
+                0.34
+              ],
+              "image_path": "images/page_1_image_4.jpg",
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.054,
+            0.414,
+            0.315,
+            0.486
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Know the signs of a tornado",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": ", including a rotating funnel-shaped cloud, an approaching cloud of debris, or a loud roar—similar to a freight train."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.054,
+            0.495,
+            0.34,
+            0.609
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Sign up for your community’s warning system.",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " The Emergency Alert System (EAS) and National Oceanic and Atmospheric Administration (NOAA) Weather Radio also provide emergency alerts. If your community has sirens, become familiar with the warning tone."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.054,
+            0.617,
+            0.311,
+            0.675
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Pay attention to weather reports.",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " Meteorologists can predict when conditions might be right for a tornado."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.053,
+            0.684,
+            0.341,
+            0.784
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Identify and practice going to a safe shelter",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " for high winds, such as a safe room built using FEMA criteria or a storm shelter built to ICC 500 standards. The next best protection is a small, interior, windowless room in a sturdy building on the lowest level."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.054,
+            0.792,
+            0.277,
+            0.836
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Consider constructing a safe room",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " that meets FEMA or ICC 500 standards."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.355,
+            0.36,
+            0.617,
+            0.391
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Immediately go to a safe location",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " that you identified."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.355,
+            0.399,
+            0.621,
+            0.459
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Take additional cover",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " by shielding your head and neck with your arms and putting materials such as furniture and blankets around you."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.355,
+            0.467,
+            0.625,
+            0.525
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Listen to EAS, NOAA Weather Radio,",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " or local alerting systems for current emergency information and instructions."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 13,
+          "bbox": [
+            0.356,
+            0.534,
+            0.611,
+            0.563
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Do not try to outrun a tornado",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " in a vehicle."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 14,
+          "bbox": [
+            0.355,
+            0.572,
+            0.628,
+            0.645
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "If you are in a car or outdoors",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " and cannot get to a building, cover your head and neck with your arms and cover your body with a coat or blanket, if possible."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 15,
+          "bbox": [
+            0.468,
+            0.842,
+            0.533,
+            0.89
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 15,
+              "bbox": [
+                0.468,
+                0.842,
+                0.533,
+                0.89
+              ],
+              "image_path": "images/page_1_image_15.jpg",
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 16,
+          "bbox": [
+            0.657,
+            0.36,
+            0.936,
+            0.405
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Keep listening to EAS, NOAA Weather Radio,",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " and local authorities for updated information."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 17,
+          "bbox": [
+            0.657,
+            0.414,
+            0.932,
+            0.486
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "If you are trapped, cover your mouth",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " with a cloth or mask to avoid breathing dust. Try to send a text, bang on a pipe or wall, or use a whistle instead of shouting."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 18,
+          "bbox": [
+            0.658,
+            0.494,
+            0.919,
+            0.525
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Stay clear of fallen power lines or broken utility lines.",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 19,
+          "bbox": [
+            0.658,
+            0.534,
+            0.945,
+            0.564
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Do not enter damaged buildings",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " until you are told that they are safe."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 20,
+          "bbox": [
+            0.657,
+            0.573,
+            0.945,
+            0.645
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Save your phone calls for emergencies.",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " Phone systems are often down or busy after a disaster. Use text messaging or social media to communicate with family and friends."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 21,
+          "bbox": [
+            0.657,
+            0.653,
+            0.915,
+            0.698
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Be careful during clean-up.",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " Wear thick-soled shoes, long pants, and work gloves."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 22,
+          "bbox": [
+            0.681,
+            0.801,
+            0.922,
+            0.844
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Take an Active Role in Your Safety"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 23,
+          "bbox": [
+            0.697,
+            0.848,
+            0.905,
+            0.926
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Go to "
+            },
+            {
+              "type": "hyperlink",
+              "url": "https://www.ready.gov/tornadoes",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Ready.gov/ tornadoes",
+                  "styles": [
+                    "bold"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": ".",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " Download the "
+            },
+            {
+              "type": "text",
+              "content": "FEMA app",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " to get more information about preparing for a "
+            },
+            {
+              "type": "text",
+              "content": "tornado.",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "is_full_document": true,
+  "schema": "docvortex.middle",
+  "schema_version": "2.0"
+}
