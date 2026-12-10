@@ -2,13 +2,13 @@
   "stats": {
     "status": "ready",
     "db_path": "D:\\DUANCANHAN\\SOSMAP\\SOSMAP\\data\\09_chromadb",
-    "total_records": 6903,
+    "total_records": 6987,
     "total_images": 2171,
     "collections": {
       "qwen3_text": 1817,
-      "e5_protocols": 5086,
+      "e5_protocols": 5170,
       "book_images": 2171,
-      "jina_code": 5086
+      "jina_code": 5170
     }
   },
   "vector_audit": {
@@ -21,7 +21,7 @@
       "passed": true
     },
     "e5_protocols": {
-      "count": 5086,
+      "count": 5170,
       "expected_dim": 768,
       "dim_errors": 0,
       "nan_errors": 0,
@@ -44,7 +44,7 @@
     "hit_at_4": 1.0,
     "mrr_at_4": 0.9667,
     "category_accuracy_at_1": 1.0,
-    "avg_latency_ms": 29.79,
+    "avg_latency_ms": 32.29,
     "image_retrieval_probe_hits": 2
   },
   "details": [
@@ -54,7 +54,7 @@
       "rel_rank": 1,
       "top1_source": "tai-lieu-huong-dan-so-cap-cuu-ban-dau.md",
       "top1_category": "03_so_cap_cuu_y_te",
-      "latency_ms": 359.56
+      "latency_ms": 390.67
     },
     {
       "id": "Q02",
@@ -62,7 +62,7 @@
       "rel_rank": 1,
       "top1_source": "636-qd-byt-2025-tai-lieu-huan-luyen-so-cuu-cap-cuu-tai-noi-lam-viec_282202515.md",
       "top1_category": "03_so_cap_cuu_y_te",
-      "latency_ms": 18.39
+      "latency_ms": 20.25
     },
     {
       "id": "Q03",
@@ -70,7 +70,7 @@
       "rel_rank": 1,
       "top1_source": "tai-lieu-huong-dan-so_cuu_ban_dau_tntt_cua_hs_161202414.md",
       "top1_category": "03_so_cap_cuu_y_te",
-      "latency_ms": 14.97
+      "latency_ms": 18.06
     },
     {
       "id": "Q04",
@@ -78,7 +78,7 @@
       "rel_rank": 1,
       "top1_source": "tai-lieu-huong-dan-so-cap-cuu-ban-dau.md",
       "top1_category": "03_so_cap_cuu_y_te",
-      "latency_ms": 11.15
+      "latency_ms": 39.49
     },
     {
       "id": "Q05",
@@ -86,7 +86,7 @@
       "rel_rank": 1,
       "top1_source": "tai-lieu-huong-dan-so_cuu_ban_dau_tntt_cua_hs_161202414.md",
       "top1_category": "03_so_cap_cuu_y_te",
-      "latency_ms": 38.94
+      "latency_ms": 18.63
     },
     {
       "id": "Q06",
@@ -94,7 +94,7 @@
       "rel_rank": 1,
       "top1_source": "636-qd-byt-2025-tai-lieu-huan-luyen-so-cuu-cap-cuu-tai-noi-lam-viec_282202515.md",
       "top1_category": "03_so_cap_cuu_y_te",
-      "latency_ms": 17.64
+      "latency_ms": 18.59
     },
     {
       "id": "Q07",
@@ -102,7 +102,7 @@
       "rel_rank": 1,
       "top1_source": "tai-lieu-huong-dan-so_cuu_ban_dau_tntt_cua_hs_161202414.md",
       "top1_category": "03_so_cap_cuu_y_te",
-      "latency_ms": 15.93
+      "latency_ms": 17.32
     },
     {
       "id": "Q08",
@@ -110,7 +110,7 @@
       "rel_rank": 1,
       "top1_source": "tai-lieu-huong-dan-so_cuu_ban_dau_tntt_cua_hs_161202414.md",
       "top1_category": "03_so_cap_cuu_y_te",
-      "latency_ms": 18.24
+      "latency_ms": 19.24
     },
     {
       "id": "Q09",
@@ -118,7 +118,7 @@
       "rel_rank": 1,
       "top1_source": "luat55.md",
       "top1_category": "05_luat_quy_chuan_vietnam",
-      "latency_ms": 15.79
+      "latency_ms": 17.5
     },
     {
       "id": "Q10",
@@ -126,7 +126,7 @@
       "rel_rank": 1,
       "top1_source": "home-fire-safety-poster-brochure-press.md",
       "top1_category": "02_pccc_cuu_nan_cuu_ho",
-      "latency_ms": 3.45
+      "latency_ms": 3.17
     },
     {
       "id": "Q11",
@@ -134,7 +134,7 @@
       "rel_rank": 1,
       "top1_source": "home-fire-safety-poster-brochure-press.md",
       "top1_category": "02_pccc_cuu_nan_cuu_ho",
-      "latency_ms": 3.84
+      "latency_ms": 3.76
     },
     {
       "id": "Q12",
@@ -142,7 +142,7 @@
       "rel_rank": 3,
       "top1_source": "home-fire-safety-poster-brochure-press.md",
       "top1_category": "02_pccc_cuu_nan_cuu_ho",
-      "latency_ms": 2.69
+      "latency_ms": 3.29
     },
     {
       "id": "Q13",
@@ -150,7 +150,7 @@
       "rel_rank": 1,
       "top1_source": "34-vbhn-bnnmt.md",
       "top1_category": "01_phong_chong_thien_tai",
-      "latency_ms": 18.97
+      "latency_ms": 20.84
     },
     {
       "id": "Q14",
@@ -158,7 +158,7 @@
       "rel_rank": 1,
       "top1_source": "132-vbhn-vpqh.signed.md",
       "top1_category": "05_luat_quy_chuan_vietnam",
-      "latency_ms": 12.73
+      "latency_ms": 13.51
     },
     {
       "id": "Q15",
@@ -166,7 +166,7 @@
       "rel_rank": 1,
       "top1_source": "ready.gov_flood_hazard-info-sheet.md",
       "top1_category": "01_phong_chong_thien_tai",
-      "latency_ms": 3.76
+      "latency_ms": 3.6
     },
     {
       "id": "Q16",
@@ -174,7 +174,7 @@
       "rel_rank": 1,
       "top1_source": "ready.gov_earthquake_hazard-info-sheet.md",
       "top1_category": "01_phong_chong_thien_tai",
-      "latency_ms": 3.76
+      "latency_ms": 2.77
     },
     {
       "id": "Q17",
@@ -182,7 +182,7 @@
       "rel_rank": 1,
       "top1_source": "55-vbhn-vpqh.md",
       "top1_category": "04_an_toan_giao_thong",
-      "latency_ms": 16.51
+      "latency_ms": 16.65
     },
     {
       "id": "Q18",
@@ -190,7 +190,7 @@
       "rel_rank": 1,
       "top1_source": "17-bgtvt.md",
       "top1_category": "04_an_toan_giao_thong",
-      "latency_ms": 11.98
+      "latency_ms": 11.38
     },
     {
       "id": "Q19",
@@ -198,7 +198,7 @@
       "rel_rank": 1,
       "top1_source": "WHO_Guideline_Prevention_of_Drowning.md",
       "top1_category": "03_so_cap_cuu_y_te",
-      "latency_ms": 4.06
+      "latency_ms": 3.47
     },
     {
       "id": "Q20",
@@ -206,7 +206,7 @@
       "rel_rank": 1,
       "top1_source": "IFRC_FirstAIdVision2030_EN_LR.md",
       "top1_category": "03_so_cap_cuu_y_te",
-      "latency_ms": 3.4
+      "latency_ms": 3.59
     }
   ]
 }
