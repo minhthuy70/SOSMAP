@@ -18,7 +18,7 @@ if str(ROOT_DIR) not in sys.path:
     sys.path.insert(0, str(ROOT_DIR))
 
 from app.core.config import settings
-from app.services.file_extractor import file_extractor
+from app.services.file_extractor import FileSecurityError, file_extractor
 from app.services.rag_service import rag_service
 from src.vector_store.chroma_manager import ChromaManager
 from src.vector_store.config import VectorStoreConfig
@@ -68,7 +68,10 @@ async def upload_official_document(
     if not file.filename:
         raise HTTPException(status_code=status.HTTP_400_BAD_REQUEST, detail="Thiếu tên tệp.")
     raw = await file.read()
-    extracted = file_extractor.extract_file(raw, file.filename)
+    try:
+        extracted = file_extractor.extract_file(raw, file.filename)
+    except FileSecurityError as exc:
+        raise HTTPException(status_code=status.HTTP_400_BAD_REQUEST, detail=str(exc)) from exc
     text = extracted.get("raw_content", "")
     if not text.strip():
         raise HTTPException(status_code=status.HTTP_400_BAD_REQUEST, detail="Không trích xuất được nội dung văn bản từ tệp.")

@@ -5,6 +5,8 @@ from typing import List, Optional
 from fastapi import APIRouter, UploadFile, File, Form, HTTPException, status
 from pydantic import BaseModel
 
+from app.services.file_extractor import FileSecurityError
+from app.services.image_extractor import ImageExtractorError
 from app.services.multimodal_service import multimodal_service
 from app.services.tutor_service import tutor_service
 
@@ -70,6 +72,8 @@ async def chat_multimodal(
             "filesCount": len(processed_files),
             "imagesCount": len(processed_images),
         }
+    except (FileSecurityError, ImageExtractorError) as e:
+        raise HTTPException(status_code=status.HTTP_400_BAD_REQUEST, detail=str(e))
     except Exception as e:
         logger.error(f"Multimodal chat error: {e}")
         raise HTTPException(status_code=status.HTTP_500_INTERNAL_SERVER_ERROR, detail=str(e))

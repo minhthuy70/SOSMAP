@@ -1,5 +1,5 @@
 // Service Worker for SOS MAP PWA
-const CACHE_NAME = 'sosmap-v2';
+const CACHE_NAME = 'sosmap-v3';
 const urlsToCache = [
   '/',
   '/index.html',
@@ -24,8 +24,11 @@ self.addEventListener('install', function(event) {
   );
 });
 
-// Fetch event - serve from cache, fallback to network
+// Fetch event - network-first for API & scripts, cache fallback for offline
 self.addEventListener('fetch', function(event) {
+  if (event.request.method !== 'GET' || event.request.url.indexOf('/api/') !== -1) {
+    return;
+  }
   event.respondWith(
     caches.match(event.request)
       .then(function(response) {

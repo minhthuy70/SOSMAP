@@ -92,3 +92,17 @@ def test_rag_service_search_and_fastapi_routes(tmp_path: Path):
     r_chat = client.post("/api/tutor/chat", json={"prompt": "Xin chào!"})
     assert r_chat.status_code == 200
     assert "SOSMAP Emergency AI" in r_chat.json()["reply"]
+
+    r_bad_up = client.post(
+        "/api/knowledge/upload-curriculum",
+        data={"language": "vi"},
+        files={"file": ("payload.exe", b"MZ\x90\x00binary", "application/octet-stream")},
+    )
+    assert r_bad_up.status_code == 400
+
+    r_bad_mm = client.post(
+        "/api/tutor/multimodal-chat",
+        data={"prompt": "Kiem tra anh", "language": "emergency_rag"},
+        files=[("image_files", ("fake.png", b"not_a_real_image", "image/png"))],
+    )
+    assert r_bad_mm.status_code == 400
