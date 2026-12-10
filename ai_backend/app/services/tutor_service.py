@@ -47,13 +47,14 @@ class TutorService:
         self.model_name = settings.GEMINI_MODEL or "gemini-2.5-flash"
 
     def _call_gemini_rest(self, system_prompt: str, user_content: str, model_name: str, timeout_s: int = 22) -> str:
-        url = f"https://generativelanguage.googleapis.com/v1beta/models/{model_name}:generateContent?key={self.api_key}"
+        url = f"https://generativelanguage.googleapis.com/v1beta/models/{model_name}:generateContent"
+        headers = {"Content-Type": "application/json", "x-goog-api-key": self.api_key}
         payload = {
             "system_instruction": {"parts": [{"text": system_prompt}]},
             "contents": [{"parts": [{"text": user_content}]}],
             "generationConfig": {"temperature": 0.2, "topP": 0.95, "maxOutputTokens": 2048},
         }
-        resp = requests.post(url, json=payload, timeout=timeout_s)
+        resp = requests.post(url, headers=headers, json=payload, timeout=timeout_s)
         resp.raise_for_status()
         data = resp.json()
         text = (

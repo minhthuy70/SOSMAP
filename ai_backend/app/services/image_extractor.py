@@ -119,7 +119,8 @@ class ImageExtractor:
         if not api_key:
             return ""
         model = settings.GEMINI_MODEL or "gemini-2.5-flash"
-        url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent?key={api_key}"
+        url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
+        headers = {"Content-Type": "application/json", "x-goog-api-key": api_key}
         payload = {
             "contents": [{
                 "parts": [
@@ -129,7 +130,7 @@ class ImageExtractor:
             }],
             "generationConfig": {"temperature": 0.2, "maxOutputTokens": 768},
         }
-        resp = requests.post(url, json=payload, timeout=20)
+        resp = requests.post(url, headers=headers, json=payload, timeout=20)
         resp.raise_for_status()
         data = resp.json()
         return data.get("candidates", [{}])[0].get("content", {}).get("parts", [{}])[0].get("text", "")
