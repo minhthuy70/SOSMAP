@@ -1,7 +1,11 @@
 {
-  "source_pdf": "97-vbhn-vpqh.pdf",
-  "stem": "97-vbhn-vpqh",
-  "engine": "pymupdf_local_fallback",
-  "pages": 31,
-  "processed_at": "2026-12-08T15:06:26.365318+00:00"
+  "status": "ok",
+  "gpu": 1,
+  "source_pdf": "/kaggle/input/datasets/minhthuy70/sosmap-97-repaired-pdf/vi/97-vbhn-vpqh.pdf",
+  "source_relative": "97-vbhn-vpqh.pdf",
+  "output_relative": "97-vbhn-vpqh",
+  "markdown": "97-vbhn-vpqh.md",
+  "page_count": 31,
+  "seconds": 347.82,
+  "finished_at": "2026-12-10 13:21:46"
 }

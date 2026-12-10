@@ -8,20 +8,12 @@
     1
   ],
   "pdf_count": 72,
-  "markdown_count": 71,
-  "success_marker_count": 71,
+  "markdown_count": 72,
+  "success_marker_count": 72,
   "pending_jobs": 0,
   "running_jobs": 0,
-  "done_jobs": 71,
-  "failed_jobs": 1,
-  "failures": [
-    {
-      "job_id": "b8232106457b6a9f",
-      "source_path": "/kaggle/input/datasets/minhthuy70/sosmap-official-pdfs/05_luat_quy_chuan_vietnam/vi/97-vbhn-vpqh.pdf",
-      "relative_path": "05_luat_quy_chuan_vietnam/vi/97-vbhn-vpqh.pdf",
-      "attempts": 3,
-      "last_error": "ValueError('Malformed long-page PDF input')",
-      "last_traceback": "Traceback (most recent call last):\n  File \"/usr/local/lib/python3.13/dist-packages/docvortex/document/pdf_pagination.py\", line 578, in prepare_long_page_pdf\n    reader = PdfReader(BytesIO(pdf_bytes), strict=True)\n  File \"/usr/local/lib/python3.13/dist-packages/pypdf/_reader.py\", line 160, in __init__\n    self._initialize_stream(stream)\n    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^\n  File \"/usr/local/lib/python3.13/dist-packages/pypdf/_reader.py\", line 185, in _initialize_stream\n    self.read(stream)\n    ~~~~~~~~~^^^^^^^^\n  File \"/usr/local/lib/python3.13/dist-packages/pypdf/_reader.py\", line 813, in read\n    self._read_xref_tables_and_trailers(stream, startxref, xref_issue_nr)\n    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.13/dist-packages/pypdf/_reader.py\", line 1238, in _read_xref_tables_and_trailers\n    startxref = self._read_xref(stream)\n  File \"/usr/local/lib/python3.13/dist-packages/pypdf/_reader.py\", line 1289, in _read_xref\n    new_trailer = cast(dict[str, Any], read_object(stream, self))\n                                       ~~~~~~~~~~~^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.13/dist-packages/pypdf/generic/_data_structures.py\", line 1734, in read_object\n    return DictionaryObject.read_from_stream(stream, pdf, forced_encoding, parsing_budget=parsing_budget)\n           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.13/dist-packages/pypdf/generic/_data_structures.py\", line 725, in read_from_stream\n    raise PdfReadError(msg % values)\npypdf.errors.PdfReadError: Multiple definitions in dictionary at byte 0xd35ade for key /Info\n\nThe above exception was the direct cause of the following exception:\n\nTraceback (most recent call last):\n  File \"/kaggle/working/mineru_2gpu_worker.py\", line 277, in main\n    result = process_job(job)\n  File \"/kaggle/working/mineru_2gpu_worker.py\", line 152, in process_job\n    result = parse(\n        str(pdf_path),\n    ...<3 lines>...\n        page_range='all',\n    )\n  File \"/usr/local/lib/python3.13/dist-packages/mineru/parser/__init__.py\", line 42, in parse\n    return parser.parse(path, page_range=page_range, source_context=source_context)\n           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.13/dist-packages/mineru/parser/mineru_parser.py\", line 98, in parse\n    prepared = self._prepare_input(path, page_range, source_context)\n  File \"/usr/local/lib/python3.13/dist-packages/mineru/parser/mineru_parser.py\", line 237, in _prepare_input\n    pagination = prepare_pdf_for_mineru(\n        file_bytes,\n    ...<2 lines>...\n        broken_indices=broken_page_indices,\n    )\n  File \"/usr/local/lib/python3.13/dist-packages/mineru/parser/pagination.py\", line 185, in prepare_pdf_for_mineru\n    result = prepare_long_page_pdf(pdf_bytes, pagination=options)\n  File \"/usr/local/lib/python3.13/dist-packages/docvortex/document/pdf_pagination.py\", line 581, in prepare_long_page_pdf\n    raise ValueError(\"Malformed long-page PDF input\") from exc\nValueError: Malformed long-page PDF input\n"
-    }
-  ]
+  "done_jobs": 72,
+  "failed_jobs": 0,
+  "failures": [],
+  "recovery_note": "97-vbhn-vpqh.pdf repaired via PyMuPDF and parsed cleanly by Kaggle MinerU (72/72 complete)"
 }
