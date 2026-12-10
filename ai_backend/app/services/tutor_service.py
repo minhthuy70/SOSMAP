@@ -44,7 +44,7 @@ EMERGENCY_SYSTEM_PROMPTS = {
 class TutorService:
     def __init__(self):
         self.api_key = settings.GEMINI_API_KEY or os.getenv("GEMINI_API_KEY", "")
-        self.model_name = settings.GEMINI_MODEL or "gemini-2.5-flash"
+        self.model_name = settings.GEMINI_MODEL or "gemini-3.5-flash-lite"
 
     def _call_gemini_rest(self, system_prompt: str, user_content: str, model_name: str, timeout_s: int = 22) -> str:
         url = f"https://generativelanguage.googleapis.com/v1beta/models/{model_name}:generateContent"
@@ -192,7 +192,7 @@ class TutorService:
             self.api_key = api_key
             sys_prompt = EMERGENCY_SYSTEM_PROMPTS.get(persona or "emergency_rag", EMERGENCY_SYSTEM_PROMPTS["emergency_rag"])
             candidates = [self.model_name]
-            for alt in ("gemini-2.5-flash", "gemini-2.0-flash", "gemini-3-flash-preview"):
+            for alt in ("gemini-3.5-flash-lite", "gemini-3-flash-preview", "gemini-flash-latest"):
                 if alt not in candidates:
                     candidates.append(alt)
 

@@ -91,7 +91,7 @@ services:
     environment:
       ENVIRONMENT: production
       GEMINI_API_KEY: ${GEMINI_API_KEY:-}
-      GEMINI_MODEL: ${GEMINI_MODEL:-gemini-2.5-flash}
+      GEMINI_MODEL: ${GEMINI_MODEL:-gemini-3.5-flash-lite}
       CHROMA_DB_DIR: data/09_chromadb
       MINERU_STATIC_DIR: data/03_parser_outputs/mineru
       ENABLE_LOCAL_QUERY_MODELS: ${ENABLE_LOCAL_QUERY_MODELS:-false}

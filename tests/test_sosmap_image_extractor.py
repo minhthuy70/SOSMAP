@@ -38,6 +38,7 @@ def test_offline_extract_image_returns_structured_metadata(monkeypatch):
     import asyncio
 
     monkeypatch.delenv("GEMINI_API_KEY", raising=False)
+    monkeypatch.setattr("app.services.image_extractor.settings.GEMINI_API_KEY", "")
     ext = ImageExtractor()
     ext.api_key = ""
     res = asyncio.run(ext.extract_image(_make_png_bytes(), "../scene_flood.png", "image/png"))

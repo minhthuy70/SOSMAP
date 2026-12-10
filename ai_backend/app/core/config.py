@@ -32,7 +32,7 @@ class Settings(BaseSettings):
     ]
 
     GEMINI_API_KEY: str = ""
-    GEMINI_MODEL: str = "gemini-2.5-flash"
+    GEMINI_MODEL: str = "gemini-3.5-flash-lite"
     CHROMA_DB_DIR: str = "data/09_chromadb"
     MINERU_STATIC_DIR: str = "data/03_parser_outputs/mineru"
     ENABLE_LOCAL_QUERY_MODELS: bool = False

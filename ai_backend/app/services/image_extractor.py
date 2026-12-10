@@ -118,7 +118,7 @@ class ImageExtractor:
         api_key = self.api_key or settings.GEMINI_API_KEY or os.getenv("GEMINI_API_KEY", "")
         if not api_key:
             return ""
-        model = settings.GEMINI_MODEL or "gemini-2.5-flash"
+        model = settings.GEMINI_MODEL or "gemini-3.5-flash-lite"
         url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
         headers = {"Content-Type": "application/json", "x-goog-api-key": api_key}
         payload = {
