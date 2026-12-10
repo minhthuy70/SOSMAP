@@ -1370,7 +1370,7 @@ function printIncident(incidentId) {
       </script>
     </body>
     </html>
-  );
+  `);
 }
 
 window.addEventListener('beforeprint', function() {
@@ -22650,7 +22650,7 @@ function initializeNavigationActiveState() {
 
 // Sidebar Toggle for Mobile
 var sidebarToggle = document.getElementById('sidebarToggle');
-var sidebar = document.getElementById('sidebar');
+sidebar = document.getElementById('sidebar') || sidebar;
 
 if (sidebarToggle && sidebar) {
   sidebarToggle.addEventListener('click', function() {
@@ -22659,7 +22659,7 @@ if (sidebarToggle && sidebar) {
 }
 
 // Fullscreen Mode
-var fullscreenBtn = document.getElementById('fullscreenBtn');
+fullscreenBtn = fullscreenBtn || document.getElementById('fullscreenBtn');
 if (fullscreenBtn) {
   fullscreenBtn.addEventListener('click', function() {
     toggleFullscreen();
@@ -22689,8 +22689,8 @@ function toggleFullscreen() {
 }
 
 // Draggable Sidebar (Enhanced)
-var resizeHandle = document.getElementById('resizeHandle');
-var isResizing = false;
+resizeHandle = resizeHandle || document.getElementById('resizeHandle');
+isResizing = false;
 
 if (resizeHandle) {
   resizeHandle.addEventListener('mousedown', function(e) {

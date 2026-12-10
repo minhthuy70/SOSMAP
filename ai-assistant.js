@@ -71,7 +71,7 @@
       persona: (typeof AI_CONFIG !== 'undefined' && AI_CONFIG.DEFAULT_PERSONA) || 'emergency_rag',
       backendUrl: (typeof AI_CONFIG !== 'undefined' && AI_CONFIG.BACKEND_RAG_URL) || 'http://localhost:8000',
       geminiApiKey: '',
-      geminiModel: (typeof AI_CONFIG !== 'undefined' && AI_CONFIG.DEFAULT_MODEL) || 'gemini-3-flash-preview',
+      geminiModel: (typeof AI_CONFIG !== 'undefined' && AI_CONFIG.DEFAULT_MODEL) || 'gemini-3.5-flash-lite',
       ollamaBaseUrl: 'http://localhost:11434',
       ollamaModel: 'llama3.1',
       temperature: 0.3,
@@ -904,7 +904,7 @@
     if (el('aiSetProvider')) el('aiSetProvider').value = state.settings.aiProvider;
     if (el('aiSetBackendUrl')) el('aiSetBackendUrl').value = state.settings.backendUrl || '';
     if (el('aiSetGeminiKey')) el('aiSetGeminiKey').value = state.settings.geminiApiKey || '';
-    if (el('aiSetGeminiModel')) el('aiSetGeminiModel').value = state.settings.geminiModel || 'gemini-3-flash-preview';
+    if (el('aiSetGeminiModel')) el('aiSetGeminiModel').value = state.settings.geminiModel || 'gemini-3.5-flash-lite';
     if (el('aiSetOllamaUrl')) el('aiSetOllamaUrl').value = state.settings.ollamaBaseUrl || 'http://localhost:11434';
     if (el('aiSetTemp')) el('aiSetTemp').value = String(state.settings.temperature);
     if (el('aiSetTempVal')) el('aiSetTempVal').textContent = String(state.settings.temperature);
@@ -1241,7 +1241,7 @@
         state.settings.aiProvider = el('aiSetProvider').value;
         state.settings.backendUrl = el('aiSetBackendUrl').value.trim() || 'http://localhost:8000';
         state.settings.geminiApiKey = el('aiSetGeminiKey').value.trim();
-        state.settings.geminiModel = el('aiSetGeminiModel').value.trim() || 'gemini-3-flash-preview';
+        state.settings.geminiModel = el('aiSetGeminiModel').value.trim() || 'gemini-3.5-flash-lite';
         state.settings.ollamaBaseUrl = el('aiSetOllamaUrl').value.trim() || 'http://localhost:11434';
         state.settings.temperature = parseFloat(el('aiSetTemp').value) || 0.3;
         state.settings.maxTokens = parseInt(el('aiSetMaxTokens').value, 10) || 2048;

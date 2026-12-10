@@ -35,7 +35,7 @@ var AI_CONFIG = {
   KNOWLEDGE_UPLOAD_ENDPOINT: '/api/knowledge/upload-curriculum',
   DEFAULT_PROVIDER: 'backend_rag',
   DEFAULT_PERSONA: 'emergency_rag',
-  DEFAULT_MODEL: 'gemini-3-flash-preview',
+  DEFAULT_MODEL: 'gemini-3.5-flash-lite',
   MAX_IMAGE_SIZE_BYTES: 10 * 1024 * 1024,
   MAX_DOC_SIZE_BYTES: 20 * 1024 * 1024,
   TIMEOUT_MS: 45000

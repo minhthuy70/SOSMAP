@@ -5,6 +5,7 @@
 const assert = require('assert');
 const fs = require('fs');
 const path = require('path');
+const vm = require('vm');
 
 const config = require('../config.js');
 const aiEngine = require('../ai-engine.js');
@@ -41,6 +42,12 @@ function runAiFrontendTests() {
   assert.ok(html.includes('id="aiStatImages"'), 'index.html must display book_images stat box');
   const aiJs = fs.readFileSync(path.join(rootDir, 'ai-assistant.js'), 'utf8');
   assert.ok(aiJs.includes('ai-source-media') && aiJs.includes('s.image_url'), 'ai-assistant.js must render MinerU image_url citations');
+
+  // 4. Syntax verification across all frontend scripts (prevents regressions like unclosed template literals)
+  ['config.js', 'script.js', 'ai-engine.js', 'ai-assistant.js', 'service-worker.js'].forEach((fname) => {
+    const src = fs.readFileSync(path.join(rootDir, fname), 'utf8');
+    new vm.Script(src, { filename: fname });
+  });
 
   console.log('✅ All SOSMAP AI Frontend tests passed!');
 }

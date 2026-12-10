@@ -18,7 +18,7 @@
     KNOWLEDGE_UPLOAD_ENDPOINT: '/api/knowledge/upload-curriculum',
     DEFAULT_PROVIDER: 'backend_rag',
     DEFAULT_PERSONA: 'emergency_rag',
-    DEFAULT_MODEL: 'gemini-3-flash-preview',
+    DEFAULT_MODEL: 'gemini-3.5-flash-lite',
     TIMEOUT_MS: 45000
   };
 
@@ -183,12 +183,15 @@
       }
     });
 
-    var model = settings.geminiModel || DEFAULT_CONFIG.DEFAULT_MODEL || 'gemini-3-flash-preview';
-    var url = 'https://generativelanguage.googleapis.com/v1beta/models/' + encodeURIComponent(model) + ':generateContent?key=' + encodeURIComponent(apiKey);
+    var model = settings.geminiModel || DEFAULT_CONFIG.DEFAULT_MODEL || 'gemini-3.5-flash-lite';
+    var url = 'https://generativelanguage.googleapis.com/v1beta/models/' + encodeURIComponent(model) + ':generateContent';
 
     var res = await fetch(url, {
       method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
+      headers: {
+        'Content-Type': 'application/json',
+        'x-goog-api-key': apiKey
+      },
       body: JSON.stringify({
         contents: [{ parts: parts }],
         generationConfig: {
