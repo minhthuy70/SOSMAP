@@ -10,3 +10,10 @@ pymupdf>=1.24.0
 pypdf>=4.0.0
 chromadb>=0.5.0
 python-multipart>=0.0.9
+tiktoken>=0.7.0
+scikit-learn>=1.4.0
+
+# Optional: Uncomment if setting ENABLE_LOCAL_QUERY_MODELS=true for live local Qwen3/E5/BGE-reranker inference
+# torch>=2.2.0
+# transformers>=4.51.0
+# sentence-transformers>=3.0.0

@@ -38,6 +38,9 @@ function runAiFrontendTests() {
   assert.ok(html.includes('data-section="ai-assistant"'), 'index.html must include AI navbar link');
   assert.ok(html.includes('ai-assistant.css'), 'index.html must link ai-assistant.css');
   assert.ok(html.includes('ai-engine.js') && html.includes('ai-assistant.js'), 'index.html must load ai-engine.js and ai-assistant.js');
+  assert.ok(html.includes('id="aiStatImages"'), 'index.html must display book_images stat box');
+  const aiJs = fs.readFileSync(path.join(rootDir, 'ai-assistant.js'), 'utf8');
+  assert.ok(aiJs.includes('ai-source-media') && aiJs.includes('s.image_url'), 'ai-assistant.js must render MinerU image_url citations');
 
   console.log('✅ All SOSMAP AI Frontend tests passed!');
 }

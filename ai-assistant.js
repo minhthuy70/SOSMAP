@@ -84,7 +84,7 @@
     sidebarCollapsed: false,
     convSearchQuery: '',
     inChatSearchQuery: '',
-    ragStats: { total: 0, textCount: 0, codeCount: 0, status: 'standby' },
+    ragStats: { total: 0, textCount: 0, codeCount: 0, imageCount: 0, status: 'standby' },
     streamInterval: null,
     recognition: null,
     dragCounter: 0
@@ -491,18 +491,37 @@
 
       var sourcesHtml = '';
       if (!isUser && Array.isArray(m.sources) && m.sources.length > 0 && !m.isStreaming) {
+        var backendBase = String((state.settings && state.settings.backendUrl) || 'http://localhost:8000').replace(/\/+$/, '');
         sourcesHtml =
           '<div class="ai-sources-box">' +
           '  <div class="ai-sources-title">📚 Nguồn Tài liệu Chính thống (' + m.sources.length + ' trích dẫn)</div>' +
           m.sources.map(function (s, sIdx) {
             var scorePct = s.similarity_score ? Math.round(Number(s.similarity_score) * 100) + '% khớp' : 'Chính thống';
+            var mediaHtml = '';
+            if (s.image_url) {
+              var rawImgUrl = String(s.image_url).trim();
+              var fullImgUrl = /^https?:\/\//i.test(rawImgUrl)
+                ? rawImgUrl
+                : backendBase + (rawImgUrl.charAt(0) === '/' ? '' : '/') + rawImgUrl;
+              var capText = s.caption || s.section || 'Minh họa từ tài liệu chính thống';
+              mediaHtml =
+                '<div class="ai-source-media">' +
+                '  <a href="' + escapeHtml(fullImgUrl) + '" target="_blank" rel="noopener noreferrer">' +
+                '    <img src="' + escapeHtml(fullImgUrl) + '" alt="' + escapeHtml(capText) + '" loading="lazy">' +
+                '  </a>' +
+                '  <div class="ai-source-caption">🖼️ ' + escapeHtml(capText) + '</div>' +
+                '</div>';
+            }
             return (
               '<div class="ai-source-card' + (sIdx === 0 ? ' expanded' : '') + '">' +
               '  <div class="ai-source-head">' +
-              '    <span>📖 ' + escapeHtml(s.source || 'Tài liệu chuẩn') + (s.section ? ' — ' + escapeHtml(s.section) : '') + '</span>' +
+              '    <span>' + (s.image_url ? '🖼️ ' : '📖 ') + escapeHtml(s.source || 'Tài liệu chuẩn') + (s.section ? ' — ' + escapeHtml(s.section) : '') + '</span>' +
               '    <span class="ai-source-score">' + escapeHtml(scorePct) + '</span>' +
               '  </div>' +
-              '  <div class="ai-source-excerpt">' + escapeHtml((s.content || '').slice(0, 420)) + '</div>' +
+              '  <div class="ai-source-excerpt">' +
+              escapeHtml((s.content || '').slice(0, 420)) +
+              mediaHtml +
+              '  </div>' +
               '</div>'
             );
           }).join('') +
@@ -868,13 +887,15 @@
         state.ragStats = {
           total: data.total_records || 0,
           textCount: (data.collections && data.collections.qwen3_text) || 0,
-          codeCount: (data.collections && data.collections.jina_code) || 0,
+          codeCount: (data.collections && (data.collections.e5_protocols || data.collections.jina_code)) || 0,
+          imageCount: data.total_images || (data.collections && data.collections.book_images) || 0,
           status: data.status || 'ready'
         };
         renderHeader();
         if (el('aiStatTotal')) el('aiStatTotal').textContent = state.ragStats.total.toLocaleString();
         if (el('aiStatText')) el('aiStatText').textContent = state.ragStats.textCount.toLocaleString();
         if (el('aiStatCode')) el('aiStatCode').textContent = state.ragStats.codeCount.toLocaleString();
+        if (el('aiStatImages')) el('aiStatImages').textContent = state.ragStats.imageCount.toLocaleString();
       })
       .catch(function () {});
   }

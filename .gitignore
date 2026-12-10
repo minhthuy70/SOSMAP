@@ -9,6 +9,8 @@ __pycache__/
 .pytest_cache/
 .venv/
 .env
+backend/.env
+.local_keys/
 dataset-generation-scripts/output/*
 # Large GIS SQL files
 dataset-generation-scripts/resources/gis/exported/*.sql

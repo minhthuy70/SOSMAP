@@ -1,0 +1,212 @@
+{
+  "stats": {
+    "status": "ready",
+    "db_path": "D:\\DUANCANHAN\\SOSMAP\\SOSMAP\\data\\09_chromadb",
+    "total_records": 6903,
+    "total_images": 2171,
+    "collections": {
+      "qwen3_text": 1817,
+      "e5_protocols": 5086,
+      "book_images": 2171,
+      "jina_code": 5086
+    }
+  },
+  "vector_audit": {
+    "qwen3_text": {
+      "count": 1817,
+      "expected_dim": 1024,
+      "dim_errors": 0,
+      "nan_errors": 0,
+      "l2_errors": 0,
+      "passed": true
+    },
+    "e5_protocols": {
+      "count": 5086,
+      "expected_dim": 768,
+      "dim_errors": 0,
+      "nan_errors": 0,
+      "l2_errors": 0,
+      "passed": true
+    },
+    "book_images": {
+      "count": 2171,
+      "expected_dim": 1024,
+      "dim_errors": 0,
+      "nan_errors": 0,
+      "l2_errors": 0,
+      "passed": true
+    },
+    "text_id_collisions": 0
+  },
+  "retrieval_metrics": {
+    "queries": 20,
+    "hit_at_1": 0.95,
+    "hit_at_4": 1.0,
+    "mrr_at_4": 0.9667,
+    "category_accuracy_at_1": 1.0,
+    "avg_latency_ms": 29.79,
+    "image_retrieval_probe_hits": 2
+  },
+  "details": [
+    {
+      "id": "Q01",
+      "language": "vi",
+      "rel_rank": 1,
+      "top1_source": "tai-lieu-huong-dan-so-cap-cuu-ban-dau.md",
+      "top1_category": "03_so_cap_cuu_y_te",
+      "latency_ms": 359.56
+    },
+    {
+      "id": "Q02",
+      "language": "vi",
+      "rel_rank": 1,
+      "top1_source": "636-qd-byt-2025-tai-lieu-huan-luyen-so-cuu-cap-cuu-tai-noi-lam-viec_282202515.md",
+      "top1_category": "03_so_cap_cuu_y_te",
+      "latency_ms": 18.39
+    },
+    {
+      "id": "Q03",
+      "language": "vi",
+      "rel_rank": 1,
+      "top1_source": "tai-lieu-huong-dan-so_cuu_ban_dau_tntt_cua_hs_161202414.md",
+      "top1_category": "03_so_cap_cuu_y_te",
+      "latency_ms": 14.97
+    },
+    {
+      "id": "Q04",
+      "language": "vi",
+      "rel_rank": 1,
+      "top1_source": "tai-lieu-huong-dan-so-cap-cuu-ban-dau.md",
+      "top1_category": "03_so_cap_cuu_y_te",
+      "latency_ms": 11.15
+    },
+    {
+      "id": "Q05",
+      "language": "vi",
+      "rel_rank": 1,
+      "top1_source": "tai-lieu-huong-dan-so_cuu_ban_dau_tntt_cua_hs_161202414.md",
+      "top1_category": "03_so_cap_cuu_y_te",
+      "latency_ms": 38.94
+    },
+    {
+      "id": "Q06",
+      "language": "vi",
+      "rel_rank": 1,
+      "top1_source": "636-qd-byt-2025-tai-lieu-huan-luyen-so-cuu-cap-cuu-tai-noi-lam-viec_282202515.md",
+      "top1_category": "03_so_cap_cuu_y_te",
+      "latency_ms": 17.64
+    },
+    {
+      "id": "Q07",
+      "language": "vi",
+      "rel_rank": 1,
+      "top1_source": "tai-lieu-huong-dan-so_cuu_ban_dau_tntt_cua_hs_161202414.md",
+      "top1_category": "03_so_cap_cuu_y_te",
+      "latency_ms": 15.93
+    },
+    {
+      "id": "Q08",
+      "language": "vi",
+      "rel_rank": 1,
+      "top1_source": "tai-lieu-huong-dan-so_cuu_ban_dau_tntt_cua_hs_161202414.md",
+      "top1_category": "03_so_cap_cuu_y_te",
+      "latency_ms": 18.24
+    },
+    {
+      "id": "Q09",
+      "language": "vi",
+      "rel_rank": 1,
+      "top1_source": "luat55.md",
+      "top1_category": "05_luat_quy_chuan_vietnam",
+      "latency_ms": 15.79
+    },
+    {
+      "id": "Q10",
+      "language": "en",
+      "rel_rank": 1,
+      "top1_source": "home-fire-safety-poster-brochure-press.md",
+      "top1_category": "02_pccc_cuu_nan_cuu_ho",
+      "latency_ms": 3.45
+    },
+    {
+      "id": "Q11",
+      "language": "en",
+      "rel_rank": 1,
+      "top1_source": "home-fire-safety-poster-brochure-press.md",
+      "top1_category": "02_pccc_cuu_nan_cuu_ho",
+      "latency_ms": 3.84
+    },
+    {
+      "id": "Q12",
+      "language": "en",
+      "rel_rank": 3,
+      "top1_source": "home-fire-safety-poster-brochure-press.md",
+      "top1_category": "02_pccc_cuu_nan_cuu_ho",
+      "latency_ms": 2.69
+    },
+    {
+      "id": "Q13",
+      "language": "vi",
+      "rel_rank": 1,
+      "top1_source": "34-vbhn-bnnmt.md",
+      "top1_category": "01_phong_chong_thien_tai",
+      "latency_ms": 18.97
+    },
+    {
+      "id": "Q14",
+      "language": "vi",
+      "rel_rank": 1,
+      "top1_source": "132-vbhn-vpqh.signed.md",
+      "top1_category": "05_luat_quy_chuan_vietnam",
+      "latency_ms": 12.73
+    },
+    {
+      "id": "Q15",
+      "language": "en",
+      "rel_rank": 1,
+      "top1_source": "ready.gov_flood_hazard-info-sheet.md",
+      "top1_category": "01_phong_chong_thien_tai",
+      "latency_ms": 3.76
+    },
+    {
+      "id": "Q16",
+      "language": "en",
+      "rel_rank": 1,
+      "top1_source": "ready.gov_earthquake_hazard-info-sheet.md",
+      "top1_category": "01_phong_chong_thien_tai",
+      "latency_ms": 3.76
+    },
+    {
+      "id": "Q17",
+      "language": "vi",
+      "rel_rank": 1,
+      "top1_source": "55-vbhn-vpqh.md",
+      "top1_category": "04_an_toan_giao_thong",
+      "latency_ms": 16.51
+    },
+    {
+      "id": "Q18",
+      "language": "vi",
+      "rel_rank": 1,
+      "top1_source": "17-bgtvt.md",
+      "top1_category": "04_an_toan_giao_thong",
+      "latency_ms": 11.98
+    },
+    {
+      "id": "Q19",
+      "language": "en",
+      "rel_rank": 1,
+      "top1_source": "WHO_Guideline_Prevention_of_Drowning.md",
+      "top1_category": "03_so_cap_cuu_y_te",
+      "latency_ms": 4.06
+    },
+    {
+      "id": "Q20",
+      "language": "en",
+      "rel_rank": 1,
+      "top1_source": "IFRC_FirstAIdVision2030_EN_LR.md",
+      "top1_category": "03_so_cap_cuu_y_te",
+      "latency_ms": 3.4
+    }
+  ]
+}

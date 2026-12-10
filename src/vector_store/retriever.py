@@ -33,7 +33,48 @@ class RetrievalResult:
     similarity: float
     collection_name: str
     rrf_score: float = 0.0
+    rerank_score: Optional[float] = None
     final_score: float = 0.0
+
+
+def blend_rerank_and_rrf(
+    query: str,
+    candidates: Sequence[RetrievalResult],
+    reranker: Any,
+    top_k_rerank: int = 20,
+    reranker_weight: float = 0.85,
+    rrf_blend_weight: float = 0.15,
+    final_top_k: int = 4,
+) -> List[RetrievalResult]:
+    """Tái xếp hạng ứng viên bằng Cross-Encoder và trộn điểm với RRF đã chuẩn hóa."""
+    if not candidates or reranker is None:
+        return list(candidates)[:final_top_k]
+
+    pool = list(candidates[: max(top_k_rerank, final_top_k)])
+    pairs = [(query, c.document[:1500]) for c in pool]
+    logits = reranker.predict(pairs)
+    max_rrf = max((c.rrf_score or c.final_score or 1e-6) for c in pool)
+
+    scored: List[RetrievalResult] = []
+    for item, logit in zip(pool, logits):
+        prob = 1.0 / (1.0 + math.exp(-float(logit)))
+        rrf_norm = (item.rrf_score or item.final_score) / max(max_rrf, 1e-6)
+        blended = (reranker_weight * prob) + (rrf_blend_weight * rrf_norm)
+        scored.append(
+            RetrievalResult(
+                chunk_id=item.chunk_id,
+                document=item.document,
+                metadata=dict(item.metadata),
+                distance=item.distance,
+                similarity=item.similarity,
+                collection_name=item.collection_name,
+                rrf_score=item.rrf_score,
+                rerank_score=prob,
+                final_score=blended,
+            )
+        )
+    scored.sort(key=lambda x: -x.final_score)
+    return scored[:final_top_k]
 
 
 def weighted_rrf_fuse(

@@ -36,6 +36,8 @@ class Settings(BaseSettings):
     CHROMA_DB_DIR: str = "data/09_chromadb"
     MINERU_STATIC_DIR: str = "data/03_parser_outputs/mineru"
     ENABLE_LOCAL_QUERY_MODELS: bool = False
+    ENABLE_RERANKER: bool = False
+    RERANKER_MODEL: str = "BAAI/bge-reranker-v2-m3"
     RAG_TOP_K: int = 4
     RAG_RRF_K0: int = 40
 

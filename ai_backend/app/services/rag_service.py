@@ -22,7 +22,7 @@ if str(ROOT_DIR) not in sys.path:
 from app.core.config import settings
 from src.vector_store.chroma_manager import ChromaManager
 from src.vector_store.config import VectorStoreConfig
-from src.vector_store.retriever import ChromaRetriever, LexicalTfidfIndex, RetrievalResult, weighted_rrf_fuse
+from src.vector_store.retriever import ChromaRetriever, LexicalTfidfIndex, RetrievalResult, blend_rerank_and_rrf, weighted_rrf_fuse
 
 logger = logging.getLogger("SOSMAPRAGService")
 
@@ -88,10 +88,13 @@ class RAGService:
         self._e5_query_fn = e5_query_fn
         self._qwen_embedder = None
         self._e5_embedder = None
+        self._reranker = None
         self._db_lexical_index: Optional[LexicalTfidfIndex] = None
+        self._image_lexical_index: Optional[LexicalTfidfIndex] = None
 
     def reload_collections(self):
         self._db_lexical_index = None
+        self._image_lexical_index = None
         self.retriever._lexical_index = None
 
     def get_stats(self) -> Dict[str, Any]:
@@ -248,8 +251,18 @@ class RAGService:
                 ("lexical_tfidf", lex_hits, self.vs_config.lexical_weight),
             ],
             k0=k0,
-            top_k=top_k,
+            top_k=max(top_k, 16) if settings.ENABLE_RERANKER else top_k,
         )
+        if settings.ENABLE_RERANKER and fused:
+            try:
+                if self._reranker is None:
+                    from sentence_transformers import CrossEncoder
+
+                    self._reranker = CrossEncoder(settings.RERANKER_MODEL, max_length=384)
+                fused = blend_rerank_and_rrf(query, fused, self._reranker, top_k_rerank=len(fused), final_top_k=top_k)
+            except Exception as exc:
+                logger.warning("Cross-Encoder reranker unavailable (%s), keeping RRF ranking.", exc)
+                fused = fused[:top_k]
         return [self._to_frontend_chunk(idx, item) for idx, item in enumerate(fused, start=1)]
 
     def search_images(self, query: str, top_k: int = 2) -> List[Dict[str, Any]]:
@@ -259,11 +272,12 @@ class RAGService:
         qwen_vec, _ = self._encode_queries(expanded)
         hits = self.retriever.query_images(qwen_vec, top_k=top_k) if qwen_vec else []
         if not hits and self.vs_config.image_chunks_path.exists():
-            import json
+            if self._image_lexical_index is None:
+                import json
 
-            img_records = json.loads(self.vs_config.image_chunks_path.read_text(encoding="utf-8"))
-            idx = LexicalTfidfIndex(chunks=img_records)
-            hits = idx.search(expanded, top_k=top_k)
+                img_records = json.loads(self.vs_config.image_chunks_path.read_text(encoding="utf-8"))
+                self._image_lexical_index = LexicalTfidfIndex(chunks=img_records)
+            hits = self._image_lexical_index.search(expanded, top_k=top_k)
         return [self._to_frontend_chunk(i, h) for i, h in enumerate(hits, start=1)]
 
     @staticmethod

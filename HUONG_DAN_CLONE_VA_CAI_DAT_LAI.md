@@ -50,14 +50,14 @@ py -3.11 -m pip install -r ai_backend/requirements.txt
 
 ---
 
-## 5. Tạo/Khôi phục Kho Vector ChromaDB (Kaggle MinerU + GPU Embedding Pipeline)
-Repository chứa sẵn **72 PDF chính thống** (`data/01_original_documents/`) và trọn bộ code/notebook:
-- `notebooks/MinerU_Kaggle_2GPU_SOSMAP.ipynb` (Parse 72 PDF trên Kaggle 2×T4 GPU)
-- `scripts/preprocessing/` & `scripts/chunking/` (Làm sạch Markdown, kiểm định QA, chunking ngữ cảnh + image chunks)
-- `notebooks/Kaggle_Embedding_Pipeline_GPU.ipynb` (Nhúng Dual-Model Qwen3 1024-dim + Multilingual E5 768-dim + `book_images` trên Kaggle GPU)
-- `scripts/ingestion/` (Nạp offline JSONL vào ChromaDB `data/09_chromadb/`)
+## 5. Kho Vector ChromaDB (Đã nạp sẵn & Tùy chọn chạy lại trên Kaggle)
+Repository đã **lưu sẵn đầy đủ dữ liệu sau khi xử lý trên Kaggle GPU**:
+- `data/03_parser_outputs/mineru/`: Kết quả parse MinerU 2×T4 + hơn 2.100 hình ảnh minh họa (`/static/mineru`)
+- `data/06_rag_dataset/chunks/`: `all_chunks.json` + `image_chunks.json`
+- `data/08_rag_dataset/embeddings/`: Toàn bộ vector Qwen3 (1024-dim) & Multilingual E5 (768-dim)
+- `data/09_chromadb/`: Kho ChromaDB đã nạp sẵn (**9.074+ vectors**: `qwen3_text`, `e5_protocols`, `book_images`) — chỉ cần clone là AI Backend chạy ngay.
 
-👉 Xem hướng dẫn chi tiết từng bước tại **[HUONG_DAN_CHAY_KAGGLE_MINERU_RAG.md](HUONG_DAN_CHAY_KAGGLE_MINERU_RAG.md)**.
+👉 Nếu sau này bạn bổ sung PDF mới và muốn chạy lại toàn bộ pipeline trên Kaggle GPU, xem **[HUONG_DAN_CHAY_KAGGLE_MINERU_RAG.md](HUONG_DAN_CHAY_KAGGLE_MINERU_RAG.md)**.
 
 ---
 
@@ -87,5 +87,6 @@ docker compose up -d --build
 ## 7. Kiểm tra lại toàn bộ sau khi clone
 ```powershell
 node tests/ai-frontend.test.js
-py -3.11 -m pytest tests/test_sosmap_*.py -v
+py -3.11 -m pytest tests -v
+py -3.11 scripts/evaluation/evaluate_rag_retrieval.py
 ```
