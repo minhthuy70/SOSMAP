@@ -1,0 +1,2333 @@
+{
+  "pages": [
+    {
+      "page_idx": 0,
+      "blocks": [
+        {
+          "type": "header",
+          "bbox": [
+            0.628,
+            0.023,
+            0.889,
+            0.081
+          ],
+          "content": "World Health Organization"
+        },
+        {
+          "type": "doc_title",
+          "bbox": [
+            0.164,
+            0.189,
+            0.693,
+            0.248
+          ],
+          "level": 1,
+          "content": "Hidden depths"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.16,
+            0.261,
+            0.686,
+            0.326
+          ],
+          "content": "**The global investment case for drowning prevention**"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.07,
+            0.327,
+            1.0,
+            0.959
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_0_image_3.jpg"
+        }
+      ]
+    },
+    {
+      "page_idx": 1,
+      "blocks": [
+        {
+          "type": "text",
+          "bbox": [
+            0.091,
+            0.084,
+            0.496,
+            0.098
+          ],
+          "content": "**Hidden depths: the global investment case for drowning prevention**"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.091,
+            0.11,
+            0.362,
+            0.137
+          ],
+          "content": "**ISBN 978-92-4-007772-0 (electronic version) ISBN 978-92-4-007773-7 (print version)**"
+        },
+        {
+          "type": "doc_title",
+          "bbox": [
+            0.392,
+            0.15,
+            0.607,
+            0.163
+          ],
+          "level": 1,
+          "content": "© World Health Organization 2023"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.09,
+            0.172,
+            0.889,
+            0.2
+          ],
+          "content": "**Some rights reserved. This work is available under the Creative Commons Attribution-NonCommercial-ShareAlike 3.0 IGO licence (CC BY-NC-SA 3.0 IGO; https://creativecommons.org/licenses/by-nc-sa/3.0/igo).**"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.089,
+            0.215,
+            0.908,
+            0.294
+          ],
+          "content": "**Under the terms of this licence, you may copy, redistribute and adapt the work for non-commercial purposes, provided the work** is appropriately cited, as indicated below. In any use of this work, there should be no suggestion that WHO endorses any specioc **organization, products or services. The use of the WHO logo is not permitted. If you adapt the work, then you must license your work under the same or equivalent Creative Commons licence. If you create a translation of this work, you should add the following disclaimer along with the suggested citation: <This translation was not created by the World Health Organization (WHO). WHO is not responsible for the content or accuracy of this translation. The original English edition shall be the binding and authentic edition=.**"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.089,
+            0.305,
+            0.876,
+            0.332
+          ],
+          "content": "**Any mediation relating to disputes arising under the licence shall be conducted in accordance with the mediation rules of the World Intellectual Property Organization (http://www.wipo.int/amc/en/mediation/rules/).**"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.09,
+            0.344,
+            0.872,
+            0.37
+          ],
+          "content": "**Suggested citation. Hidden depths: the global investment case for drowning prevention. Geneva: World Health Organization; 2023. Licence:** [**CC BY-NC-SA 3.0 IGO.**](https://creativecommons.org/licenses/by-nc-sa/3.0/igo)"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.091,
+            0.386,
+            0.622,
+            0.4
+          ],
+          "content": "**Cataloguing-in-Publication (CIP) data. CIP data are available at http://apps.who.int/iris.**"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.09,
+            0.409,
+            0.906,
+            0.437
+          ],
+          "content": "**Sales, rights and licensing. To purchase WHO publications, see http://apps.who.int/bookorders. To submit requests for commercial use and queries on rights and licensing, see https://www.who.int/copyright.**"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.09,
+            0.452,
+            0.901,
+            0.491
+          ],
+          "content": "**Third-party materials.** If you wish to reuse material from this work that is attributed to a third party, such as tables, ogures or images, it **is your responsibility to determine whether permission is needed for that reuse and to obtain permission from the copyright holder. The risk of claims resulting from infringement of any third-party-owned component in the work rests solely with the user.**"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.089,
+            0.502,
+            0.885,
+            0.556
+          ],
+          "content": "**General disclaimers. The designations employed and the presentation of the material in this publication do not imply the expression of any opinion whatsoever on the part of WHO concerning the legal status of any country, territory, city or area or of its authorities, or concerning the delimitation of its frontiers or boundaries. Dotted and dashed lines on maps represent approximate border lines for which there may not yet be full agreement.**"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.089,
+            0.571,
+            0.878,
+            0.61
+          ],
+          "content": "The mention of specioc companies or of certain manufacturers9 products does not imply that they are endorsed or recommended **by WHO in preference to others of a similar nature that are not mentioned. Errors and omissions excepted, the names of proprietary products are distinguished by initial capital letters.**"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.089,
+            0.621,
+            0.907,
+            0.662
+          ],
+          "content": "**All reasonable precautions have been taken by WHO to verify the information contained in this publication. However, the published material is being distributed without warranty of any kind, either expressed or implied. The responsibility for the interpretation and use of the material lies with the reader. In no event shall WHO be liable for damages arising from its use.**"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.089,
+            0.673,
+            0.901,
+            0.714
+          ],
+          "content": "Photo credits: Cover page and pages iii, 8 and 11 photos: © RNLI/Zackary Canepari. Page iv photo © RNLI/Poulomi Basu. Page 2 photo © unsplash/Devon Daniel. Page 6 and 7 photos © unsplash/Dana Cristea. Page 10 photo © unsplash/ Mutzii Ii. Page 12 photo © unsplash/Kevin Paes."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.091,
+            0.729,
+            0.341,
+            0.743
+          ],
+          "content": "**Design and layout by Phoenix Design Aid**"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.091,
+            0.756,
+            0.218,
+            0.769
+          ],
+          "level": 2,
+          "content": "Acknowledgements"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.09,
+            0.779,
+            0.856,
+            0.805
+          ],
+          "content": "**The World Health Organization (WHO) acknowledges with thanks all those who contributed to the preparation of this document. Particular thanks are due to the following people, who helped to bring the document to fruition:**"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.091,
+            0.821,
+            0.784,
+            0.835
+          ],
+          "content": "**Etienne Krug, Director of the Social Determinants of Health Department, who oversaw the creation of the document.**"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.091,
+            0.847,
+            0.452,
+            0.86
+          ],
+          "content": "**Data analysis: Robert Totanes and Nnachebe Michael Onah**"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.091,
+            0.873,
+            0.556,
+            0.887
+          ],
+          "content": "**Writer: Angela Burton; with contributions from Jin Ni and Susannah Robinson**"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.091,
+            0.9,
+            0.723,
+            0.913
+          ],
+          "content": "**WHO reviewers: David Meddings, Caroline Lukaszyk, Tamitza Toroyan, Laura Sminkey and Virginia Arnold**"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.091,
+            0.925,
+            0.667,
+            0.939
+          ],
+          "content": "**This document has been made possible through funding provided by Bloomberg Philanthropies.**"
+        }
+      ]
+    },
+    {
+      "page_idx": 2,
+      "blocks": [
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.091,
+            0.067,
+            0.866,
+            0.138
+          ],
+          "level": 2,
+          "content": "Key statistics: benefits of scaling up drowning prevention measures"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.089,
+            0.153,
+            0.859,
+            0.243
+          ],
+          "content": "Scaling up investment for two drowning prevention measures 3 day-care for pre-school children and teaching school-age children basic swimming skills<sup>1</sup> 3 could help protect millions of young lives in countries with high rates of drowning."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.139,
+            0.273,
+            0.509,
+            0.33
+          ],
+          "content": "**BY 2050, INCREASING INVESTMENT FOR DROWNING PREVENTION MEASURES IN HIGH-BURDEN COUNTRIES**<strong><sup>2</sup></strong> **COULD:**"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.197,
+            0.409,
+            0.449,
+            0.451
+          ],
+          "content": "**SAVE THE LIVES OF OVER 774 000 CHILDREN**"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.286,
+            0.459,
+            0.362,
+            0.51
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_2_image_4.jpg"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.178,
+            0.519,
+            0.469,
+            0.582
+          ],
+          "content": "**PREVENT ALMOST 1 MILLION NONFATAL CHILD DROWNINGS**"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.141,
+            0.602,
+            0.507,
+            0.682
+          ],
+          "content": "**PREVENT 178 000 NONFATAL CHILD DROWNING VICTIMS SUSTAINING SEVERE, LIFE-LIMITING INJURIES**"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.29,
+            0.693,
+            0.357,
+            0.74
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_2_image_7.jpg"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.17,
+            0.748,
+            0.476,
+            0.821
+          ],
+          "content": "**AVERT MORE THAN US\\$ 400 BILLION IN POTENTIAL ECONOMIC COSTS OF PREMATURE DEATHS AND MORBIDITY**"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.29,
+            0.838,
+            0.362,
+            0.895
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_2_image_9.jpg"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.149,
+            0.902,
+            0.499,
+            0.959
+          ],
+          "content": "**CUMULATIVELY PROVIDE BENEFITS VALUED AT AROUND US\\$ 9 FOR EACH US\\$ 1 INVESTED**"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.705,
+            0.838,
+            0.966,
+            0.964
+          ],
+          "content": "As described and deoned in the **WHO guideline on the prevention of drowning through provision of day-care, and basic swimming and water safety skills (1). The analysis for this report includes 50 low- and middle-income countries (LMICs) with the highest drowning burden, estimated through a composite index detailed in the** [**Web Annex.**](https://apps.who.int/iris/bitstream/handle/10665/371686/9789240077744-eng.pdf)"
+        }
+      ]
+    },
+    {
+      "page_idx": 3,
+      "blocks": [
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.091,
+            0.087,
+            0.291,
+            0.119
+          ],
+          "level": 2,
+          "content": "Foreword"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.212,
+            0.19,
+            0.909,
+            0.281
+          ],
+          "content": "**Drowning inevitably means the abrupt and tragic loss of a loved one: an infant son or daughter, a parent providing for their family, a much-loved relative. And when many** people drown at once, such as in noods or ferry disasters, entire communities are **shattered. The toll taken by this preventable killer is relentless and high. Yet despite this, it is also hidden. Drowning remains a neglected public health issue.**"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.213,
+            0.297,
+            0.883,
+            0.369
+          ],
+          "content": "**Most victims of drowning are young children. This fact alone should act as an urgent** spur to action. But in addition 3 for the orst time on a global scale 3 this report also **shows the clear economic returns from implementing effective drowning prevention strategies.**"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.213,
+            0.386,
+            0.879,
+            0.476
+          ],
+          "content": "**There are several evidence-based interventions to prevent drowning. This report examines two of these interventions with good evidence of cost3effectiveness and** onds healthy returns on investment in a large majority of countries analysed. These **interventions are providing day-care for pre-school children and teaching school-age children basic swimming skills.**"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.212,
+            0.493,
+            0.907,
+            0.584
+          ],
+          "content": "**Investing in drowning prevention has never been more important, nor the economic returns from investments better understood. Each year almost 236 000 deaths are caused by drowning, but many of these could be averted by scaling interventions to** cover even just 50% of the populations in countries with a high drowning burden. What9s more, these estimates are conservative: the beneots could be even greater."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.212,
+            0.6,
+            0.894,
+            0.673
+          ],
+          "content": "**Investing in and promoting the two evidence-based measures in this report could** signiocantly reduce the human and economic losses caused by drowning. We hope our ondings will shine a light on this neglected area of public health and enable policy**makers, leaders and donors worldwide to make a strong case for action.**"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.213,
+            0.707,
+            0.521,
+            0.779
+          ],
+          "content": "**Dr Ailan Li Assistant Director-General Division of UHC/Healthier Populations World Health Organization**"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.0,
+            0.806,
+            0.999,
+            1.0
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_3_image_7.jpg"
+        }
+      ]
+    },
+    {
+      "page_idx": 4,
+      "blocks": [
+        {
+          "type": "doc_title",
+          "bbox": [
+            0.092,
+            0.086,
+            0.799,
+            0.153
+          ],
+          "level": 1,
+          "content": "FIVE REASONS WHY DROWNING DEMANDS GREATER ACTION"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.212,
+            0.209,
+            0.895,
+            0.317
+          ],
+          "content": "**Every year almost 236 000 people lose their lives to drowning. The overwhelming majority of these deaths (91%) occur in low- and middle-income countries. The human, social and economic toll of these losses is intolerably high and entirely preventable.**"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.214,
+            0.351,
+            0.547,
+            0.367
+          ],
+          "level": 2,
+          "content": "1. Most victims are young children"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.213,
+            0.369,
+            0.885,
+            0.459
+          ],
+          "content": "**The statistics tell a story of heart-breaking loss: most victims are children. In eight** countries within the WHO African Region, at least 70% of drowning deaths from 2020 to 2050 are projected to be among children aged 139 years.<sup>3</sup> **In at least 14 more countries, children in the same age group are expected to comprise over half of drowning deaths in the same period.**"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.212,
+            0.476,
+            0.906,
+            0.566
+          ],
+          "content": "**A deeper look at the statistics reveals that globally, some of the highest drowning rates occur among children aged 9 years and younger (2). In many countries in the South-**East Asia Region and the Western Pacioc Region, drowning is one of the leading causes **of death for very young children, and in a considerable number of countries it is the leading cause of death among all children up to the age of 14 years.**"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.213,
+            0.582,
+            0.904,
+            0.637
+          ],
+          "content": "**Worldwide, drowning is the sixth leading cause of death for those aged 5314 years, and in four of the six WHO regions, drowning is one of the top 10 causes of death among people younger than 25 years (2).**"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.214,
+            0.671,
+            0.86,
+            0.688
+          ],
+          "level": 2,
+          "content": "Many survivors endure lifelong impacts on their health and well-being"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.213,
+            0.69,
+            0.889,
+            0.743
+          ],
+          "content": "**Those who survive drowning are sometimes left with catastrophic brain damage and long-term disability. This can create a potentially overwhelming challenge of care and** onancial cost for their families 3 particularly in high-burden countries."
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.214,
+            0.779,
+            0.53,
+            0.795
+          ],
+          "level": 2,
+          "content": "3. Many incidents go unreported"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.213,
+            0.796,
+            0.904,
+            0.904
+          ],
+          "content": "Deaths in nood-related disasters are overwhelmingly due to drowning, but these deaths **are often not registered as drowning deaths. This can also apply to deaths following accidents arising from transport on water. Finally, many drowning victims never reach a medical facility where their death could have been recorded. The rapid burial of drowning victims (for cultural reasons) is another cause of many deaths from drowning going unreported.**"
+        },
+        {
+          "type": "page_footnote",
+          "bbox": [
+            0.214,
+            0.922,
+            0.51,
+            0.937
+          ],
+          "content": "3 Based on analyses performed for this report"
+        },
+        {
+          "type": "page_number",
+          "bbox": [
+            0.893,
+            0.962,
+            0.906,
+            0.975
+          ],
+          "content": "1"
+        }
+      ]
+    },
+    {
+      "page_idx": 5,
+      "blocks": [
+        {
+          "type": "image",
+          "bbox": [
+            0.0,
+            0.003,
+            1.0,
+            0.329
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_5_image_0.jpg"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.214,
+            0.369,
+            0.612,
+            0.385
+          ],
+          "level": 2,
+          "content": "4. The true scale of drowning is not known"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.213,
+            0.387,
+            0.895,
+            0.494
+          ],
+          "content": "**Drowning statistics likely underestimate the true scale of the problem in many settings where drownings occur. Even where reliable surveillance data do exist, cause-of-death** categories mean drowning deaths from disasters (such as noods), transport-related **deaths on water (including where vessels carrying migrants, refugees and stateless people capsize) and intentional drowning deaths (suicides or homicides) are not recorded as cases of drowning.**"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.213,
+            0.511,
+            0.858,
+            0.582
+          ],
+          "content": "**Data from high-income countries suggest such categorization can result in** underrepresentation of the full drowning toll by up to 50% (**3). This lack of data on drowning contributes to a vicious circle of inadequate national and international attention to the scale of the problem.**"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.215,
+            0.618,
+            0.507,
+            0.634
+          ],
+          "level": 2,
+          "content": "5. Drowning is an equity issue"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.213,
+            0.637,
+            0.904,
+            0.743
+          ],
+          "content": "**Drowning is exacerbating health and socioeconomic inequalities. Poorer communities in all countries generally bear the greatest burden in terms of lives lost and economic pressures, while having the least resources available to improve the safety of their immediate environments. Drowning is also a development issue, with some countries** losing the equivalent of about 3% of their annual Gross Domestic Product (GDP) to fatal **and nonfatal drownings.**<strong><sup>4</sup></strong>"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.24,
+            0.785,
+            0.357,
+            0.869
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_5_image_6.jpg"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.371,
+            0.786,
+            0.825,
+            0.87
+          ],
+          "content": "**The first United Nations General Assembly resolution on global drowning prevention, adopted in April 2021 (4), put the need for better understanding of drowning and how to reduce it at the forefront of Sustainable Development Goal (SDG) 10: reduce inequality within and among countries.**"
+        },
+        {
+          "type": "page_footnote",
+          "bbox": [
+            0.214,
+            0.922,
+            0.508,
+            0.936
+          ],
+          "content": "4 Based on analyses performed for this report"
+        },
+        {
+          "type": "page_number",
+          "bbox": [
+            0.093,
+            0.962,
+            0.107,
+            0.974
+          ],
+          "content": "2"
+        }
+      ]
+    },
+    {
+      "page_idx": 6,
+      "blocks": [
+        {
+          "type": "doc_title",
+          "bbox": [
+            0.091,
+            0.086,
+            0.774,
+            0.153
+          ],
+          "level": 1,
+          "content": "COST3EFFECTIVE STRATEGIES TO PREVENT DROWNING"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.213,
+            0.209,
+            0.903,
+            0.297
+          ],
+          "content": "**This report presents the investment case for two interventions in 50 high-burden countries: providing day-care for children under 6 years of age and teaching basic swimming skills and water safety to children aged 6 years or older (1).**"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.213,
+            0.315,
+            0.901,
+            0.405
+          ],
+          "content": "These two drowning prevention interventions are the orst for which cost3effectiveness **analyses have been done (5,6). There are additional drowning prevention interventions and strategies outlined in the WHO Global report on drowning: preventing a leading killer (7; see Box 1). While these other interventions have a strong evidence base, their cost3 effectiveness analyses are not yet available.**"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.214,
+            0.44,
+            0.836,
+            0.474
+          ],
+          "level": 2,
+          "content": "Provide safe places away from water for pre-school children, with capable childcare"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.213,
+            0.476,
+            0.891,
+            0.549
+          ],
+          "content": "**Why? Globally, children aged 134 years are the most vulnerable to drowning as they can fall into open sources of water from which they cannot get out. Lack of parental awareness of childhood drowning and how to prevent it, inadequate supervision and extensive exposure to water are the main risk factors for drowning in this age group (8).**"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.213,
+            0.565,
+            0.901,
+            0.673
+          ],
+          "content": "**In low- and middle-income countries, drowning in this age group tends to be closely** associated with lapses in adult supervision during parents9 and guardians9 busy hours, **when they are doing housework or other daily tasks. Community-based institutional supervision of children during the hours when they are most likely to drown is therefore an important way to protect them from drowning. It can also help ensure older children do not lose out on their education through having to supervise younger siblings.**"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.213,
+            0.707,
+            0.888,
+            0.741
+          ],
+          "level": 2,
+          "content": "Provide basic swimming skills and water safety training to children aged 6 years or older"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.213,
+            0.743,
+            0.903,
+            0.815
+          ],
+          "content": "**Why? Drowning is a leading cause of child death in countries of all income levels, but the burden is largely in low- and middle-income countries, which account for over 91% of child drowning globally (2). This has led to increased interest in teaching swimming skills and water safety as a way to prevent drowning.**"
+        },
+        {
+          "type": "page_number",
+          "bbox": [
+            0.892,
+            0.962,
+            0.906,
+            0.975
+          ],
+          "content": "3"
+        }
+      ]
+    },
+    {
+      "page_idx": 7,
+      "blocks": [
+        {
+          "type": "text",
+          "bbox": [
+            0.213,
+            0.083,
+            0.897,
+            0.174
+          ],
+          "content": "**Teaching a child to swim can be hazardous if not done safely. Recognizing this, highincome countries have developed formal programmes to teach children swimming** that are often supported by governments, reinforced by school curricula, certioed by **appropriate bodies, taught by trained and accredited instructors, evaluated for learning effectiveness, and tested for safety.**"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.213,
+            0.19,
+            0.897,
+            0.263
+          ],
+          "content": "**In general, children taking part are aged 6 years or older, screened for risks (such as epilepsy, asthma, disability) and taught in clean, clear, shallow water, with highly visible boundaries. Swimming is taught as one component of a programme including water safety and safe rescue, and knowledge and attitudes to water.**<strong><sup>5</sup></strong>"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.213,
+            0.279,
+            0.897,
+            0.315
+          ],
+          "content": "**However, these programs are not often prioritized for implementation in countries with fewer resources.**"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.242,
+            0.356,
+            0.516,
+            0.375
+          ],
+          "level": 2,
+          "content": "Box 1. How to prevent drowning"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.239,
+            0.393,
+            0.881,
+            0.855
+          ],
+          "content": "**Practical, evidence-based ways to prevent drowning are outlined in the WHO Global report on drowning: preventing a leading killer (7). These may be categorized as** community-based action, appropriate policies and legislation, and research that reones best practice and identioes new ways to protect people. Identioed interventions and **strategies have worked in high-income countries and some low- and middle-income countries, and scaling them up could prevent many deaths. WHO9s 10 evidence-based actions to prevent drowning are as follows: Community-based action: 1. Teach school-age children basic swimming, water safety and safe rescue skills. 2. Train bystanders in safe rescue and resuscitation.** 3. Install barriers controlling access to water. **4. Provide safe places (e.g. a crèche) away from water for pre-school children, with capable child care. 5. Strengthen public awareness and highlight children9s vulnerability to drowning. Effective policies and legislation 6. Set and enforce safe boating, shipping and ferry regulations.** 7. Build resilience and manage nood risks and other hazards locally and nationally. 8. Coordinate drowning prevention efforts with the work of other sectors and agendas **e.g. providing safe water and sanitation. 9. Develop a national water safety plan. Further research 10. Address priority research questions with well-designed studies.**"
+        },
+        {
+          "type": "page_footnote",
+          "bbox": [
+            0.215,
+            0.897,
+            0.894,
+            0.937
+          ],
+          "content": "5 In low- and middle-income countries, conditions such as malnutrition, birth injury with physical and/or mental disability, asthma and epilepsy are common before the age of 6 years and are hard to screen for in these settings. This makes assessing safety for learning to swim even more challenging."
+        },
+        {
+          "type": "page_number",
+          "bbox": [
+            0.093,
+            0.962,
+            0.106,
+            0.974
+          ],
+          "content": "4"
+        }
+      ]
+    },
+    {
+      "page_idx": 8,
+      "blocks": [
+        {
+          "type": "doc_title",
+          "bbox": [
+            0.091,
+            0.086,
+            0.712,
+            0.153
+          ],
+          "level": 1,
+          "content": "WHAT IF WE CONTINUE WITH BUSINESS AS USUAL?"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.212,
+            0.209,
+            0.903,
+            0.338
+          ],
+          "content": "**Conservative estimates of the costs of inaction on drowning between now and 2050 can be made based on what we already know about the world9s drowning prevention efforts, strengthened by data collated for this report. A full description of the methodology for the analysis can be found in the** [**Web Annex.**](https://apps.who.int/iris/bitstream/handle/10665/371686/9789240077744-eng.pdf)"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.214,
+            0.368,
+            0.706,
+            0.385
+          ],
+          "content": "**Costs of inaction: 7.2 million deaths and US\\$ 4 trillion lost**"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.214,
+            0.386,
+            0.901,
+            0.422
+          ],
+          "content": "**In terms of the human costs, if drowning prevention investment continues at its current inadequate level, by 2050:**"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.215,
+            0.44,
+            0.677,
+            0.457
+          ],
+          "content": "**over 7.2 million people, mainly children, could die; and**"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.215,
+            0.458,
+            0.884,
+            0.494
+          ],
+          "content": "**almost 19.1 million people could survive nonfatal drowning incidents but sustain** injuries so severe that around 3.4 million will be left with long-term disabilities."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.214,
+            0.529,
+            0.551,
+            0.547
+          ],
+          "content": "**In terms of the economic burden, by 2050:**"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.215,
+            0.564,
+            0.865,
+            0.617
+          ],
+          "content": "**fatal and nonfatal drowning incidents could generate total economic losses of about US\\$ 4 trillion, or an average of US\\$ 133 billion annually in high-burden countries**"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.213,
+            0.636,
+            0.846,
+            0.69
+          ],
+          "content": "**Country estimates of annual economic losses associated with drowning show a substantial burden. Analyses for this report reveal that on average, high-burden** countries lose the equivalent of around 1% of their 2020 GDP due to drowning."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.213,
+            0.707,
+            0.902,
+            0.779
+          ],
+          "content": "These ogures represent a tremendous health and economic burden that have remained **hidden thus far, particularly for low- and middle-income countries. Drowning exacts** a heavy toll that demands more attention, requiring a signiocant global scale-up in **investment to prevent it.**"
+        },
+        {
+          "type": "page_number",
+          "bbox": [
+            0.893,
+            0.962,
+            0.907,
+            0.975
+          ],
+          "content": "5"
+        }
+      ]
+    },
+    {
+      "page_idx": 9,
+      "blocks": [
+        {
+          "type": "doc_title",
+          "bbox": [
+            0.09,
+            0.086,
+            0.692,
+            0.156
+          ],
+          "level": 1,
+          "content": "WHAT CAN BE ACHIEVED WITH MORE INVESTMENT?"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.212,
+            0.227,
+            0.909,
+            0.357
+          ],
+          "content": "**Scaling up investment in the two drowning prevention interventions analysed in this report will have a positive impact in terms of lives saved, cases of severe child disability avoided** and economic beneots. The health outcomes and returns on **investment for high-burden low- and middle-income countries are as follows.**"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.213,
+            0.385,
+            0.859,
+            0.421
+          ],
+          "content": "**Lives saved: 774 000 child deaths averted and 178 000 cases of severe child disability avoided**"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.213,
+            0.422,
+            0.909,
+            0.53
+          ],
+          "content": "**Scaling-up investment to cover half the target population across the high-burden countries would prevent considerable numbers of fatal and nonfatal drownings (Fig. 1). The two interventions combined could prevent about 774 000 fatal drownings in children aged 139 years and about 993 000 nonfatal drowning incidents in the same age group, of which about 178 000 cases would potentially have resulted in severe longterm disabilities.**"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.212,
+            0.546,
+            0.901,
+            0.619
+          ],
+          "content": "**Looking at each intervention, providing basic swimming and water safety skills training could prevent about 238 000 fatal and 549 000 nonfatal drownings by 2050, while providing day-care could prevent about 536 000 drowning deaths and 444 000 nonfatal drownings by 2050.**"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.001,
+            0.667,
+            0.998,
+            1.0
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_9_image_5.jpg"
+        }
+      ]
+    },
+    {
+      "page_idx": 10,
+      "blocks": [
+        {
+          "type": "text",
+          "bbox": [
+            0.213,
+            0.118,
+            0.857,
+            0.174
+          ],
+          "content": "**The greatest potential for the prevention of fatal and nonfatal drownings from implementing both interventions is predicted to be in India, China, Nigeria and the Democratic Republic of the Congo.**"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.213,
+            0.225,
+            0.795,
+            0.262
+          ],
+          "content": "Fig. 1. Summary of health impact from scaling up drowning prevention interventions, high-burden countries, 202032050"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.264,
+            0.291,
+            0.501,
+            0.309
+          ],
+          "content": "Fatal drowning cases averted"
+        },
+        {
+          "type": "chart",
+          "bbox": [
+            0.219,
+            0.319,
+            0.542,
+            0.621
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [
+            {
+              "bbox": [
+                0.608,
+                0.29,
+                0.875,
+                0.309
+              ],
+              "content": "Nonfatal drowning cases averted"
+            }
+          ],
+          "image_source": "images/page_10_chart_3.jpg"
+        },
+        {
+          "type": "chart",
+          "bbox": [
+            0.554,
+            0.318,
+            0.922,
+            0.62
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_10_chart_5.jpg"
+        },
+        {
+          "type": "footer",
+          "bbox": [
+            0.117,
+            0.906,
+            0.255,
+            0.94
+          ],
+          "content": ""
+        },
+        {
+          "type": "page_number",
+          "bbox": [
+            0.891,
+            0.961,
+            0.909,
+            0.975
+          ],
+          "content": "7"
+        }
+      ]
+    },
+    {
+      "page_idx": 11,
+      "blocks": [
+        {
+          "type": "text",
+          "bbox": [
+            0.242,
+            0.092,
+            0.859,
+            0.128
+          ],
+          "content": "**Box 2. Drowning prevention in action: day-care prevents drowning deaths in Bangladesh**"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.242,
+            0.149,
+            0.88,
+            0.229
+          ],
+          "content": "In Bangladesh, 40 children drown every day.a In response, the Royal National Lifeboat Institution (RNLI) is working with the Centre for Injury Prevention and Research, **Bangladesh, to keep pre-school children safe by supporting village crèches during peak drowning times of day and by training the women who run the crèches in vital life-saving skills.**"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.242,
+            0.236,
+            0.875,
+            0.363
+          ],
+          "content": "Rima Akter lives in Barishal in rural Bangladesh, where child drowning deaths are three times the national average. Rima runs a crèche (or Anchal as they are called locally) in her village. Having learned vital cardio-pulmonary resuscitation (CPR) as part of her **training, she was able to save the life of her own 3-year-old son, Tawhidul, when he fell** into a pond in 2017 and lost consciousness. Rima, having received her CPR training just a month before, says: <If I hadn9t got my CPR training, I don9t know what would have happened, maybe by the time he reached hospital he would have died. I can9t even think **of that situation.=**"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.242,
+            0.37,
+            0.875,
+            0.418
+          ],
+          "content": "Thousands of women are now involved in running the crèches in Barishal. In 2019 **almost 9000 children regularly attended community-operated crèches supported by the** RNLI."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.242,
+            0.426,
+            0.878,
+            0.491
+          ],
+          "content": "<The Anchal is very important for this village, if it wasn9t here the children would often drown and casualties would be much more,= says Rima. <Mothers now feel conodent the children are safe 3 the children are not only safe from injury, they also get to learn a lot **more things.=**"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.244,
+            0.5,
+            0.4,
+            0.516
+          ],
+          "content": "<sup>a</sup>Country-reported ogure."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.243,
+            0.519,
+            0.681,
+            0.536
+          ],
+          "content": "**Source: reproduced with the permission of the publisher from reference 9.**"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.197,
+            0.648,
+            0.868,
+            0.718
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_11_image_7.jpg"
+        },
+        {
+          "type": "page_number",
+          "bbox": [
+            0.093,
+            0.962,
+            0.107,
+            0.975
+          ],
+          "content": "8"
+        }
+      ]
+    },
+    {
+      "page_idx": 12,
+      "blocks": [
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.214,
+            0.118,
+            0.891,
+            0.154
+          ],
+          "level": 2,
+          "content": "Economic beneots: US\\$ 435 billion in averted losses over 30 years, equivalent to US\\$ 14 billion losses averted annually"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.213,
+            0.155,
+            0.898,
+            0.209
+          ],
+          "content": "**The averted fatal and nonfatal drownings cumulatively add up to substantial savings in future economic burden, through prevented economic losses from premature deaths** and severe injury to survivors."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.213,
+            0.225,
+            0.886,
+            0.263
+          ],
+          "content": "**The two interventions could reduce losses by approximately US\\$ 435 billion, or about US\\$ 14 billion each year in high-burden countries (Fig. 2).**"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.213,
+            0.279,
+            0.891,
+            0.316
+          ],
+          "content": "**The largest economic impact from scaling up both interventions are expected to be in China, followed by India, and Nigeria.**"
+        },
+        {
+          "type": "chart",
+          "bbox": [
+            0.232,
+            0.403,
+            0.867,
+            0.665
+          ],
+          "content": "",
+          "captions": [
+            {
+              "bbox": [
+                0.213,
+                0.35,
+                0.843,
+                0.387
+              ],
+              "content": "Fig. 2. Cumulative intervention costs and economic beneots from scaling up drowning prevention interventions, high-burden countries, 202032050"
+            }
+          ],
+          "footnotes": [],
+          "image_source": "images/page_12_chart_5.jpg"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.286,
+            0.791,
+            0.833,
+            0.888
+          ],
+          "content": "**Investing in and promoting the two evidencebased measures in this report could significantly reduce the human and economic losses caused by drowning.**"
+        },
+        {
+          "type": "page_number",
+          "bbox": [
+            0.893,
+            0.962,
+            0.906,
+            0.975
+          ],
+          "content": "9"
+        }
+      ]
+    },
+    {
+      "page_idx": 13,
+      "blocks": [
+        {
+          "type": "page_number",
+          "bbox": [
+            0.091,
+            0.96,
+            0.118,
+            0.978
+          ],
+          "content": "10"
+        },
+        {
+          "type": "doc_title",
+          "bbox": [
+            0.09,
+            0.085,
+            0.603,
+            0.227
+          ],
+          "level": 1,
+          "content": "WHAT ARE THE COSTS TO IMPLEMENT THESE LIFE-SAVING INTERVENTIONS?"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.212,
+            0.267,
+            0.907,
+            0.355
+          ],
+          "content": "**The initial estimated cost to implement the basic swimming and water safety skills intervention is US\\$ 16.66 for each participating child, while the day-care intervention is estimated to cost US\\$ 26.34 per participating child.**"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.213,
+            0.368,
+            0.902,
+            0.46
+          ],
+          "content": "**Modelling an ambitious scale-up scenario that immediately covers half of all children** in the identioed high-burden countries, implementing both interventions would cost **about US\\$ 50 billion dollars to maintain that coverage level over the next three decades (the total cost for the day-care intervention would be US\\$ 33 billion and teaching basic swimming and water safety skills would cost US\\$ 17 billion) (Fig. 2).**"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.212,
+            0.475,
+            0.881,
+            0.549
+          ],
+          "content": "**While these may seem considerable, the actual additional costs could be lower if existing facilities for day-care or teaching basic swimming skills were not accounted** for in the baseline scenario. Taking advantage of efociencies from streamlining **programmes could also help lower costs (see Box 3).**"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.001,
+            0.607,
+            1.0,
+            1.0
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_13_image_5.jpg"
+        }
+      ]
+    },
+    {
+      "page_idx": 14,
+      "blocks": [
+        {
+          "type": "text",
+          "bbox": [
+            0.241,
+            0.091,
+            0.806,
+            0.13
+          ],
+          "content": "**Box 3. Drowning prevention in action: swimming-skills programme reaches high-burden communities in South Africa**"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.241,
+            0.147,
+            0.851,
+            0.199
+          ],
+          "content": "The National Sea Rescue Institute (NSRI) in South Africa launched its Survival **Swimming Programme in 2019. Four years later, it is expanding and becoming more cost-effective, thanks to partnerships with local government.**"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.241,
+            0.205,
+            0.872,
+            0.271
+          ],
+          "content": "The City of Cape Town9s Recreation and Parks Department invested approximately **97 000 rand (US\\$ 6700) to establish the programme, which is now providing free swimming-skills lessons in 24 locations across the Western Cape 3 the region with the fourth highest drowning rate in the country.**"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.241,
+            0.277,
+            0.875,
+            0.389
+          ],
+          "content": "<Only 15% of South Africans can swim,= explains Dr Jill Fortuin, Executive Director of Drowning Prevention at the NSRI. <This is the result of social and economic factors that can innuence certain population groups not being able to swim, as well as a lack **of infrastructure in particular places, and the long-term impacts of apartheid. These drivers, together with WHO9s framework for drowning prevention, are the key motivating** factors in NSRI9s drive to improve swimming skills and decrease the incidence of **drowning in South Africa.=**"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.241,
+            0.396,
+            0.881,
+            0.493
+          ],
+          "content": "The programme has expanded since its inception, growing from just seven volunteer **instructors providing 20-minute lessons in 2019 to 55 volunteer instructors and 17 professional instructors providing lessons lasting 30345 minutes. The number of** lessons taught has also increased, from just over 150 in 2019 to over 13 500 in 2022. And costs per lesson have fallen from R74 (US\\$ 5) in 2019 to R54 (US\\$ 3) in 2022 as the **programme has been streamlined and made more cost-effective.**"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.24,
+            0.498,
+            0.866,
+            0.579
+          ],
+          "content": "<Our main aim is to leave the kids with water safety knowledge and survival swimming skills,= Jill says. <If children fall in the water, they should be able to get themselves to **safety. We are expanding rapidly in the Western Cape, though this is dependent on the willingness of facility managers to participate, as well as patrons and surrounding schools.=**"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.0,
+            0.634,
+            1.0,
+            1.0
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_14_image_6.jpg"
+        }
+      ]
+    },
+    {
+      "page_idx": 15,
+      "blocks": [
+        {
+          "type": "doc_title",
+          "bbox": [
+            0.089,
+            0.086,
+            0.814,
+            0.156
+          ],
+          "level": 1,
+          "content": "AN INVESTMENT THAT YIELDS POSITIVE LONG-TERM RETURNS"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.212,
+            0.196,
+            0.9,
+            0.262
+          ],
+          "content": "**On average, these two interventions are estimated to generate a return on investment of US\\$ 9 for each dollar invested over a 30-year timeframe (Fig. 3).**"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.212,
+            0.279,
+            0.852,
+            0.353
+          ],
+          "content": "Although most of the economic beneots are expected to be realized years into **the future, this report demonstrates that measures to prevent drowning are great** investments to protect children9s health. It provides policy-makers with a strong **economic case to seriously consider implementing these interventions.**"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.213,
+            0.386,
+            0.851,
+            0.42
+          ],
+          "content": "**Investment in drowning prevention is economically viable in almost all highburden countries**"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.213,
+            0.422,
+            0.846,
+            0.459
+          ],
+          "content": "**Being economically viable in this context means that an intervention will provide economic returns that are at least equivalent to the investment made.**"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.213,
+            0.475,
+            0.906,
+            0.531
+          ],
+          "content": "**Estimates suggest that teaching basic swimming and water safety skills is economically viable in 41 of the 50 high-burden countries modelled for this report, while the day-care intervention is economically viable in 46 of these countries.**"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.212,
+            0.546,
+            0.906,
+            0.602
+          ],
+          "content": "A higher cost3beneot ratio could be realized if countries were able to take advantage of **lower implementation costs, which merits further examination particularly for countries with results at the lower end of the analysis.**"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.001,
+            0.665,
+            0.999,
+            1.0
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_15_image_7.jpg"
+        },
+        {
+          "type": "page_number",
+          "bbox": [
+            0.091,
+            0.96,
+            0.117,
+            0.976
+          ],
+          "content": "12"
+        }
+      ]
+    },
+    {
+      "page_idx": 16,
+      "blocks": [
+        {
+          "type": "header",
+          "bbox": [
+            0.089,
+            0.083,
+            0.828,
+            0.102
+          ],
+          "content": "Fig. 3. Summary of key results from the analysis of 50 high-burden countries, 202032050"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.172,
+            0.157,
+            0.828,
+            0.195
+          ],
+          "level": 2,
+          "content": "Investing in drowning prevention"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.29,
+            0.205,
+            0.723,
+            0.249
+          ],
+          "content": "Increasing coverage to 50% of **children aged 139 years will initially cost**"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.154,
+            0.28,
+            0.371,
+            0.315
+          ],
+          "level": 2,
+          "content": "US\\$ 16.66"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.142,
+            0.322,
+            0.381,
+            0.362
+          ],
+          "content": "**per child to teach basic swimming skills**"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.204,
+            0.38,
+            0.297,
+            0.444
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_16_image_5.jpg"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.43,
+            0.309,
+            0.553,
+            0.429
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [
+            {
+              "bbox": [
+                0.455,
+                0.491,
+                0.545,
+                0.513
+              ],
+              "content": "By 2050"
+            }
+          ],
+          "image_source": "images/page_16_image_6.jpg"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.63,
+            0.28,
+            0.846,
+            0.315
+          ],
+          "level": 2,
+          "content": "US\\$ 26.34"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.633,
+            0.322,
+            0.843,
+            0.365
+          ],
+          "content": "**per child each year to provide day-care**"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.691,
+            0.381,
+            0.785,
+            0.444
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [
+            {
+              "bbox": [
+                0.697,
+                0.485,
+                0.779,
+                0.506
+              ],
+              "content": "almost"
+            }
+          ],
+          "image_source": "images/page_16_image_10.jpg"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.148,
+            0.576,
+            0.319,
+            0.611
+          ],
+          "level": 2,
+          "content": "774 000"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.17,
+            0.617,
+            0.296,
+            0.639
+          ],
+          "content": "**lives saved**"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.402,
+            0.559,
+            0.587,
+            0.685
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_16_image_14.jpg"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.65,
+            0.512,
+            0.828,
+            0.548
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_16_image_15.jpg"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.661,
+            0.553,
+            0.815,
+            0.594
+          ],
+          "continues_prev": true,
+          "content": "**nonfatal child drownings**"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.686,
+            0.622,
+            0.79,
+            0.646
+          ],
+          "level": 2,
+          "content": "including"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.655,
+            0.649,
+            0.822,
+            0.681
+          ],
+          "content": "**178 000**"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.641,
+            0.688,
+            0.834,
+            0.728
+          ],
+          "content": "**severe cases with** life-limiting injury"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.137,
+            0.812,
+            0.417,
+            0.847
+          ],
+          "level": 2,
+          "content": "US\\$ 400 billion"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.205,
+            0.855,
+            0.342,
+            0.893
+          ],
+          "content": "**in economic** beneots"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.426,
+            0.8,
+            0.576,
+            0.904
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_16_image_22.jpg"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.689,
+            0.809,
+            0.815,
+            0.846
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_16_image_23.jpg"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.67,
+            0.855,
+            0.833,
+            0.894
+          ],
+          "content": "**return for each dollar invested**"
+        },
+        {
+          "type": "page_number",
+          "bbox": [
+            0.883,
+            0.962,
+            0.907,
+            0.976
+          ],
+          "content": "13"
+        }
+      ]
+    },
+    {
+      "page_idx": 17,
+      "blocks": [
+        {
+          "type": "doc_title",
+          "bbox": [
+            0.091,
+            0.086,
+            0.814,
+            0.153
+          ],
+          "level": 1,
+          "content": "A CALL TO ACTION: DROWNING IS AN URGENT ISSUE"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.215,
+            0.209,
+            0.888,
+            0.274
+          ],
+          "content": "The cost of drowning in terms of lives, livelihoods and **lifelong disability 3 especially in low- and middle-income countries 3 demands urgent action.**"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.215,
+            0.284,
+            0.778,
+            0.306
+          ],
+          "content": "It is a major burden that is entirely preventable."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.215,
+            0.315,
+            0.865,
+            0.359
+          ],
+          "content": "Children aged 139 years are the most likely to die from **drowning and must be protected.**"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.213,
+            0.404,
+            0.867,
+            0.477
+          ],
+          "content": "**Drowning is an entirely preventable tragedy. It is also an issue of inequity: poorer communities in all countries generally bear the greatest burden. Drowning is also a** development issue, with some countries losing the equivalent of about 3% of their **annual GDP to fatal and nonfatal drownings.**"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.213,
+            0.494,
+            0.907,
+            0.601
+          ],
+          "content": "**The estimates in this investment case are conservative. They do not account for the** possible co-beneots to be gained from the two interventions, such as more children **in education, other negative cost consequences such as out-of-pocket health care expenditures for households, or productivity losses at work. Yet even with these limitations, the two interventions have already been shown to be cost-effective and with high economic returns.**"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.214,
+            0.618,
+            0.863,
+            0.655
+          ],
+          "content": "Everyone should have safe access to water and be able to enjoy water safely. This **investment case helps guide the global community towards recognizing that right.**"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.213,
+            0.672,
+            0.899,
+            0.726
+          ],
+          "content": "**Acting together with urgency, utilizing these two preventive measures could avert** considerable numbers of premature deaths and injuries, and ensure economic beneots **for households, health systems and the global community.**"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.215,
+            0.743,
+            0.443,
+            0.761
+          ],
+          "content": "It9s time to step up their use."
+        },
+        {
+          "type": "page_number",
+          "bbox": [
+            0.093,
+            0.962,
+            0.116,
+            0.975
+          ],
+          "content": "14"
+        }
+      ]
+    },
+    {
+      "page_idx": 18,
+      "blocks": [
+        {
+          "type": "image",
+          "bbox": [
+            0.073,
+            0.69,
+            0.352,
+            1.0
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_18_image_0.jpg"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.435,
+            0.083,
+            0.559,
+            0.099
+          ],
+          "level": 2,
+          "content": "REFERENCES"
+        },
+        {
+          "type": "ref_text",
+          "bbox": [
+            0.435,
+            0.121,
+            0.891,
+            0.169
+          ],
+          "content": "1. WHO guideline on the prevention of drowning through provision of daycare, and basic swimming and water safety skills. Geneva: World Health Organization; 2021 (https://apps.who.int/iris/handle/10665/343075,accessed 21 July 2023)."
+        },
+        {
+          "type": "ref_text",
+          "bbox": [
+            0.435,
+            0.175,
+            0.889,
+            0.223
+          ],
+          "content": "2. Global health estimates: leading causes of death. Geneva: World Health [Organization; 2020 (https://www.who.int/data/gho/data/themes/mortality-and-global-health-estimates/ghe-leading-causes-of-death,](https://www.who.int/data/gho/data/themes/mortality-and-global-health-estimates/ghe-leading-causes-of-death)accessed 21 July 2023)."
+        },
+        {
+          "type": "ref_text",
+          "bbox": [
+            0.435,
+            0.229,
+            0.884,
+            0.266
+          ],
+          "content": "3. Lunetta P, Smith G, Penttilä A, Sajantila A. Unintentional drowning in Finland 197032000: a population-based study. International Journal of Epidemiology. 2004;33(5):105331063. doi:10.1093/ije/dyh194."
+        },
+        {
+          "type": "ref_text",
+          "bbox": [
+            0.435,
+            0.271,
+            0.903,
+            0.332
+          ],
+          "content": "4. United Nations. Seventy-ofth session: Agenda item 24: Eradication of poverty and other development issues. Resolution adopted by the General Assembly. A/RES/75/273 (2021). (https://digitallibrary.un.org/record/3925005/files/A\\_RES\\_75\\_273-EN.pdf,accessed 21 July 2023)."
+        },
+        {
+          "type": "ref_text",
+          "bbox": [
+            0.435,
+            0.337,
+            0.903,
+            0.375
+          ],
+          "content": "5. Rahman F, Bose S, Linnan M, Rahman A, Mashreky S, Haaland B, et al. Cost-effectiveness of an injury and drowning prevention program in Bangladesh. Pediatrics. 2012;130:e162138. doi:10.1542/peds.2012-0757."
+        },
+        {
+          "type": "ref_text",
+          "bbox": [
+            0.436,
+            0.379,
+            0.905,
+            0.428
+          ],
+          "content": "6. Alfonso YN, Hyder AA, Alonge O, Salam SS, Baset K, Rahman A, et al. Costeffectiveness analysis of a large-scale crèche intervention to prevent child drowning in rural Bangladesh. Injury Epidemiology. 2021;8:61. doi:10.1186/s40621-021-00351-9."
+        },
+        {
+          "type": "ref_text",
+          "bbox": [
+            0.435,
+            0.434,
+            0.833,
+            0.471
+          ],
+          "content": "7. Global report on drowning: preventing a leading killer. Geneva: World Health Organization; 2014 (https://apps.who.int/iris/handle/10665/143893, accessed 21 July 2023)."
+        },
+        {
+          "type": "ref_text",
+          "bbox": [
+            0.435,
+            0.476,
+            0.876,
+            0.513
+          ],
+          "content": "8. Preventing drowning: an implementation guide. Geneva: World Health Organization; 2017. (https://apps.who.int/iris/handle/10665/255196,accessed 21 July 2023)."
+        },
+        {
+          "type": "ref_text",
+          "bbox": [
+            0.435,
+            0.519,
+            0.902,
+            0.579
+          ],
+          "content": "9. Women in Bangladesh lead the oght against childhood drowning epidemic. Royal National Lifeboat Institution; 5 March 2020 [(https://rnli. org/news-and-media/2020/march/05/women-in-bangladeshlead-the-oght-against-childhood-drowning-epidemic, accessed 21 July 2023 ).](https://rnli.org/news-and-media/2020/march/05/women-in-bangladesh-lead-the-fight-against-childhood-drowning-epidemic)"
+        },
+        {
+          "type": "page_number",
+          "bbox": [
+            0.883,
+            0.962,
+            0.907,
+            0.975
+          ],
+          "content": "15"
+        }
+      ]
+    },
+    {
+      "page_idx": 19,
+      "blocks": [
+        {
+          "type": "text",
+          "bbox": [
+            0.775,
+            0.867,
+            0.87,
+            0.876
+          ],
+          "content": "9789240077720"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.732,
+            0.873,
+            0.92,
+            0.93
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [
+            {
+              "bbox": [
+                0.724,
+                0.925,
+                0.907,
+                0.936
+              ],
+              "content": "9789240077720"
+            }
+          ],
+          "image_source": "images/page_19_image_1.jpg"
+        },
+        {
+          "type": "footer",
+          "bbox": [
+            0.098,
+            0.876,
+            0.337,
+            0.929
+          ],
+          "content": "World Health Organization"
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "file_suffix": "pdf",
+    "producer": {
+      "name": "mineru",
+      "version": "4.4.3"
+    },
+    "document": {
+      "title": "55970-WHO-Drowning-prevention-FINAL-v4 WEB 20 pages.indd",
+      "created_at": "2023-07-24T11:59:33Z",
+      "modified_at": "2023-07-25T07:59:16+02:00",
+      "creator_application": "Adobe InDesign 18.1 (Windows)",
+      "producer_application": "GPL Ghostscript 10.00.0",
+      "page_count": 20,
+      "page_count_kind": "physical"
+    }
+  },
+  "extensions": {
+    "mineru": {
+      "tier": "standard",
+      "parse_mode": "txt"
+    },
+    "docvortex_layout": {
+      "version": 1,
+      "pages": [
+        {
+          "page_idx": 0,
+          "width_pt": 595,
+          "height_pt": 842
+        },
+        {
+          "page_idx": 1,
+          "width_pt": 595,
+          "height_pt": 842
+        },
+        {
+          "page_idx": 2,
+          "width_pt": 595,
+          "height_pt": 842
+        },
+        {
+          "page_idx": 3,
+          "width_pt": 595,
+          "height_pt": 842
+        },
+        {
+          "page_idx": 4,
+          "width_pt": 595,
+          "height_pt": 842
+        },
+        {
+          "page_idx": 5,
+          "width_pt": 595,
+          "height_pt": 842
+        },
+        {
+          "page_idx": 6,
+          "width_pt": 595,
+          "height_pt": 842
+        },
+        {
+          "page_idx": 7,
+          "width_pt": 595,
+          "height_pt": 842
+        },
+        {
+          "page_idx": 8,
+          "width_pt": 595,
+          "height_pt": 842
+        },
+        {
+          "page_idx": 9,
+          "width_pt": 595,
+          "height_pt": 842
+        },
+        {
+          "page_idx": 10,
+          "width_pt": 595,
+          "height_pt": 842
+        },
+        {
+          "page_idx": 11,
+          "width_pt": 595,
+          "height_pt": 842
+        },
+        {
+          "page_idx": 12,
+          "width_pt": 595,
+          "height_pt": 842
+        },
+        {
+          "page_idx": 13,
+          "width_pt": 595,
+          "height_pt": 842
+        },
+        {
+          "page_idx": 14,
+          "width_pt": 595,
+          "height_pt": 842
+        },
+        {
+          "page_idx": 15,
+          "width_pt": 595,
+          "height_pt": 842
+        },
+        {
+          "page_idx": 16,
+          "width_pt": 595,
+          "height_pt": 842
+        },
+        {
+          "page_idx": 17,
+          "width_pt": 595,
+          "height_pt": 842
+        },
+        {
+          "page_idx": 18,
+          "width_pt": 595,
+          "height_pt": 842
+        },
+        {
+          "page_idx": 19,
+          "width_pt": 595,
+          "height_pt": 842
+        }
+      ]
+    }
+  },
+  "is_full_document": true
+}

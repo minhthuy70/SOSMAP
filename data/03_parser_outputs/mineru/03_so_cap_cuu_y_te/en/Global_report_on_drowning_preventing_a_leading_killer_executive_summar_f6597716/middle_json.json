@@ -1,0 +1,883 @@
+{
+  "metadata": {
+    "file_suffix": "pdf",
+    "producer": {
+      "name": "mineru",
+      "version": "4.4.3"
+    },
+    "document": {
+      "created_at": "2014-11-06T12:45:32-05:00",
+      "modified_at": "2014-11-19T09:24:58+01:00",
+      "creator_application": "Adobe InDesign CS5 (7.0)",
+      "producer_application": "Adobe PDF Library 9.9",
+      "page_count": 4,
+      "page_count_kind": "physical"
+    }
+  },
+  "extensions": {
+    "mineru": {
+      "tier": "standard",
+      "parse_mode": "txt"
+    },
+    "docvortex_layout": {
+      "version": 1,
+      "pages": [
+        {
+          "page_idx": 0,
+          "width_pt": 561,
+          "height_pt": 842
+        },
+        {
+          "page_idx": 1,
+          "width_pt": 561,
+          "height_pt": 842
+        },
+        {
+          "page_idx": 2,
+          "width_pt": 561,
+          "height_pt": 842
+        },
+        {
+          "page_idx": 3,
+          "width_pt": 561,
+          "height_pt": 842
+        }
+      ]
+    }
+  },
+  "pages": [
+    {
+      "page_idx": 0,
+      "blocks": [
+        {
+          "type": "text",
+          "index": 0,
+          "bbox": [
+            0.059,
+            0.036,
+            0.615,
+            0.074
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Executive summary",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.056,
+            0.605,
+            0.758,
+            0.708
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Global report on drowning",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.061,
+            0.731,
+            0.713,
+            0.832
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Preventing a leading killer"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.166,
+            0.9,
+            0.363,
+            0.954
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "World Health Organization"
+            }
+          ]
+        },
+        {
+          "type": "footer",
+          "index": 4,
+          "bbox": [
+            0.054,
+            0.892,
+            0.163,
+            0.958
+          ],
+          "content": []
+        }
+      ]
+    },
+    {
+      "page_idx": 1,
+      "blocks": [
+        {
+          "type": "text",
+          "index": 0,
+          "bbox": [
+            0.054,
+            0.036,
+            0.929,
+            0.088
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Executive summary",
+              "styles": [
+                "bold",
+                "underline"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.055,
+            0.121,
+            0.935,
+            0.232
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Drowning is a serious and neglected public health threat claiming the lives of 372 000 people a year worldwide.",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.055,
+            0.268,
+            0.934,
+            0.341
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "More than 90% of these deaths occur in low- and middle-income countries.",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.053,
+            0.378,
+            0.933,
+            0.596
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "This death toll is almost two thirds that of malnutrition and well over half that of malaria – but unlike these public health challenges, there are no broad prevention efforts that target drowning.",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 2,
+      "blocks": [
+        {
+          "type": "text",
+          "index": 0,
+          "bbox": [
+            0.059,
+            0.042,
+            0.466,
+            0.14
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "While this report addresses drowning across all countries and ages, the particularly high incidence of drowning in low- and middleincome countries and among children and young people makes these countries and groups a central focus."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 1,
+          "bbox": [
+            0.061,
+            0.168,
+            0.336,
+            0.203
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Our message: prevention is vital"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.06,
+            0.234,
+            0.469,
+            0.363
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Once someone starts to drown, the outcome is often fatal. Unlike other injuries, survival is determined almost exclusively at the scene of the incident, and depends on two highly variable factors: how quickly the person is removed from the water, and how swiftly proper resuscitation is performed. "
+            },
+            {
+              "type": "text",
+              "content": "Prevention, therefore, is vital.",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 3,
+          "bbox": [
+            0.0,
+            0.435,
+            0.483,
+            0.929
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 3,
+              "bbox": [
+                0.0,
+                0.435,
+                0.483,
+                0.929
+              ],
+              "image_path": "images/page_2_image_3.jpg",
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "doc_title",
+          "index": 4,
+          "bbox": [
+            0.512,
+            0.039,
+            0.857,
+            0.091
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Section 1 Drowning – a neglected public health issue"
+            }
+          ],
+          "level": 1
+        },
+        {
+          "type": "paragraph_title",
+          "index": 5,
+          "bbox": [
+            0.512,
+            0.121,
+            0.685,
+            0.137
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Global burden"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.51,
+            0.138,
+            0.932,
+            0.315
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Alarmingly, drowning is among the 10 leading causes of death of children and young people in every region of the world, with children aged under 5 years disproportionately at risk and males twice as likely to drown as females. Over half of casualties are aged under 25 years. Income levels also have an impact – the overwhelming majority of drownings happen in low- and middle-income countries where people have close daily contact with water for work, transport and agriculture."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 7,
+          "bbox": [
+            0.511,
+            0.328,
+            0.736,
+            0.344
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Limitations of data"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.51,
+            0.345,
+            0.922,
+            0.57
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Data collection in many low- and middleincome countries is limited, hampering the planning, implementation and monitoring of drowning prevention measures. In addition, the way deaths are classified means the full extent of the world’s drowning problem is underrepresented – statistics currently exclude intentional drowning (for example, suicide and homicide), as well as drowning deaths resulting from flood disasters and water transport incidents."
+            },
+            {
+              "type": "text",
+              "content": "1",
+              "styles": [
+                "superscript"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " Data on non-fatal drownings, which could reveal something about the burden of serious injury and lifelong disability, are not routinely collected."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 9,
+          "bbox": [
+            0.512,
+            0.583,
+            0.704,
+            0.599
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Key risk factors"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.51,
+            0.6,
+            0.895,
+            0.777
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Lack of barriers controlling exposure to water bodies and lack of adequate, close supervision for infants and young children are a drowning risk, as are poor swim skills and low awareness of water dangers. In addition, high-risk behaviour, including consuming alcohol while engaging with water, is a risk among young people and adults. Other risk factors are transport on water and water crossings, lack of safe water supply, and flood disasters."
+            }
+          ]
+        },
+        {
+          "type": "page_footnote",
+          "index": 11,
+          "bbox": [
+            0.511,
+            0.864,
+            0.931,
+            0.934
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "1 Using the International Classification of Diseases (ICD) 10, WHO’s global drowning mortality estimates are based only on deaths where drowning is classified as the external cause of death (i.e. where drowning was the event that caused the death – for example, a child drowning in a well), and not those where drowning was only the consequence of another classified external cause of death (e.g. transport incident, suicide, homicide, flood disaster, etc.)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 3,
+      "blocks": [
+        {
+          "type": "page_footnote",
+          "index": 0,
+          "bbox": [
+            0.513,
+            0.903,
+            0.762,
+            0.931
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "WHO/NMH/NVI/14.1 © World Health Organization 2014"
+            }
+          ]
+        },
+        {
+          "type": "header",
+          "index": 1,
+          "bbox": [
+            0.06,
+            0.04,
+            0.324,
+            0.091
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Section 2 TEN actions to prevent drowning"
+            }
+          ]
+        },
+        {
+          "type": "header",
+          "index": 2,
+          "bbox": [
+            0.511,
+            0.04,
+            0.772,
+            0.091
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Section 3 Conclusion and recommendations"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.058,
+            0.122,
+            0.456,
+            0.22
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "High-income countries have reduced their drowning burden and some of the strategies used have been successfully adapted in low- and middle-income settings. Based on available evidence, Section 2 sets out 10 actions that can help prevent drowning."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 4,
+          "bbox": [
+            0.06,
+            0.248,
+            0.344,
+            0.265
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Community-based action"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.06,
+            0.281,
+            0.408,
+            0.313
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "1.",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " Install barriers controlling access to water."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.059,
+            0.328,
+            0.479,
+            0.378
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2.",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " Provide safe places (for example, a crèche"
+            },
+            {
+              "type": "text",
+              "content": "2",
+              "styles": [
+                "superscript"
+              ]
+            },
+            {
+              "type": "text",
+              "content": ") away from water for pre-school children, with capable child care."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.058,
+            0.392,
+            0.408,
+            0.441
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "3.",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " Teach school-age children basic swimming, water safety and safe rescue skills."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.058,
+            0.456,
+            0.393,
+            0.489
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": ". Train bystanders in safe rescue and resuscitation."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.059,
+            0.503,
+            0.482,
+            0.537
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "5.",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " Strengthen public awareness of drowning and highlight the vulnerability of children."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 10,
+          "bbox": [
+            0.059,
+            0.566,
+            0.454,
+            0.584
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Effective policies and legislation"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.059,
+            0.599,
+            0.46,
+            0.633
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "6.",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " Set and enforce safe boating, shipping and ferry regulations."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.059,
+            0.646,
+            0.47,
+            0.681
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "7.",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " Build resilience and manage flood risks and other hazards locally and nationally."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 13,
+          "bbox": [
+            0.059,
+            0.694,
+            0.48,
+            0.729
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "8.",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " Coordinate drowning prevention efforts with those of other sectors and agendas."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 14,
+          "bbox": [
+            0.059,
+            0.743,
+            0.443,
+            0.76
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "9.",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " Develop a national water safety plan."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 15,
+          "bbox": [
+            0.06,
+            0.79,
+            0.269,
+            0.807
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Further research"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 16,
+          "bbox": [
+            0.061,
+            0.822,
+            0.474,
+            0.855
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "10.",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " Address priority research questions with well-designed studies."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 17,
+          "bbox": [
+            0.509,
+            0.122,
+            0.928,
+            0.332
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Drowning is an important public health issue with major impacts on children and youth. Drowning is preventable. Proven strategies implemented at household, community and national level range from teaching basic swim skills and installing barriers that control exposure to water hazards, to providing safe spaces for children such as crèches and learning about safe rescue. Tailored to individual settings and risk groups, countries should take steps to improve data on drowning mortality and morbidity, and establish a national water safety plan."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 18,
+          "bbox": [
+            0.509,
+            0.344,
+            0.935,
+            0.57
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Drowning is a multisectoral issue. Drowning prevention strategies have much in common with other public health agendas including safe water supply, rural development, disaster risk management and child health. More must be done to maximize these synergies for example, village-based day care for pre-school children not only provides the early child development benefits associated with day care, it also prevents drowning and provides employment. Likewise, drowning risks could become a more clearly stated consideration of disaster risk management efforts in settings where flood disasters occur."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 19,
+          "bbox": [
+            0.509,
+            0.583,
+            0.935,
+            0.665
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Given the multisectoral nature of drowning, a global partnership for drowning prevention should be established in order to serve as a policy and implementation leadership community for the issue of drowning prevention."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 20,
+          "bbox": [
+            0.51,
+            0.679,
+            0.912,
+            0.729
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "In summary, donors and governments must prioritize drowning prevention, and its integration with other public health agendas."
+            }
+          ]
+        },
+        {
+          "type": "page_footnote",
+          "index": 21,
+          "bbox": [
+            0.061,
+            0.902,
+            0.478,
+            0.934
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2 A crèche – also referred to as day care or a day care centre – is a place where young children are cared for during the day, usually while their parents are working."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "is_full_document": true,
+  "schema": "docvortex.middle",
+  "schema_version": "2.0"
+}

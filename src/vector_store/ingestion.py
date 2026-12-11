@@ -83,6 +83,17 @@ class ChromaIngestionPipeline:
         except Exception:
             return set()
 
+    @staticmethod
+    def resolve_vector_files(jsonl_path: Path) -> List[Path]:
+        """Resolve monolithic vector JSONL or sharded `<stem>_part*.jsonl` files."""
+        jsonl_path = Path(jsonl_path)
+        shards = sorted(jsonl_path.parent.glob(f"{jsonl_path.stem}_part*.jsonl")) if jsonl_path.parent.exists() else []
+        if shards:
+            return shards
+        if jsonl_path.exists():
+            return [jsonl_path]
+        return []
+
     def ingest_jsonl(
         self,
         jsonl_path: Path,
@@ -91,7 +102,8 @@ class ChromaIngestionPipeline:
         reset: bool = False,
     ) -> Dict[str, Any]:
         jsonl_path = Path(jsonl_path)
-        if not jsonl_path.exists():
+        vector_files = self.resolve_vector_files(jsonl_path)
+        if not vector_files:
             raise FileNotFoundError(f"Không tìm thấy file vector JSONL: {jsonl_path}")
 
         coll = (
@@ -122,34 +134,35 @@ class ChromaIngestionPipeline:
             docs_buf.clear()
             metas_buf.clear()
 
-        with jsonl_path.open("r", encoding="utf-8") as fh:
-            for line in fh:
-                if not line.strip():
-                    continue
-                rec = json.loads(line)
-                cid = rec.get("chunk_id")
-                if resume and cid in existing_ids:
-                    skipped += 1
-                    continue
-                ok, _ = self.validate_record(rec, collection_cfg.dimension)
-                if not ok:
-                    failed += 1
-                    continue
-                chunk_obj = chunks_map.get(cid, {})
-                doc_text = chunk_obj.get("text") or rec.get("text") or rec.get("content_preview") or ""
-                merged_meta = dict(chunk_obj.get("metadata", {}))
-                merged_meta.update(rec.get("metadata") or {})
-                merged_meta.setdefault("chunk_id", cid)
-                merged_meta.setdefault("source_file", rec.get("source_file", ""))
-                merged_meta.setdefault("section_path", rec.get("section_path", ""))
-                merged_meta.setdefault("modality", rec.get("modality", "text"))
+        for vf in vector_files:
+            with vf.open("r", encoding="utf-8") as fh:
+                for line in fh:
+                    if not line.strip():
+                        continue
+                    rec = json.loads(line)
+                    cid = rec.get("chunk_id")
+                    if resume and cid in existing_ids:
+                        skipped += 1
+                        continue
+                    ok, _ = self.validate_record(rec, collection_cfg.dimension)
+                    if not ok:
+                        failed += 1
+                        continue
+                    chunk_obj = chunks_map.get(cid, {})
+                    doc_text = chunk_obj.get("text") or rec.get("text") or rec.get("content_preview") or ""
+                    merged_meta = dict(chunk_obj.get("metadata", {}))
+                    merged_meta.update(rec.get("metadata") or {})
+                    merged_meta.setdefault("chunk_id", cid)
+                    merged_meta.setdefault("source_file", rec.get("source_file", ""))
+                    merged_meta.setdefault("section_path", rec.get("section_path", ""))
+                    merged_meta.setdefault("modality", rec.get("modality", "text"))
 
-                ids_buf.append(cid)
-                embs_buf.append(rec["vector"])
-                docs_buf.append(doc_text)
-                metas_buf.append(self.sanitize_metadata(merged_meta))
-                if len(ids_buf) >= self.config.batch_size:
-                    flush()
+                    ids_buf.append(cid)
+                    embs_buf.append(rec["vector"])
+                    docs_buf.append(doc_text)
+                    metas_buf.append(self.sanitize_metadata(merged_meta))
+                    if len(ids_buf) >= self.config.batch_size:
+                        flush()
         flush()
 
         return {
@@ -168,7 +181,7 @@ class ChromaIngestionPipeline:
             (self.config.e5_vectors_path, self.config.e5_protocols),
             (self.config.book_images_vectors_path, self.config.book_images),
         ):
-            if Path(path).exists():
+            if self.resolve_vector_files(Path(path)):
                 report["collections"][cfg.name] = self.ingest_jsonl(path, cfg, resume=resume, reset=reset)
         self.config.reports_dir.mkdir(parents=True, exist_ok=True)
         Path(self.config.ingestion_report_path).write_text(
