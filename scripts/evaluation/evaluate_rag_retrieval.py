@@ -180,32 +180,35 @@ def audit_jsonl_embeddings() -> Dict[str, Any]:
     collisions = 0
 
     for name, path, expected_dim in specs:
-        if not path.exists():
+        shards = sorted(path.parent.glob(f"{path.stem}_part*.jsonl")) if path.parent.exists() else []
+        vector_files = shards if shards else ([path] if path.exists() else [])
+        if not vector_files:
             report[name] = {"status": "missing"}
             continue
         count = 0
         dim_err = 0
         nan_err = 0
         l2_err = 0
-        with path.open("r", encoding="utf-8") as fh:
-            for line in fh:
-                if not line.strip():
-                    continue
-                rec = json.loads(line)
-                count += 1
-                cid = rec.get("chunk_id", "")
-                if name in ("qwen3_text", "e5_protocols"):
-                    if cid in seen_text_ids:
-                        collisions += 1
-                    seen_text_ids.add(cid)
-                vec = rec.get("vector") or []
-                if len(vec) != expected_dim:
-                    dim_err += 1
-                if any(math.isnan(v) or math.isinf(v) for v in vec):
-                    nan_err += 1
-                norm = math.sqrt(sum(v * v for v in vec))
-                if abs(norm - 1.0) > 5e-3:
-                    l2_err += 1
+        for vf in vector_files:
+            with vf.open("r", encoding="utf-8") as fh:
+                for line in fh:
+                    if not line.strip():
+                        continue
+                    rec = json.loads(line)
+                    count += 1
+                    cid = rec.get("chunk_id", "")
+                    if name in ("qwen3_text", "e5_protocols"):
+                        if cid in seen_text_ids:
+                            collisions += 1
+                        seen_text_ids.add(cid)
+                    vec = rec.get("vector") or []
+                    if len(vec) != expected_dim:
+                        dim_err += 1
+                    if any(math.isnan(v) or math.isinf(v) for v in vec):
+                        nan_err += 1
+                    norm = math.sqrt(sum(v * v for v in vec))
+                    if abs(norm - 1.0) > 5e-3:
+                        l2_err += 1
         report[name] = {
             "count": count,
             "expected_dim": expected_dim,

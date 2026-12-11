@@ -17,3 +17,6 @@ dataset-generation-scripts/resources/gis/exported/*.sql
 mysql/gis/*ImportData_gis.sql
 postgresql/gis/*ImportData_gis.sql
 sqlserver/gis/*ImportData_gis.sql
+
+# Local ChromaDB SQLite/HNSW index (>100 MB GitHub limit; rebuild from data/08_rag_dataset/embeddings/ via ingest_to_chromadb.py --reset)
+data/09_chromadb/

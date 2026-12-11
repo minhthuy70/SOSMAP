@@ -1,6 +1,6 @@
 # HƯỚNG DẪN CLONE VÀ KHÔI PHỤC TOÀN BỘ DỰ ÁN SOSMAP + AI RAG
 
-Tài liệu này giúp bạn **xóa dự án trên máy local** và khi cần chỉ việc **clone từ GitHub về là chạy lại được ngay** (bao gồm Frontend, Backend Node.js, Backend AI Multimodal RAG, 72 PDF chính thống, notebooks Kaggle MinerU/Embedding, toàn bộ pipeline `scripts/` + `src/`, dữ liệu GIS nén và bộ test).
+Tài liệu này giúp bạn **xóa dự án trên máy local** và khi cần chỉ việc **clone từ GitHub về là chạy lại được ngay** (bao gồm Frontend, Backend Node.js, Backend AI Multimodal RAG, **572 PDF chính thống**, notebooks Kaggle MinerU/Embedding, toàn bộ pipeline `scripts/` + `src/`, dữ liệu GIS nén và bộ test).
 
 ---
 
@@ -50,12 +50,15 @@ py -3.11 -m pip install -r ai_backend/requirements.txt
 
 ---
 
-## 5. Kho Vector ChromaDB (Đã nạp sẵn & Tùy chọn chạy lại trên Kaggle)
+## 5. Kho Vector ChromaDB (Khôi phục Offline 1 lệnh & Tùy chọn chạy lại trên Kaggle)
 Repository đã **lưu sẵn đầy đủ dữ liệu sau khi xử lý trên Kaggle GPU**:
-- `data/03_parser_outputs/mineru/`: Kết quả parse MinerU 2×T4 + hơn 2.100 hình ảnh minh họa (`/static/mineru`)
-- `data/06_rag_dataset/chunks/`: `all_chunks.json` + `image_chunks.json`
-- `data/08_rag_dataset/embeddings/`: Toàn bộ vector Qwen3 (1024-dim) & Multilingual E5 (768-dim)
-- `data/09_chromadb/`: Kho ChromaDB đã nạp sẵn (**9.074+ vectors**: `qwen3_text`, `e5_protocols`, `book_images`) — chỉ cần clone là AI Backend chạy ngay.
+- `data/03_parser_outputs/mineru/`: Kết quả parse MinerU 2×T4 cho toàn bộ **572** tài liệu + hình ảnh minh họa (`/static/mineru`)
+- `data/06_rag_dataset/chunks/`: `all_chunks.json` (**26.296** chunks) + `image_chunks.json` (**9.141** image chunks)
+- `data/08_rag_dataset/embeddings/`: Toàn bộ **35.437** vector Qwen3 (1024-dim) & Multilingual E5 (768-dim) chia shard gọn dưới 75 MB/tệp
+- `data/09_chromadb/`: Bỏ qua trên Git vì `chroma.sqlite3` (~345 MB) vượt giới hạn 100 MB của GitHub. Sau khi clone, chạy **1 lệnh offline** dưới đây (~3–4 phút, không cần GPU hay tải model) để nạp lại toàn bộ 35.437 vector vào ChromaDB:
+  ```powershell
+  py -3.11 scripts/ingestion/ingest_to_chromadb.py --reset
+  ```
 
 👉 Nếu sau này bạn bổ sung PDF mới và muốn chạy lại toàn bộ pipeline trên Kaggle GPU, xem **[HUONG_DAN_CHAY_KAGGLE_MINERU_RAG.md](HUONG_DAN_CHAY_KAGGLE_MINERU_RAG.md)**.
 

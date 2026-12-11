@@ -1,0 +1,40 @@
+{
+  "timestamp": "2026-12-11T10:17:39.176419+00:00",
+  "input_file": "all_chunks.json",
+  "total_chunks_input": 19309,
+  "qwen3_text": {
+    "model_id": "Qwen/Qwen3-Embedding-0.6B",
+    "target_chunks": 12570,
+    "completed_vectors": 12570,
+    "dimension": 1024,
+    "pooling_mode": "last_token_pooling",
+    "padding_side": "left",
+    "status": "completed",
+    "failures_count": 0,
+    "inference_time_sec": 1034.73,
+    "peak_vram_gb": 8.25
+  },
+  "e5_protocols": {
+    "model_id": "intfloat/multilingual-e5-base",
+    "target_chunks": 6739,
+    "completed_vectors": 6739,
+    "dimension": 768,
+    "pooling_mode": "attention_masked_mean_tokens",
+    "prefix": "passage: ",
+    "status": "completed",
+    "failures_count": 0,
+    "inference_time_sec": 240.04,
+    "peak_vram_gb": 4.32
+  },
+  "book_images": {
+    "model_id": "Qwen/Qwen3-Embedding-0.6B",
+    "completed_vectors": 6970,
+    "dimension": 1024
+  },
+  "overall": {
+    "total_embedded": 19309,
+    "success_rate": 100.0,
+    "id_collision_count": 0,
+    "status": "SUCCESS"
+  }
+}

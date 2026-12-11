@@ -2,27 +2,27 @@
   "collections": {
     "qwen3_text": {
       "collection": "qwen3_text",
-      "ingested_new": 0,
-      "skipped_existing": 1817,
+      "ingested_new": 14387,
+      "skipped_existing": 0,
       "failed": 0,
-      "total_in_collection": 1817,
-      "elapsed_sec": 0.49
+      "total_in_collection": 14387,
+      "elapsed_sec": 105.63
     },
     "e5_protocols": {
       "collection": "e5_protocols",
-      "ingested_new": 84,
-      "skipped_existing": 5086,
+      "ingested_new": 11909,
+      "skipped_existing": 0,
       "failed": 0,
-      "total_in_collection": 5170,
-      "elapsed_sec": 1.23
+      "total_in_collection": 11909,
+      "elapsed_sec": 73.52
     },
     "book_images": {
       "collection": "book_images",
-      "ingested_new": 0,
-      "skipped_existing": 2171,
+      "ingested_new": 9141,
+      "skipped_existing": 0,
       "failed": 0,
-      "total_in_collection": 2171,
-      "elapsed_sec": 0.57
+      "total_in_collection": 9141,
+      "elapsed_sec": 47.28
     }
   }
 }

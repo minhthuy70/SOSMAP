@@ -2,18 +2,18 @@
   "stats": {
     "status": "ready",
     "db_path": "D:\\DUANCANHAN\\SOSMAP\\SOSMAP\\data\\09_chromadb",
-    "total_records": 6987,
-    "total_images": 2171,
+    "total_records": 26296,
+    "total_images": 9141,
     "collections": {
-      "qwen3_text": 1817,
-      "e5_protocols": 5170,
-      "book_images": 2171,
-      "jina_code": 5170
+      "qwen3_text": 14387,
+      "e5_protocols": 11909,
+      "book_images": 9141,
+      "jina_code": 11909
     }
   },
   "vector_audit": {
     "qwen3_text": {
-      "count": 1817,
+      "count": 14387,
       "expected_dim": 1024,
       "dim_errors": 0,
       "nan_errors": 0,
@@ -21,7 +21,7 @@
       "passed": true
     },
     "e5_protocols": {
-      "count": 5170,
+      "count": 11909,
       "expected_dim": 768,
       "dim_errors": 0,
       "nan_errors": 0,
@@ -29,7 +29,7 @@
       "passed": true
     },
     "book_images": {
-      "count": 2171,
+      "count": 9141,
       "expected_dim": 1024,
       "dim_errors": 0,
       "nan_errors": 0,
@@ -40,11 +40,11 @@
   },
   "retrieval_metrics": {
     "queries": 20,
-    "hit_at_1": 0.95,
+    "hit_at_1": 1.0,
     "hit_at_4": 1.0,
-    "mrr_at_4": 0.9667,
+    "mrr_at_4": 1.0,
     "category_accuracy_at_1": 1.0,
-    "avg_latency_ms": 32.29,
+    "avg_latency_ms": 399.95,
     "image_retrieval_probe_hits": 2
   },
   "details": [
@@ -54,7 +54,7 @@
       "rel_rank": 1,
       "top1_source": "tai-lieu-huong-dan-so-cap-cuu-ban-dau.md",
       "top1_category": "03_so_cap_cuu_y_te",
-      "latency_ms": 390.67
+      "latency_ms": 6128.5
     },
     {
       "id": "Q02",
@@ -62,7 +62,7 @@
       "rel_rank": 1,
       "top1_source": "636-qd-byt-2025-tai-lieu-huan-luyen-so-cuu-cap-cuu-tai-noi-lam-viec_282202515.md",
       "top1_category": "03_so_cap_cuu_y_te",
-      "latency_ms": 20.25
+      "latency_ms": 100.78
     },
     {
       "id": "Q03",
@@ -70,7 +70,7 @@
       "rel_rank": 1,
       "top1_source": "tai-lieu-huong-dan-so_cuu_ban_dau_tntt_cua_hs_161202414.md",
       "top1_category": "03_so_cap_cuu_y_te",
-      "latency_ms": 18.06
+      "latency_ms": 73.67
     },
     {
       "id": "Q04",
@@ -78,7 +78,7 @@
       "rel_rank": 1,
       "top1_source": "tai-lieu-huong-dan-so-cap-cuu-ban-dau.md",
       "top1_category": "03_so_cap_cuu_y_te",
-      "latency_ms": 39.49
+      "latency_ms": 54.86
     },
     {
       "id": "Q05",
@@ -86,7 +86,7 @@
       "rel_rank": 1,
       "top1_source": "tai-lieu-huong-dan-so_cuu_ban_dau_tntt_cua_hs_161202414.md",
       "top1_category": "03_so_cap_cuu_y_te",
-      "latency_ms": 18.63
+      "latency_ms": 174.61
     },
     {
       "id": "Q06",
@@ -94,7 +94,7 @@
       "rel_rank": 1,
       "top1_source": "636-qd-byt-2025-tai-lieu-huan-luyen-so-cuu-cap-cuu-tai-noi-lam-viec_282202515.md",
       "top1_category": "03_so_cap_cuu_y_te",
-      "latency_ms": 18.59
+      "latency_ms": 99.22
     },
     {
       "id": "Q07",
@@ -102,7 +102,7 @@
       "rel_rank": 1,
       "top1_source": "tai-lieu-huong-dan-so_cuu_ban_dau_tntt_cua_hs_161202414.md",
       "top1_category": "03_so_cap_cuu_y_te",
-      "latency_ms": 17.32
+      "latency_ms": 92.46
     },
     {
       "id": "Q08",
@@ -110,7 +110,7 @@
       "rel_rank": 1,
       "top1_source": "tai-lieu-huong-dan-so_cuu_ban_dau_tntt_cua_hs_161202414.md",
       "top1_category": "03_so_cap_cuu_y_te",
-      "latency_ms": 19.24
+      "latency_ms": 127.71
     },
     {
       "id": "Q09",
@@ -118,31 +118,31 @@
       "rel_rank": 1,
       "top1_source": "luat55.md",
       "top1_category": "05_luat_quy_chuan_vietnam",
-      "latency_ms": 17.5
+      "latency_ms": 89.68
     },
     {
       "id": "Q10",
       "language": "en",
       "rel_rank": 1,
-      "top1_source": "home-fire-safety-poster-brochure-press.md",
+      "top1_source": "fema_improving-individual-community-wildfire-resilience-resources_d4507778.md",
       "top1_category": "02_pccc_cuu_nan_cuu_ho",
-      "latency_ms": 3.17
+      "latency_ms": 94.89
     },
     {
       "id": "Q11",
       "language": "en",
       "rel_rank": 1,
-      "top1_source": "home-fire-safety-poster-brochure-press.md",
+      "top1_source": "fema_improving-individual-community-wildfire-resilience-resources_d4507778.md",
       "top1_category": "02_pccc_cuu_nan_cuu_ho",
-      "latency_ms": 3.76
+      "latency_ms": 102.69
     },
     {
       "id": "Q12",
       "language": "en",
-      "rel_rank": 3,
-      "top1_source": "home-fire-safety-poster-brochure-press.md",
+      "rel_rank": 1,
+      "top1_source": "fema_improving-individual-community-wildfire-resilience-resources_d4507778.md",
       "top1_category": "02_pccc_cuu_nan_cuu_ho",
-      "latency_ms": 3.29
+      "latency_ms": 101.85
     },
     {
       "id": "Q13",
@@ -150,7 +150,7 @@
       "rel_rank": 1,
       "top1_source": "34-vbhn-bnnmt.md",
       "top1_category": "01_phong_chong_thien_tai",
-      "latency_ms": 20.84
+      "latency_ms": 104.89
     },
     {
       "id": "Q14",
@@ -158,7 +158,7 @@
       "rel_rank": 1,
       "top1_source": "132-vbhn-vpqh.signed.md",
       "top1_category": "05_luat_quy_chuan_vietnam",
-      "latency_ms": 13.51
+      "latency_ms": 72.92
     },
     {
       "id": "Q15",
@@ -166,7 +166,7 @@
       "rel_rank": 1,
       "top1_source": "ready.gov_flood_hazard-info-sheet.md",
       "top1_category": "01_phong_chong_thien_tai",
-      "latency_ms": 3.6
+      "latency_ms": 106.76
     },
     {
       "id": "Q16",
@@ -174,7 +174,7 @@
       "rel_rank": 1,
       "top1_source": "ready.gov_earthquake_hazard-info-sheet.md",
       "top1_category": "01_phong_chong_thien_tai",
-      "latency_ms": 2.77
+      "latency_ms": 89.13
     },
     {
       "id": "Q17",
@@ -182,7 +182,7 @@
       "rel_rank": 1,
       "top1_source": "55-vbhn-vpqh.md",
       "top1_category": "04_an_toan_giao_thong",
-      "latency_ms": 16.65
+      "latency_ms": 103.25
     },
     {
       "id": "Q18",
@@ -190,7 +190,7 @@
       "rel_rank": 1,
       "top1_source": "17-bgtvt.md",
       "top1_category": "04_an_toan_giao_thong",
-      "latency_ms": 11.38
+      "latency_ms": 63.38
     },
     {
       "id": "Q19",
@@ -198,7 +198,7 @@
       "rel_rank": 1,
       "top1_source": "WHO_Guideline_Prevention_of_Drowning.md",
       "top1_category": "03_so_cap_cuu_y_te",
-      "latency_ms": 3.47
+      "latency_ms": 117.57
     },
     {
       "id": "Q20",
@@ -206,7 +206,7 @@
       "rel_rank": 1,
       "top1_source": "IFRC_FirstAIdVision2030_EN_LR.md",
       "top1_category": "03_so_cap_cuu_y_te",
-      "latency_ms": 3.59
+      "latency_ms": 100.1
     }
   ]
 }
