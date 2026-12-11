@@ -1,0 +1,1899 @@
+{
+  "metadata": {
+    "file_suffix": "pdf",
+    "producer": {
+      "name": "mineru",
+      "version": "4.4.3"
+    },
+    "document": {
+      "authors": [
+        "Rory Moses McKeown"
+      ],
+      "languages": [
+        "en-US"
+      ],
+      "created_at": "2025-12-24T02:48:32+01:00",
+      "modified_at": "2025-12-24T02:48:32+01:00",
+      "creator_application": "Microsoft® Word for Microsoft 365",
+      "producer_application": "Microsoft® Word for Microsoft 365",
+      "page_count": 8,
+      "page_count_kind": "physical"
+    }
+  },
+  "extensions": {
+    "mineru": {
+      "tier": "standard",
+      "parse_mode": "txt"
+    },
+    "docvortex_layout": {
+      "version": 1,
+      "pages": [
+        {
+          "page_idx": 0,
+          "width_pt": 595,
+          "height_pt": 842
+        },
+        {
+          "page_idx": 1,
+          "width_pt": 595,
+          "height_pt": 842
+        },
+        {
+          "page_idx": 2,
+          "width_pt": 595,
+          "height_pt": 842
+        },
+        {
+          "page_idx": 3,
+          "width_pt": 595,
+          "height_pt": 842
+        },
+        {
+          "page_idx": 4,
+          "width_pt": 595,
+          "height_pt": 842
+        },
+        {
+          "page_idx": 5,
+          "width_pt": 595,
+          "height_pt": 842
+        },
+        {
+          "page_idx": 6,
+          "width_pt": 595,
+          "height_pt": 842
+        },
+        {
+          "page_idx": 7,
+          "width_pt": 595,
+          "height_pt": 842
+        }
+      ]
+    }
+  },
+  "pages": [
+    {
+      "page_idx": 0,
+      "blocks": [
+        {
+          "type": "header",
+          "index": 0,
+          "bbox": [
+            0.191,
+            0.057,
+            0.384,
+            0.1
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "World Health Organization"
+            }
+          ]
+        },
+        {
+          "type": "header",
+          "index": 1,
+          "bbox": [
+            0.658,
+            0.051,
+            0.759,
+            0.103
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "the international water association"
+            }
+          ]
+        },
+        {
+          "type": "doc_title",
+          "index": 2,
+          "bbox": [
+            0.115,
+            0.143,
+            0.836,
+            0.255
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Water safety plan: step-by-step risk management for drinking-water suppliers Training package"
+            }
+          ],
+          "level": 1
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.116,
+            0.307,
+            0.652,
+            0.332
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Overview and facilitators’ guidance"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 4,
+          "bbox": [
+            0.116,
+            0.373,
+            0.432,
+            0.394
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "1. Training package overview"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "paragraph_title",
+          "index": 5,
+          "bbox": [
+            0.116,
+            0.404,
+            0.427,
+            0.422
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "1.1 Course scope and content"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.114,
+            0.431,
+            0.895,
+            0.532
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "This course introduces the theory and practical application of water safety planning as outlined in Water safety plan manual: step-by-step risk management for drinking-water suppliers, second edition (WHO, 2023). The training package comprises: 1) this guidance note 2) PowerPoint slides and 3) a participant workbook. It is designed to equip participants with the knowledge and skills to develop and sustainably implement water safety plans (WSPs) in line with WHO guidance and international best practice."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.113,
+            0.539,
+            0.901,
+            0.606
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Participants will explore the ten modules of the WSP process – from assembling a multidisciplinary team and describing the system, to identifying hazards, prioritizing risks, and continuously improving management and monitoring practices. The course emphasizes how WSPs provide a proactive, systematic approach to ensuring safe drinking-water from catchment to consumer."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.114,
+            0.613,
+            0.878,
+            0.697
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "The course highlights cross-cutting elements newly integrated in the second edition of the WSP Manual, including consideration of equity and strengthening climate resilience. Participants will gain practical insight into how WSPs can help utilities and authorities strengthen risk-based management practices, and progressively improve towards safe, equitable and more resilient drinking-water supply."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.113,
+            0.703,
+            0.896,
+            0.771
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Learning will combine interactive lectures, case studies from diverse country contexts, and groupbased exercises simulating WSP development and implementation, both in the classroom and in the field. Through this participatory approach, participants will learn how to apply WSPs to local contexts, and embed WSPs into routine water supply operations."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.113,
+            0.778,
+            0.904,
+            0.829
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Although the principles in this training package can be broadly applied to all types of drinking-water supplies, the material is primarily intended for piped water supplies that are professionally managed (by a water supplier or equivalent management entity)."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 11,
+          "bbox": [
+            0.115,
+            0.851,
+            0.355,
+            0.869
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "1.2 Learning objectives"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.115,
+            0.878,
+            0.599,
+            0.894
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "By the end of the training course, participants will be able to:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 13,
+          "bbox": [
+            0.144,
+            0.903,
+            0.542,
+            0.918
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• appreciate the value of water safety planning;"
+            }
+          ]
+        },
+        {
+          "type": "page_number",
+          "index": 14,
+          "bbox": [
+            0.893,
+            0.944,
+            0.906,
+            0.956
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 1,
+      "blocks": [
+        {
+          "type": "text",
+          "index": 0,
+          "bbox": [
+            0.144,
+            0.085,
+            0.485,
+            0.101
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• understand WSP principles and steps;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.144,
+            0.109,
+            0.901,
+            0.142
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "value how WSPs provide a framework to strengthen equitable access to safe drinking-water supplies that are more resilient to climate change; and"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.144,
+            0.149,
+            0.877,
+            0.182
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• have sufficient knowledge and confidence to begin to develop and implement WSPs in a sustainable way."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.114,
+            0.19,
+            0.893,
+            0.24
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "This technical training aims to introduce water safety planning as a proactive risk assessment and management tool, and to develop participants’ ability to implement WSPs for improved public health protection."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 4,
+          "bbox": [
+            0.116,
+            0.264,
+            0.319,
+            0.282
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "1.3 Target audience"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.113,
+            0.291,
+            0.903,
+            0.395
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "This training course is designed for professionals involved in the management, regulation and support of drinking-water supplies. It is particularly relevant for water suppliers (i.e. those that own, operate or manage piped water systems) developing their first WSP. It is also relevant for organizations supporting water safety planning programmes, including government agencies responsible for public health, regulation and surveillance of drinking-water quality, and nongovernmental or intergovernmental organizations."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.114,
+            0.404,
+            0.878,
+            0.455
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "The course will also benefit academic and research institutions, trainers, and water sector professionals seeking to strengthen their understanding of WHO-recommended approaches for safe drinking-water management."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.114,
+            0.465,
+            0.89,
+            0.499
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "It is suitable for those developing their first WSP to those engaged in implementing, strengthening or auditing existing WSPs."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 8,
+          "bbox": [
+            0.116,
+            0.522,
+            0.391,
+            0.54
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "1.4 Participant preparation"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.114,
+            0.549,
+            0.869,
+            0.583
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "No specific advance preparation is required by participants. However, participants may benefit from being familiar with the source publication for this training:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.174,
+            0.59,
+            0.892,
+            0.64
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Water safety plan manual: step-by-step risk management for drinking-water suppliers, second edition. Geneva: World Health Organization; 2023. Licence: CC BY-NC-SA 3.0 IGO "
+            },
+            {
+              "type": "hyperlink",
+              "url": "https://iris.who.int/handle/10665/366148",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "(https://iris.who.int/handle/10665/366148)"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": "."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.114,
+            0.647,
+            0.855,
+            0.679
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Participants could also benefit from taking in advance the WHO Academy self-paced training course:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.173,
+            0.688,
+            0.857,
+            0.738
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Water safety planning for urban water supply systems an introduction. World Health Organization; 2024 "
+            },
+            {
+              "type": "hyperlink",
+              "url": "https://whoacademy.org/coursewares/course-v1:WHOAcademy-Hosted+H0008EN+H0008EN_Q3_2024?source=edX",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "(https://whoacademy.org/coursewares/course-v1:WHOAcademy-Hosted+H0008EN+H0008EN_Q3_2024?source=edX)"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": "."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 13,
+          "bbox": [
+            0.115,
+            0.761,
+            0.571,
+            0.779
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "1.5 Delivery mode and proposed programme"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 14,
+          "bbox": [
+            0.115,
+            0.788,
+            0.626,
+            0.805
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Duration and mode: 4 days (can be adapted); in-person training."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 15,
+          "bbox": [
+            0.114,
+            0.812,
+            0.898,
+            0.845
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Methods: Interactive lectures, country case examples, group activities, peer-to-peer exchange and learning, field visit to apply theory in practice."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 16,
+          "bbox": [
+            0.114,
+            0.853,
+            0.895,
+            0.885
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Materials: PowerPoint slides, participant workbook; provided in editable versions for adaptation to local contexts (see Section 2)."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 17,
+          "bbox": [
+            0.114,
+            0.893,
+            0.876,
+            0.926
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Proposed programme: The following programme times and content can be adapted to suit local needs (see Section 2)."
+            }
+          ]
+        },
+        {
+          "type": "page_number",
+          "index": 18,
+          "bbox": [
+            0.892,
+            0.944,
+            0.907,
+            0.956
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 2,
+      "blocks": [
+        {
+          "type": "table",
+          "index": 1,
+          "bbox": [
+            0.115,
+            0.104,
+            0.906,
+            0.438
+          ],
+          "content": [
+            {
+              "type": "table_caption",
+              "index": 0,
+              "bbox": [
+                0.116,
+                0.085,
+                0.166,
+                0.1
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Day 1"
+                }
+              ]
+            },
+            {
+              "type": "table_body",
+              "index": 1,
+              "bbox": [
+                0.115,
+                0.104,
+                0.906,
+                0.438
+              ],
+              "image_path": "images/page_2_table_1.jpg",
+              "content": "<table><tbody><tr><td>Time</td><td>Session</td><td>Addresses</td></tr><tr><td>09:00 -09:30</td><td>Training course introduction</td><td>Welcome, course overview, participant introductions.</td></tr><tr><td>09:30 -10:30</td><td>An introduction to WSPs</td><td>The health context and need forwater safety planning, the benefits of the approach, and the drivers for its uptake.</td></tr><tr><td>10:30-11:00</td><td>Morning health break</td><td></td></tr><tr><td>11:00-12:45</td><td>Module 2: Describing the system</td><td>How the system deliversdrinking-water from catchment to consumer? Group activity.</td></tr><tr><td>12:45 -13:45</td><td>Lunch break</td><td></td></tr><tr><td>13:45 -15:30</td><td>Module 3: Identifying hazards and hazardous events</td><td>What could go wrongin the system? Group activity.</td></tr><tr><td>15:30-16:00</td><td>Afternoon health break</td><td></td></tr><tr><td>16:00-17:00</td><td>Discussion,Qand A</td><td>Space for participant reflections, knowledge exchange, discussion and clarification on key concepts.</td></tr></tbody></table>"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "index": 3,
+          "bbox": [
+            0.114,
+            0.483,
+            0.906,
+            0.88
+          ],
+          "content": [
+            {
+              "type": "table_caption",
+              "index": 2,
+              "bbox": [
+                0.116,
+                0.462,
+                0.167,
+                0.478
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Day 2"
+                }
+              ]
+            },
+            {
+              "type": "table_body",
+              "index": 3,
+              "bbox": [
+                0.114,
+                0.483,
+                0.906,
+                0.88
+              ],
+              "image_path": "images/page_2_table_3.jpg",
+              "content": "<table><tbody><tr><td>Time</td><td>Session</td><td>Addresses</td></tr><tr><td>09:00 -09:15</td><td>Introduction to Day2</td><td>Recap of key Day 1 learnings; overview of Day 2.</td></tr><tr><td>09:15-10:45</td><td>Module 4: Validating existing control measures and assessing risks</td><td>How effective are the control measures and how important are the risks? Group activity.</td></tr><tr><td>10:45-11:15</td><td>Morning health break</td><td></td></tr><tr><td>11:15-12:45</td><td>Module 5: Planning for improvement</td><td>What needs to be improved to ensure the supply of safe drinking-water, and how? Group activity.</td></tr><tr><td>12:45-13:45</td><td>Lunch break</td><td></td></tr><tr><td>13:45-14:45</td><td>Module 6: Monitoring control measures</td><td>Are the control measures operating as intended? Group activity.</td></tr><tr><td>14:45 -15:30</td><td>Module 7: Verifying the effectiveness of water safety planning</td><td>How do we know that the WSP is working and effective?</td></tr><tr><td>15:30-16:00</td><td>Afternoon health break</td><td></td></tr><tr><td>16:00 -16:30</td><td>Discussion, Qand A</td><td>Space for final participant reflections, knowledge exchange,and clarifications, and planning for next steps.</td></tr><tr><td>16:30 -17:00</td><td>Field trip briefing</td><td>Outlines the field trip details, and activities to be conducted.</td></tr></tbody></table>"
+            }
+          ]
+        },
+        {
+          "type": "page_number",
+          "index": 4,
+          "bbox": [
+            0.893,
+            0.944,
+            0.907,
+            0.956
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "3"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 3,
+      "blocks": [
+        {
+          "type": "table",
+          "index": 1,
+          "bbox": [
+            0.115,
+            0.108,
+            0.906,
+            0.255
+          ],
+          "content": [
+            {
+              "type": "table_caption",
+              "index": 0,
+              "bbox": [
+                0.117,
+                0.084,
+                0.245,
+                0.101
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Day 3 (field trip)"
+                }
+              ]
+            },
+            {
+              "type": "table_body",
+              "index": 1,
+              "bbox": [
+                0.115,
+                0.108,
+                0.906,
+                0.255
+              ],
+              "image_path": "images/page_3_table_1.jpg",
+              "content": "<table><tbody><tr><td>Time</td><td>Session</td><td>Addresses</td></tr><tr><td>09:00 -09:15 09:15-9:45</td><td>Introduction to Day 3 Water supplier briefing</td><td>Recap of key Day 2 learnings; overview of Day 3. Overview of the water supply systemto be visited</td></tr><tr><td></td><td></td><td>(e.g. catchment activities, water sources, treatment processes, distribution and storage, user practices).</td></tr><tr><td>09:45-17:00</td><td>Field visit to water supply system</td><td>Application of classroom theory in a real-world scenario.</td></tr></tbody></table>"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.117,
+            0.28,
+            0.167,
+            0.296
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Day 4"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "index": 3,
+          "bbox": [
+            0.115,
+            0.301,
+            0.906,
+            0.699
+          ],
+          "content": [
+            {
+              "type": "table_body",
+              "index": 3,
+              "bbox": [
+                0.115,
+                0.301,
+                0.906,
+                0.699
+              ],
+              "image_path": "images/page_3_table_3.jpg",
+              "content": "<table><tbody><tr><td>Time</td><td>Session</td><td>Addresses</td></tr><tr><td>09:00 -09:15</td><td>Introduction to Day 4</td><td>Overview of Day 4.</td></tr><tr><td>09:15 -10:15</td><td>Field visit debriefing</td><td>Group presentations of the key findings from the field visit.</td></tr><tr><td>10:15 -11:00</td><td>Module 8: Strengthening management procedures</td><td>What management procedures should be used for normal and abnormal conditions? Group activity.</td></tr><tr><td>11:00-11:30</td><td>Morning health break</td><td></td></tr><tr><td>11:30 -12:30</td><td>Module 9: Strengthening WSP supporting programmes</td><td>What is the best way to support the implementation of water safety planning? Group activity.</td></tr><tr><td>12:30-13:30</td><td>Lunch break</td><td></td></tr><tr><td>13:30 -14:45</td><td>Module 10: Reviewing and updating the WSP</td><td>How will the WSP be kept up to date? Group activity.</td></tr><tr><td>14:45 -15:30</td><td>Module 1: Assembling the WSP Team</td><td>Who will lead WSP development and implementation? Group activity.</td></tr><tr><td>15:30-16:00</td><td>Afternoon health break</td><td></td></tr><tr><td>16:00 -17:00</td><td>Discussion, Qand A Next steps and closing</td><td>Space for final participant reflections, knowledge exchange, and clarifications, and planning for next steps.</td></tr></tbody></table>"
+            }
+          ]
+        },
+        {
+          "type": "page_number",
+          "index": 4,
+          "bbox": [
+            0.893,
+            0.944,
+            0.907,
+            0.956
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "4"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 4,
+      "blocks": [
+        {
+          "type": "header",
+          "index": 0,
+          "bbox": [
+            0.191,
+            0.057,
+            0.383,
+            0.099
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "World Health Organization"
+            }
+          ]
+        },
+        {
+          "type": "header",
+          "index": 1,
+          "bbox": [
+            0.659,
+            0.052,
+            0.759,
+            0.103
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "the international water association"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 2,
+          "bbox": [
+            0.115,
+            0.164,
+            0.411,
+            0.183
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2. Guidance for facilitators"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.114,
+            0.194,
+            0.859,
+            0.244
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "This training package has been designed to build understanding and practical capacity for the development, implementation and continuous improvement of WSPs, in line with WHO recommendations for a risk-based approach to drinking-water management."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.114,
+            0.251,
+            0.905,
+            0.318
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "The training is interactive and practice-oriented, combining presentations, facilitated discussions, case studies and group exercises. Sufficient time should be allocated for group work and reflection, as these activities help participants apply water safety planning concepts to their own operational and regulatory contexts."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.113,
+            0.325,
+            0.901,
+            0.393
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Facilitators are encouraged to guide participants through the material in a way that is contextrelevant, accessible and engaging, while maintaining fidelity to the core principles of water safety planning as recommended in WHO guidance. The guidance below provides general considerations for effective delivery, including on adapting the training package to national and local settings."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 6,
+          "bbox": [
+            0.115,
+            0.415,
+            0.457,
+            0.432
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2.1 Presentations and slide notes"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.114,
+            0.442,
+            0.901,
+            0.509
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "The training materials have been designed to be presentation-ready and easy to deliver. Facilitators may adopt a “say-what-you-see” approach, as the slides are self-explanatory and structured to guide participants through the key concepts. Where possible, facilitators are encouraged to draw on their own professional experience to illustrate and contextualize the material."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.114,
+            0.516,
+            0.886,
+            0.566
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Selected slides include facilitator notes providing background information or prompts for discussion. For certain exercises, model answers are included in the slide notes section to assist delivery and stimulate group reflection."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.113,
+            0.573,
+            0.885,
+            0.64
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Slide animations have been kept to a minimum to ensure simple delivery. Where animations are included to support step-by-step explanation, the number of animations on a given slide is indicated by an icon in the top-right corner of the slide e.g. where there are three animations on a slide and therefore three mouse clicks required, a “3” arrowed icon is displayed:"
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 10,
+          "bbox": [
+            0.117,
+            0.646,
+            0.187,
+            0.682
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 10,
+              "bbox": [
+                0.117,
+                0.646,
+                0.187,
+                0.682
+              ],
+              "image_path": "images/page_4_image_10.jpg",
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 11,
+          "bbox": [
+            0.115,
+            0.711,
+            0.461,
+            0.729
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2.2 Course duration and flexibility"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.113,
+            0.738,
+            0.898,
+            0.789
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "The course is typically delivered over four consecutive days in a face-to-face format. This schedule provides sufficient time to cover all training components in a logical sequence, including a field visit, practical group exercises, facilitated discussions and peer learning activities."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 13,
+          "bbox": [
+            0.114,
+            0.796,
+            0.903,
+            0.846
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "However, the duration and structure can be adjusted to suit participant needs and the objectives of the hosting institution. A condensed version (for example, three days) may be achieved by shortening the field visit or streamlining group work and plenary feedback sessions."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 14,
+          "bbox": [
+            0.114,
+            0.853,
+            0.903,
+            0.904
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Conversely, an extended programme of five or more days offers space for additional country case studies, more in-depth practical sessions, and focused deeper-dives on topics that may be of special interest in a given setting, such as equity, climate resilience or WSP auditing. A slower pace"
+            }
+          ]
+        },
+        {
+          "type": "page_number",
+          "index": 15,
+          "bbox": [
+            0.893,
+            0.944,
+            0.907,
+            0.956
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 5,
+      "blocks": [
+        {
+          "type": "text",
+          "index": 0,
+          "bbox": [
+            0.114,
+            0.086,
+            0.87,
+            0.118
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "also encourages greater reflection and exchange among participants from diverse professional backgrounds."
+            }
+          ],
+          "continues_prev": true
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.114,
+            0.126,
+            0.901,
+            0.175
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Facilitators are encouraged to adapt the duration, balance and depth of delivery to reflect participants’ prior experience, institutional responsibilities, and the logistical and resource context of the training."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 2,
+          "bbox": [
+            0.114,
+            0.198,
+            0.491,
+            0.216
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2.3 Emphasising the country context"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.113,
+            0.226,
+            0.856,
+            0.277
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "To ensure relevance and engagement, the training could begin with a concise overview of the country context. This introduction helps ground the discussion and link the course content to participants’ realities. It may include the following."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.144,
+            0.287,
+            0.837,
+            0.32
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Public health context: key data on waterborne and water-related diseases and their implications for national health priorities."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.145,
+            0.331,
+            0.897,
+            0.365
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Drinking-water supply overview: such as common challenges experienced, support needs, and opportunities for progression towards risk-based management."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.144,
+            0.375,
+            0.895,
+            0.426
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Institutional and regulatory framework: roles and responsibilities for water supply and drinking-water quality surveillance, current legal provisions for drinking-water quality and safe drinking-water management, and requirements for auditing or performance reporting."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.113,
+            0.436,
+            0.874,
+            0.503
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "A short presentation summarizing these elements can be developed in collaboration with the relevant health and water authorities and delivered at the start of Day 1. Throughout the course, facilitators should encourage participants to relate discussions and exercises to their own situation."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.113,
+            0.514,
+            0.897,
+            0.634
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Incorporating "
+            },
+            {
+              "type": "text",
+              "content": "case studies",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " is critical for illustrating how WSP concepts are implemented in practice, and global examples are included in the training package as default. Whenever possible, national examples should be featured, as these are most familiar and help reinforce local ownership. Regional or neighbouring country cases can also be highly effective in demonstrating shared challenges and transferable solutions. Case studies should showcase both successes and lessons learned, and invite participants to share their own experiences to promote peer-to-peer learning and reflection."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 9,
+          "bbox": [
+            0.115,
+            0.657,
+            0.411,
+            0.675
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2.4 Planning for the field visit"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.113,
+            0.684,
+            0.9,
+            0.77
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "A one-day field visit is included in the training course to help participants apply the skills they have acquired in the classroom in a real-world context. It is important to plan this in advance and communicate clearly with the hosting water supplier to ensure that they understand the objectives and expectations of the field visit, and that they are well prepared to engage with participants effectively."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.114,
+            0.78,
+            0.463,
+            0.796
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "The water supplier should understand that:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.143,
+            0.806,
+            0.773,
+            0.822
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "⟩ the field visit is a learning and exchange activity, not an audit or inspection;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 13,
+          "bbox": [
+            0.143,
+            0.824,
+            0.883,
+            0.872
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "⟩ participants will observe WSP implementation in practice (or general risk management practices where there is no WSP yet in place) and explore both strengths and challenges; and"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 14,
+          "bbox": [
+            0.144,
+            0.876,
+            0.7,
+            0.891
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "⟩ the visit helps link classroom learning to real operational settings."
+            }
+          ]
+        },
+        {
+          "type": "page_number",
+          "index": 15,
+          "bbox": [
+            0.893,
+            0.944,
+            0.907,
+            0.956
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "6"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 6,
+      "blocks": [
+        {
+          "type": "text",
+          "index": 0,
+          "bbox": [
+            0.114,
+            0.085,
+            0.851,
+            0.118
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "When planning the field trip and communicating with the water supplier, the following points should be considered."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.143,
+            0.128,
+            0.893,
+            0.145
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "⟩ Purpose of the visit – emphasise the learning focus and appreciation for their cooperation."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.144,
+            0.146,
+            0.904,
+            0.179
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Focus areas – agree which areas of the water supply system it will be possible to visit during the field trip (the more the better!)."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.143,
+            0.18,
+            0.896,
+            0.231
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Logistics – confirm timing, duration, distance/travel arrangements, safety/personal protective equipment (PPE) requirements (e.g. hard hats, closed safety shoes), site access arrangements, and whether photography is permitted."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.144,
+            0.232,
+            0.868,
+            0.265
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "⟩ Engagement – encourage open discussion, Q&A, and sharing of experiences during the visit; both successes and challenges are valuable learning examples."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.144,
+            0.266,
+            0.88,
+            0.3
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "⟩ Presentation request – request that they deliver a short (15 minute) overview of the water supply to the participants, that may include the following."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.205,
+            0.301,
+            0.877,
+            0.369
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "o Overview of the entire water supply system, including catchment, sources, treatment, distribution and storage, user practices, population served (including e.g. vulnerable and disadvantaged groups, informal settlements), known water quality issues, climate-related impacts."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.206,
+            0.37,
+            0.891,
+            0.402
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "o Current WSP implementation status (or existing risk management practices where there is no WSP in place) e.g. main achievements, challenges, future aspirations."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.206,
+            0.405,
+            0.651,
+            0.42
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "o Any relevant visuals such as a system flow diagram."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.114,
+            0.431,
+            0.865,
+            0.464
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Reinforce that the visit showcases practical risk management application and that the training team is grateful for the supplier’s willingness to host and share their experience."
+            }
+          ]
+        },
+        {
+          "type": "page_number",
+          "index": 10,
+          "bbox": [
+            0.893,
+            0.944,
+            0.906,
+            0.956
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "7"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 7,
+      "blocks": [
+        {
+          "type": "paragraph_title",
+          "index": 0,
+          "bbox": [
+            0.115,
+            0.087,
+            0.31,
+            0.104
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Acknowledgements"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.114,
+            0.112,
+            0.903,
+            0.141
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "The World Health Organization (WHO) and the International Water Association (IWA) wish to express their appreciation to the numerous contributors who supported the preparation and development of this training package."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.114,
+            0.147,
+            0.904,
+            0.175
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "The training package was developed by: Rory Moses McKeown (consultant, Ireland), Angella Rinehold (consultant, United States of America), and Darryl Jackson (consultant, Australia)."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.114,
+            0.181,
+            0.892,
+            0.222
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "The development of this training package was coordinated and managed by Rory Moses McKeown (consultant, Ireland), Jennifer De France (WHO, Switzerland), and Brenda Ampomah (IWA, United Kingdom of Great Britain and Northern Ireland)."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.115,
+            0.23,
+            0.868,
+            0.244
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Strategic direction and additional inputs were provided by Jennifer De France and Bruce Gordon, WHO, Switzerland."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.114,
+            0.251,
+            0.892,
+            0.32
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "WHO also acknowledges the valuable contributions from the many individuals who provided case example inputs, peer review, or insights, including the following: Ty Choy, Water Supplies Department, Hong Kong Special Administrative Region, China; Philip De Souza, Atom Consulting, Australia; Kizito Masinde, IWA, United Kingdom; Peter Roebuck, Camino, Ukraine; Karina Turcios Baide, consultant Pan American Health Organization (PAHO), Honduras; and Hilde Venero, consultant PAHO, Peru."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.114,
+            0.326,
+            0.843,
+            0.354
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Acknowledgement is also given to the contributors to the source publication WSP Manual (WHO, 2023), and the participants at the Global WSP training of trainers meeting in Thika, Kenya (2017)."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.114,
+            0.361,
+            0.903,
+            0.458
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "WHO gratefully acknowledges the financial support provided by Agence Française de Développement, France; the Australian Government Department of Foreign Affairs and Trade, Australia; the Directorate General for International Cooperation, Netherlands (Kingdom of the); the Foreign, Commonwealth and Development Office, United Kingdom; the Ministry of Development Cooperation and Humanitarian Affairs, Luxembourg; the Ministry of Health, Labour and Welfare, Japan; the Norwegian Agency for Development Cooperation, Norway; and the United States Agency for International Development, the USA. All technical and funding inputs from institutions and individuals from the United States of America preceded 20 January 2025."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.114,
+            0.464,
+            0.903,
+            0.492
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "IWA gratefully acknowledges the financial support provided by the Environmental Management Division (EMD) of Ministry of Environment (MOE), Japan."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 9,
+          "bbox": [
+            0.115,
+            0.524,
+            0.707,
+            0.541
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Approach to content development and declarations of interest"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.114,
+            0.55,
+            0.903,
+            0.634
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "The need for developing updated WSP guidance materials was identified following global implementation of the WHO and IWA WSP Manual (2009) and training package (2012), based on lessons learned for effective and sustained WSP implementation. From these learnings, a training package was developed for the aforementioned Global WSP training of trainers meeting (2017), and delivered to expert WSP trainers from all six WHO regions. The training package was updated following the meeting based on this expert feedback. Between 2022 to 2024, the training package was further updated based on the 2023 second edition of the WSP Manual, and additional global experiences and learnings to date."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.114,
+            0.639,
+            0.9,
+            0.681
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "The draft training package was issued for peer review in April 2025 to select expert trainers representing diverse contexts. The training package was subsequently revised based on peer-review feedback and expert opinion. These revisions were agreed through consensus among the lead authors, and finalized in 2025."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.113,
+            0.687,
+            0.907,
+            0.771
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "The lead authors of the training package were also the lead authors of the WSP Manual, for which declarations of interest were submitted to WHO to disclose any potential conflicts of interest that might affect, or reasonably be perceived to affect, their objectivity and independence in relation to the subject matter of this publication. Attendees of the Global WSP training of trainers meeting also submitted declarations of interest to WHO. In every case, WHO reviewed each of the declarations and concluded that none could give rise to a potential or reasonably perceived conflict of interest related to the subjects discussed at the meetings or covered by this training package."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 13,
+          "bbox": [
+            0.115,
+            0.844,
+            0.905,
+            0.858
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "© World Health Organization 2025.",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " Some rights reserved. This work is available under the "
+            },
+            {
+              "type": "hyperlink",
+              "url": "https://creativecommons.org/licenses/by-nc-sa/3.0/igo",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "CC BY-NC-SA 3.0 IGO"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": " licence."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 14,
+          "bbox": [
+            0.114,
+            0.87,
+            0.877,
+            0.9
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Suggested citation",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": ". Water safety plan: step-by-step risk management for drinking-water suppliers. Training package: overview and facilitators’ guidance. Geneva: World Health Organization; 2025. "
+            },
+            {
+              "type": "hyperlink",
+              "url": "https://doi.org/10.2471/B09678",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "https://doi.org/10.2471/B09678"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "page_number",
+          "index": 15,
+          "bbox": [
+            0.893,
+            0.944,
+            0.906,
+            0.956
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "8"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "is_full_document": true,
+  "schema": "docvortex.middle",
+  "schema_version": "2.0"
+}

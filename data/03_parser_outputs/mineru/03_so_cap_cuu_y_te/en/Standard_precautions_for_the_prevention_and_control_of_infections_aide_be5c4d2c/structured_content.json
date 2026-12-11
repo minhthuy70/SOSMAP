@@ -1,0 +1,2028 @@
+{
+  "pages": [
+    {
+      "page_idx": 0,
+      "blocks": [
+        {
+          "type": "doc_title",
+          "bbox": [
+            0.058,
+            0.04,
+            0.62,
+            0.091
+          ],
+          "level": 1,
+          "content": "Standard precautions for the prevention and control of infections"
+        },
+        {
+          "type": "header",
+          "bbox": [
+            0.788,
+            0.05,
+            0.933,
+            0.068
+          ],
+          "content": "Aide-memoire"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.059,
+            0.128,
+            0.192,
+            0.148
+          ],
+          "level": 2,
+          "content": "Background"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.057,
+            0.153,
+            0.469,
+            0.212
+          ],
+          "content": "**Standard precautions** aim to protect both health workers and patients by reducing the risk of transmission of microorganisms from both recognized and unrecognized sources."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.057,
+            0.219,
+            0.452,
+            0.322
+          ],
+          "content": "They are the minimum standard of infection prevention and control (IPC) practices that should be used by **all** health-care workers, during the care of **all** patients, at **all** times, in **all** settings. When applied consistently, **standard precautions** can prevent the transmission of microorganisms between patients, health workers and the environment."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.058,
+            0.331,
+            0.396,
+            0.347
+          ],
+          "content": "**Key elements of standard precautions include:**"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.059,
+            0.347,
+            0.186,
+            0.36
+          ],
+          "content": "• risk assessment"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.059,
+            0.362,
+            0.169,
+            0.377
+          ],
+          "content": "• hand hygiene"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.058,
+            0.378,
+            0.356,
+            0.393
+          ],
+          "content": "• respiratory hygiene and cough etiquette"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.059,
+            0.395,
+            0.204,
+            0.408
+          ],
+          "content": "• patient placement"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.059,
+            0.41,
+            0.292,
+            0.425
+          ],
+          "content": "• personal protective equipment"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.059,
+            0.426,
+            0.199,
+            0.44
+          ],
+          "content": "• aseptic technique"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.059,
+            0.442,
+            0.378,
+            0.457
+          ],
+          "content": "• safe injections and sharps injury prevention"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.059,
+            0.458,
+            0.241,
+            0.472
+          ],
+          "content": "• environmental cleaning"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.059,
+            0.473,
+            0.279,
+            0.488
+          ],
+          "content": "• handling of laundry and linen"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.059,
+            0.49,
+            0.213,
+            0.504
+          ],
+          "content": "• waste management"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.058,
+            0.505,
+            0.455,
+            0.535
+          ],
+          "content": "• decontamination and reprocessing of reusable patient care items and equipment."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.057,
+            0.543,
+            0.429,
+            0.588
+          ],
+          "content": "For additional information, refer to WHO’s [Minimum requirements for infection prevention and control programmes](https://apps.who.int/iris/handle/10665/330080) (1)."
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.058,
+            0.609,
+            0.455,
+            0.629
+          ],
+          "level": 2,
+          "content": "Important advice for implementation"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.059,
+            0.636,
+            0.163,
+            0.651
+          ],
+          "level": 2,
+          "content": "Health policy"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.059,
+            0.652,
+            0.252,
+            0.667
+          ],
+          "content": "• Promote a safety climate."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.058,
+            0.668,
+            0.443,
+            0.696
+          ],
+          "content": "• Develop policies which facilitate the implementation of IPC practice."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.058,
+            0.698,
+            0.373,
+            0.729
+          ],
+          "content": "• Provide resources for IPC programmes and implementation of standard precautions."
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.059,
+            0.75,
+            0.187,
+            0.764
+          ],
+          "level": 2,
+          "content": "Risk assessment"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.057,
+            0.766,
+            0.475,
+            0.823
+          ],
+          "content": "• Train health workers on early recognition and assessment of risk of exposure to blood and body fluids – including secretions/excretions, splashes and/or sprays and contaminated surfaces."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.058,
+            0.825,
+            0.418,
+            0.854
+          ],
+          "content": "• Train health workers on actions to reduce the risk of exposure to infectious agents."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.058,
+            0.855,
+            0.457,
+            0.928
+          ],
+          "content": "• Perform a risk assessment within health care facilities related to the population they serve, level of care they provide (including common procedures) and available control measures and implement prevention measures and training based on this assessment."
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.52,
+            0.128,
+            0.629,
+            0.143
+          ],
+          "level": 2,
+          "content": "Hand hygiene"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.519,
+            0.144,
+            0.894,
+            0.159
+          ],
+          "content": "• Provide alcohol-based handrub at the point of care."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.52,
+            0.16,
+            0.926,
+            0.204
+          ],
+          "content": "• Provide handwashing facilities with clean running water and products (including soap and single-use paper or cloth towels)."
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.52,
+            0.215,
+            0.801,
+            0.23
+          ],
+          "level": 2,
+          "content": "Personal protective equipment (PPE)"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.519,
+            0.231,
+            0.926,
+            0.26
+          ],
+          "content": "• Train health workers on the rationale for and correct use of PPE, based on risk assessment."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.519,
+            0.261,
+            0.918,
+            0.292
+          ],
+          "content": "• Provide adequate supplies of high-quality PPE that are continuously accessible at the point of care."
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.52,
+            0.302,
+            0.829,
+            0.317
+          ],
+          "level": 2,
+          "content": "Respiratory hygiene and cough etiquette"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.52,
+            0.318,
+            0.932,
+            0.362
+          ],
+          "content": "• Post visual alerts at the entrance to health care facilities instructing people with respiratory symptoms to practise respiratory hygiene/cough etiquette."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.52,
+            0.363,
+            0.939,
+            0.393
+          ],
+          "content": "• Place hand hygiene supplies, tissues, masks and no-touch waste bins in waiting areas."
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.52,
+            0.404,
+            0.836,
+            0.419
+          ],
+          "level": 2,
+          "content": "Environment and environmental cleaning"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.52,
+            0.42,
+            0.941,
+            0.463
+          ],
+          "content": "• Provide a clean and hygienic environment, including water, sanitation and hygiene infrastructure and adequate ventilation (natural or mechanical)."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.52,
+            0.464,
+            0.936,
+            0.493
+          ],
+          "content": "• Provide efficient environmental cleaning and disinfectant products."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.519,
+            0.494,
+            0.914,
+            0.539
+          ],
+          "content": "• Train cleaning staff on the principles and practices of environmental cleaning, including how to prepare and use cleaning and disinfection products."
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.52,
+            0.549,
+            0.642,
+            0.564
+          ],
+          "level": 2,
+          "content": "Injection safety"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.52,
+            0.565,
+            0.914,
+            0.595
+          ],
+          "content": "• Follow safe injection practices according to policy that reflects the 7 steps for safe injections."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.52,
+            0.596,
+            0.89,
+            0.626
+          ],
+          "content": "• Provide a policy and measures for the surveillance, prevention and management of sharps injuries."
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.52,
+            0.637,
+            0.674,
+            0.651
+          ],
+          "level": 2,
+          "content": "Waste management"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.52,
+            0.652,
+            0.934,
+            0.697
+          ],
+          "content": "• Ensure that the health care facility follows a policy for minimizing, segregating, collecting, transporting, storing, treating and disposing of waste."
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.519,
+            0.708,
+            0.933,
+            0.739
+          ],
+          "level": 2,
+          "content": "Decontamination and reprocessing of reusable medical equipment/devices"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.52,
+            0.74,
+            0.921,
+            0.784
+          ],
+          "content": "• Make a dedicated space available for performing decontamination and reprocessing of reusable medical devices."
+        },
+        {
+          "type": "footer",
+          "bbox": [
+            0.678,
+            0.859,
+            0.942,
+            0.919
+          ],
+          "content": "World Health Organization"
+        },
+        {
+          "type": "footer",
+          "bbox": [
+            0.479,
+            0.934,
+            0.94,
+            0.96
+          ],
+          "content": "WHO/UHL/IHS/IPC/2022.1 © World Health Organization 2022. Some rights reserved. This work is available under the [CC BY-NC-SA 3.0 IGO](https://creativecommons.org/licenses/by-nc-sa/3.0/igo/) licence."
+        }
+      ]
+    },
+    {
+      "page_idx": 1,
+      "blocks": [
+        {
+          "type": "header",
+          "bbox": [
+            0.06,
+            0.043,
+            0.409,
+            0.067
+          ],
+          "content": "Key elements at a glance"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.059,
+            0.098,
+            0.236,
+            0.116
+          ],
+          "level": 2,
+          "content": "Risk assessment"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.059,
+            0.13,
+            0.233,
+            0.144
+          ],
+          "level": 2,
+          "content": "Health workers should:"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.346,
+            0.1,
+            0.456,
+            0.178
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_1_image_3.jpg"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.059,
+            0.145,
+            0.337,
+            0.187
+          ],
+          "content": "assess the risk of exposure to blood and body fluids, secretions/ excretions, splashes and/or sprays or"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.066,
+            0.187,
+            0.476,
+            0.216
+          ],
+          "content": "contaminated surfaces before any health care activity (2), and make this a routine;"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.059,
+            0.219,
+            0.411,
+            0.248
+          ],
+          "content": "• select the appropriate actions to reduce the risk of exposure to infectious agents (3);"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.059,
+            0.251,
+            0.407,
+            0.265
+          ],
+          "content": "• ask themselves prior to any patient interaction:"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.066,
+            0.269,
+            0.471,
+            0.312
+          ],
+          "content": "Do I need protection for what I am about to do because there is a risk of exposure to blood and body fluids, secretions, excretions, splashes and/or sprays (3,6)?"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.067,
+            0.315,
+            0.471,
+            0.358
+          ],
+          "content": "– Do I need protection for what I am about to do because the patient has symptoms of undiagnosed infection (e.g. fever, cough, diarrhoea)?"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.068,
+            0.36,
+            0.47,
+            0.418
+          ],
+          "content": "– Do I need protection for what I am about to do because the patient has symptoms of an undiagnosed infection (e.g. fever, cough, diarrhoea), requiring Transmissionbased Precautions?"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.067,
+            0.421,
+            0.455,
+            0.465
+          ],
+          "content": "Do I need protection for what I am about to do because the patient has a known infection, requiring **transmission-based precautions**?"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.059,
+            0.513,
+            0.209,
+            0.534
+          ],
+          "level": 2,
+          "content": "Hand hygiene"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.057,
+            0.544,
+            0.325,
+            0.631
+          ],
+          "content": "Health workers should perform hand hygiene the right way and at the right time, as described below. It is also important to take care of the hands by regularly using a protective hand cream or lotion, at least daily."
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.334,
+            0.529,
+            0.447,
+            0.608
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_1_image_14.jpg"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.059,
+            0.64,
+            0.21,
+            0.653
+          ],
+          "level": 2,
+          "content": "Summary technique"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.058,
+            0.653,
+            0.47,
+            0.74
+          ],
+          "content": "• If available, perform handrubbing with an alcohol-based handrub product as the preferred method for hand hygiene in health care, if hands are not visibly soiled (2,4,5). Apply enough alcohol-based handrub product to cover **all areas** of the hands; rub hands until dry (20–30 seconds)."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.058,
+            0.748,
+            0.472,
+            0.821
+          ],
+          "content": "• Perform handwashing with soap and water if hands are visibly soiled. Wet hands and apply soap; rub all surfaces (40–60 seconds); rinse hands and dry thoroughly with a single-use towel; use the towel to turn off the faucet/ tap (2,4,5)."
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.521,
+            0.128,
+            0.943,
+            0.351
+          ],
+          "content": "",
+          "captions": [
+            {
+              "bbox": [
+                0.521,
+                0.1,
+                0.897,
+                0.115
+              ],
+              "content": "Summary indications (5 Moments for hand hygiene)"
+            }
+          ],
+          "footnotes": [
+            {
+              "bbox": [
+                0.521,
+                0.348,
+                0.623,
+                0.362
+              ],
+              "content": "Source: WHO (4)."
+            }
+          ],
+          "image_source": "images/page_1_image_19.jpg"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.52,
+            0.425,
+            0.756,
+            0.454
+          ],
+          "level": 2,
+          "content": "Respiratory hygiene and cough etiquette"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.521,
+            0.455,
+            0.793,
+            0.499
+          ],
+          "content": "• Health workers should apply sourcecontrol measures to individuals with respiratory symptoms (6), including:"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.823,
+            0.409,
+            0.938,
+            0.495
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_1_image_23.jpg"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.53,
+            0.501,
+            0.927,
+            0.53
+          ],
+          "content": "asking patients to wear a mask or use a tissue to cover their cough;"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.53,
+            0.533,
+            0.934,
+            0.576
+          ],
+          "content": "placing acute respiratory symptomatic patients at least 1 metre (3 feet) away from others in common waiting areas."
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.521,
+            0.628,
+            0.664,
+            0.643
+          ],
+          "level": 2,
+          "content": "Patient placement"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.52,
+            0.644,
+            0.868,
+            0.717
+          ],
+          "content": "• A single room should be used fora patient who poses a risk of transmission to others (for example, P if they contaminate the environment or have symptoms of a transmissible infection)."
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.818,
+            0.631,
+            0.939,
+            0.694
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_1_image_28.jpg"
+        },
+        {
+          "type": "page_number",
+          "bbox": [
+            0.928,
+            0.958,
+            0.94,
+            0.969
+          ],
+          "content": "2"
+        }
+      ]
+    },
+    {
+      "page_idx": 2,
+      "blocks": [
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.059,
+            0.041,
+            0.094,
+            0.055
+          ],
+          "level": 2,
+          "content": "PPE"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.058,
+            0.06,
+            0.233,
+            0.073
+          ],
+          "content": "**Health workers should:**"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.059,
+            0.074,
+            0.385,
+            0.088
+          ],
+          "content": "• select PPE, based on risk assessment (3,6,7);"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.058,
+            0.089,
+            0.475,
+            0.117
+          ],
+          "content": "• remove and discard PPE when leaving the patient’s room and perform hand hygiene;"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.059,
+            0.117,
+            0.456,
+            0.145
+          ],
+          "content": "discard and replace PPE if it becomes damaged, soiled or wet."
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.059,
+            0.174,
+            0.112,
+            0.187
+          ],
+          "level": 2,
+          "content": "Gloves"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.059,
+            0.192,
+            0.233,
+            0.206
+          ],
+          "content": "**Health workers should:**"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.354,
+            0.17,
+            0.469,
+            0.24
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_2_image_7.jpg"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.058,
+            0.207,
+            0.381,
+            0.264
+          ],
+          "content": "• wear gloves during activities that may involve exposure to blood and other body fluids, for contact precautions and in outbreak situations (3,6);"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.059,
+            0.267,
+            0.461,
+            0.31
+          ],
+          "content": "• remove gloves after caring for a patient – the same pair of gloves should not be worn for the care of more than one patient (8);"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.059,
+            0.313,
+            0.463,
+            0.356
+          ],
+          "content": "• change gloves between tasks and procedures if moving from a contaminated body site to another body site on the same patient;"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.059,
+            0.359,
+            0.421,
+            0.388
+          ],
+          "content": "remember that wearing gloves is **not** a substitute for hand hygiene (5,8);"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.059,
+            0.391,
+            0.426,
+            0.42
+          ],
+          "content": "wear sterile gloves for aseptic procedures, such as surgery or catheter insertion;"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.058,
+            0.422,
+            0.467,
+            0.451
+          ],
+          "content": "not reuse gloves after reprocessing or decontamination, as this is not recommended."
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.059,
+            0.485,
+            0.106,
+            0.499
+          ],
+          "level": 2,
+          "content": "Gown"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.059,
+            0.503,
+            0.233,
+            0.517
+          ],
+          "content": "**Health workers should:**"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.059,
+            0.519,
+            0.322,
+            0.589
+          ],
+          "content": "• wear a gown to protect skin and prevent soiling of clothing during activities that are likely to generate splashes or sprays of blood, body fluids, secretions or excretions –"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.336,
+            0.485,
+            0.47,
+            0.573
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_2_image_17.jpg"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.066,
+            0.589,
+            0.469,
+            0.633
+          ],
+          "content": "note: if the gown is not fluid-resistant, and if splashing or spraying is anticipated, a waterproof apron should be worn over the gown (3);"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.059,
+            0.635,
+            0.471,
+            0.665
+          ],
+          "content": "remove the soiled gown as soon as possible and perform hand hygiene."
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.059,
+            0.697,
+            0.17,
+            0.711
+          ],
+          "level": 2,
+          "content": "Medical masks"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.059,
+            0.715,
+            0.233,
+            0.729
+          ],
+          "content": "**Health workers should:**"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.06,
+            0.731,
+            0.443,
+            0.802
+          ],
+          "content": "wear a medical mask (also known as a surgical or procedure mask) to protect mucous membranes of the nose and mouth against splashes or sprays of body fluids, respiratory secretions and chemicals (3);"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.362,
+            0.686,
+            0.463,
+            0.769
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_2_image_23.jpg"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.059,
+            0.805,
+            0.427,
+            0.848
+          ],
+          "content": "wear a medical mask to protect the patient during aseptic procedures (e.g. during surgery or lumbar punctures)."
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.521,
+            0.042,
+            0.611,
+            0.056
+          ],
+          "level": 2,
+          "content": "Respirators"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.52,
+            0.06,
+            0.695,
+            0.074
+          ],
+          "content": "**Health workers should:**"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.521,
+            0.075,
+            0.817,
+            0.146
+          ],
+          "content": "wear a respirator (e.g. N95, FFP2, etc.) for protection from inhalation of airborne particles (tiny particles that float in the air) and/or when performing aerosol-generating procedures<sup>1</sup>(3);"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.829,
+            0.039,
+            0.937,
+            0.126
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_2_image_28.jpg"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.521,
+            0.147,
+            0.911,
+            0.19
+          ],
+          "content": "• do a fit test before using a respirator for the first time, and perform a seal check every time a respirator is used (3,6);"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.52,
+            0.192,
+            0.907,
+            0.221
+          ],
+          "content": "• replace the mask or respirator if it is damaged, soiled or wet, or if breathing becomes difficult."
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.52,
+            0.254,
+            0.631,
+            0.268
+          ],
+          "level": 2,
+          "content": "Eye protection"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.52,
+            0.272,
+            0.695,
+            0.286
+          ],
+          "content": "**Health workers should:**"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.521,
+            0.287,
+            0.816,
+            0.372
+          ],
+          "content": "• wear either eye protection (eye visor, goggles) or a face shield to protect mucous membranes of the eyes during activities that are likely to generate splashes or sprays of blood, body fluids, secretions and excretions (3,6);"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.833,
+            0.25,
+            0.935,
+            0.336
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_2_image_34.jpg"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.521,
+            0.375,
+            0.875,
+            0.404
+          ],
+          "content": "• ensure that goggles fit over and around the eyes or personal prescription lenses;"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.521,
+            0.407,
+            0.912,
+            0.465
+          ],
+          "content": "ensure that a face shield covers the forehead, extends below the chin, and wraps around the side of the face – note that face shields are more comfortable to wear with eyeglasses."
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.52,
+            0.503,
+            0.658,
+            0.518
+          ],
+          "level": 2,
+          "content": "Aseptic technique"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.52,
+            0.522,
+            0.694,
+            0.535
+          ],
+          "content": "**Health workers should:**"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.521,
+            0.536,
+            0.807,
+            0.565
+          ],
+          "content": "• use sterile items and equipment for all aseptic procedures;"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.521,
+            0.568,
+            0.814,
+            0.596
+          ],
+          "content": "• use aseptic technique for insertion and maintenance of all invasive devices and"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.834,
+            0.496,
+            0.929,
+            0.593
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_2_image_41.jpg"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.527,
+            0.596,
+            0.937,
+            0.626
+          ],
+          "content": "aseptic/clean clinical procedures for surgical procedures, wound dressing and similar, to prevent infections."
+        },
+        {
+          "type": "page_footnote",
+          "bbox": [
+            0.058,
+            0.907,
+            0.938,
+            0.949
+          ],
+          "content": "1. Current WHO list of aerosol-generating procedures: tracheal intubation, non-invasive ventilation (e.g., BiLevel positive airway pressure, continuous positive airway pressure), tracheotomy, cardiopulmonary resuscitation, manual ventilation before intubation, bronchoscopy, sputum induction by using nebulized hypertonic saline, dentistry and autopsy procedures."
+        },
+        {
+          "type": "page_number",
+          "bbox": [
+            0.927,
+            0.958,
+            0.94,
+            0.969
+          ],
+          "content": "3"
+        }
+      ]
+    },
+    {
+      "page_idx": 3,
+      "blocks": [
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.058,
+            0.041,
+            0.305,
+            0.071
+          ],
+          "level": 2,
+          "content": "Safe injections and sharps injury prevention"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.059,
+            0.074,
+            0.232,
+            0.088
+          ],
+          "level": 2,
+          "content": "Health workers should:"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.373,
+            0.031,
+            0.466,
+            0.11
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_3_image_2.jpg"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.058,
+            0.089,
+            0.414,
+            0.131
+          ],
+          "content": "• prepare injections in a clean workspace, where there is low risk of contamination from blood, body fluid, splashes or sprays (9-12);"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.058,
+            0.132,
+            0.469,
+            0.16
+          ],
+          "content": "perform hand hygiene prior to preparing the medication and touching the patient;"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.059,
+            0.163,
+            0.359,
+            0.178
+          ],
+          "content": "• use a sterile, safety-engineered syringe;<sup>2</sup>"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.059,
+            0.181,
+            0.359,
+            0.195
+          ],
+          "content": "• use a sterile medication vial and diluent;"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.058,
+            0.199,
+            0.464,
+            0.241
+          ],
+          "content": "• always use a sterile syringe and needle to withdraw and reconstitute medications, and never leave a needle in the septum of a vial;"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.058,
+            0.245,
+            0.47,
+            0.273
+          ],
+          "content": "avoid use of multi-dose vials or, if used, dedicate the vial for single-patient use;"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.059,
+            0.276,
+            0.452,
+            0.32
+          ],
+          "content": "label the multi-dose vial with the date opened, and discard according to the manufacturer’s instructions, when sterility is compromised or after 28 days (12,13);"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.058,
+            0.322,
+            0.467,
+            0.351
+          ],
+          "content": "• clean the patient’s skin with soap and water or disinfect with 60–70% alcohol prior to the procedure;"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.058,
+            0.355,
+            0.47,
+            0.383
+          ],
+          "content": "provide a puncture-resistant sharps container for sharps disposal at the point of care;"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.058,
+            0.386,
+            0.472,
+            0.416
+          ],
+          "content": "not re-cap, bend, break, manipulate or manually remove the needle from the syringe;"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.058,
+            0.418,
+            0.478,
+            0.447
+          ],
+          "content": "discard the sharps container when it is three quarters full, seal it and store it in a secure area."
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.519,
+            0.041,
+            0.791,
+            0.07
+          ],
+          "level": 2,
+          "content": "Appropriate handling and transport of linen"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.52,
+            0.074,
+            0.695,
+            0.088
+          ],
+          "level": 2,
+          "content": "Health workers should:"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.521,
+            0.089,
+            0.81,
+            0.16
+          ],
+          "content": "• handle soiled linen and waste carefully (with minimal manipulation or agitation) to prevent personal contamination and transfer to other patients (5,14,15);"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.828,
+            0.034,
+            0.938,
+            0.134
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_3_image_17.jpg"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.521,
+            0.161,
+            0.918,
+            0.204
+          ],
+          "content": "• remove heavily soiled material (e.g. faeces) from linen, while wearing appropriate PPE, before placing it in the laundry bag;"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.521,
+            0.206,
+            0.883,
+            0.235
+          ],
+          "content": "• store clean linen in a manner that protects it from environmental contaminants."
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.52,
+            0.268,
+            0.674,
+            0.282
+          ],
+          "level": 2,
+          "content": "Waste management"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.521,
+            0.286,
+            0.693,
+            0.299
+          ],
+          "level": 2,
+          "content": "Health workers should:"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.521,
+            0.3,
+            0.835,
+            0.357
+          ],
+          "content": "treat waste contaminated with blood, body fluids, secretions and excretions as hazardous infectious waste, in accordance with local regulations (16);"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.864,
+            0.259,
+            0.939,
+            0.348
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_3_image_23.jpg"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.521,
+            0.359,
+            0.925,
+            0.401
+          ],
+          "content": "treat human tissue and laboratory waste that is directly associated with specimen processing as hazardous infectious waste;"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.52,
+            0.403,
+            0.922,
+            0.432
+          ],
+          "content": "• minimize the amount of waste produced by the healthcare facility."
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.059,
+            0.482,
+            0.242,
+            0.497
+          ],
+          "level": 2,
+          "content": "Environmental cleaning"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.059,
+            0.5,
+            0.233,
+            0.514
+          ],
+          "level": 2,
+          "content": "Health workers should:"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.059,
+            0.516,
+            0.359,
+            0.572
+          ],
+          "content": "clean **and** disinfect patient care areas at least once a day, paying particular attention to frequently touched surfaces (14,15);"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.059,
+            0.573,
+            0.352,
+            0.587
+          ],
+          "content": "• deal with spills of blood and body fluid/"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.371,
+            0.492,
+            0.482,
+            0.573
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_3_image_30.jpg"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.063,
+            0.588,
+            0.463,
+            0.617
+          ],
+          "content": "substance as soon as possible, in accordance with local protocols."
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.519,
+            0.468,
+            0.929,
+            0.497
+          ],
+          "level": 2,
+          "content": "Decontamination and reprocessing of reusable patient care items and equipment"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.521,
+            0.501,
+            0.694,
+            0.514
+          ],
+          "level": 2,
+          "content": "Health workers should:"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.521,
+            0.515,
+            0.802,
+            0.572
+          ],
+          "content": "• handle equipment soiled with blood, body fluids, secretions and excretions in a manner that prevents skin and mucous membrane exposure,"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.822,
+            0.5,
+            0.938,
+            0.566
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_3_image_35.jpg"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.529,
+            0.572,
+            0.904,
+            0.602
+          ],
+          "content": "contamination of clothing and transfer of pathogens to other patients, or the environment (17,18);"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.521,
+            0.605,
+            0.928,
+            0.648
+          ],
+          "content": "• clean and disinfect (or sterilize, depending on the type and use of patient care equipment) reusable equipment before use with another patients (4,17,18);"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.52,
+            0.651,
+            0.873,
+            0.666
+          ],
+          "content": "• discard single-use devices after each use (17,18);"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.521,
+            0.67,
+            0.91,
+            0.727
+          ],
+          "content": "• clean and disinfect or sterilize reusable equipment/ devices according to the manufacturer’s instructions, national or international standards, using efficient methods and based on intended use."
+        },
+        {
+          "type": "page_footnote",
+          "bbox": [
+            0.057,
+            0.921,
+            0.94,
+            0.95
+          ],
+          "content": "2. Safety-engineered devices include syringes with reuse prevention (RUP) features and syringes with sharps injury protection (SIP) features. WHO recommends RUP syringes for all injections. RUP syringes with SIP features are highly recommended wherever possible (13)."
+        },
+        {
+          "type": "page_number",
+          "bbox": [
+            0.928,
+            0.959,
+            0.94,
+            0.969
+          ],
+          "content": "4"
+        }
+      ]
+    },
+    {
+      "page_idx": 4,
+      "blocks": [
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.059,
+            0.042,
+            0.516,
+            0.067
+          ],
+          "level": 2,
+          "content": "References and useful resources"
+        },
+        {
+          "type": "ref_text",
+          "bbox": [
+            0.059,
+            0.103,
+            0.421,
+            0.161
+          ],
+          "content": "1. Minimum requirements for infection prevention and control programmes. Geneva: World Health Organization; 2019 (https://apps.who.int/iris/handle/10665/330080)."
+        },
+        {
+          "type": "ref_text",
+          "bbox": [
+            0.059,
+            0.167,
+            0.472,
+            0.21
+          ],
+          "content": "2. WHO guidelines on hand hygiene in health care. Geneva: World Health Organization; 2009 ([https://apps.who.int/iris/handle/10665/44102](https://apps.who.int/iris/handle/10665/44102))."
+        },
+        {
+          "type": "ref_text",
+          "bbox": [
+            0.059,
+            0.216,
+            0.469,
+            0.274
+          ],
+          "content": "3. Standard precautions: the role of personal protective equipment. In: Infection Prevention and Control [online course series]. Geneva: World Health Organization; 2021 (https://openwho.org/courses/IPC-SP-PPE-EN)."
+        },
+        {
+          "type": "ref_text",
+          "bbox": [
+            0.059,
+            0.28,
+            0.443,
+            0.351
+          ],
+          "content": "4. Hand hygiene: why, how & when? Geneva: World Health Organization; 2009 (https://cdn.who.int/media/docs/default-source/documents/health-topics/hand-hygiene-why-how-and-when-brochure.pdf?sfvrsn=9b52e145\\_2&download=true)."
+        },
+        {
+          "type": "ref_text",
+          "bbox": [
+            0.059,
+            0.358,
+            0.458,
+            0.416
+          ],
+          "content": "5. Standard precautions: hand hygiene. In: Infection Prevention and Control [online course series]. Geneva: World Health Organization; 2021 (https://openwho.org/courses/IPC-HH-en)."
+        },
+        {
+          "type": "ref_text",
+          "bbox": [
+            0.059,
+            0.422,
+            0.456,
+            0.48
+          ],
+          "content": "6. [Infection prevention and control of epidemic- and pandemic-prone acute respiratory infections in health care](https://cdn.who.int/media/docs/default-source/integrated-health-services-%28ihs%29/injection-safety/is_providers-guide.pdf?sfvrsn=1eac2c29_5). Geneva: World Health Organization; 2014 (https://apps.who.int/iris/handle/10665/112656)."
+        },
+        {
+          "type": "ref_text",
+          "bbox": [
+            0.059,
+            0.486,
+            0.455,
+            0.544
+          ],
+          "content": "7. Introduction to infection prevention and control (IPC). In: Infection Prevention and Control [online course series]. Geneva: World Health Organization; 2021 (https://openwho.org/courses/IPC-INTRO-EN)."
+        },
+        {
+          "type": "ref_text",
+          "bbox": [
+            0.059,
+            0.549,
+            0.459,
+            0.607
+          ],
+          "content": "8. [Glove use information leaflet](https://cdn.who.int/media/docs/default-source/integrated-health-services-%28ihs%29/infection-prevention-and-control/hand-hygiene/tools/glove-use-information-leaflet.pdf?sfvrsn=13670aa_10&download=true). Geneva: World Health Organization; 2009 ([https://www.who.int/publications/m/item/glove-use-information-leaflet-(revised-august-2009](https://www.who.int/publications/m/item/glove-use-information-leaflet-%28revised-august-2009%29)))."
+        },
+        {
+          "type": "ref_text",
+          "bbox": [
+            0.059,
+            0.613,
+            0.455,
+            0.685
+          ],
+          "content": "9. Standard precautions: injection safety and needlestick injury management. In: Infection Prevention and Control [online course series]. Geneva: World Health Organization; 2021 (https://openwho.org/courses/IPC-IS-EN)."
+        },
+        {
+          "type": "ref_text",
+          "bbox": [
+            0.059,
+            0.691,
+            0.471,
+            0.749
+          ],
+          "content": "10. Injection Safety. In: World Health Organization [website]. Geneva: World Health Organization; 2022 ([https://www.who.int/teams/integrated-health-services/infection-prevention-control/injection-safet](https://www.who.int/teams/integrated-health-services/infection-prevention-control/injection-safety)y)."
+        },
+        {
+          "type": "ref_text",
+          "bbox": [
+            0.521,
+            0.103,
+            0.917,
+            0.175
+          ],
+          "content": "11. Injection providers’ guide for safe injections. Geneva: World Health Organization; 2015 ([https://cdn.who.int/media/docs/default-source/integrated-health-services-(ihs)/injection-safety/is\\_providers-guide.pdf?sfvrsn=1eac2c29\\_5](https://cdn.who.int/media/docs/default-source/integrated-health-services-%28ihs%29/injection-safety/is_providers-guide.pdf?sfvrsn=1eac2c29_5))."
+        },
+        {
+          "type": "ref_text",
+          "bbox": [
+            0.521,
+            0.181,
+            0.918,
+            0.239
+          ],
+          "content": "12. WHO Policy Statement: Multi-dose Vial Policy (MDVP). Handling of multi-dose vaccine vials after opening. Geneva: World Health Organization, 2014 (https://apps.who.int/iris/handle/10665/135972)."
+        },
+        {
+          "type": "ref_text",
+          "bbox": [
+            0.522,
+            0.245,
+            0.915,
+            0.316
+          ],
+          "content": "13. FAQs regarding safe practices for medical injections. In: Injection safety [website]. Atlanta, GA: Centers for Disease Control and Prevention; 2019 ([https://www.cdc.gov/injectionsafety/providers/provider\\_faqs\\_multivials.html](https://www.cdc.gov/injectionsafety/providers/provider_faqs_multivials.html))."
+        },
+        {
+          "type": "ref_text",
+          "bbox": [
+            0.522,
+            0.323,
+            0.94,
+            0.381
+          ],
+          "content": "14. Standard precautions: environmental cleaning and disinfection. In: Infection Prevention and Control [online course series]. Geneva: World Health Organization; 2021 ([https://openwho.org/courses/IPC-EC-EN](https://openwho.org/courses/IPC-EC-EN))."
+        },
+        {
+          "type": "ref_text",
+          "bbox": [
+            0.522,
+            0.386,
+            0.938,
+            0.458
+          ],
+          "content": "15. CDC, ICAN. Best practices for environmental cleaning in healthcare facilities in resource-limited settings. Atlanta, GA: Centers for Disease Control and Prevention; 2019 (https://www.cdc.gov/hai/pdfs/resource-limited/environmental-cleaning-RLS-H.pdf)."
+        },
+        {
+          "type": "ref_text",
+          "bbox": [
+            0.522,
+            0.465,
+            0.935,
+            0.522
+          ],
+          "content": "16. Standard precautions: waste management. In: Infection Prevention and Control [online course series]. Geneva: World Health Organization; 2020 ([Infection Prevention and Control (openwho.org)](https://openwho.org/channels/ipc))."
+        },
+        {
+          "type": "ref_text",
+          "bbox": [
+            0.522,
+            0.528,
+            0.926,
+            0.586
+          ],
+          "content": "17. Decontamination and reprocessing of medical devices for health-care facilities. Geneva: World Health Organization; 2016 ([https://www.who.int/infection-prevention/publications/decontamination/en/)](https://apps.who.int/iris/bitstream/handle/10665/250232/9789241549851-eng.pdf;sequence=1?msclkid=a9defe6ec5f911ec9bf91934aacba502)."
+        },
+        {
+          "type": "ref_text",
+          "bbox": [
+            0.522,
+            0.593,
+            0.923,
+            0.649
+          ],
+          "content": "18. Decontamination and sterilization of medical devices. In: Infection Prevention and Control [online course series]. Geneva: World Health Organization; 2020 (https://openwho.org/courses/IPC-DECON-EN)."
+        },
+        {
+          "type": "page_number",
+          "bbox": [
+            0.929,
+            0.959,
+            0.94,
+            0.969
+          ],
+          "content": "5"
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "file_suffix": "pdf",
+    "producer": {
+      "name": "mineru",
+      "version": "4.4.3"
+    },
+    "document": {
+      "languages": [
+        "en-GB"
+      ],
+      "created_at": "2022-06-20T13:03:29+03:00",
+      "modified_at": "2022-06-20T13:03:30+03:00",
+      "creator_application": "Adobe InDesign CC 2017 (Macintosh)",
+      "producer_application": "Adobe PDF Library 15.0",
+      "page_count": 5,
+      "page_count_kind": "physical"
+    }
+  },
+  "extensions": {
+    "mineru": {
+      "tier": "standard",
+      "parse_mode": "txt"
+    },
+    "docvortex_layout": {
+      "version": 1,
+      "pages": [
+        {
+          "page_idx": 0,
+          "width_pt": 595,
+          "height_pt": 842
+        },
+        {
+          "page_idx": 1,
+          "width_pt": 595,
+          "height_pt": 842
+        },
+        {
+          "page_idx": 2,
+          "width_pt": 595,
+          "height_pt": 842
+        },
+        {
+          "page_idx": 3,
+          "width_pt": 595,
+          "height_pt": 842
+        },
+        {
+          "page_idx": 4,
+          "width_pt": 595,
+          "height_pt": 842
+        }
+      ]
+    }
+  },
+  "is_full_document": true
+}
