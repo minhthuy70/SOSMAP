@@ -1,0 +1,888 @@
+{
+  "pages": [
+    {
+      "page_idx": 0,
+      "blocks": [
+        {
+          "type": "table",
+          "bbox": [
+            0.138,
+            0.155,
+            0.906,
+            0.333
+          ],
+          "content": "| Mẫu | Tên biểu mẫu |\n| --- | --- |\n| Mẫu số 01 | Đơn đề nghị cấp/cấp lại giấy chứng nhận lương y |\n| Mẫu số 02 | Phiếu tiếp nhận hồ sơ và hẹn trả kết quả |\n| Mẫu số 03 | Giấy xác nhận quá trình khám bệnh, chữa bệnh |\n| Mẫu số 04 | Giấy chứng nhận lương y |",
+          "captions": [
+            {
+              "bbox": [
+                0.479,
+                0.075,
+                0.567,
+                0.095
+              ],
+              "content": "Phụ lục I"
+            },
+            {
+              "bbox": [
+                0.179,
+                0.1,
+                0.865,
+                0.142
+              ],
+              "content": "CÁC BIỆU MÃU VỀ CẤP GIẤY CHỨNG NHẬN LƯƠNG Y\n(kèm theo Thông tư số /2026/TT-BYT ngày tháng năm 2026 của Bộ Y tế)"
+            }
+          ],
+          "footnotes": [],
+          "image_source": "images/page_0_table_2.jpg"
+        }
+      ]
+    },
+    {
+      "page_idx": 1,
+      "blocks": [
+        {
+          "type": "page_number",
+          "bbox": [
+            0.514,
+            0.027,
+            0.532,
+            0.047
+          ],
+          "content": "2"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.134,
+            0.066,
+            0.652,
+            0.095
+          ],
+          "content": "Mẫu số 01: Đơn đề nghị cấp/cấp lại giấy chứng nhận lương y"
+        },
+        {
+          "type": "doc_title",
+          "bbox": [
+            0.295,
+            0.117,
+            0.751,
+            0.166
+          ],
+          "level": 1,
+          "content": "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.349,
+            0.185,
+            0.694,
+            0.21
+          ],
+          "content": "$^{1}$ ....., ngày....tháng .... năm 20....."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.349,
+            0.211,
+            0.695,
+            0.266
+          ],
+          "content": "ĐƠN ĐỀ NGHỊ\nCấp/cấp lại giấy chứng nhận lương y"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.133,
+            0.29,
+            0.881,
+            0.315
+          ],
+          "content": "Họ và tên: ............"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.134,
+            0.317,
+            0.887,
+            0.342
+          ],
+          "content": "Địa chỉ cư trú: ............"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.133,
+            0.341,
+            0.55,
+            0.368
+          ],
+          "content": "Số căn cước/số định danh cá nhân/số hộ chiếu:$^{3}$"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.134,
+            0.387,
+            0.878,
+            0.414
+          ],
+          "content": "Trường hợp đề nghị cấp:⁴ ...."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.134,
+            0.413,
+            0.664,
+            0.441
+          ],
+          "content": "Tôi xin gửi kèm theo đơn này bộ hồ sơ gồm các giấy tờ sau:$^{5}$"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.134,
+            0.442,
+            0.885,
+            0.467
+          ],
+          "content": "(1)"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.134,
+            0.468,
+            0.885,
+            0.493
+          ],
+          "content": "(2)"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.134,
+            0.495,
+            0.886,
+            0.52
+          ],
+          "content": "(3)"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.132,
+            0.547,
+            0.912,
+            0.611
+          ],
+          "content": "Tôi xin cam đoan những thông tin kê khai ở trên là của tôi và hoàn toàn chịu trách nhiệm trước pháp luật về tính xác thực của nội dung kê khai cũng như các giấy tờ trong bộ hồ sơ này. Kính đề nghị Quý cơ quan xem xét và cấp/cấp lại giấy chứng nhận lương y cho tôi."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.619,
+            0.61,
+            0.811,
+            0.657
+          ],
+          "content": "NGƯỜI LÀM ĐƠN\n(ký và ghi rõ họ, tên)"
+        },
+        {
+          "type": "page_footnote",
+          "bbox": [
+            0.134,
+            0.692,
+            0.235,
+            0.717
+          ],
+          "content": "$^{1}$  Địa danh"
+        },
+        {
+          "type": "page_footnote",
+          "bbox": [
+            0.132,
+            0.718,
+            0.716,
+            0.745
+          ],
+          "content": "$^{2}$  Tên cơ quan có thẩm quyền cấp, cấp lại giấy chứng nhận lương y."
+        },
+        {
+          "type": "page_footnote",
+          "bbox": [
+            0.133,
+            0.745,
+            0.911,
+            0.772
+          ],
+          "content": "$^{3}$  Ghi một trong ba thông tin về số căn cước/số định danh cá nhân/số hộ chiếu còn hạn sử dụng."
+        },
+        {
+          "type": "page_footnote",
+          "bbox": [
+            0.132,
+            0.772,
+            0.868,
+            0.799
+          ],
+          "content": "$^{4}$  Ghi rõ trường hợp đề nghị cấp hoặc cấp lại giấy chứng nhận lương y theo quy định."
+        },
+        {
+          "type": "page_footnote",
+          "bbox": [
+            0.132,
+            0.798,
+            0.61,
+            0.825
+          ],
+          "content": "$^{5}$  Liệt kê đầy đủ các giấy tờ, tài liệu nộp kèm theo đơn."
+        }
+      ]
+    },
+    {
+      "page_idx": 2,
+      "blocks": [
+        {
+          "type": "page_number",
+          "bbox": [
+            0.515,
+            0.027,
+            0.531,
+            0.046
+          ],
+          "content": "3"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.134,
+            0.069,
+            0.58,
+            0.095
+          ],
+          "content": "Mẫu số 02: Phiếu tiếp nhận hồ sơ và hạn trả kết quả"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.169,
+            0.107,
+            0.431,
+            0.247
+          ],
+          "content": "TÊN CẤP TỈNH/CẤP XÃ\n(hoặc) BỘ, NGÀNH\nTRUNG TÂM PHỤC VỤ\nHÀNH CHÍNH CÔNG\n(hoặc)\nBỘ PHẬN TIẾP NHẬN VÀ\nTRẢ KẾT QUẢ"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.459,
+            0.108,
+            0.912,
+            0.156
+          ],
+          "content": "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM\nĐộc lập - Tự do - Hạnh phúc"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.543,
+            0.173,
+            0.83,
+            0.196
+          ],
+          "content": "......, ngày ... tháng ... năm ......"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.188,
+            0.259,
+            0.412,
+            0.303
+          ],
+          "content": "Só: ..../GTN-TTPVHCC\n(BPTNTKQ)"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.275,
+            0.317,
+            0.775,
+            0.385
+          ],
+          "level": 2,
+          "content": "GIÁY TIẾP NHẬN HỒ SƠ VÀ HỆN TRẢ KẾT QUẢ Mã hồ sơ: ..... Mã vạch thể hiện mã số hồ sơ"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.168,
+            0.401,
+            0.831,
+            0.499
+          ],
+          "content": "Trung tâm Phục vụ hành chính công/Bộ phận Tiếp nhận và Trả kết quả .....  \nTiếp nhận hồ sơ của Ông (Bà)/Tổ chức:...........................  \nSố định danh cá nhân/tổ chức:...........................  \nĐịa chỉ:...........................  \nSố điện thoại:........................... Email:..........................."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.134,
+            0.496,
+            0.911,
+            0.539
+          ],
+          "content": "(Trường hợp ủy quyền thì cung cấp thêm thông tin của người ủy quyền, bao gồm: họ và tên, địa chỉ, số định danh cá nhân, số điện thoại, email, giấy tờ ủy quyền)."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.169,
+            0.535,
+            0.425,
+            0.577
+          ],
+          "content": "Nội dung yêu cầu giải quyết:.\nThành phần hồ sơ nộp gồm:"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.169,
+            0.645,
+            0.831,
+            0.767
+          ],
+          "content": "Số lượng hồ sơ:.........(bộ)\nThời gian giải quyết hồ sơ theo quy định là:..............ngày\nThời gian nhận hồ sơ: ....giò.... phút, ngày ... tháng ...năm....\nThời gian trả kết quả giải quyết hồ sơ:... giờ.... phút, ngày....tháng....năm....\nĐăng ký nhận kết quả tại¹:............\nVào Sở theo dõi hồ sơ, Quyền số:... ................. Số thứ tự.................(nếu có)"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.234,
+            0.78,
+            0.447,
+            0.806
+          ],
+          "content": "NGƯỜI NỘP HỒ SO²"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.555,
+            0.78,
+            0.861,
+            0.847
+          ],
+          "content": "NGUỜI TIẾP NHẬN HỒ SƠ\n(Ký và ghi rõ họ tên hoặc\nchữ ký số nếu là biểu mẫu điện tử)"
+        },
+        {
+          "type": "page_footnote",
+          "bbox": [
+            0.169,
+            0.86,
+            0.814,
+            0.882
+          ],
+          "content": "$^{1}$  Việc nhận kết quả thực hiện theo quy định tại Điều 15 Nghị định số 118/2025/NĐ-CP."
+        },
+        {
+          "type": "page_footnote",
+          "bbox": [
+            0.132,
+            0.88,
+            0.912,
+            0.92
+          ],
+          "content": "$^{2}$ Trường hợp nộp hồ sơ trực tiếp, người nộp hồ sơ ký, ghi rõ họ, chữ đêm và tên vào mục này. Trường hợp nộp hồ sơ trực tuyến qua Cổng Dịch vụ công quốc gia thì người nộp hồ sơ không phải ký vào mục này."
+        }
+      ]
+    },
+    {
+      "page_idx": 3,
+      "blocks": [
+        {
+          "type": "page_number",
+          "bbox": [
+            0.514,
+            0.028,
+            0.532,
+            0.046
+          ],
+          "content": "4"
+        },
+        {
+          "type": "doc_title",
+          "bbox": [
+            0.135,
+            0.068,
+            0.732,
+            0.152
+          ],
+          "level": 1,
+          "content": "Mẫu số 03: Giấy xác nhận quá trình khám bệnh, chữa bệnh CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.572,
+            0.177,
+            0.908,
+            0.201
+          ],
+          "content": "$^{1}$......, ngày tháng năm 20....."
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.226,
+            0.212,
+            0.818,
+            0.238
+          ],
+          "level": 2,
+          "content": "GIẤY XÁC NHẬN QUÁ TRÌNH KHÁM BỆNH, CHỮA BỆNH"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.134,
+            0.25,
+            0.811,
+            0.274
+          ],
+          "content": "Họ và tên: ............"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.134,
+            0.276,
+            0.811,
+            0.3
+          ],
+          "content": "Địa chỉ cư trú: ............"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.134,
+            0.301,
+            0.813,
+            0.327
+          ],
+          "content": "Số căn cước/số định danh cá nhân/số hộ chiếu:$^{2}$ ...."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.135,
+            0.33,
+            0.812,
+            0.352
+          ],
+          "content": "Tôi xin kê khai quá trình khám bệnh, chữa bệnh bằng y học cổ truyền như sau:"
+        },
+        {
+          "type": "table",
+          "bbox": [
+            0.138,
+            0.351,
+            0.906,
+            0.527
+          ],
+          "content": "| Thời gian(từ tháng/năm đến tháng/năm) | Phạm vi hoạt động chuyên môn về y học cổ truyền | Nơi làm việc | Chức vụ |\n| --- | --- | --- | --- |\n|  |  |  |  |\n|  |  |  |  |\n|  |  |  |  |\n|  |  |  |  |",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_3_table_8.jpg"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.133,
+            0.534,
+            0.892,
+            0.577
+          ],
+          "content": "Trong quá trình khám bệnh, chữa bệnh tôi không có sai phạm gì về đạo đức nghề nghiệp cũng như quy chế chuyên môn."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.133,
+            0.58,
+            0.903,
+            0.622
+          ],
+          "content": "Tôi xin cam đoan những lời khai trên đây là đúng sự thật, nếu sai tôi xin chịu hoàn toàn trách nhiệm trước pháp luật."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.133,
+            0.625,
+            0.901,
+            0.705
+          ],
+          "content": "$^{3}$  xác nhận ông/bà  đã có thời gian tham gia hoạt động khám bệnh, chữa bệnh bằng y học cổ truyền tại cơ sở từ ngày ..... tháng ..... năm ..... đến ngày ..... tháng ..... năm ....., với phạm vi hoạt động chuyên môn  theo hồ sơ, tài liệu được lưu giữ tại cơ sở."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.153,
+            0.726,
+            0.508,
+            0.789
+          ],
+          "content": "ĐẠI DIỆN\nCƠ SỞ KHÁM BỆNH, CHỮA BỆNH\n(ký tên, đóng dấu nếu có)"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.634,
+            0.727,
+            0.795,
+            0.77
+          ],
+          "content": "Người khai\n(ký, ghi rõ họ tên)"
+        },
+        {
+          "type": "page_footnote",
+          "bbox": [
+            0.135,
+            0.842,
+            0.228,
+            0.864
+          ],
+          "content": "$^{1}$  Địa danh"
+        },
+        {
+          "type": "page_footnote",
+          "bbox": [
+            0.133,
+            0.863,
+            0.887,
+            0.885
+          ],
+          "content": "$^{2}$ Ghi một trong ba thông tin về số căn cước/số định danh cá nhân/số hộ chiếu còn hạn sử dụng."
+        },
+        {
+          "type": "page_footnote",
+          "bbox": [
+            0.133,
+            0.884,
+            0.573,
+            0.906
+          ],
+          "content": "$^{3}$  Tên cơ sở khám bệnh, chữa bệnh thực hiện xác nhận."
+        }
+      ]
+    },
+    {
+      "page_idx": 4,
+      "blocks": [
+        {
+          "type": "page_number",
+          "bbox": [
+            0.514,
+            0.028,
+            0.532,
+            0.046
+          ],
+          "content": "5"
+        },
+        {
+          "type": "header",
+          "bbox": [
+            0.134,
+            0.068,
+            0.454,
+            0.093
+          ],
+          "content": "Mẫu số 04: Giấy chứng nhận lương y"
+        },
+        {
+          "type": "doc_title",
+          "bbox": [
+            0.441,
+            0.102,
+            0.894,
+            0.148
+          ],
+          "level": 1,
+          "content": "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.186,
+            0.167,
+            0.382,
+            0.191
+          ],
+          "content": "Sô: ...².../..³..-GCNLY"
+        },
+        {
+          "type": "doc_title",
+          "bbox": [
+            0.36,
+            0.212,
+            0.685,
+            0.238
+          ],
+          "level": 1,
+          "content": "GIẤY CHỨNG NHẬN LƯƠNG Y"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.41,
+            0.249,
+            0.636,
+            0.274
+          ],
+          "content": "4"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.132,
+            0.287,
+            0.913,
+            0.4
+          ],
+          "content": "Căn cứ Luật Khám bệnh, chữa bệnh số 15/2023/QH15 ngày 09 tháng 01 năm 2023; Căn cứ Thông tư số / /TT-BYT ngày tháng năm của Bộ trưởng Bộ Y tế quy định cấp giấy chứng nhận lương y, giấy chứng nhận người có bài thuốc gia truyền, giấy chứng nhận người có phương pháp chữa bệnh gia truyền, kết hợp y học cổ truyền với y học hiện đại tại cơ sở khám bệnh, chữa bệnh;"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.135,
+            0.398,
+            0.239,
+            0.418
+          ],
+          "content": "Căn cứ ....."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.135,
+            0.418,
+            0.836,
+            0.44
+          ],
+          "content": "Theo đề nghị của 5"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.425,
+            0.438,
+            0.8,
+            0.485
+          ],
+          "content": "CẤP GIẤY CHỨNG NHẬN LƯƠNG Y\n(Cấp lại lần thứ......)$^{6}$"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.165,
+            0.475,
+            0.254,
+            0.5
+          ],
+          "content": "Ânh 4x6"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.135,
+            0.559,
+            0.83,
+            0.58
+          ],
+          "content": "Họ và tên: ...."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.134,
+            0.58,
+            0.828,
+            0.602
+          ],
+          "content": "Ngày, tháng, năm sinh: ...."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.134,
+            0.6,
+            0.761,
+            0.624
+          ],
+          "content": "Số căn cước/số định danh cá nhân/số hộ chiếu:.7"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.134,
+            0.623,
+            0.704,
+            0.647
+          ],
+          "content": "Ngày cấp: ............ Nơi cấp: ............"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.572,
+            0.651,
+            0.856,
+            0.714
+          ],
+          "content": "$^{8}$ ....ngày.... tháng... năm....\n$^{9}$\n(Ký ghi rõ họ, tên và đóng dấu)"
+        },
+        {
+          "type": "page_footnote",
+          "bbox": [
+            0.134,
+            0.725,
+            0.551,
+            0.747
+          ],
+          "content": "$^{1}$  Tên cơ quan cấp, cấp lại giấy chứng nhận lương y."
+        },
+        {
+          "type": "page_footnote",
+          "bbox": [
+            0.134,
+            0.744,
+            0.381,
+            0.765
+          ],
+          "content": "$^{2}$  Số giấy chứng nhận lương y."
+        },
+        {
+          "type": "page_footnote",
+          "bbox": [
+            0.134,
+            0.779,
+            0.724,
+            0.799
+          ],
+          "content": "$^{4}$  Chức vụ của người có thẩm quyền cấp, cấp lại giấy chứng nhận lương y."
+        },
+        {
+          "type": "page_footnote",
+          "bbox": [
+            0.134,
+            0.761,
+            0.646,
+            0.781
+          ],
+          "content": "$^{3}$  Chữ viết tắt của cơ quan cấp, cấp lại giấy chứng nhận lương y."
+        },
+        {
+          "type": "page_footnote",
+          "bbox": [
+            0.132,
+            0.796,
+            0.91,
+            0.833
+          ],
+          "content": "$^{5}$  Ghi rõ chức vụ người đúng đầu phòng chuyên môn, nghiệp vụ của cơ quan có thẩm quyền cấp, cấp lại giấy chứng nhận lương y."
+        },
+        {
+          "type": "page_footnote",
+          "bbox": [
+            0.134,
+            0.831,
+            0.639,
+            0.851
+          ],
+          "content": "$^{6}$  Áp dụng đối với trường hợp cấp lại giấy chứng nhận lương y."
+        },
+        {
+          "type": "page_footnote",
+          "bbox": [
+            0.132,
+            0.849,
+            0.889,
+            0.885
+          ],
+          "content": "$^{7}$  Ghi một trong ba thông tin về số căn cước/số định danh cá nhân/số hộ chiếu còn hạn sử dụng.\n $^{8}$  Địa danh."
+        },
+        {
+          "type": "page_footnote",
+          "bbox": [
+            0.133,
+            0.882,
+            0.72,
+            0.905
+          ],
+          "content": "$^{9}$  Chức vụ của người có thẩm quyền cấp, cấp lại giấy chứng nhận lương y"
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "file_suffix": "pdf",
+    "producer": {
+      "name": "mineru",
+      "version": "4.4.3"
+    },
+    "document": {
+      "authors": [
+        "DELL"
+      ],
+      "languages": [
+        "en-US"
+      ],
+      "created_at": "2026-11-26T17:06:16+07:00",
+      "modified_at": "2026-11-29T10:45:55+07:00",
+      "creator_application": "Microsoft® Word 2016",
+      "producer_application": "Microsoft® Word 2016; modified using iTextSharp™ 5.5.9 ©2000-2016 iText Group NV (AGPL-version)",
+      "page_count": 5,
+      "page_count_kind": "physical"
+    }
+  },
+  "extensions": {
+    "mineru": {
+      "tier": "standard",
+      "parse_mode": "ocr"
+    },
+    "docvortex_layout": {
+      "version": 1,
+      "pages": [
+        {
+          "page_idx": 0,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 1,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 2,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 3,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 4,
+          "width_pt": 612,
+          "height_pt": 792
+        }
+      ]
+    }
+  },
+  "is_full_document": true
+}

@@ -1,0 +1,265 @@
+{
+  "metadata": {
+    "file_suffix": "pdf",
+    "producer": {
+      "name": "mineru",
+      "version": "4.4.3"
+    },
+    "document": {
+      "authors": [
+        "nguyenngocbich"
+      ],
+      "languages": [
+        "en-US"
+      ],
+      "created_at": "2026-12-03T02:48:00Z",
+      "modified_at": "2026-12-04T16:34:13+07:00",
+      "creator_application": "Microsoft Office Word",
+      "producer_application": "VGCASignService 1.0.11 ©2014 VGCA - Ban Co yeu Chinh phu; modified using iTextSharp™ 5.5.5 ©2000-2014 iText Group NV (AGPL-version)",
+      "page_count": 2,
+      "page_count_kind": "physical"
+    }
+  },
+  "extensions": {
+    "mineru": {
+      "tier": "standard",
+      "parse_mode": "txt"
+    },
+    "docvortex_layout": {
+      "version": 1,
+      "pages": [
+        {
+          "page_idx": 0,
+          "width_pt": 595,
+          "height_pt": 842
+        },
+        {
+          "page_idx": 1,
+          "width_pt": 595,
+          "height_pt": 842
+        }
+      ]
+    }
+  },
+  "pages": [
+    {
+      "page_idx": 0,
+      "blocks": [
+        {
+          "type": "doc_title",
+          "index": 0,
+          "bbox": [
+            0.148,
+            0.071,
+            0.897,
+            0.115
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "VĂN PHÒNG CHÍNH PHỦ CỘNG HOÀ XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc"
+            }
+          ],
+          "level": 1
+        },
+        {
+          "type": "image",
+          "index": 1,
+          "bbox": [
+            0.141,
+            0.071,
+            0.895,
+            0.308
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 1,
+              "bbox": [
+                0.141,
+                0.071,
+                0.895,
+                0.308
+              ],
+              "image_path": "images/page_0_image_1.jpg",
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.135,
+            0.346,
+            0.91,
+            0.41
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Xét đề xuất, kiến nghị của Bộ Y tế tại Báo cáo số 2195/BC-BYT ngày 24 tháng 11 năm 2026, Phó Thủ tướng Chính phủ Phạm Thị Thanh Trà có ý kiến chỉ đạo như sau:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.135,
+            0.415,
+            0.911,
+            0.56
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "1. Bộ Y tế chủ động có kế hoạch truyền thông, định hướng dư luận, đa dạng hóa các hình thức truyền thông trên các nền tảng trước, trong và sau khi ban hành chính sách; để người dân hiểu đúng, đồng hành và chia sẻ cùng ngành y tế; tránh khoảng trống thông tin trong lĩnh vực y tế; tập trung rà soát, xử lý những hạn chế, khó khăn, vấn đề mới phát sinh trong lĩnh vực y tế theo chức năng, nhiệm vụ, thẩm quyền, kịp thời báo cáo cấp có thẩm quyền đối với những vấn đề vượt thẩm quyền theo quy định."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.135,
+            0.563,
+            0.911,
+            0.649
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2. Bộ Công an, Bộ Văn hóa, Thể thao và Du lịch tiếp tục phối hợp chặt chẽ với Bộ Y tế làm tốt công tác thông tin truyền thông về chính sách y tế, kịp thời phát hiện, xử lý nghiêm theo quy định các tổ chức, cá nhân đăng tải, phát tán thông tin sai sự thật, xuyên tạc trên không gian mạng theo quy định."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.183,
+            0.658,
+            0.881,
+            0.682
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Văn phòng Chính phủ xin thông báo để các Bộ, cơ quan biết, thực hiện./."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.13,
+            0.729,
+            0.448,
+            0.855
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Nơi nhận:",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " - Như trên; - Thủ tướng Chính phủ (để b/c); - PTTgCP Phạm Thị Thanh Trà (để b/c); - Bộ Y tế; - VPCP: BTCN, PCN Đỗ Ngọc Huỳnh; Trợ lý TTgCP, Vụ NC, Cục TTTT; - Lưu: VT, KGVX.LT"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.52,
+            0.719,
+            0.872,
+            0.764
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "KT. BỘ TRƯỞNG, CHỦ NHIỆM PHÓ CHỦ NHIỆM",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 8,
+          "bbox": [
+            0.531,
+            0.787,
+            0.848,
+            0.853
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 8,
+              "bbox": [
+                0.531,
+                0.787,
+                0.848,
+                0.853
+              ],
+              "image_path": "images/page_0_image_8.jpg",
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.614,
+            0.877,
+            0.784,
+            0.903
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Đỗ Ngọc Huỳnh",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 1,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.515,
+            0.035,
+            0.532,
+            0.053
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "is_full_document": true,
+  "schema": "docvortex.middle",
+  "schema_version": "2.0"
+}

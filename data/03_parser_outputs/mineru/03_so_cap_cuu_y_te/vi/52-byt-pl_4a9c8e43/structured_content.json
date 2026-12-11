@@ -1,0 +1,1471 @@
+{
+  "pages": [
+    {
+      "page_idx": 0,
+      "blocks": [
+        {
+          "type": "text",
+          "bbox": [
+            0.462,
+            0.06,
+            0.55,
+            0.083
+          ],
+          "content": "Phụ lục"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.103,
+            0.089,
+            0.908,
+            0.166
+          ],
+          "content": "CÁC MÃU VỀ QUY TRÌNH Hỗ TRỢ NẠN NHÂN\nVÀ TIÊU CHUẢN, ĐÁNH GIÁ CHẤT LUỘNG DỊCH VỤ Hỗ TRỢ NẠN NHÂN\n(Ban hành kèm theo Thông tư số ...../2026/TT-BYT ngày ... tháng ... năm 2026\ncủa Bộ trưởng Bộ Y tế)"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.139,
+            0.222,
+            0.496,
+            0.245
+          ],
+          "content": "Mẫu số 01: Xác định nhu cầu hỗ trợ"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.14,
+            0.253,
+            0.422,
+            0.277
+          ],
+          "content": "Mẫu số 02: Kế hoạch hỗ trợ"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.14,
+            0.285,
+            0.516,
+            0.309
+          ],
+          "content": "Mẫu số 03: Thực hiện kế hoạch hỗ trợ"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.139,
+            0.316,
+            0.505,
+            0.341
+          ],
+          "content": "Mẫu số 04: Đánh giá, kết thúc hỗ trợ"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.138,
+            0.348,
+            0.918,
+            0.373
+          ],
+          "content": "Mẫu số 05: Tiêu chuẩn, chất lượng và đánh giá chất lượng dịch vụ hỗ trợ nạn nhân"
+        }
+      ]
+    },
+    {
+      "page_idx": 1,
+      "blocks": [
+        {
+          "type": "page_number",
+          "bbox": [
+            0.499,
+            0.044,
+            0.513,
+            0.058
+          ],
+          "content": "2"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.346,
+            0.072,
+            0.666,
+            0.114
+          ],
+          "level": 2,
+          "content": "Mẫu số 01 XÁC ĐỊNH NHU CẦU Hỗ TRỢ"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.091,
+            0.124,
+            0.92,
+            0.238
+          ],
+          "content": "Người thực hiện hỗ trợ hỏi thông tin và điều vào biểu mẫu trên nguyên tắc tự nguyện của nạn nhân, tôn trọng, không gây tổn hại và bảo mật thông tin. Người thực hiện hỗ trợ giải thích rõ mục đích thu thập thông tin, bảo đảm người cung cấp thông tin hiểu và đồng thuận. Chỉ thu thập các thông tin cần thiết, tránh hỏi dồn dập, không yêu cầu mô tả chi tiết gây sang chấn. Trường hợp cần thiết bó trí phiên dịch, người hỗ trợ phù hợp. Không thực hiện chẩn đoán chuyên môn vượt quá năng lực, ưu tiên phát hiện nhu cầu và chuyển tuyến."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.092,
+            0.248,
+            0.542,
+            0.328
+          ],
+          "content": "Người thực hiện hỗ trợ\nHọ và tên: ...........\nChức vụ/đơn vị: ...........\nNgày thu thập thông tin: ..........."
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.093,
+            0.33,
+            0.37,
+            0.354
+          ],
+          "level": 2,
+          "content": "I. THÔNG TIN NẠN NHÂN"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.094,
+            0.358,
+            0.281,
+            0.381
+          ],
+          "level": 2,
+          "content": "1. Thông tin chung"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.093,
+            0.385,
+            0.863,
+            0.407
+          ],
+          "content": "Họ và tên: ............"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.093,
+            0.41,
+            0.863,
+            0.434
+          ],
+          "content": "Ngày, tháng, năm sinh: ...."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.095,
+            0.435,
+            0.862,
+            0.46
+          ],
+          "content": "Giới tính: □ Nam □ Nữ □ Khác: ...."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.093,
+            0.461,
+            0.785,
+            0.486
+          ],
+          "content": "Số điện thoại/Thông tin liên hệ: ............"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.093,
+            0.488,
+            0.797,
+            0.571
+          ],
+          "content": "Trình độ học vấn:\n□ Không đi học\n□ Tiểu học\n□ Trung học cơ sở\n□ Trung học phổ thông\n□ Trung cấp/Cao đẳng/Đại học\n□ Khác:........................."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.093,
+            0.573,
+            0.869,
+            0.598
+          ],
+          "content": "Trình độ chuyên môn/nghề nghiệp (nếu có):................"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.152,
+            0.646,
+            0.894,
+            0.671
+          ],
+          "content": "□ Do cơ quan chuyển đến. Ghi rõ tên cơ quan: ........"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.154,
+            0.674,
+            0.893,
+            0.698
+          ],
+          "content": "□ Khác:...."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.153,
+            0.699,
+            0.698,
+            0.723
+          ],
+          "content": "Thời gian tiếp nhận: ...... giờ ...... phút, ngày ...../...../......"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.093,
+            0.725,
+            0.332,
+            0.748
+          ],
+          "content": "3. Thông tin về sức khỏe"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.093,
+            0.751,
+            0.599,
+            0.839
+          ],
+          "content": "3.1. Tiền sử bệnh và điều trị\na) Có mắc bệnh mạn tính hoặc bệnh hiểm nghèo không?\n☐ Không\n☐ Có (ghi rõ): ............"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.093,
+            0.777,
+            0.862,
+            0.839
+          ],
+          "content": "a) Có mắc bệnh mạn tính hoặc bệnh hiểm nghèo không?\n□ Không\n□ Có (ghi rõ): ...."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.093,
+            0.841,
+            0.863,
+            0.904
+          ],
+          "content": "b) Có đang sử dụng thuốc hoặc điều trị bệnh không?\n☐ Không\n☐ Có (ghi rõ): ............"
+        }
+      ]
+    },
+    {
+      "page_idx": 2,
+      "blocks": [
+        {
+          "type": "page_number",
+          "bbox": [
+            0.499,
+            0.044,
+            0.513,
+            0.058
+          ],
+          "content": "3"
+        },
+        {
+          "type": "index",
+          "bbox": [
+            0.089,
+            0.071,
+            0.916,
+            0.935
+          ],
+          "content": "- c) Có tình trạng sức khỏe cần lưu ý hoặc có nhu cầu hỗ trợ y tế đặc biệt không?\n- ☐ Không\n- ☐ Có (ghi rõ): ............\n- 3.2. Sức khỏe sinh sản\n- a) Nạn nhân có đang mang thai hoặc nghi ngờ mang thai không?\n- ☐ Có ☐ Không ☐ Không rõ\n- b) Có nhu cầu hỗ trợ liên quan đến sức khỏe sinh sản hoặc nghi ngờ bị xâm hại tình dục hoặc có các vấn đề phụ khoa/nam khoa?\n- ☐ Không\n- ☐ Có (ghi rõ): ............\n- 3.3. Tình trạng sử dụng chất gây nghiên (nếu có):\n- a) Đã từng sử dụng chất gây nghiên?\n- ☐ Không\n- ☐ Có (ghi rõ loại và tình trạng sử dụng): ............\n- b) Đang sử dụng chất gây nghiên?\n- ☐ Không\n- ☐ Có (ghi rõ loại và tình trạng sử dụng): ............\n- 4. Nhu cầu khẩn cấp\n- ☐ Liên hệ gia đình\n- ☐ Đề xuất chuyển tuyến/cơ sở y tế: ............\n- II. THÔNG TIN VỀ GIA ĐÌNH NẠN NHÂN\n- 1. Điều kiện kinh tế của gia đình (theo quy định của Chính phủ tại thời điểm đánh giá nhu cầu)\n- ☐ Hộ nghèo\n- ☐ Hộ cận nghèo\n- ☐ Hộ có mức sống trung bình\n- ☐ Hộ các định được\n- ☐ Hộ có mức sống trung bình\n- 2. Mối quan hệ gia đình và mức độ hỗ trợ đối với nạn nhân\n- 2.1. Quan hệ giữa các thành viên trong gia đình:\n- ☐ Hòa thuận ☐ Có màu thuẫn ☐ Thường xuyên xung đột ☐ Khác: ............\n- 2.2. Gia đình có khả năng hỗ trợ, tiếp nhận nạn nhân:\n- ☐ Có ☐ Không ☐ Chưa xác định\n- 2.3. Các yếu tố nguy cơ trong gia đình (nếu có):\n- ☐ Bạo lực gia đình (mô tả cơ bản) ............\n- ☐ Gia đình có người nghiệm ma túy/ruộng (mô tả cơ bản) ............\n- ......\n- ☐ Gia đình có người mắc tệ nạn xã hội (mô tả cơ bản) ............\n- ☐ Khác: ............"
+        }
+      ]
+    },
+    {
+      "page_idx": 3,
+      "blocks": [
+        {
+          "type": "index",
+          "bbox": [
+            0.089,
+            0.07,
+            0.897,
+            0.924
+          ],
+          "content": "- III. THÔNG TIN VỀ NGƯỜI ĐẠI DIỆN HỢP PHÁP (NẾU CÓ)\n- Họ và tên: ............\n- Ngày, tháng, năm sinh: ............\n- Giới tính: □ Nam □ Nữ □ Khác\n- Tình trạng hôn nhân: ............\n- Địa chỉ nơi ở: ............\n- Số điện thoại/Thông tin liên hệ: ............\n- Số định danh cá nhân/số căn cước/số hộ chiếu (nếu có): ............\n- Ngày cấp............ Nơi cấp ............\n- Mối quan hệ với nạn nhân: ............\n- IV. THÔNG TIN VỀ NHU CẦU HỒ TRỢ TÂM LÝ\n- 1. Tình trạng tâm lý hiện tại\n- Trong thời gian gần đây, người được hỗ trợ có gặp tình trạng nào sau đây không?\n- □ Lo lắng, sợ hải hoặc cảm thấy không an toàn.\n- □ Buồn bã, chán nản, tuyệt vọng hoặc mất hứng thú.\n- □ Khó ngủ, gặp ác mộng hoặc thường xuyên giật mình.\n- □ Khó tập trung, dễ kích động hoặc khó kiểm soát cảm xúc.\n- □ Khó khăn trong giao tiếp, sinh hoạt hoặc thực hiện các hoạt động thường ngày.\n- □ Khác (ghi rõ nếu người được hỗ trợ đồng ý): ............\n- □ Chưa ghi nhận biểu hiện nêu trên.\n- □ Chưa đánh giá được.\n- 2. Nhu cầu hỗ trợ tâm lý\n- Người được hỗ trợ có nhu cầu nào sau đây?\n- □ Được lắng nghe, động viên và hỗ trợ ổn định tâm lý ban đầu.\n- □ Được tư vấn tâm lý cá nhân.\n- □ Được tham gia hoạt động tư vấn tâm lý nhóm nếu phù hợp.\n- □ Được hỗ trợ tâm lý phù hợp cho trẻ em\n- □ Được đánh giá chuyên môn về sức khỏe tâm thần.\n- □ Được khám, điều trị tại cơ sở khám bệnh, chữa bệnh.\n- □ Được hỗ trợ kết nối với gia đình hoặc người tin cây, nếu an toàn và phù hợp với nguyên vọng.\n- □ Nhu cầu khác: ............\n- □ Chưa xác định được nhu cầu."
+        },
+        {
+          "type": "page_number",
+          "bbox": [
+            0.498,
+            0.044,
+            0.514,
+            0.057
+          ],
+          "content": "4"
+        }
+      ]
+    },
+    {
+      "page_idx": 4,
+      "blocks": [
+        {
+          "type": "page_number",
+          "bbox": [
+            0.499,
+            0.044,
+            0.513,
+            0.057
+          ],
+          "content": "5"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.093,
+            0.073,
+            0.583,
+            0.096
+          ],
+          "level": 2,
+          "content": "3. Đánh giá an toàn và nguy cơ cần hỗ trợ khẩn cấp"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.092,
+            0.097,
+            0.888,
+            0.306
+          ],
+          "content": "Qua trao đổi và quan sát, có ghi nhận dấu hiệu hoặc thông tin cho thấy người được hỗ trợ:\n□ Có ý nghĩ tự sát hoặc nguy cơ tự gây hại.\n□ Đang bị đe dọa, bạo lực, xâm hại hoặc có nguy cơ tiếp tục bị mua bán.\n□ Không có nơi ở an toàn hoặc không có người hỗ trợ an toàn khi cần thiết.\n□ Có biểu hiện tâm lý hoặc sức khỏe cần được đánh giá, can thiệp khẩn cấp.\n□ Chưa ghi nhận nguy cơ nêu trên.\n□ Chưa đánh giá được.\nBiện pháp cần thực hiện (nếu có): ............"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.093,
+            0.308,
+            0.469,
+            0.33
+          ],
+          "level": 2,
+          "content": "V. CÁC CHẾ ĐỘ ĐÃ ĐƯỢC HỒ TRỢ"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.092,
+            0.332,
+            0.758,
+            0.54
+          ],
+          "content": "□ Nhu cầu thiết yếu; do cơ quan:....................hỗ trợ\n□ Hỗ trợ chi phí đi lại; do cơ quan:....................hỗ trợ.\n□ Hỗ trợ y tế; do cơ quan hỗ trợ:....................hỗ trợ.\n□ Hỗ trợ tâm lý; do cơ quan hỗ trợ:....................hỗ trợ.\n□ Hỗ trợ phiên dịch; do cơ quan hỗ trợ:....................hỗ trợ\n□ Hỗ trợ pháp luật; do cơ quan hỗ trợ:....................hỗ trợ.\n□ Trợ giúp pháp lý; do cơ quan hỗ trợ:....................hỗ trợ.\n□ Hỗ trợ khác (ghi rõ):.................."
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.093,
+            0.543,
+            0.448,
+            0.564
+          ],
+          "level": 2,
+          "content": "VI. XÁC ĐỊNH NHU CẦU Hỗ TRỢ"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.093,
+            0.572,
+            0.913,
+            0.593
+          ],
+          "content": "(Mức độ ưu tiên đánh số từ 1-11 theo thứ tự nhu cầu của nạn nhân về các chế độ cần hỗ trợ)"
+        },
+        {
+          "type": "table",
+          "bbox": [
+            0.06,
+            0.6,
+            0.956,
+            0.913
+          ],
+          "content": "| TT | Nội dung | Có nhu cầu | Không có nhu cầu | Mức độ ưu tiên | Đề xuất hỗ trợ cụ thể | Ghi chú |\n| --- | --- | --- | --- | --- | --- | --- |\n| 1 | Hỗ trợ nhu cầu thiết yếu |  |  |  |  |  |\n| 1.1 | Nơi lưu trú | □ | □ |  |  |  |\n| 1.2 | Tiền ăn trong thời gian lưu trú | □ | □ |  |  |  |\n| 1.3 | Các vật dụng phục vụ sinh hoạt hàng ngày | □ | □ |  |  |  |\n| 2. | Hỗ trợ y tế |  |  |  |  |  |\n| 2.1. | Sơ cứu, cấp cứu | □ | □ |  |  |  |\n| 2.2. | Khám, chữa bệnh hoặc xác định tình trạng sức khỏe | □ | □ |  |  |  |\n| 2.3. | Chuyển đến cơ sở y tế điều trị | □ | □ |  |  |  |\n| 2.4. | Hướng dẫn tham gia hoặc hỗ trợ tiếp cận bảo hiểm y tế | □ | □ |  |  |  |\n| 3. | Hỗ trợ phiên dịch |  |  |  |  |  |",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_4_table_7.jpg"
+        }
+      ]
+    },
+    {
+      "page_idx": 5,
+      "blocks": [
+        {
+          "type": "page_number",
+          "bbox": [
+            0.499,
+            0.044,
+            0.513,
+            0.057
+          ],
+          "content": "6"
+        },
+        {
+          "type": "table",
+          "bbox": [
+            0.059,
+            0.073,
+            0.958,
+            0.935
+          ],
+          "continues_prev": true,
+          "content": "<table><tr><td>TT</td><td>Nội dung</td><td>Có nhu cầu</td><td>Không có nhu cầu</td><td>Mức độ ưu tiên</td><td>Đề xuất hỗ trợ cụ thể</td><td>Ghi chú</td></tr><tr><td>3.1.</td><td>Phiên dịch tiếng dân tộc/tiếng nước ngoài</td><td>□</td><td>□</td><td></td><td></td><td></td></tr><tr><td>3.2.</td><td>Phiên dịch cho người khuyết tật nghe</td><td>□</td><td>□</td><td></td><td></td><td></td></tr><tr><td>3.3</td><td>Phiên dịch cho người khuyết tật nói</td><td>□</td><td>□</td><td></td><td></td><td></td></tr><tr><td>4</td><td>Hỗ trợ pháp luật</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>4.1</td><td>Cung cấp thông tin về quyền, nghĩa vụ của người được hỗ trợ</td><td>□</td><td>□</td><td></td><td></td><td></td></tr><tr><td>4.2.</td><td>Hướng dẫn di cư an toàn</td><td>□</td><td>□</td><td></td><td></td><td></td></tr><tr><td>4.3.</td><td>Tư vấn làm thủ tục đăng ký cư trú</td><td>□</td><td>□</td><td></td><td></td><td></td></tr><tr><td>4.4.</td><td>Tư vấn hoàn thiện giấy tờ hộ tịch</td><td>□</td><td>□</td><td></td><td></td><td></td></tr><tr><td>4.5</td><td>Tư vấn làm thẻ CCCD</td><td>□</td><td>□</td><td></td><td></td><td></td></tr><tr><td>4.6</td><td>Hướng dẫn thực hiện thủ tục xác định nạn nhân</td><td>□</td><td>□</td><td></td><td></td><td></td></tr><tr><td>5.</td><td>Trợ giúp pháp lý</td><td>□</td><td>□</td><td></td><td></td><td></td></tr><tr><td>5.1</td><td>Tư vấn pháp luật</td><td>□</td><td>□</td><td></td><td></td><td></td></tr><tr><td>5.2.</td><td>Tham gia tố tụng</td><td>□</td><td>□</td><td></td><td></td><td></td></tr><tr><td>5.3</td><td>Đại diện ngoài tố tụng</td><td>□</td><td>□</td><td></td><td></td><td></td></tr><tr><td>6</td><td colspan=\"6\">Hỗ trợ tâm lý</td></tr><tr><td>6.1</td><td>Tư vấn cá nhân</td><td>□</td><td>□</td><td></td><td></td><td></td></tr><tr><td>6.2</td><td>Tư vấn nhóm</td><td>□</td><td>□</td><td></td><td></td><td></td></tr><tr><td>6.3</td><td>Trị liệu tâm lý</td><td>□</td><td>□</td><td></td><td></td><td></td></tr><tr><td>6.4</td><td>Sử dụng liệu pháp thay thế</td><td>□</td><td>□</td><td></td><td></td><td></td></tr><tr><td>6.5</td><td>Kết hợp dùng thuốc</td><td>□</td><td>□</td><td></td><td></td><td></td></tr><tr><td>7</td><td>Hỗ trợ học văn hóa</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>7.1</td><td>Học Tiểu học</td><td>□</td><td>□</td><td></td><td></td><td></td></tr><tr><td>7.2</td><td>Học THCS</td><td>□</td><td>□</td><td></td><td></td><td></td></tr><tr><td>7.3</td><td>Học THPT</td><td>□</td><td>□</td><td></td><td></td><td></td></tr><tr><td>7.4</td><td>Học Cao đẳng/Đại học</td><td>□</td><td>□</td><td></td><td></td><td></td></tr><tr><td>7.5</td><td>Hỗ trợ học phí, tiền mua sách giáo khoa, đồ dùng học tập</td><td>□</td><td>□</td><td></td><td></td><td></td></tr><tr><td>8</td><td>Hỗ trợ học nghề</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>8.1</td><td>Tư vấn lựa chọn nghề học;</td><td>□</td><td>□</td><td></td><td></td><td></td></tr><tr><td>8.2</td><td>Bố trí học nghề</td><td>□</td><td>□</td><td></td><td></td><td></td></tr><tr><td>8.3</td><td>Hỗ trợ chi phí học nghề</td><td>□</td><td>□</td><td></td><td></td><td></td></tr><tr><td>8.4</td><td>Giới thiệu cơ sở đào tạo.</td><td>□</td><td>□</td><td></td><td></td><td></td></tr><tr><td>9.</td><td>Tư vấn, giới thiệu việc làm</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>9.1.</td><td>Tư vấn việc làm</td><td>□</td><td>□</td><td></td><td></td><td></td></tr><tr><td>9.2</td><td>Giới thiệu việc làm</td><td>□</td><td>□</td><td></td><td></td><td></td></tr><tr><td>9.3.</td><td>Cung cấp thông tin thị trường lao động</td><td>□</td><td>□</td><td></td><td></td><td></td></tr></table>",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_5_table_1.jpg"
+        }
+      ]
+    },
+    {
+      "page_idx": 6,
+      "blocks": [
+        {
+          "type": "page_number",
+          "bbox": [
+            0.499,
+            0.044,
+            0.513,
+            0.057
+          ],
+          "content": "7"
+        },
+        {
+          "type": "table",
+          "bbox": [
+            0.06,
+            0.071,
+            0.956,
+            0.279
+          ],
+          "continues_prev": true,
+          "content": "| TT | Nội dung | Có nhu cầu | Không có nhu cầu | Mức độ ưu tiên | Đề xuất hỗ trợ cụ thể | Ghi chú |\n| --- | --- | --- | --- | --- | --- | --- |\n| 9.4 | Tạo điều kiện tham gia chính sách việc làm công | □ | □ |  |  |  |\n| 9.5 | Kết nối với Trung tâm dịch vụ việc làm; | □ | □ |  |  |  |\n| 9.6 | Hỗ trợ tự doanh và phát triển việc làm | □ | □ |  |  |  |\n| 10. | Hỗ trợ vay vốn | □ | □ |  |  |  |\n| 11. | Trợ cấp khó khăn ban đầu | □ | □ |  |  |  |",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_6_table_1.jpg"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.094,
+            0.279,
+            0.421,
+            0.299
+          ],
+          "content": "VII. NHU CẦU KHÁC (NÊU CÓ)"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.092,
+            0.336,
+            0.9,
+            0.717
+          ],
+          "content": "VIII. XÁC ĐỊNH NHU CẦU VÀ ĐỀ XUẤT CỦA NGƯỜI THỰC HIỆN HỒ TRỢ\n(Tổng hợp nhu cầu hỗ trợ và đề xuất của người thực hiện hỗ trợ, sắp mức độ ưu tiên từ 1-11)\n- Hỗ trợ nhu cầu thiết yếu:............\n- Hỗ trợ y tế:...........................\n- Hỗ trợ phiên dịch:...........................\n- Hỗ trợ pháp luật:...........................\n- Trợ giúp pháp lý:...........................\n- Hỗ trợ tâm lý:...........................\n- Hỗ trợ học vấn hoá:...........................\n- Hỗ trợ học nghề:...........................\n- Tư vấn, giới thiệu việc làm:...........................\n- Hỗ trợ vay vốn:...........................\n- Trợ cấp khó khăn ban đầu:...........................\n- Khác................................................\nĐề xuất phương án hỗ trợ:...........................\n................\nCơ quan chủ trì:...........................\nCơ quan phối hợp:...........................\nNgười chịu trách nhiệm theo dõi:...........................\nThời gian dự kiến hoàn thành:..........................."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.152,
+            0.727,
+            0.889,
+            0.787
+          ],
+          "content": "Kết quả đánh giá nhu cầu là căn cứ để xây dựng kế hoạch hỗ trợ; thông tin thu thập được bảo mật và chỉ sử dụng phục vụ hoạt động hỗ trợ nạn nhân theo quy định của pháp luật./."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.058,
+            0.799,
+            0.51,
+            0.87
+          ],
+          "content": "Ngày.... tháng... năm....\nNgười thực hiện hỗ trợ\n(Ký, ghi rõ họ tên)\nNgày.... tháng... năm...\nNạn nhân/Người đại diện\nhợp pháp\n(Ký, ghi rõ họ tên)"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.539,
+            0.8,
+            0.742,
+            0.87
+          ],
+          "content": "Ngày.... tháng... năm...\nNgười phiên dịch\n(nếu có)\n(Ký, ghi rõ họ tên)"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.775,
+            0.8,
+            0.98,
+            0.854
+          ],
+          "content": "Ngày.... tháng... năm...\nChủ tịch UBND cấp xã\n(Ký, đóng dấu)"
+        }
+      ]
+    },
+    {
+      "page_idx": 7,
+      "blocks": [
+        {
+          "type": "page_number",
+          "bbox": [
+            0.499,
+            0.044,
+            0.514,
+            0.058
+          ],
+          "content": "8"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.395,
+            0.072,
+            0.619,
+            0.113
+          ],
+          "level": 2,
+          "content": "Mẫu số 02 KẾ HOẠCH HỐ TRỢ"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.115,
+            0.139,
+            0.359,
+            0.161
+          ],
+          "level": 2,
+          "content": "I. THÔNG TIN CHUNG"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.115,
+            0.165,
+            0.863,
+            0.187
+          ],
+          "content": "\\- Họ và tên: ............"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.115,
+            0.189,
+            0.863,
+            0.212
+          ],
+          "content": "\\- Tuổi................... Giới tính................"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.115,
+            0.215,
+            0.863,
+            0.237
+          ],
+          "content": "\\- Địa chỉ nơi ở hiện tại ...."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.115,
+            0.239,
+            0.863,
+            0.262
+          ],
+          "content": "\\- Số điện thoại liên lạc...."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.115,
+            0.264,
+            0.748,
+            0.287
+          ],
+          "content": "\\- Cán bộ thực hiện hỗ trợ:................"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.115,
+            0.289,
+            0.816,
+            0.311
+          ],
+          "content": "\\- Chức vụ/ đơn vị:................"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.115,
+            0.314,
+            0.434,
+            0.337
+          ],
+          "content": "\\- Ngày tiếp nhận:........../........../........"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.115,
+            0.339,
+            0.553,
+            0.361
+          ],
+          "content": "\\- Thời gian dự kiến kết thúc:....../....../...."
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.116,
+            0.363,
+            0.37,
+            0.385
+          ],
+          "level": 2,
+          "content": "II. KẾ HOẠCH Hỗ TRỢ"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.117,
+            0.389,
+            0.427,
+            0.409
+          ],
+          "content": "1. Mục tiêu cụ thể cần đạt được"
+        },
+        {
+          "type": "table",
+          "bbox": [
+            0.095,
+            0.407,
+            0.894,
+            0.684
+          ],
+          "content": "| STT | Lĩnh vực đánh giá | Mục tiêu cụ thể cần đạt được | Kết quả mong đội | Ghi chú |\n| --- | --- | --- | --- | --- |\n| 1 | Hỗ trợ nhu cầu thiết yếu |  |  |  |\n| 2 | Hỗ trợ y tế |  |  |  |\n| 3 | Hỗ trợ phiên dịch |  |  |  |\n| 4 | Hỗ trợ pháp luật |  |  |  |\n| 5 | Trợ giúp pháp lý |  |  |  |\n| 6 | Hỗ trợ tâm lý |  |  |  |\n| 7 | Hỗ trợ học văn hóa |  |  |  |\n| 8 | Hỗ trợ học nghề |  |  |  |\n| 9 | Tư vấn việc làm |  |  |  |\n| 10 | Hỗ trợ vay vốn |  |  |  |\n| 11 | Trợ cấp khó khăn ban đầu |  |  |  |\n| 12 | Khác (nếu có) |  |  |  |",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_7_table_13.jpg"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.093,
+            0.698,
+            0.293,
+            0.72
+          ],
+          "level": 2,
+          "content": "2. Tổ chức thực hiện"
+        },
+        {
+          "type": "table",
+          "bbox": [
+            0.072,
+            0.732,
+            0.892,
+            0.936
+          ],
+          "content": "| STT | Mục tiêu số | Hoạt động/Dịch vụ cần thực hiện | Thời gian thực hiện | Đơn vị cung cấp dịch vụ | Trách nhiệm của nạn nhân/gia đình/các bên liên quan | Nguồn lực cần thiết | Rủi ro có thể phát sinh | Hướng xử lý | Cơ quan chủ trì | Cơ quan phối hợp |\n| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |\n|  |  |  |  |  |  |  |  |  |  |  |\n|  |  |  |  |  |  |  |  |  |  |  |\n|  |  |  |  |  |  |  |  |  |  |  |",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_7_table_15.jpg"
+        }
+      ]
+    },
+    {
+      "page_idx": 8,
+      "blocks": [
+        {
+          "type": "page_number",
+          "bbox": [
+            0.499,
+            0.044,
+            0.513,
+            0.057
+          ],
+          "content": "9"
+        },
+        {
+          "type": "table",
+          "bbox": [
+            0.072,
+            0.072,
+            0.891,
+            0.302
+          ],
+          "continues_prev": true,
+          "content": "| STT | Mục tiêu số | Hoạt động/Dịch vụ cần thực hiện | Thời gian thực hiện | Đơn vị cung cấp dịch vụ | Trách nhiệm của nạn nhân/gia đình/các bên liên quan | Nguồn lực cần thiết | Rủi ro có thể phát sinh | Hướng xử lý | Cơ quan chủ trì | Cơ quan phối hợp |\n| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |\n|  |  |  |  |  |  |  |  |  |  |  |\n|  |  |  |  |  |  |  |  |  |  |  |\n|  |  |  |  |  |  |  |  |  |  |  |\n|  |  |  |  |  |  |  |  |  |  |  |",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_8_table_1.jpg"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.093,
+            0.334,
+            0.359,
+            0.354
+          ],
+          "level": 2,
+          "content": "III. ĐÁNH GIÁ NGUY CƠ"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.093,
+            0.362,
+            0.4,
+            0.382
+          ],
+          "content": "□ Có nguy cơ tiếp tục bị mua bán;"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.093,
+            0.389,
+            0.38,
+            0.407
+          ],
+          "content": "□ Có nguy cơ bị trả thù, đe dọa;"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.093,
+            0.415,
+            0.32,
+            0.434
+          ],
+          "content": "□ Có nguy cơ tự gây hại;"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.094,
+            0.441,
+            0.346,
+            0.46
+          ],
+          "content": "□ Nơi cư trú không an toàn;"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.093,
+            0.466,
+            0.369,
+            0.486
+          ],
+          "content": "□ Không có người thân hỗ trợ;"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.094,
+            0.493,
+            0.172,
+            0.511
+          ],
+          "content": "□ Khác:"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.093,
+            0.519,
+            0.909,
+            0.558
+          ],
+          "content": "Lưu ý: Kế hoạch hỗ trợ được xây dựng trên cơ sở nhu cầu, nguyên vọng của nạn nhân và có thể được điều chỉnh trong quá trình thực hiện."
+        },
+        {
+          "type": "table",
+          "bbox": [
+            0.122,
+            0.563,
+            0.873,
+            0.619
+          ],
+          "content": "| Người thực hiện hỗ trợ(ký và ghi rõ họ và tên) | Nạn nhân/Người đại diện hợp pháp(ký và ghi rõ họ và tên) | Chủ tịch UBND cấp xã(ký tên và đóng dấu) |\n| --- | --- | --- |",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_8_table_10.jpg"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.161,
+            0.74,
+            0.449,
+            0.761
+          ],
+          "content": "Ngày lập kế hoạch:....../....../...."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.57,
+            0.741,
+            0.83,
+            0.761
+          ],
+          "content": "Ngày phê duyệt:...../...../....."
+        }
+      ]
+    },
+    {
+      "page_idx": 9,
+      "blocks": [
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.375,
+            0.096,
+            0.625,
+            0.152
+          ],
+          "level": 2,
+          "content": "Mẫu số 03 THỰC HIỆN KẾ HOẠCH Hỗ TRỢ"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.056,
+            0.172,
+            0.256,
+            0.201
+          ],
+          "level": 2,
+          "content": "I. Đánh giá kết quả thực hiện"
+        },
+        {
+          "type": "table",
+          "bbox": [
+            0.059,
+            0.22,
+            0.978,
+            0.617
+          ],
+          "content": "| Thời gian thực hiện | Mục tiêu | Dịch vụ đã cung cấp | Hoạt động cụ thể đã triển khai | Kết quả đạt được | Mức độ hoàn thành | Nhu cầu phát sinh | Định hướng hỗ trợ tiếp theo |\n| --- | --- | --- | --- | --- | --- | --- | --- |\n|  |  |  |  |  | ☐ Hoàn thành☐ Hoàn thành một phần☐ Chưa hoàn thành |  |  |\n|  |  |  |  |  | ☐ Hoàn thành☐ Hoàn thành một phần☐ Chưa hoàn thành |  |  |\n|  |  |  |  |  | ☐ Hoàn thành☐ Hoàn thành một phần☐ Chưa hoàn thành |  |  |",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_9_table_2.jpg"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.056,
+            0.64,
+            0.278,
+            0.67
+          ],
+          "level": 2,
+          "content": "II. Kế hoạch điều chỉnh, bổ sung"
+        },
+        {
+          "type": "table",
+          "bbox": [
+            0.058,
+            0.69,
+            0.979,
+            0.887
+          ],
+          "content": "| ST T | Nội dung cần điều chỉnh/bổ sung | Lý do điều chỉnh | Mục tiêu điều chỉnh | Hoạt động/Dịch vụ hỗ trợ bổ sung | Thời gian thực hiện | Đơn vị/cá nhân thực hiện | Nguồn lực cần thiết | Kết quả dự kiến | Rủi ro có thể phát sinh | Hướng xử lý |\n| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |\n| 1 |  |  |  |  |  |  |  |  |  |  |\n| 2 |  |  |  |  |  |  |  |  |  |  |",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_9_table_4.jpg"
+        }
+      ]
+    },
+    {
+      "page_idx": 10,
+      "blocks": [
+        {
+          "type": "page_number",
+          "bbox": [
+            0.491,
+            0.063,
+            0.509,
+            0.082
+          ],
+          "content": "11"
+        },
+        {
+          "type": "table",
+          "bbox": [
+            0.058,
+            0.102,
+            0.978,
+            0.346
+          ],
+          "continues_prev": true,
+          "content": "| STT | Nội dung cần điều chỉnh/bổ sung | Lý do điều chỉnh | Mục tiêu điều chỉnh | Hoạt động/Dịch vụ hỗ trợ bổ sung | Thời gian thực hiện | Đơn vị/cá nhân thực hiện | Nguồn lực cần thiết | Kết quả dự kiến | Rủi ro có thể phát sinh | Hướng xử lý |\n| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |\n| 3 |  |  |  |  |  |  |  |  |  |  |\n| 4 |  |  |  |  |  |  |  |  |  |  |\n| 5 |  |  |  |  |  |  |  |  |  |  |",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_10_table_1.jpg"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.056,
+            0.369,
+            0.146,
+            0.397
+          ],
+          "level": 2,
+          "content": "III. Kết luận"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.056,
+            0.397,
+            0.305,
+            0.426
+          ],
+          "content": "□ Tiếp tục thực hiện kế hoạch hiện tại."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.057,
+            0.427,
+            0.253,
+            0.454
+          ],
+          "content": "□ Điều chỉnh kế hoạch hỗ trợ."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.057,
+            0.455,
+            0.211,
+            0.485
+          ],
+          "content": "□ Chuyển tuyến hỗ trợ."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.055,
+            0.506,
+            0.942,
+            0.559
+          ],
+          "content": "Lưu ý: Việc rà soát, điều chỉnh kế hoạch được thực hiện định kỳ hoặc khi có thay đổi đáng kể về nhu cầu, tình trạng hoặc hoàn cảnh của nạn nhân."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.125,
+            0.589,
+            0.281,
+            0.618
+          ],
+          "content": "Ngày... tháng... năm..."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.124,
+            0.619,
+            0.283,
+            0.672
+          ],
+          "content": "Người thực hiện hỗ trợ (ký và ghi rõ họ và tên)"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.401,
+            0.589,
+            0.557,
+            0.619
+          ],
+          "content": "Ngày... tháng... năm..."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.358,
+            0.619,
+            0.6,
+            0.672
+          ],
+          "content": "Nạn nhân/Người đại diện hợp pháp\n(ký và ghi rõ họ và tên)"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.694,
+            0.589,
+            0.85,
+            0.619
+          ],
+          "content": "Ngày... tháng... năm..."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.694,
+            0.62,
+            0.853,
+            0.68
+          ],
+          "content": "Chủ tịch UBND cấp xã\n(ký tên và đóng dấu)"
+        }
+      ]
+    },
+    {
+      "page_idx": 11,
+      "blocks": [
+        {
+          "type": "page_number",
+          "bbox": [
+            0.494,
+            0.044,
+            0.519,
+            0.058
+          ],
+          "content": "12"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.339,
+            0.073,
+            0.678,
+            0.112
+          ],
+          "level": 2,
+          "content": "Mẫu số 04 ĐÁNH GIÁ, KẾT THỨC Hỗ TRỢ"
+        },
+        {
+          "type": "index",
+          "bbox": [
+            0.14,
+            0.125,
+            0.864,
+            0.325
+          ],
+          "content": "- I. THÔNG TIN CƠ BẢN\n- 1. Họ và tên: .....\n- 2. Ngày, tháng, năm sinh: .....\n- 3. Giới tính: □ Nam □ Nữ □ Khác .....\n- 4. Quốc tịch: .....\n- 5. Số CCCD/Mã số định danh cá nhân/Hộ chiếu .....\n- 6. Dân tộc: .....\n- 7. Ngôn ngữ sử dụng: .....\n- 8. Nơi cư trú: .....\n- 9. Người liên hệ (nếu có): .....\n- 10. Số điện thoại liên hệ: ...."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.141,
+            0.328,
+            0.593,
+            0.35
+          ],
+          "content": "11. Thời gian hỗ trợ: từ ngày.... tháng... năm......"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.141,
+            0.352,
+            0.423,
+            0.375
+          ],
+          "level": 2,
+          "content": "II. CÁC CHẾ ĐỘ ĐÃ NHẬN"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.157,
+            0.379,
+            0.84,
+            0.547
+          ],
+          "content": "□ Hỗ trợ y tế\n□ Hỗ trợ phiên dịch\n□ Hỗ trợ pháp luật\n□ Trợ giúp pháp lý\n□ Hỗ trợ tâm lý\n□ Hỗ trợ học văn hóa\n□ Hỗ trợ học nghề\n□ Tư vấn, giới thiệu việc làm\n□ Hỗ trợ vay vốn\n□ Hỗ trợ khó khăn ban đầu\n□ Hỗ trợ chi phí đi lại"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.123,
+            0.558,
+            0.478,
+            0.58
+          ],
+          "level": 2,
+          "content": "III. ĐÁNH GIÁ KẾT QUẢ HỒ TRỢ"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.124,
+            0.584,
+            0.386,
+            0.605
+          ],
+          "level": 2,
+          "content": "1. Đánh giá kết quả hỗ trợ"
+        },
+        {
+          "type": "table",
+          "bbox": [
+            0.096,
+            0.608,
+            0.969,
+            0.898
+          ],
+          "content": "| Nội dung hỗ trợ | Tình trạng khi tiếp nhận | Nhu cầu hỗ trợ | Mục tiêu | Kết quả đạt được (Tình trạng hiện tại) |\n| --- | --- | --- | --- | --- |\n| Hỗ trợ nhu cầu thiết yếu |  |  |  |  |\n| Hỗ trợ y tế |  |  |  |  |\n| Hỗ trợ phiên dịch |  |  |  |  |\n| Hỗ trợ pháp luật |  |  |  |  |\n| Trợ giúp pháp lý |  |  |  |  |\n| Hỗ trợ tâm lý |  |  |  |  |\n| Hỗ trợ học văn hóa |  |  |  |  |\n| Hỗ trợ học nghề |  |  |  |  |\n| Tư vấn, giới thiệu việc làm |  |  |  |  |",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_11_table_8.jpg"
+        }
+      ]
+    },
+    {
+      "page_idx": 12,
+      "blocks": [
+        {
+          "type": "page_number",
+          "bbox": [
+            0.494,
+            0.044,
+            0.518,
+            0.058
+          ],
+          "content": "13"
+        },
+        {
+          "type": "table",
+          "bbox": [
+            0.097,
+            0.073,
+            0.967,
+            0.209
+          ],
+          "continues_prev": true,
+          "content": "| Nội dung hỗ trợ | Tình trạng khi tiếp nhận | Nhu cầu hỗ trợ | Mục tiêu | Kết quả đạt được (Tình trạng hiện tại) |\n| --- | --- | --- | --- | --- |\n| Hỗ trợ vay vốn |  |  |  |  |\n| Hỗ trợ khó khăn ban đầu |  |  |  |  |\n| Hỗ trợ chi phí đi lại |  |  |  |  |",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_12_table_1.jpg"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.091,
+            0.215,
+            0.854,
+            0.363
+          ],
+          "content": "2. Những khó khăn trong quá trình thực hiện Kế hoạch hỗ trợ\nNgười được hỗ trợ từ chối tham gia; ...........\nThiếu nguồn lực; ...........\nNguy cơ mất an toàn; ...........\nThay đổi nơi cư trú; ...........\nTình trạng sức khỏe diễn biến phức tạp:..........."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.093,
+            0.363,
+            0.446,
+            0.386
+          ],
+          "content": "3. Đánh giá điều kiện kết thúc hỗ trợ"
+        },
+        {
+          "type": "table",
+          "bbox": [
+            0.096,
+            0.389,
+            0.854,
+            0.603
+          ],
+          "content": "| TT | Nội dung | Có | Không |\n| --- | --- | --- | --- |\n|  | Chỗ ở an toàn, ồn định |  |  |\n|  | Có khả năng tự chăm sóc bản thân |  |  |\n|  | Tình trạng tâm lý cơ bản ồn định |  |  |\n|  | Có việc làm hoặc nguồn sinh kế |  |  |\n|  | Có người thân hoặc mạng lưới hỗ trợ |  |  |\n|  | Không còn nguy cơ bị mua bán |  |  |\n|  | Không còn nhu cầu hỗ trợ khẩn cấp |  |  |",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_12_table_4.jpg"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.093,
+            0.633,
+            0.883,
+            0.728
+          ],
+          "content": "4. Nhận xét, đánh giá chung:................\n................\n................\n................\n................"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.111,
+            0.749,
+            0.335,
+            0.791
+          ],
+          "content": "Người thực hiện hỗ trợ\n(ký, ghi rõ họ tên)"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.388,
+            0.751,
+            0.626,
+            0.808
+          ],
+          "content": "Nạn nhân/\nngười đại diện hợp pháp\n(ký, ghi rõ họ tên)"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.706,
+            0.749,
+            0.927,
+            0.79
+          ],
+          "content": "Chủ tịch UBND cấp xã\n(Ký, đóng dấu)"
+        }
+      ]
+    },
+    {
+      "page_idx": 13,
+      "blocks": [
+        {
+          "type": "page_number",
+          "bbox": [
+            0.489,
+            0.047,
+            0.511,
+            0.061
+          ],
+          "content": "14"
+        },
+        {
+          "type": "table",
+          "bbox": [
+            0.115,
+            0.168,
+            0.965,
+            0.893
+          ],
+          "content": "<table><tr><td rowspan=\"2\">TT</td><td rowspan=\"2\">TIÊU CHUẢN, CHẤT LUỘNG DỊCH VỤ</td><td colspan=\"2\">ĐÁNH GIÁ CHẤT LUỘNG DỊCH VỤ</td></tr><tr><td>Có</td><td>Không</td></tr><tr><td>I</td><td>Tiêu chuẩn, chất lượng về hỗ trợ nhu cầu thiết yếu</td><td></td><td></td></tr><tr><td>1</td><td>Bố trí chỗ ở, vật dụng sinh hoạt phù hợp với độ tuổi, giới tính và tình trạng sức khỏe và nhu cầu đặc thù của người được hỗ trợ.</td><td></td><td></td></tr><tr><td>2</td><td>Cung cấp đầy đủ chế độ, phù hợp nhu cầu với độ tuổi, tình trạng sức khỏe, giới tính, vùng miền</td><td></td><td></td></tr><tr><td>3</td><td>Đối với cơ sở có hỗ trợ lưu trú, đáp ứng thêm điều kiện quy định tại khoản 1 Điều 26 Nghị định số 162/2025/NĐ-CP</td><td></td><td></td></tr><tr><td>4</td><td>Nhân sự thực hiện đáp ứng điều kiện quy định tại điểm a,b khoản 2 Điều 26 Nghị định số 162/2025/NĐ-CP</td><td></td><td></td></tr><tr><td>5</td><td>Đối với cơ sở có hỗ trợ lưu trú thì nhân sự đáp ứng thêm điều kiện quy định tại điểm c khoản 2 Điều 26 Nghị định số 162/2025/NĐ-CP</td><td></td><td></td></tr><tr><td>6</td><td>Có quy chế tổ chức và hoạt động của cơ sở hỗ trợ nạn nhân phù hợp với chức năng, nhiệm vụ và quy định của pháp luật</td><td></td><td></td></tr><tr><td>7</td><td>Thực hiện chuyển tuyến kịp thời, bảo đảm an toàn đối với các trường hợp người được hỗ trợ có nhu cầu về tiếp cận dịch vụ hỗ trợ tâm lý chuyên sâu hoặc dịch vụ khám bệnh, chữa bệnh chuyên khoa vượt quá khả năng hỗ trợ của cơ sở và nhu cầu.</td><td></td><td></td></tr><tr><td>II</td><td>Tiêu chuẩn về chất lượng dịch vụ hỗ trợ y tế</td><td></td><td></td></tr><tr><td>1</td><td>Cơ sở vật chất, trang thiết bị, vật tư y tế và thuốc thiết yếu bảo đảm điều kiện đánh giá sức khỏe, sơ cứu, xử lý các tình trạng bệnh lý thông thường.</td><td></td><td></td></tr><tr><td>2</td><td>Người được hỗ trợ được đánh giá nhu cầu hỗ trợ y tế</td><td></td><td></td></tr><tr><td>3</td><td>Kip thời sơ cứu, xử lý các tình trạng bệnh lý thông thường.</td><td></td><td></td></tr><tr><td>4</td><td>Chăm sóc sức khỏe ban đầu cho người được hỗ trợ trong phạm vi chuyên môn được cấp phép hoạt động.</td><td></td><td></td></tr></table>",
+          "captions": [
+            {
+              "bbox": [
+                0.191,
+                0.089,
+                0.808,
+                0.154
+              ],
+              "content": "Mẫu số 05\nTIÊU CHUẢN, CHẤT LƯỢNG VÀ\nĐÁNH GIÁ CHẤT LƯỢNG DỊCH VỤ HỒ TRỢ NẠN NHÂN"
+            }
+          ],
+          "footnotes": [],
+          "image_source": "images/page_13_table_2.jpg"
+        }
+      ]
+    },
+    {
+      "page_idx": 14,
+      "blocks": [
+        {
+          "type": "page_number",
+          "bbox": [
+            0.489,
+            0.047,
+            0.512,
+            0.061
+          ],
+          "content": "15"
+        },
+        {
+          "type": "table",
+          "bbox": [
+            0.115,
+            0.09,
+            0.965,
+            0.875
+          ],
+          "continues_prev": true,
+          "content": "<table><tr><td rowspan=\"2\">TT</td><td rowspan=\"2\">TIÊU CHUẢN, CHẤT LUỘNG DỊCH VỤ</td><td colspan=\"2\">ĐÁNH GIÁ CHẤT LUỘNG DỊCH VỤ</td></tr><tr><td>Có</td><td>Không</td></tr><tr><td>5</td><td>Nhân viên y tế phải có văn bằng, chứng chỉ chuyên môn phù hợp</td><td></td><td></td></tr><tr><td>6</td><td>Kết nối, chuyển tuyến kịp thời đối với các trường hợp vượt quá khả năng hỗ trợ hoặc có chỉ định khám bệnh, chữa bệnh chuyên khoa.</td><td></td><td></td></tr><tr><td>III</td><td>Tiêu chuẩn chất lượng dịch vụ hỗ trợ tâm lý</td><td></td><td></td></tr><tr><td>1</td><td>Không gian, môi trường và phương tiện phục vụ hoạt động hỗ trợ tâm lý bảo đảm tính riêng tư, bảo mật, an toàn, không gây tồn hại về thể chất và tỉnh thần cho người được hỗ trợ.</td><td></td><td></td></tr><tr><td>2</td><td>Phát hiện kịp thời dấu hiệu bất ổn tâm lý nghiệm trọng, nguy cơ tự sát, tự gây tổn thương hoặc tình trạng cần can thiệp chuyên môn theo quy định tại Điều 3 Thông tư này.</td><td></td><td></td></tr><tr><td>3</td><td>Hoạt động hỗ trợ tâm lý được thực hiện theo nội dung, phương pháp quy định tại Điều 4,5,6 Thông tư này.</td><td></td><td></td></tr><tr><td>4</td><td>Nhân sự thực hiện hỗ trợ tâm lý có trình độ chuyên môn phù hợp, được đào tạo, tập huấn kỹ năng hỗ trợ tâm lý; có năng lực nhận diện, đánh giá nhu cầu và áp dụng các hình thức hỗ trợ tâm lý phù hợp.</td><td></td><td></td></tr><tr><td>5</td><td>Bố trí cán bộ hỗ trợ tâm lý phải phù hợp với giới tính, độ tuổi; không phân biệt đối xử về quốc tịch, dân tộc, tôn giáo, địa vị xã hội, giới tính hoặc tình trạng thể chất của người được hỗ trợ.</td><td></td><td></td></tr><tr><td>6</td><td>Kết nối, chuyển tuyến kịp thời đối với các trường hợp:</td><td></td><td></td></tr><tr><td>6.1</td><td>Có dấu hiệu rối loạn tâm thần, nguy cơ tự sát, hành vi tự gây hại hoặc tình trạng cần can thiệp y tế</td><td></td><td></td></tr><tr><td>6.2</td><td>Nạn nhân có nhu cầu được tiếp cận dịch vụ hỗ trợ tâm lý chuyên sâu</td><td></td><td></td></tr><tr><td>6.3</td><td>Nạn nhân có nhu cầu được tiếp cận dịch vụ khám bệnh, chữa bệnh chuyên khoa</td><td></td><td></td></tr><tr><td>6.4</td><td>Do người thực hiện hỗ trợ dựa trên kết quả đánh giá tình trạng của nạn nhân và khả năng hỗ trợ của cơ sở, xác định</td><td></td><td></td></tr></table>",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_14_table_1.jpg"
+        }
+      ]
+    },
+    {
+      "page_idx": 15,
+      "blocks": [
+        {
+          "type": "page_number",
+          "bbox": [
+            0.489,
+            0.047,
+            0.512,
+            0.061
+          ],
+          "content": "16"
+        },
+        {
+          "type": "table",
+          "bbox": [
+            0.115,
+            0.089,
+            0.965,
+            0.58
+          ],
+          "continues_prev": true,
+          "content": "<table><tr><td rowspan=\"2\">TT</td><td rowspan=\"2\">TIÊU CHUÂN, CHẤT LƯỢNG DỊCH VỤ</td><td colspan=\"2\">ĐÁNH GIÁ CHẤT LƯỢNG DỊCH VỤ</td></tr><tr><td>Có</td><td>Không</td></tr><tr><td></td><td>việc chuyển tuyến là cần thiết để bảo đảm an toàn và đáp ứng nhu cầu hỗ trợ tâm lý của nạn nhân.</td><td></td><td></td></tr><tr><td>IV</td><td>Tiêu chuẩn về dịch vụ hỗ trợ phiên dịch</td><td></td><td></td></tr><tr><td>1</td><td>Sử dụng ngôn ngữ phù hợp, đảm bảo người được hỗ trợ hiểu các nội dung truyền đạt.</td><td></td><td></td></tr><tr><td>2</td><td>Bảo đảm truyền đạt đầy đủ, chính xác, khách quan nội dung trao đổi và không làm thay đổi ý nghĩa thông tin. Không áp đặt quan điểm cá nhân hoặc tác động đến lời trình bày</td><td></td><td></td></tr><tr><td>3</td><td>Thông tin cá nhân và nội dung trao đổi của người được hỗ trợ được bảo mật theo quy định của pháp luật.</td><td></td><td></td></tr><tr><td>V</td><td>Tiêu chuẩn, chất lượng dịch vụ hỗ trợ học văn hóa</td><td></td><td></td></tr><tr><td>1</td><td>Hỗ trợ học cấp tiểu học, xóa mù chữ</td><td></td><td></td></tr><tr><td>1.1</td><td>Cơ sở vật chất (bàn, ghế, bằng) phù hợp</td><td></td><td></td></tr><tr><td>1.2</td><td>Sách giáo khoa, đồ dùng học tập đúng cấp học</td><td></td><td></td></tr><tr><td>1.3</td><td>Giáo viên có trình độ chuyên môn phù hợp</td><td></td><td></td></tr><tr><td>2</td><td>Kết nối chuyển gửi tới các cơ sở giáo dục phù hợp theo nhu cầu và khả năng của người được hỗ trợ.</td><td></td><td></td></tr></table>",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_15_table_1.jpg"
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "file_suffix": "pdf",
+    "producer": {
+      "name": "mineru",
+      "version": "4.4.3"
+    },
+    "document": {
+      "authors": [
+        "H2"
+      ],
+      "languages": [
+        "en-US"
+      ],
+      "created_at": "2026-11-28T18:06:41+07:00",
+      "modified_at": "2026-11-29T08:57:27+07:00",
+      "creator_application": "Microsoft® Word 2016",
+      "producer_application": "Microsoft® Word 2016; modified using iTextSharp™ 5.5.9 ©2000-2016 iText Group NV (AGPL-version)",
+      "page_count": 16,
+      "page_count_kind": "physical"
+    }
+  },
+  "extensions": {
+    "mineru": {
+      "tier": "standard",
+      "parse_mode": "ocr"
+    },
+    "docvortex_layout": {
+      "version": 1,
+      "pages": [
+        {
+          "page_idx": 0,
+          "width_pt": 595,
+          "height_pt": 842
+        },
+        {
+          "page_idx": 1,
+          "width_pt": 595,
+          "height_pt": 842
+        },
+        {
+          "page_idx": 2,
+          "width_pt": 595,
+          "height_pt": 842
+        },
+        {
+          "page_idx": 3,
+          "width_pt": 595,
+          "height_pt": 842
+        },
+        {
+          "page_idx": 4,
+          "width_pt": 595,
+          "height_pt": 842
+        },
+        {
+          "page_idx": 5,
+          "width_pt": 595,
+          "height_pt": 842
+        },
+        {
+          "page_idx": 6,
+          "width_pt": 595,
+          "height_pt": 842
+        },
+        {
+          "page_idx": 7,
+          "width_pt": 595,
+          "height_pt": 842
+        },
+        {
+          "page_idx": 8,
+          "width_pt": 595,
+          "height_pt": 842
+        },
+        {
+          "page_idx": 9,
+          "width_pt": 842,
+          "height_pt": 595
+        },
+        {
+          "page_idx": 10,
+          "width_pt": 842,
+          "height_pt": 595
+        },
+        {
+          "page_idx": 11,
+          "width_pt": 595,
+          "height_pt": 842
+        },
+        {
+          "page_idx": 12,
+          "width_pt": 595,
+          "height_pt": 842
+        },
+        {
+          "page_idx": 13,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 14,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 15,
+          "width_pt": 612,
+          "height_pt": 792
+        }
+      ]
+    }
+  },
+  "is_full_document": true
+}

@@ -1,0 +1,2245 @@
+{
+  "metadata": {
+    "file_suffix": "pdf",
+    "producer": {
+      "name": "mineru",
+      "version": "4.4.3"
+    },
+    "document": {
+      "authors": [
+        "DELL"
+      ],
+      "languages": [
+        "en"
+      ],
+      "created_at": "2026-11-26T17:21:13+07:00",
+      "modified_at": "2026-11-29T10:46:23+07:00",
+      "creator_application": "Microsoft® Word for Microsoft 365",
+      "producer_application": "Microsoft® Word for Microsoft 365; modified using iTextSharp™ 5.5.9 ©2000-2016 iText Group NV (AGPL-version)",
+      "page_count": 8,
+      "page_count_kind": "physical"
+    }
+  },
+  "extensions": {
+    "mineru": {
+      "tier": "standard",
+      "parse_mode": "ocr"
+    },
+    "docvortex_layout": {
+      "version": 1,
+      "pages": [
+        {
+          "page_idx": 0,
+          "width_pt": 595,
+          "height_pt": 842
+        },
+        {
+          "page_idx": 1,
+          "width_pt": 595,
+          "height_pt": 842
+        },
+        {
+          "page_idx": 2,
+          "width_pt": 595,
+          "height_pt": 842
+        },
+        {
+          "page_idx": 3,
+          "width_pt": 595,
+          "height_pt": 842
+        },
+        {
+          "page_idx": 4,
+          "width_pt": 595,
+          "height_pt": 842
+        },
+        {
+          "page_idx": 5,
+          "width_pt": 595,
+          "height_pt": 842
+        },
+        {
+          "page_idx": 6,
+          "width_pt": 595,
+          "height_pt": 842
+        },
+        {
+          "page_idx": 7,
+          "width_pt": 595,
+          "height_pt": 842
+        }
+      ]
+    }
+  },
+  "pages": [
+    {
+      "page_idx": 0,
+      "blocks": [
+        {
+          "type": "doc_title",
+          "index": 0,
+          "bbox": [
+            0.166,
+            0.066,
+            0.878,
+            0.175
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Phụ lục II CÁC BIỆU MÃU VỀ CẤP GIẤY CHỨNG NHẬN NGƯỜI CÓ BÀI THƯỚC GIA TRUYỀN, GIẤY CHỨNG NHẬN NGƯỜI CÓ PHƯƠNG PHÁP CHỮA BỆNH GIA TRUYỀN (Kèm theo Thông tư số /2026/TT-BYT ngày tháng năm 2026 của Bộ Y tế)"
+            }
+          ],
+          "level": 1
+        },
+        {
+          "type": "table",
+          "index": 1,
+          "bbox": [
+            0.141,
+            0.197,
+            0.904,
+            0.419
+          ],
+          "content": [
+            {
+              "type": "table_body",
+              "index": 1,
+              "bbox": [
+                0.141,
+                0.197,
+                0.904,
+                0.419
+              ],
+              "image_path": "images/page_0_table_1.jpg",
+              "content": "<table><tr><td>Mẫu</td><td>Tên biểu mẫu</td></tr><tr><td>Mẫu số 01</td><td>Đơn đề nghị cấp/cấp lại giấy chứng nhận người có bài thuốc gia truyền, giấy chứng nhận người có phương pháp chữa bệnh gia truyền</td></tr><tr><td>Mẫu số 02</td><td>Phiểu tiếp nhận hồ sơ và hạn trả kết quả</td></tr><tr><td>Mẫu số 03</td><td>Bản thuyết minh về bài thuốc gia truyền, phương pháp chữa bệnh gia truyền</td></tr><tr><td>Mẫu số 04</td><td>Giấy chứng nhận người có bài thuốc gia truyền</td></tr><tr><td>Mẫu số 05</td><td>Giấy chứng nhận người có phương pháp chữa bệnh gia truyền</td></tr></table>"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 1,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.515,
+            0.033,
+            0.533,
+            0.052
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.137,
+            0.067,
+            0.901,
+            0.109
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Mẫu số 01: Đơn đề nghị cấp/cấp lại giấy chứng nhận người có bài thuốc gia truyền, giấy chứng nhận người có phương pháp chữa bệnh gia truyền"
+            }
+          ]
+        },
+        {
+          "type": "doc_title",
+          "index": 2,
+          "bbox": [
+            0.29,
+            0.116,
+            0.756,
+            0.163
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc"
+            }
+          ],
+          "level": 1
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.346,
+            0.189,
+            0.698,
+            0.212
+          ],
+          "content": [
+            {
+              "type": "equation_inline",
+              "content": "^{1}"
+            },
+            {
+              "type": "text",
+              "content": " ....., ngày....tháng .... năm 20....."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 4,
+          "bbox": [
+            0.443,
+            0.221,
+            0.603,
+            0.246
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "ĐƠN ĐỀ NGHỊ"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.229,
+            0.255,
+            0.816,
+            0.323
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Cấp/cấp lại giấy chứng nhận người có bài thuốc gia truyền, giấy chứng nhận người có phương pháp chữa bệnh gia truyền\nKính gửi: ....2"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.137,
+            0.334,
+            0.903,
+            0.358
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Họ và tên: ............"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.137,
+            0.359,
+            0.901,
+            0.382
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Địa chỉ cư trú: ............"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.137,
+            0.382,
+            0.735,
+            0.407
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Số căn cước/số định danh cá nhân/số hộ chiếu:....3."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.137,
+            0.409,
+            0.835,
+            0.433
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Trường hợp đề nghị cấp: ⁴"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.137,
+            0.432,
+            0.908,
+            0.475
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Số giấy chứng nhận đã cấp: ..............Ngày cấp: ..............Nơi cấp:........(đối với trường hợp cấp lại)."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.137,
+            0.475,
+            0.682,
+            0.501
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Tôi xin gửi kèm theo đơn này bộ hồ sơ gồm các giấy tờ sau:"
+            },
+            {
+              "type": "equation_inline",
+              "content": "^{5}"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.138,
+            0.502,
+            0.843,
+            0.526
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "(1)"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 13,
+          "bbox": [
+            0.138,
+            0.527,
+            0.843,
+            0.551
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "(2)"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 14,
+          "bbox": [
+            0.137,
+            0.553,
+            0.844,
+            0.575
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "(3)"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 15,
+          "bbox": [
+            0.135,
+            0.577,
+            0.909,
+            0.671
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Tôi xin cam đoan những thông tin kê khai ở trên là của tôi và hoàn toàn chịu trách nhiệm trước pháp luật về tính xác thực của nội dung kê khai cũng như các giấy tờ trong bộ hồ sơ này. Kính đề nghị Quý cơ quan xem xét và cấp/cấp lại giấy chứng nhận người có bài thuốc gia truyền, giấy chứng nhận người có phương pháp chữa bệnh gia truyền cho tôi./."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 16,
+          "bbox": [
+            0.616,
+            0.678,
+            0.811,
+            0.721
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "NGƯỜI LÀM ĐƠN\n(ký và ghi rõ họ, tên)"
+            }
+          ]
+        },
+        {
+          "type": "page_footnote",
+          "index": 17,
+          "bbox": [
+            0.138,
+            0.753,
+            0.233,
+            0.776
+          ],
+          "content": [
+            {
+              "type": "equation_inline",
+              "content": "^{1}"
+            },
+            {
+              "type": "text",
+              "content": "  Địa danh"
+            }
+          ]
+        },
+        {
+          "type": "page_footnote",
+          "index": 18,
+          "bbox": [
+            0.136,
+            0.777,
+            0.908,
+            0.817
+          ],
+          "content": [
+            {
+              "type": "equation_inline",
+              "content": "^{2}"
+            },
+            {
+              "type": "text",
+              "content": "  Tên cơ quan có thẩm quyền cấp/cấp lại giấy chứng nhận người có bài thuốc gia truyền, giấy chứng nhận người có phương pháp chữa bệnh gia truyền."
+            }
+          ]
+        },
+        {
+          "type": "page_footnote",
+          "index": 19,
+          "bbox": [
+            0.136,
+            0.817,
+            0.908,
+            0.841
+          ],
+          "content": [
+            {
+              "type": "equation_inline",
+              "content": "^{3}"
+            },
+            {
+              "type": "text",
+              "content": " Ghi một trong ba thông tin về số căn cước/số định danh cá nhân/số hộ chiếu còn hạn sử dụng."
+            }
+          ]
+        },
+        {
+          "type": "page_footnote",
+          "index": 20,
+          "bbox": [
+            0.135,
+            0.841,
+            0.909,
+            0.879
+          ],
+          "content": [
+            {
+              "type": "equation_inline",
+              "content": "^{4}"
+            },
+            {
+              "type": "text",
+              "content": "  Ghi rõ cấp mới hoặc cấp lại giấy chứng nhận người có bài thuốc gia truyền, giấy chứng nhận người có phương pháp chữa bệnh gia truyền theo quy định."
+            }
+          ]
+        },
+        {
+          "type": "page_footnote",
+          "index": 21,
+          "bbox": [
+            0.137,
+            0.876,
+            0.59,
+            0.897
+          ],
+          "content": [
+            {
+              "type": "equation_inline",
+              "content": "^{5}"
+            },
+            {
+              "type": "text",
+              "content": "  Liệt kê đầy đủ các giấy tờ, tài liệu nộp kèm theo đơn."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 2,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.515,
+            0.034,
+            0.532,
+            0.052
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "3"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.143,
+            0.067,
+            0.602,
+            0.091
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Mẫu số 02: Phiếu tiếp nhận hồ sơ và hạn trả kết quả"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.159,
+            0.1,
+            0.428,
+            0.239
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "TÊN CẤP TỈNH/CẤP XÃ\n(hoặc) BỘ, NGÀNH\nTRUNG TÂM PHỤC VỤ\nHÀNH CHÍNH CÔNG\n(hoặc)\nBỘ PHẬN TIẾP NHẬN VÀ\nTRẢ KẾT QUẢ"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.444,
+            0.101,
+            0.909,
+            0.146
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM\nĐộc lập - Tự do - Hạnh phúc"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.529,
+            0.161,
+            0.824,
+            0.184
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "......, ngày ... tháng ... năm ......"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.178,
+            0.254,
+            0.409,
+            0.297
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Só: ..../GTN-TTPVHCC\n(BPTNTKQ)"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 6,
+          "bbox": [
+            0.268,
+            0.309,
+            0.782,
+            0.371
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "GIÁY TIẾP NHẬN HỒ SƠ VÀ HỆN TRẢ KẾT QUẢ Mã hồ sơ: ..... Mã vạch thể hiện mã số hồ sơ"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.167,
+            0.384,
+            0.892,
+            0.548
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Trung tâm Phục vụ hành chính công/Bộ phận Tiếp nhận và Trả kết quả .....  \nTiếp nhận hồ sơ của Ông (Bà)/Tổ chức:...........................  \nSố định danh cá nhân/tổ chức:...........................  \nĐịa chỉ:...........................  \nSố điện thoại:........................... Email:...........................  \n(Trường hợp ủy quyền thì cung cấp thêm thông tin của người ủy quyền, bao gồm: họ và tên, địa chỉ, số định danh cá nhân, số điện thoại, email, giấy tờ ủy quyền).  \nNội dung yêu cầu giải quyết:...........................  \nThành phần hồ sơ nộp gồm:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.167,
+            0.615,
+            0.849,
+            0.728
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Số lượng hồ sơ:.................(bộ)\nThời gian giải quyết hồ sơ theo quy định là:...................ngày\nThời gian nhận hồ sơ: ....giò.... phút, ngày ... tháng ...năm....\nThời gian trả kết quả giải quyết hồ sơ:... giờ.... phút, ngày....tháng....năm....\nĐăng ký nhận kết quả tại¹:.................\nVào Sổ theo dõi hồ sơ, Quyền số:... .............. Số thứ tự.........(nếu có)"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.212,
+            0.737,
+            0.858,
+            0.799
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "NGƯỜI NỘP HỒ SO²\nNGƯỜI TIẾP NHẬN HỒ SO\n(Ký và ghi rõ họ tên hoặc\nchữ ký số nếu là biểu mẫu điện tử)"
+            }
+          ]
+        },
+        {
+          "type": "page_footnote",
+          "index": 10,
+          "bbox": [
+            0.174,
+            0.811,
+            0.836,
+            0.831
+          ],
+          "content": [
+            {
+              "type": "equation_inline",
+              "content": "^{1}"
+            },
+            {
+              "type": "text",
+              "content": "  Việc nhận kết quả thực hiện theo quy định tại Điều 15 Nghị định số 118/2025/NĐ-CP."
+            }
+          ]
+        },
+        {
+          "type": "page_footnote",
+          "index": 11,
+          "bbox": [
+            0.136,
+            0.83,
+            0.909,
+            0.885
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "² Trường hợp nộp hồ sơ trực tiếp, người nộp hồ sơ ký, ghi rõ họ, chữ đệm và tên vào mục này. Trường hợp nộp hồ sơ trực tuyến qua Cổng Dịch vụ công quốc gia thì người nộp hồ sơ không phải ký vào mục này."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 3,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.515,
+            0.034,
+            0.533,
+            0.051
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "4"
+            }
+          ]
+        },
+        {
+          "type": "doc_title",
+          "index": 1,
+          "bbox": [
+            0.138,
+            0.068,
+            0.88,
+            0.176
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Mẫu số 03: Bản thuyết minh về bài thuốc gia truyền, phương pháp chữa bệnh gia truyền CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc ................ ....................1......, ngày....tháng .... năm 20....."
+            }
+          ],
+          "level": 1
+        },
+        {
+          "type": "paragraph_title",
+          "index": 2,
+          "bbox": [
+            0.171,
+            0.185,
+            0.874,
+            0.226
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "BẢN THUYẾT MINH VỀ BÀI THUỐC GIA TRUYỀN, PHƯƠNG PHÁP CHỮA BỆNH GIA TRUYỀN"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.137,
+            0.224,
+            0.641,
+            0.244
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Họ và tên: ........"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.138,
+            0.245,
+            0.613,
+            0.266
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Ngày, tháng, năm sinh: ........"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.138,
+            0.265,
+            0.598,
+            0.284
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Địa chỉ cư trú: ............"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.137,
+            0.283,
+            0.705,
+            0.305
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Số căn cước/số định danh cá nhân/số hộ chiếu: ....2......"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.138,
+            0.305,
+            0.591,
+            0.326
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Ngày cấp: ........Nơi cấp: ........"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.138,
+            0.325,
+            0.772,
+            0.347
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Tôi có bài thuốc gia truyền hoặc phương pháp chữa bệnh gia truyền: ...."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.138,
+            0.345,
+            0.908,
+            0.386
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "* Quá trình sử dụng Bài thuốc gia truyền, phương pháp chữa bệnh gia truyền của gia đình qua các thế hệ:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.139,
+            0.386,
+            0.61,
+            0.408
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "1. Ông (Bà)...... Địa chỉ ......"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.138,
+            0.407,
+            0.638,
+            0.428
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2. Đến Ông (Bà)...................... Địa chỉ ......"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.138,
+            0.428,
+            0.602,
+            0.449
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "3. Đến Ông (Bà)...................... Địa chỉ ......"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 13,
+          "bbox": [
+            0.139,
+            0.448,
+            0.461,
+            0.469
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "* Thông tin về bài thuốc gia truyền:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 14,
+          "bbox": [
+            0.139,
+            0.469,
+            0.597,
+            0.489
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Tên bài thuốc: ........"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 15,
+          "bbox": [
+            0.137,
+            0.488,
+            0.908,
+            0.529
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Xuất xứ của bài thuốc qua các đồi trong dòng tộc, gia đình, nơi đã sử dụng bài thuốc để điều trị: ......"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 16,
+          "bbox": [
+            0.137,
+            0.529,
+            0.909,
+            0.571
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Thành phần bài thuốc (ghi rõ tên từng thành phần, khối lượng được liệu trong công thức): ............"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 17,
+          "bbox": [
+            0.138,
+            0.57,
+            0.872,
+            0.591
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Cách bào chế: ............"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 18,
+          "bbox": [
+            0.138,
+            0.59,
+            0.698,
+            0.612
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Độc tính (nếu có) và phương pháp chế biến giảm độc tính: ...."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 19,
+          "bbox": [
+            0.138,
+            0.612,
+            0.614,
+            0.633
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Kết quả nghiên cứu độc tính cấp: ........"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 20,
+          "bbox": [
+            0.138,
+            0.632,
+            0.634,
+            0.653
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Dạng bào chế (dạng bào chế truyền thông):........"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 21,
+          "bbox": [
+            0.138,
+            0.653,
+            0.62,
+            0.674
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Liều dùng, cách dùng, đường dùng: ........"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 22,
+          "bbox": [
+            0.138,
+            0.674,
+            0.638,
+            0.693
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Chỉ định: ........"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 23,
+          "bbox": [
+            0.138,
+            0.693,
+            0.585,
+            0.714
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Chống chỉ định: ........"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 24,
+          "bbox": [
+            0.138,
+            0.712,
+            0.907,
+            0.736
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Tác dụng không mong muốn (nếu có), xử lý khi tác dụng không mong muốn xảy ra:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 25,
+          "bbox": [
+            0.138,
+            0.753,
+            0.67,
+            0.776
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Các dấu hiệu lưu ý và khuyến cáo khi dùng thuốc: ......"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 26,
+          "bbox": [
+            0.138,
+            0.776,
+            0.536,
+            0.796
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Quá liêu và cách xử trí: ............"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 27,
+          "bbox": [
+            0.138,
+            0.796,
+            0.637,
+            0.817
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Quy cách đóng gói: ........"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 28,
+          "bbox": [
+            0.138,
+            0.816,
+            0.619,
+            0.836
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Điều kiện bảo quản, hạn dùng: ........"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 29,
+          "bbox": [
+            0.138,
+            0.835,
+            0.591,
+            0.858
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "* Thông tin về phương pháp chữa bệnh gia truyền:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 30,
+          "bbox": [
+            0.138,
+            0.857,
+            0.869,
+            0.878
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Tên phương pháp: ............"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 31,
+          "bbox": [
+            0.138,
+            0.877,
+            0.854,
+            0.897
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Hiệu quả chữa bệnh: ............"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 32,
+          "bbox": [
+            0.137,
+            0.897,
+            0.612,
+            0.92
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Chỉ định:..............Chống chỉ định:........"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 4,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.516,
+            0.035,
+            0.532,
+            0.051
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "5"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.138,
+            0.071,
+            0.657,
+            0.091
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Tai biến (nếu có), cách xử lý tai biến khi xảy ra: ......"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.137,
+            0.091,
+            0.908,
+            0.133
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Kỹ thuật (mô tả các bước chuẩn bị người bệnh, thao tác thực hiện, trang thiết bị sử dụng, sử dụng kết hợp được liệu, thuốc (nếu có)): ............"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.137,
+            0.132,
+            0.908,
+            0.173
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Tôi xin hoàn toàn chịu trách nhiệm về nội dung của bản thuyết minh. Nếu sai, tôi hoàn toàn chịu trách nhiệm trước pháp luật."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.589,
+            0.171,
+            0.839,
+            0.212
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "NGƯỜI THUYẾT MINH\n(Ký, ghi rõ họ và tên)"
+            }
+          ]
+        },
+        {
+          "type": "page_footnote",
+          "index": 5,
+          "bbox": [
+            0.138,
+            0.265,
+            0.235,
+            0.284
+          ],
+          "content": [
+            {
+              "type": "equation_inline",
+              "content": "^{1}"
+            },
+            {
+              "type": "text",
+              "content": "  Địa danh"
+            }
+          ]
+        },
+        {
+          "type": "page_footnote",
+          "index": 6,
+          "bbox": [
+            0.137,
+            0.281,
+            0.863,
+            0.319
+          ],
+          "content": [
+            {
+              "type": "equation_inline",
+              "content": "^{2}"
+            },
+            {
+              "type": "text",
+              "content": "  Ghi một trong ba thông tin về số căn cước/số định danh cá nhân/số hộ chiếu còn hạn sử dụng."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 5,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.515,
+            0.034,
+            0.533,
+            0.052
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "6"
+            }
+          ]
+        },
+        {
+          "type": "header",
+          "index": 1,
+          "bbox": [
+            0.138,
+            0.068,
+            0.695,
+            0.093
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Mẫu số 04: Giấy chứng nhận người có bài thuốc gia truyền"
+            }
+          ]
+        },
+        {
+          "type": "doc_title",
+          "index": 2,
+          "bbox": [
+            0.434,
+            0.114,
+            0.899,
+            0.159
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc"
+            }
+          ],
+          "level": 1
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.183,
+            0.175,
+            0.389,
+            0.198
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Sô: ...².../..³..-GCN...⁴.."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 4,
+          "bbox": [
+            0.213,
+            0.206,
+            0.831,
+            0.249
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "GIÁY CHỨNG NHẬN NGƯỜI CÓ BÀI THUỐC GIA TRUYỀN 5"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.136,
+            0.251,
+            0.91,
+            0.395
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Căn cứ Luật Khám bệnh, chữa bệnh số 15/2023/QH15 ngày 09 tháng 01 năm 2023;\nCăn cứ Thông tư số /.../TT-BYT ngày tháng năm .... của Bộ trưởng Bộ Y tế quy định cấp giấy chứng nhận lương y, giấy chứng nhận người có bài thuốc gia truyền, giấy chứng nhận người có phương pháp chữa bệnh gia truyền và kết hợp y học cổ truyền với y học hiện đại tại cơ sở khám bệnh, chữa bệnh;\nCăn cứ ...\nTheo đề nghị của........................."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.144,
+            0.397,
+            0.255,
+            0.495
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Ånh 4x6"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 7,
+          "bbox": [
+            0.4,
+            0.396,
+            0.799,
+            0.469
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "CẤP GIẤY CHỨNG NHẬN NGƯỜI CÓ BÀI THƯỚC GIA TRUYỀN (Cấp lại lần thứ...........)⁶"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.138,
+            0.5,
+            0.85,
+            0.522
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Họ và tên: ............ Ngày, tháng, năm sinh: ............"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.137,
+            0.522,
+            0.864,
+            0.545
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Số căn cước/số định danh cá nhân/số hộ chiếu:"
+            },
+            {
+              "type": "equation_inline",
+              "content": "^{7}"
+            },
+            {
+              "type": "text",
+              "content": "...."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.137,
+            0.546,
+            0.862,
+            0.571
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Ngày cấp: ............ Nơi cấp: ............"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.137,
+            0.572,
+            0.866,
+            0.594
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Địa chỉ cư trú: ............"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.137,
+            0.595,
+            0.554,
+            0.618
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Bài thuốc gia truyền: ........"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 13,
+          "bbox": [
+            0.138,
+            0.619,
+            0.548,
+            0.643
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "(Thành phần bài thuốc gia truyền:...........)"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 14,
+          "bbox": [
+            0.561,
+            0.648,
+            0.862,
+            0.711
+          ],
+          "content": [
+            {
+              "type": "equation_inline",
+              "content": "^{8}"
+            },
+            {
+              "type": "text",
+              "content": " ....., ngày.... tháng... năm..... CHỨC VỤ CỦA NGƯỜI KÝ (Ký ghi rõ họ, tên và đóng dấu)"
+            }
+          ]
+        },
+        {
+          "type": "page_footnote",
+          "index": 15,
+          "bbox": [
+            0.137,
+            0.725,
+            0.678,
+            0.746
+          ],
+          "content": [
+            {
+              "type": "equation_inline",
+              "content": "^{1}"
+            },
+            {
+              "type": "text",
+              "content": "  Tên cơ quan cấp giấy chứng nhận người có bài thuốc gia truyền."
+            }
+          ]
+        },
+        {
+          "type": "page_footnote",
+          "index": 16,
+          "bbox": [
+            0.138,
+            0.743,
+            0.326,
+            0.762
+          ],
+          "content": [
+            {
+              "type": "equation_inline",
+              "content": "^{2}"
+            },
+            {
+              "type": "text",
+              "content": "  Số giấy chứng nhận."
+            }
+          ]
+        },
+        {
+          "type": "page_footnote",
+          "index": 17,
+          "bbox": [
+            0.137,
+            0.76,
+            0.534,
+            0.779
+          ],
+          "content": [
+            {
+              "type": "equation_inline",
+              "content": "^{3}"
+            },
+            {
+              "type": "text",
+              "content": "  Chữ viết tắt của cơ quan cấp giấy chứng nhận."
+            }
+          ]
+        },
+        {
+          "type": "page_footnote",
+          "index": 18,
+          "bbox": [
+            0.137,
+            0.776,
+            0.567,
+            0.795
+          ],
+          "content": [
+            {
+              "type": "equation_inline",
+              "content": "^{4}"
+            },
+            {
+              "type": "text",
+              "content": "  Ký hiệu của giấy chứng nhận bài thuốc gia truyền."
+            }
+          ]
+        },
+        {
+          "type": "page_footnote",
+          "index": 19,
+          "bbox": [
+            0.137,
+            0.81,
+            0.756,
+            0.828
+          ],
+          "content": [
+            {
+              "type": "equation_inline",
+              "content": "^{6}"
+            },
+            {
+              "type": "text",
+              "content": "  Áp dụng đổi với trường hợp cấp lại giấy chứng nhận bài thuốc gia truyền."
+            }
+          ]
+        },
+        {
+          "type": "page_footnote",
+          "index": 20,
+          "bbox": [
+            0.137,
+            0.792,
+            0.779,
+            0.811
+          ],
+          "content": [
+            {
+              "type": "equation_inline",
+              "content": "^{5}"
+            },
+            {
+              "type": "text",
+              "content": "  Chức vụ của người có thẩm quyền cấp giấy chứng nhận bài thuốc gia truyền."
+            }
+          ]
+        },
+        {
+          "type": "page_footnote",
+          "index": 21,
+          "bbox": [
+            0.138,
+            0.842,
+            0.238,
+            0.861
+          ],
+          "content": [
+            {
+              "type": "equation_inline",
+              "content": "^{8}"
+            },
+            {
+              "type": "text",
+              "content": "  Địa danh."
+            }
+          ]
+        },
+        {
+          "type": "page_footnote",
+          "index": 22,
+          "bbox": [
+            0.138,
+            0.826,
+            0.907,
+            0.845
+          ],
+          "content": [
+            {
+              "type": "equation_inline",
+              "content": "^{7}"
+            },
+            {
+              "type": "text",
+              "content": "  Ghi một trong ba thông tin về số căn cước/số định danh cá nhân/số hộ chiếu còn hạn sử dụng."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 6,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.516,
+            0.035,
+            0.531,
+            0.05
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "7"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.204,
+            0.071,
+            0.841,
+            0.138
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "PHỤ LỤC\n(Kèm theo Giấy chứng nhận người có bài thuốc gia truyền số....../....-GCN...\ndo .........cấp ngày .../.../...)"
+            }
+          ]
+        },
+        {
+          "type": "index",
+          "index": 2,
+          "bbox": [
+            0.137,
+            0.172,
+            0.88,
+            0.351
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "1. Tên bài thuốc: ....."
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "2. Thành phần bài thuốc: ....."
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "3. Chỉ định: ....."
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "4. Cách dùng: ....."
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "5. Liều dùng, Liệu trình điều trị: ....."
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "6. Dạng bào chế: ....."
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "7. Chống chỉ định: ...."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 7,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.515,
+            0.034,
+            0.533,
+            0.051
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "8"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.138,
+            0.068,
+            0.784,
+            0.092
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Mẫu số 05: Giấy chứng nhận người có phương pháp chữa bệnh gia truyền"
+            }
+          ]
+        },
+        {
+          "type": "doc_title",
+          "index": 2,
+          "bbox": [
+            0.452,
+            0.107,
+            0.882,
+            0.148
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc"
+            }
+          ],
+          "level": 1
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.19,
+            0.164,
+            0.382,
+            0.186
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Sô: ...².../..³..-GCN...⁴.."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.155,
+            0.195,
+            0.891,
+            0.218
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "GIẤY CHỨNG NHẬN NGƯỜI CÓ PHƯƠNG PHÁP CHỮA BỆNH GIA TRUYỀN"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.136,
+            0.248,
+            0.911,
+            0.378
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Căn cứ Luật Khám bệnh, chữa bệnh số 15/2023/QH15 ngày 09 tháng 01 năm 2023;\nCăn cứ Thông tư số /.../TT-BYT ngày tháng năm .... của Bộ trưởng Bộ Y tế quy định cấp giấy chứng nhận lương y, giấy chứng nhận người có bài thuốc gia truyền, giấy chứng nhận người có phương pháp chữa bệnh gia truyền và kết hợp y học cổ truyền với y học hiện đại tại cơ sở khám bệnh, chữa bệnh;\nCăn cứ ..."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.139,
+            0.379,
+            0.852,
+            0.401
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Theo đề nghị của................"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 7,
+          "bbox": [
+            0.349,
+            0.401,
+            0.849,
+            0.47
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "CẤP GIẤY CHỨNG NHẬN NGƯỜI CÓ PHƯƠNG PHÁP CHỮA BỆNH GIA TRUYỀN (Cấp lại lần thứ...........)⁶"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.137,
+            0.5,
+            0.9,
+            0.615
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Họ và tên: ............ Ngày, tháng, năm sinh: ............\nSố căn cước/số định danh cá nhân/số hộ chiếu:"
+            },
+            {
+              "type": "equation_inline",
+              "content": "^{7}"
+            },
+            {
+              "type": "text",
+              "content": " ............\nNgày cấp: ............ Nơi cấp: ............\nĐịa chỉ cư trú: ............\nPhương pháp chữa bệnh gia truyền: ............"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.563,
+            0.617,
+            0.861,
+            0.681
+          ],
+          "content": [
+            {
+              "type": "equation_inline",
+              "content": "^{8}"
+            },
+            {
+              "type": "text",
+              "content": " ....., ngày.... tháng... năm..... CHÚC VỤ CỦA NGƯỜI KÝ (Ký ghi rõ họ, tên và đóng dấu)"
+            }
+          ]
+        },
+        {
+          "type": "page_footnote",
+          "index": 10,
+          "bbox": [
+            0.138,
+            0.739,
+            0.327,
+            0.758
+          ],
+          "content": [
+            {
+              "type": "equation_inline",
+              "content": "^{2}"
+            },
+            {
+              "type": "text",
+              "content": "  Số giấy chứng nhận."
+            }
+          ]
+        },
+        {
+          "type": "page_footnote",
+          "index": 11,
+          "bbox": [
+            0.136,
+            0.72,
+            0.798,
+            0.743
+          ],
+          "content": [
+            {
+              "type": "equation_inline",
+              "content": "^{1}"
+            },
+            {
+              "type": "text",
+              "content": "  Tên cơ quan cấp giấy chứng nhận người có phương pháp chữa bệnh gia truyền."
+            }
+          ]
+        },
+        {
+          "type": "page_footnote",
+          "index": 12,
+          "bbox": [
+            0.137,
+            0.755,
+            0.534,
+            0.775
+          ],
+          "content": [
+            {
+              "type": "equation_inline",
+              "content": "^{3}"
+            },
+            {
+              "type": "text",
+              "content": "  Chữ viết tắt của cơ quan cấp giấy chứng nhận."
+            }
+          ]
+        },
+        {
+          "type": "page_footnote",
+          "index": 13,
+          "bbox": [
+            0.137,
+            0.772,
+            0.687,
+            0.791
+          ],
+          "content": [
+            {
+              "type": "equation_inline",
+              "content": "^{4}"
+            },
+            {
+              "type": "text",
+              "content": "  Ký hiệu của giấy chứng nhận phương pháp chữa bệnh gia truyền."
+            }
+          ]
+        },
+        {
+          "type": "page_footnote",
+          "index": 14,
+          "bbox": [
+            0.136,
+            0.788,
+            0.901,
+            0.807
+          ],
+          "content": [
+            {
+              "type": "equation_inline",
+              "content": "^{5}"
+            },
+            {
+              "type": "text",
+              "content": "  Chức vụ của người có thẩm quyền cập giấy chứng nhận phương pháp chữa bệnh gia truyền."
+            }
+          ]
+        },
+        {
+          "type": "page_footnote",
+          "index": 15,
+          "bbox": [
+            0.138,
+            0.838,
+            0.239,
+            0.857
+          ],
+          "content": [
+            {
+              "type": "equation_inline",
+              "content": "^{8}"
+            },
+            {
+              "type": "text",
+              "content": "  Địa danh."
+            }
+          ]
+        },
+        {
+          "type": "page_footnote",
+          "index": 16,
+          "bbox": [
+            0.136,
+            0.805,
+            0.906,
+            0.825
+          ],
+          "content": [
+            {
+              "type": "equation_inline",
+              "content": "^{6}"
+            },
+            {
+              "type": "text",
+              "content": "  Áp dụng đối với trường hợp cấp lại giấy chứng nhận người có phương pháp chữa bệnh gia truyền."
+            }
+          ]
+        },
+        {
+          "type": "page_footnote",
+          "index": 17,
+          "bbox": [
+            0.137,
+            0.822,
+            0.908,
+            0.841
+          ],
+          "content": [
+            {
+              "type": "equation_inline",
+              "content": "^{7}"
+            },
+            {
+              "type": "text",
+              "content": "  Ghi một trong ba thông tin về số căn cước/số định danh cá nhân/số hộ chiếu còn hạn sử dụng."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "is_full_document": true,
+  "schema": "docvortex.middle",
+  "schema_version": "2.0"
+}
