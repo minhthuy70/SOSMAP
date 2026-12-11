@@ -1,0 +1,3061 @@
+{
+  "metadata": {
+    "file_suffix": "pdf",
+    "producer": {
+      "name": "mineru",
+      "version": "4.4.3"
+    },
+    "document": {
+      "title": "Dự thảo Thông tư hướng dẫn phương pháp, trình tự thống kê, báo cáo thiệt hại về y tế do dịch bệnh gây ra",
+      "authors": [
+        "OpenAI"
+      ],
+      "languages": [
+        "en"
+      ],
+      "created_at": "2026-11-26T15:22:45+07:00",
+      "modified_at": "2026-11-30T09:06:09+07:00",
+      "creator_application": "Microsoft® Word for Microsoft 365",
+      "producer_application": "Microsoft® Word for Microsoft 365; modified using iTextSharp™ 5.5.5 ©2000-2014 iText Group NV (AGPL-version)",
+      "page_count": 10,
+      "page_count_kind": "physical"
+    }
+  },
+  "extensions": {
+    "mineru": {
+      "tier": "standard",
+      "parse_mode": "txt"
+    },
+    "docvortex_layout": {
+      "version": 1,
+      "pages": [
+        {
+          "page_idx": 0,
+          "width_pt": 595,
+          "height_pt": 842
+        },
+        {
+          "page_idx": 1,
+          "width_pt": 595,
+          "height_pt": 842
+        },
+        {
+          "page_idx": 2,
+          "width_pt": 595,
+          "height_pt": 842
+        },
+        {
+          "page_idx": 3,
+          "width_pt": 595,
+          "height_pt": 842
+        },
+        {
+          "page_idx": 4,
+          "width_pt": 595,
+          "height_pt": 842
+        },
+        {
+          "page_idx": 5,
+          "width_pt": 595,
+          "height_pt": 842
+        },
+        {
+          "page_idx": 6,
+          "width_pt": 595,
+          "height_pt": 842
+        },
+        {
+          "page_idx": 7,
+          "width_pt": 595,
+          "height_pt": 842
+        },
+        {
+          "page_idx": 8,
+          "width_pt": 595,
+          "height_pt": 842
+        },
+        {
+          "page_idx": 9,
+          "width_pt": 595,
+          "height_pt": 842
+        }
+      ]
+    }
+  },
+  "pages": [
+    {
+      "page_idx": 0,
+      "blocks": [
+        {
+          "type": "header",
+          "index": 0,
+          "bbox": [
+            0.225,
+            0.067,
+            0.319,
+            0.088
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "BỘ Y TẾ"
+            }
+          ]
+        },
+        {
+          "type": "header",
+          "index": 1,
+          "bbox": [
+            0.432,
+            0.065,
+            0.895,
+            0.111
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.162,
+            0.135,
+            0.381,
+            0.155
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Số: /2026/TT-BYT"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.511,
+            0.136,
+            0.822,
+            0.156
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Hà Nội, ngày tháng năm 2026"
+            }
+          ]
+        },
+        {
+          "type": "doc_title",
+          "index": 4,
+          "bbox": [
+            0.153,
+            0.177,
+            0.892,
+            0.249
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "THÔNG TƯ Hướng dẫn phương pháp, trình tự thống kê thiệt hại về y tế do dịch bệnh gây ra trong hoạt động phòng thủ dân sự"
+            }
+          ],
+          "level": 1
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.135,
+            0.275,
+            0.909,
+            0.335
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Căn cứ Luật Phòng thủ dân sự số 18/2023/QH15 được sửa đổi, bổ sung bởi Luật số 98/2025/QH15, Luật số 116/2025/QH15, Luật số 145/2025/QH15 và Luật số 14/2026/QH16;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.197,
+            0.337,
+            0.635,
+            0.359
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Căn cứ Luật Phòng bệnh số 114/2025/QH15;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.137,
+            0.36,
+            0.909,
+            0.402
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Căn cứ Luật Thống kê số 89/2015/QH13 được sửa đổi, bổ sung bởi Luật số 01/2021/QH15 và Luật số 138/2025/QH15;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.136,
+            0.403,
+            0.908,
+            0.445
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Căn cứ Nghị định số 200/2025/NĐ-CP của Chính phủ quy định chi tiết một số điều của Luật Phòng thủ dân sự;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.136,
+            0.446,
+            0.906,
+            0.487
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Căn cứ Nghị định số 313/2026/NĐ-CP của Chính phủ quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ Y tế;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.198,
+            0.489,
+            0.653,
+            0.51
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Theo đề nghị của Cục trưởng Cục Phòng bệnh;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.137,
+            0.512,
+            0.91,
+            0.555
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Bộ trưởng Bộ Y tế ban hành Thông tư hướng dẫn phương pháp, trình tự thống kê thiệt hại về y tế do dịch bệnh gây ra trong hoạt động phòng thủ dân sự."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 12,
+          "bbox": [
+            0.412,
+            0.574,
+            0.634,
+            0.615
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Chương I QUY ĐỊNH CHUNG"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "paragraph_title",
+          "index": 13,
+          "bbox": [
+            0.198,
+            0.632,
+            0.477,
+            0.654
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Điều 1. Phạm vi điều chỉnh"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 14,
+          "bbox": [
+            0.137,
+            0.655,
+            0.909,
+            0.735
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Thông tư này hướng dẫn phương pháp, trình tự thống kê thiệt hại về y tế do dịch bệnh gây ra trong hoạt động phòng thủ dân sự theo quy định tại khoản 2 Điều 17 Nghị định số 200/2025/NĐ-CP của Chính phủ quy định chi tiết một số điều của Luật Phòng thủ dân sự."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 15,
+          "bbox": [
+            0.198,
+            0.736,
+            0.469,
+            0.757
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Điều 2. Đối tượng áp dụng"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 16,
+          "bbox": [
+            0.137,
+            0.758,
+            0.908,
+            0.799
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "1. Các cơ sở khám bệnh, chữa bệnh, Trạm Y tế cấp xã, tổ chức, cá nhân có liên quan đến việc thống kê thiệt hại về y tế do dịch bệnh gây ra."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 17,
+          "bbox": [
+            0.136,
+            0.799,
+            0.909,
+            0.861
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2. Cơ sở khám bệnh, chữa bệnh thuộc Bộ Công an, Bộ Quốc phòng khi tiếp nhận, khám bệnh, chữa bệnh cho người không thuộc đối tượng quản lý của Bộ Công an, Bộ Quốc phòng."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 18,
+          "bbox": [
+            0.136,
+            0.86,
+            0.908,
+            0.922
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "3. Thông tư này không áp dụng đối với hoạt động thống kê thiệt hại về y tế do dịch bệnh gây ra đối với đối tượng thuộc phạm vi quản lý của Bộ Công an, Bộ Quốc phòng."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 1,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.516,
+            0.035,
+            0.531,
+            0.051
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2"
+            }
+          ]
+        },
+        {
+          "type": "doc_title",
+          "index": 1,
+          "bbox": [
+            0.252,
+            0.068,
+            0.795,
+            0.135
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Chương II PHƯƠNG PHÁP THỐNG KÊ THIỆT HẠI VỀ Y TẾ DO DỊCH BỆNH GÂY RA"
+            }
+          ],
+          "level": 1
+        },
+        {
+          "type": "paragraph_title",
+          "index": 2,
+          "bbox": [
+            0.197,
+            0.161,
+            0.83,
+            0.184
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Điều 3. Nội dung thống kê thiệt hại về y tế do dịch bệnh gây ra"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.198,
+            0.185,
+            0.677,
+            0.207
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "1. Thiệt hại đối với sức khỏe con người, bao gồm:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.198,
+            0.208,
+            0.47,
+            0.231
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "a) Số trường hợp mắc bệnh;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.197,
+            0.233,
+            0.472,
+            0.255
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "b) Số trường hợp nhập viện;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.197,
+            0.256,
+            0.497,
+            0.278
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "c) Số trường hợp đang điều trị;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.196,
+            0.28,
+            0.656,
+            0.303
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "d) Số trường hợp đang trong tình trạng cấp cứu;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.196,
+            0.304,
+            0.512,
+            0.326
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "đ) Số trường hợp có biến chứng;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.197,
+            0.327,
+            0.455,
+            0.35
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "e) Số trường hợp tử vong;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.137,
+            0.351,
+            0.908,
+            0.416
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "g) Số trường hợp rối loạn tâm thần mới được phát hiện trong thời gian xảy ra dịch bệnh, được cơ sở khám bệnh, chữa bệnh xác định có liên quan đến áp dụng biện pháp khoanh vùng, kiểm soát và cách ly y tế;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.137,
+            0.417,
+            0.908,
+            0.504
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "h) Số trẻ em dưới 05 tuổi mới được xác định mắc suy dinh dưỡng cấp tính trong thời gian xảy ra dịch bệnh, được cơ sở khám bệnh, chữa bệnh xác định do dịch bệnh hoặc có liên quan đến áp dụng biện pháp khoanh vùng, kiểm soát và cách ly y tế."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.137,
+            0.506,
+            0.907,
+            0.549
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2. Thiệt hại đối với thiết bị y tế bị hư hỏng do dịch bệnh hoặc trong quá trình triển khai biện pháp phòng, chống dịch bệnh, bao gồm:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 13,
+          "bbox": [
+            0.196,
+            0.55,
+            0.698,
+            0.573
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "a) Số thiết bị y tế về cấp cứu, khám bệnh, chữa bệnh;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 14,
+          "bbox": [
+            0.196,
+            0.574,
+            0.498,
+            0.596
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "b) Số thiết bị y tế về xét nghiệm;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 15,
+          "bbox": [
+            0.196,
+            0.597,
+            0.7,
+            0.62
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "c) Số thiết bị y tế trong giám sát, điều tra, xử lý ổ dịch."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 16,
+          "bbox": [
+            0.137,
+            0.622,
+            0.907,
+            0.666
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "3. Thiệt hại về nguồn lực y tế khác được huy động, trưng dụng, sử dụng phục vụ công tác phòng, chống dịch bệnh, bao gồm:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 17,
+          "bbox": [
+            0.197,
+            0.668,
+            0.366,
+            0.689
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "a) Cơ sở vật chất:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 18,
+          "bbox": [
+            0.196,
+            0.69,
+            0.875,
+            0.713
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Số cơ sở được trưng dụng để làm cơ sở khám bệnh, chữa bệnh dã chiến;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 19,
+          "bbox": [
+            0.137,
+            0.715,
+            0.907,
+            0.758
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Số giường bệnh huy động, sử dụng cho công tác cách ly y tế, cấp cứu, khám bệnh, chữa bệnh."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 20,
+          "bbox": [
+            0.137,
+            0.76,
+            0.909,
+            0.802
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "b) Thiết bị y tế chẩn đoán in vitro đã sử dụng phục vụ công tác phòng, chống dịch bệnh;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 21,
+          "bbox": [
+            0.196,
+            0.805,
+            0.844,
+            0.828
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "c) Khí oxy y tế đã sử dụng phục vụ công tác phòng, chống dịch bệnh;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 22,
+          "bbox": [
+            0.196,
+            0.829,
+            0.908,
+            0.851
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "d) Máu, chế phẩm máu đã sử dụng phục vụ công tác phòng, chống dịch bệnh;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 23,
+          "bbox": [
+            0.196,
+            0.853,
+            0.872,
+            0.875
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "đ) Vật tư, hóa chất đã sử dụng phục vụ công tác phòng, chống dịch bệnh;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 24,
+          "bbox": [
+            0.196,
+            0.877,
+            0.848,
+            0.9
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "e) Thuốc, vắc xin đã sử dụng phục vụ công tác phòng, chống dịch bệnh."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 2,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.516,
+            0.035,
+            0.531,
+            0.05
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "3"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 1,
+          "bbox": [
+            0.137,
+            0.068,
+            0.907,
+            0.11
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Điều 4. Phương pháp thực hiện thống kê thiệt hại về y tế do dịch bệnh gây ra"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "paragraph_title",
+          "index": 2,
+          "bbox": [
+            0.199,
+            0.11,
+            0.447,
+            0.131
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "1. Nguồn số liệu thống kê:"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.136,
+            0.132,
+            0.91,
+            0.232
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "a) Nội dung thống kê quy định tại điểm a và điểm e khoản 1 Điều 3 Thông tư này được khai thác, trích xuất từ Hệ thống thông tin giám sát trong phòng bệnh về bệnh truyền nhiễm theo tiêu chí xác định trường hợp mắc bệnh, trường hợp tử vong quy định tại Thông tư số 15/2026/TT-BYT của Bộ trưởng Bộ Y tế quy định chi tiết một số điều của Luật Phòng bệnh;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.137,
+            0.233,
+            0.909,
+            0.294
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "b) Nội dung thống kê quy định tại các điểm b, c, d, đ, g và h khoản 1 Điều 3 Thông tư này được xác định theo hồ sơ bệnh án, sổ, bảng theo dõi người bệnh, cơ sở dữ liệu về y tế và báo cáo chuyên môn của cơ sở khám bệnh, chữa bệnh;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.136,
+            0.295,
+            0.91,
+            0.393
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "c) Nội dung thống kê quy định tại khoản 2 và khoản 3 Điều 3 Thông tư này được xác định theo quyết định huy động, trưng dụng, biên bản kiểm kê, biên bản xác định tình trạng tài sản, hồ sơ quản lý tài sản, sổ, chứng từ, hồ sơ theo dõi việc huy động, tiếp nhận, xuất, nhập, cấp phát, sử dụng và các hồ sơ, tài liệu hợp pháp khác có liên quan của cơ sở y tế."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 6,
+          "bbox": [
+            0.197,
+            0.394,
+            0.548,
+            0.415
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2. Thu thập, thống kê số liệu ban đầu:"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.137,
+            0.416,
+            0.909,
+            0.497
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "a) Khi cơ quan có thẩm quyền ban bố cấp độ phòng thủ dân sự về dịch bệnh, cơ quan, đơn vị có liên quan tổ chức thu thập, thống kê số liệu theo các nội dung quy định tại Điều 3 Thông tư này từ hệ thống thông tin, cơ sở dữ liệu, hồ sơ, tài liệu, báo cáo chuyên môn và các nguồn thông tin hợp pháp khác;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.137,
+            0.497,
+            0.909,
+            0.558
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "b) Số liệu thu thập được phải được kiểm tra, đối chiếu với nguồn số liệu có liên quan; trường hợp cần thiết thực hiện xác minh với cơ quan, đơn vị cung cấp số liệu trước khi tổng hợp;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.137,
+            0.558,
+            0.909,
+            0.619
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "c) Trường hợp cùng một đối tượng hoặc sự kiện được ghi nhận từ nhiều nguồn, cơ quan, đơn vị thực hiện thống kê có trách nhiệm đối chiếu thông tin định danh và các thông tin có liên quan để loại bỏ trường hợp trùng lặp."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 10,
+          "bbox": [
+            0.198,
+            0.619,
+            0.389,
+            0.64
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "3. Tổng hợp số liệu:"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.137,
+            0.641,
+            0.909,
+            0.701
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "a) Trong thời gian áp dụng cấp độ phòng thủ dân sự về dịch bệnh, số liệu được tổng hợp theo từng nội dung, đối tượng và địa bàn đến thời điểm chốt số liệu của kỳ báo cáo;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.137,
+            0.702,
+            0.909,
+            0.763
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "b) Nội dung thống kê phản ánh sự kiện phát sinh được tổng hợp theo số phát sinh trong kỳ báo cáo và số lũy tích, nếu có; số liệu thiệt hại phản ánh trạng thái được xác định tại thời điểm chốt số liệu và không cộng dồn giữa các kỳ báo cáo;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 13,
+          "bbox": [
+            0.137,
+            0.764,
+            0.909,
+            0.825
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "c) Nội dung thống kê quy định tại khoản 1 Điều 3 Thông tư này được tổng hợp theo nơi cư trú của người mắc bệnh; nội dung thống kê quy định tại khoản 2 và khoản 3 Điều 3 Thông tư này được tổng hợp theo nơi phát sinh thiệt hại;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 14,
+          "bbox": [
+            0.136,
+            0.825,
+            0.911,
+            0.906
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "d) Khi cấp có thẩm quyền bãi bỏ cấp độ phòng thủ dân sự về dịch bệnh, số liệu được rà soát, tổng hợp đầy đủ theo các nhóm nội dung thống kê; trường hợp có đủ căn cứ xác định thiệt hại sau thời điểm bãi bỏ thì được cập nhật trong báo cáo bổ sung đánh giá thiệt hại."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 3,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.516,
+            0.035,
+            0.531,
+            0.05
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "4"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 1,
+          "bbox": [
+            0.198,
+            0.089,
+            0.489,
+            0.109
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "4. Phân tích, đánh giá thiệt hại:"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.136,
+            0.11,
+            0.909,
+            0.191
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "a) Căn cứ số liệu đã được kiểm tra, đối chiếu và tổng hợp, cơ quan, đơn vị thực hiện thống kê phân tích, đánh giá phạm vi, mức độ thiệt hại theo từng nhóm nội dung, đối tượng, địa bàn và xác định nguyên nhân, đề xuất giải pháp khắc phục hậu quả;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.136,
+            0.191,
+            0.909,
+            0.272
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "b) Đối với thiết bị y tế quy định tại khoản 2 Điều 3 Thông tư này, mức độ thiệt hại được xác định trên cơ sở kiểm tra tình trạng thực tế, hồ sơ quản lý thiết bị, kết quả kiểm tra chức năng, thông tin cảnh báo hoặc lỗi của thiết bị và ý kiến của bộ phận có chức năng quản lý, kỹ thuật thiết bị y tế;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.137,
+            0.273,
+            0.909,
+            0.332
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "c) Việc đánh giá mức độ thiệt hại phải dựa trên số liệu, hồ sơ, tài liệu và tình trạng thực tế của đối tượng thống kê; trường hợp chưa đủ căn cứ xác định thì tiếp tục theo dõi, cập nhật khi có đủ thông tin."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 5,
+          "bbox": [
+            0.198,
+            0.334,
+            0.409,
+            0.354
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "5. Lập và gửi báo cáo:"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.137,
+            0.355,
+            0.909,
+            0.436
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Sau khi hoàn thành việc thu thập, kiểm tra, tổng hợp số liệu, cơ quan, đơn vị thực hiện thống kê lập báo cáo theo mẫu tương ứng tại Phụ lục ban hành kèm theo Thông tư này và gửi báo cáo đối với từng loại biểu mẫu, phương thức quy định tại Điều 5 Thông tư này và theo trình tự, thời hạn quy định tại Chương III Thông tư này."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 7,
+          "bbox": [
+            0.137,
+            0.437,
+            0.907,
+            0.477
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Điều 5. Biểu mẫu và phương thức gửi, nhận báo cáo thống kê thiệt hại về y tế do dịch bệnh gây ra"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.198,
+            0.477,
+            0.843,
+            0.499
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "1. Biểu mẫu thống kê thiệt hại về y tế do dịch bệnh gây ra bao gồm:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.136,
+            0.499,
+            0.909,
+            0.619
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "a) Biểu mẫu thống kê ngày đầu theo mẫu số 01A và mẫu số 01B tại Phụ lục ban hành kèm theo Thông tư này: thực hiện ngay khi cấp có thẩm quyền ban bố cấp độ phòng thủ dân sự về dịch bệnh; báo cáo chốt số liệu từ thời điểm ban bố cấp độ phòng thủ dân sự về dịch bệnh đến 00 giờ 00 phút của ngày tiếp theo ngày ban bố cấp độ phòng thủ dân sự về dịch bệnh; gồm các nội dung quy định tại điểm a và điểm e khoản 1 Điều 3 Thông tư này;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.136,
+            0.618,
+            0.91,
+            0.779
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "b) Biểu mẫu thống kê hằng tuần theo mẫu số 02A, mẫu số 02B, mẫu số 02C và mẫu số 02D tại Phụ lục ban hành kèm theo Thông tư này: thực hiện hằng tuần sau khi cấp có thẩm quyền ban bố cấp độ phòng thủ dân sự về dịch bệnh. Báo cáo tuần đầu tiên chốt số liệu từ khi ban bố cấp độ phòng thủ dân sự về dịch bệnh đến 00 giờ 00 phút ngày thứ Hai tuần tiếp theo của tuần báo cáo; báo cáo các tuần tiếp theo được tính trong 07 ngày, từ 00 giờ 00 phút của ngày thứ Hai đến 00 giờ 00 phút ngày thứ Hai tuần tiếp theo của tuần báo cáo; gồm các nội dung quy định tại các điểm a, b, c, d, đ và e khoản 1 Điều 3 Thông tư này;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.136,
+            0.779,
+            0.911,
+            0.91
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "c) Biểu mẫu tổng hợp đánh giá thiệt hại theo mẫu số 03A, mẫu số 03B, mẫu số 03C và mẫu số 03D tại Phụ lục ban hành kèm theo Thông tư này: thực hiện sau khi cấp có thẩm quyền bãi bỏ cấp độ phòng thủ dân sự về dịch bệnh; báo cáo chốt số liệu từ khi ban bố cấp độ phòng thủ dân sự về dịch bệnh đến khi bãi bỏ cấp độ phòng thủ dân sự; gồm các nội dung quy định tại các điểm a, b, c, d, đ, e khoản 1, khoản 2 và khoản 3 Điều 3 Thông tư này;"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 4,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.516,
+            0.035,
+            0.531,
+            0.05
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "5"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.136,
+            0.069,
+            0.909,
+            0.2
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "d) Biểu mẫu bổ sung đánh giá thiệt hại theo mẫu số 04A, mẫu số 04B, mẫu số 04C và mẫu số 04D tại Phụ lục ban hành kèm theo Thông tư này: thực hiện sau 06 tháng kể từ ngày cấp có thẩm quyền bãi bỏ cấp độ phòng thủ dân sự về dịch bệnh; chốt số liệu từ thời điểm ban bố cấp độ phòng thủ dân sự về dịch bệnh đến thời điểm 06 tháng sau ngày bãi bỏ cấp độ phòng thủ dân sự; gồm các nội dung quy định tại các điểm đ, g và h khoản 1 Điều 3 Thông tư này."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.137,
+            0.201,
+            0.908,
+            0.244
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2. Phương thức gửi, nhận biểu mẫu thống kê thiệt hại về y tế do dịch bệnh gây ra bao gồm:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.137,
+            0.246,
+            0.908,
+            0.289
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "a) Gửi, nhận trực tuyến thông qua Hệ thống thông tin giám sát trong phòng bệnh về bệnh truyền nhiễm;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.136,
+            0.292,
+            0.909,
+            0.377
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "b) Gửi, nhận bằng văn bản điện tử hoặc văn bản giấy trong trường hợp không thể thực hiện gửi, nhận trên Hệ thống thông tin giám sát trong phòng bệnh về bệnh truyền nhiễm do sự cố, gián đoạn hoặc điều kiện hạ tầng kỹ thuật không bảo đảm;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.136,
+            0.38,
+            0.91,
+            0.487
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "c) Trường hợp gửi, nhận theo quy định tại điểm b khoản này, trong thời hạn 24 giờ kể từ khi Hệ thống thông tin giám sát trong phòng bệnh về bệnh truyền nhiễm hoạt động trở lại hoặc điều kiện hạ tầng kỹ thuật được bảo đảm, cơ quan, đơn vị đã lập và gửi báo cáo thống kê có trách nhiệm cập nhật đầy đủ số liệu đã thống kê lên Hệ thống thông tin giám sát trong phòng bệnh về bệnh truyền nhiễm."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.136,
+            0.488,
+            0.909,
+            0.554
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "3. Trường hợp cơ quan có thẩm quyền yêu cầu thống kê đột xuất, thống kê chuyên đề hoặc gửi trước thời hạn quy định tại Chương III Thông tư này thì thực hiện theo nội dung và thời hạn được yêu cầu."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 7,
+          "bbox": [
+            0.462,
+            0.578,
+            0.585,
+            0.596
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Chương III"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "paragraph_title",
+          "index": 8,
+          "bbox": [
+            0.139,
+            0.595,
+            0.906,
+            0.619
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "TRÌNH TỰ THỐNG KÊ THIỆT HẠI VỀ Y TẾ DO DỊCH BỆNH GÂY RA"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.137,
+            0.64,
+            0.907,
+            0.682
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Điều 6. Thống kê của cơ sở khám bệnh, chữa bệnh trên địa bàn cấp xã được ban bố cấp độ phòng thủ dân sự",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.136,
+            0.682,
+            0.909,
+            0.743
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "1. Cơ sở khám bệnh, chữa bệnh trên địa bàn cấp xã được ban bố cấp độ phòng thủ dân sự về dịch bệnh lập và gửi báo cáo thống kê đến Trạm Y tế cấp xã trên địa bàn."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.196,
+            0.744,
+            0.677,
+            0.764
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2. Thực hiện lập và gửi báo cáo thống kê như sau:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.137,
+            0.765,
+            0.909,
+            0.826
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "a) Thống kê ngày đầu quy định tại điểm a và điểm e khoản 1 Điều 3 Thông tư này được thực hiện trên Hệ thống thông tin giám sát trong phòng bệnh về bệnh truyền nhiễm theo quy định tại Thông tư số 15/2026/TT-BYT;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 13,
+          "bbox": [
+            0.137,
+            0.826,
+            0.908,
+            0.888
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "b) Thống kê hằng tuần theo mẫu số 02A tại Phụ lục ban hành kèm theo Thông tư này được thực hiện trước 09 giờ 00 phút của ngày thứ Hai tuần kế tiếp tuần thống kê;"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 5,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.515,
+            0.035,
+            0.532,
+            0.051
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "6"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.136,
+            0.068,
+            0.909,
+            0.13
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "c) Thống kê tổng hợp đánh giá thiệt hại theo mẫu số 03A tại Phụ lục ban hành kèm theo Thông tư này được thực hiện trong thời hạn 10 ngày làm việc kể từ ngày bãi bỏ cấp độ phòng thủ dân sự;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.137,
+            0.13,
+            0.908,
+            0.21
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "d) Thống kê bổ sung đánh giá thiệt hại theo mẫu số 04A tại Phụ lục ban hành kèm theo Thông tư này được thực hiện trong thời hạn 10 ngày làm việc kể từ ngày kết thúc thời điểm chốt số liệu theo quy định tại điểm d khoản 1 Điều 5 Thông tư này."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 3,
+          "bbox": [
+            0.198,
+            0.211,
+            0.582,
+            0.232
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Điều 7. Thống kê của Trạm Y tế cấp xã"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.137,
+            0.232,
+            0.909,
+            0.294
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "1. Trạm Y tế cấp xã tại địa bàn được ban bố cấp độ phòng thủ dân sự về dịch bệnh lập biểu mẫu thống kê gửi đến Ban Chỉ huy Phòng thủ dân sự cấp xã để xác nhận và gửi về cơ quan chuyên môn về y tế thuộc Ủy ban nhân dân cấp tỉnh."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.196,
+            0.295,
+            0.676,
+            0.314
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2. Thực hiện lập và gửi báo cáo thống kê như sau:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.137,
+            0.315,
+            0.909,
+            0.375
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "a) Thống kê ngày đầu theo mẫu số 01A tại Phụ lục ban hành kèm theo Thông tư này được thực hiện trước 11 giờ 00 phút của ngày tiếp theo ngày ban bố cấp độ phòng thủ dân sự;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.137,
+            0.376,
+            0.908,
+            0.437
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "b) Thống kê hằng tuần theo mẫu số 02B tại Phụ lục ban hành kèm theo Thông tư này được thực hiện trước 11 giờ 00 phút của ngày thứ Hai tuần kế tiếp tuần thống kê;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.136,
+            0.437,
+            0.909,
+            0.498
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "c) Thống kê tổng hợp đánh giá thiệt hại theo mẫu số 03B tại Phụ lục ban hành kèm theo Thông tư này được thực hiện trong thời hạn 15 ngày làm việc kể từ ngày bãi bỏ cấp độ phòng thủ dân sự;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.136,
+            0.498,
+            0.909,
+            0.578
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "d) Thống kê bổ sung đánh giá thiệt hại theo mẫu số 04B tại Phụ lục ban hành kèm theo Thông tư này được thực hiện trong thời hạn 15 ngày làm việc kể từ ngày kết thúc thời điểm chốt số liệu theo quy định tại điểm d khoản 1 Điều 5 Thông tư này."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 10,
+          "bbox": [
+            0.137,
+            0.578,
+            0.907,
+            0.619
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Điều 8. Thống kê của cơ quan chuyên môn về y tế thuộc Ủy ban nhân dân cấp tỉnh"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.136,
+            0.619,
+            0.91,
+            0.781
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "1. Cơ quan chuyên môn về y tế thuộc Ủy ban nhân dân cấp tỉnh làm đầu mối tổng hợp số liệu thống kê của các Trạm Y tế cấp xã tại địa bàn được cấp có thẩm quyền ban bố cấp độ phòng thủ dân sự về dịch bệnh và các cơ sở khám bệnh, chữa bệnh khác trên địa bàn cấp tỉnh có tiếp nhận, quản lý, điều trị người bệnh có liên quan đến dịch bệnh tại địa bàn được ban bố cấp độ phòng thủ dân sự; gửi Ban Chỉ huy Phòng thủ dân sự cấp tỉnh, các Viện Vệ sinh dịch tễ, Viện Pasteur, Viện Sốt rét - Ký sinh trùng - Côn trùng, Bệnh viện Phổi Trung ương theo lĩnh vực, địa bàn phụ trách và Bộ Y tế (qua Cục Phòng bệnh)."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.196,
+            0.782,
+            0.907,
+            0.802
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2. Thực hiện lập và gửi báo cáo thống kê đối với phòng thủ dân sự cấp độ 1:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 13,
+          "bbox": [
+            0.137,
+            0.803,
+            0.909,
+            0.867
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "a) Thống kê ngày đầu theo mẫu số 01B tại Phụ lục ban hành kèm theo Thông tư này được thực hiện trước 13 giờ 00 phút của ngày tiếp theo ngày ban bố cấp độ phòng thủ dân sự;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 14,
+          "bbox": [
+            0.137,
+            0.867,
+            0.909,
+            0.93
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "b) Thống kê hằng tuần theo mẫu số 02C tại Phụ lục ban hành kèm theo Thông tư này được thực hiện trước 13 giờ 00 phút của ngày thứ Hai tuần kế tiếp tuần thống kê;"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 6,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.516,
+            0.035,
+            0.531,
+            0.05
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "7"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.136,
+            0.068,
+            0.909,
+            0.132
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "c) Thống kê tổng hợp đánh giá thiệt hại theo mẫu số 03C tại Phụ lục ban hành kèm theo Thông tư này được thực hiện trong thời hạn 30 ngày làm việc kể từ ngày bãi bỏ cấp độ phòng thủ dân sự;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.137,
+            0.131,
+            0.909,
+            0.213
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "d) Thống kê bổ sung đánh giá thiệt hại theo mẫu số 04C tại Phụ lục ban hành kèm theo Thông tư này được thực hiện trong thời hạn 30 ngày làm việc kể từ ngày kết thúc thời điểm chốt số liệu theo quy định tại điểm d khoản 1 Điều 5 Thông tư này."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.137,
+            0.213,
+            0.908,
+            0.254
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "3. Thực hiện lập và gửi báo cáo thống kê đối với phòng thủ dân sự cấp độ 2 trở lên:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.137,
+            0.254,
+            0.909,
+            0.336
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Cơ quan chuyên môn về y tế thuộc Ủy ban nhân dân cấp tỉnh tổng hợp, gửi Ban Chỉ huy Phòng thủ dân sự cấp tỉnh để xác nhận và gửi Bộ Y tế (qua Cục Phòng bệnh), các Viện, Bệnh viện được quy định tại khoản 3 Điều 11 Thông tư này theo lĩnh vực, địa bàn phụ trách:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.137,
+            0.337,
+            0.909,
+            0.398
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "a) Thống kê ngày đầu theo mẫu số 01B tại Phụ lục ban hành kèm theo Thông tư này được thực hiện trước 14 giờ 00 phút của ngày tiếp theo ngày ban bố cấp độ phòng thủ dân sự;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.137,
+            0.398,
+            0.908,
+            0.46
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "b) Thống kê hằng tuần theo mẫu số 02C tại Phụ lục ban hành kèm theo Thông tư này được thực hiện trước 14 giờ 00 phút của ngày thứ Hai tuần kế tiếp tuần thống kê;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.137,
+            0.46,
+            0.909,
+            0.522
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "c) Thống kê tổng hợp đánh giá thiệt hại theo mẫu số 03C tại Phụ lục ban hành kèm theo Thông tư này được thực hiện trong thời hạn 45 ngày làm việc kể từ ngày bãi bỏ cấp độ phòng thủ dân sự;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.136,
+            0.522,
+            0.909,
+            0.604
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "d) Thống kê bổ sung đánh giá thiệt hại theo mẫu số 04C tại Phụ lục ban hành kèm theo Thông tư này được thực hiện trong thời hạn 45 ngày làm việc kể từ ngày kết thúc thời điểm chốt số liệu theo quy định tại điểm d khoản 1 Điều 5 Thông tư này."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.136,
+            0.605,
+            0.909,
+            0.746
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "4. Cơ sở khám bệnh, chữa bệnh trên địa bàn cấp tỉnh nhưng không thuộc địa bàn cấp xã được ban bố cấp độ phòng thủ dân sự về dịch bệnh, có tiếp nhận, quản lý, điều trị người bệnh có nơi cư trú tại địa bàn được ban bố cấp độ phòng thủ dân sự về dịch bệnh, lập và gửi báo cáo thống kê theo mẫu số 03A, 04A tương ứng dành cho cơ sở khám bệnh, chữa bệnh tại Phụ lục ban hành kèm theo Thông tư này đến cơ quan chuyên môn về y tế thuộc Ủy ban nhân dân cấp tỉnh theo thời hạn quy định tại khoản 2 Điều 6 Thông tư này."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.137,
+            0.746,
+            0.908,
+            0.788
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Điều 9. Thống kê của cơ sở khám bệnh, chữa bệnh và cơ sở y tế khác ngoài địa bàn ban bố cấp độ phòng thủ dân sự về dịch bệnh",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.135,
+            0.789,
+            0.911,
+            0.932
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Các cơ sở khám bệnh, chữa bệnh và cơ sở y tế khác thuộc các bộ, ngành, địa phương nằm ngoài địa bàn cấp tỉnh được cấp có thẩm quyền ban bố cấp độ phòng thủ dân sự về dịch bệnh nhưng có tiếp nhận, quản lý, khám bệnh, chữa bệnh cho người mắc bệnh có nơi cư trú tại địa bàn được ban bố cấp độ phòng thủ dân sự về dịch bệnh lập báo cáo thống kê theo biểu mẫu, thời gian quy định tại khoản 2 Điều 6 Thông tư này và gửi đến các Viện, Bệnh viện quy định tại khoản 3 Điều 11 Thông tư này."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 7,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.516,
+            0.035,
+            0.531,
+            0.05
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "8"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 1,
+          "bbox": [
+            0.196,
+            0.068,
+            0.834,
+            0.091
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Điều 10. Trình tự tổng hợp, phân tích và đánh giá thiệt hại về y tế"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.198,
+            0.092,
+            0.786,
+            0.113
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "1. Trường hợp ban bố phòng thủ dân sự cấp độ 1 và cấp độ 2:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.136,
+            0.115,
+            0.91,
+            0.257
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "a) Các Viện Vệ sinh dịch tễ, Viện Pasteur, Viện Sốt rét - Ký sinh trùng - Côn trùng theo lĩnh vực, địa bàn được phân công, Bệnh viện Phổi Trung ương làm đầu mối tổng hợp, phân tích, đánh giá thiệt hại trên cơ sở báo cáo của cơ quan chuyên môn về y tế thuộc Ủy ban nhân dân cấp tỉnh, các cơ sở khám bệnh, chữa bệnh và cơ sở y tế khác quy định tại Điều 9 Thông tư này; lập báo cáo thống kê theo các biểu mẫu quy định tại các điểm b, c và d khoản 1 Điều 5 Thông tư này và gửi Bộ Y tế (qua Cục Phòng bệnh);"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.196,
+            0.259,
+            0.612,
+            0.279
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "b) Biểu mẫu và thời gian thực hiện như sau:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.137,
+            0.28,
+            0.909,
+            0.342
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Biểu mẫu thống kê hằng tuần theo mẫu số 02D tại Phụ lục ban hành kèm theo Thông tư này: thực hiện trước 15 giờ 00 phút của ngày thứ Hai tuần kế tiếp sau tuần thống kê;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.136,
+            0.343,
+            0.909,
+            0.406
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Biểu mẫu tổng hợp đánh giá thiệt hại theo mẫu số 03D tại Phụ lục ban hành kèm theo Thông tư này: thực hiện trong thời hạn 50 ngày làm việc kể từ ngày bãi bỏ cấp độ phòng thủ dân sự;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.137,
+            0.407,
+            0.909,
+            0.469
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Biểu mẫu bổ sung đánh giá thiệt hại theo mẫu số 04D tại Phụ lục ban hành kèm theo Thông tư này: thực hiện trong thời hạn 50 ngày làm việc kể từ ngày kết thúc thời điểm chốt số liệu theo quy định tại điểm d khoản 1 Điều 5 Thông tư này."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.196,
+            0.47,
+            0.672,
+            0.491
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2. Trường hợp ban bố phòng thủ dân sự cấp độ 3:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.136,
+            0.493,
+            0.91,
+            0.615
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "a) Các Viện Vệ sinh dịch tễ, Viện Pasteur, Viện Sốt rét - Ký sinh trùng - Côn trùng, Bệnh viện Phổi Trung ương theo lĩnh vực, địa bàn được phân công tổng hợp, phân tích, đánh giá thiệt hại trên cơ sở báo cáo của cơ quan chuyên môn về y tế thuộc Ủy ban nhân dân cấp tỉnh và các cơ sở khám bệnh, chữa bệnh và cơ sở y tế khác theo quy định tại Điều 9 Thông tư này và gửi về Bộ Y tế (qua Cục Phòng bệnh) để tổng hợp;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.196,
+            0.616,
+            0.82,
+            0.637
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "b) Thời gian thực hiện theo quy định tại điểm b khoản 1 Điều này;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.136,
+            0.638,
+            0.909,
+            0.681
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "c) Cục Phòng bệnh làm đầu mối tổng hợp, phân tích, đánh giá thiệt hại về y tế do dịch bệnh gây ra đối với phòng thủ dân sự cấp độ 3."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 12,
+          "bbox": [
+            0.393,
+            0.704,
+            0.653,
+            0.746
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Chương IV TỔ CHỨC THỰC HIỆN"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "paragraph_title",
+          "index": 13,
+          "bbox": [
+            0.196,
+            0.767,
+            0.833,
+            0.788
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Điều 11. Trách nhiệm của các đơn vị thuộc, trực thuộc Bộ Y tế"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 14,
+          "bbox": [
+            0.137,
+            0.788,
+            0.908,
+            0.828
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "1. Cục Phòng bệnh làm đầu mối chuyên môn về thống kê thiệt hại về y tế do dịch bệnh gây ra:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 15,
+          "bbox": [
+            0.137,
+            0.827,
+            0.909,
+            0.886
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "a) Chỉ đạo tổ chức thực hiện, kiểm tra, giám sát, tiếp nhận, tổng hợp số liệu thiệt hại về y tế do dịch bệnh gây ra trên phạm vi toàn quốc theo quy định tại Thông tư này;"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 8,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.516,
+            0.035,
+            0.531,
+            0.05
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "9"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.137,
+            0.067,
+            0.907,
+            0.126
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "b) Bảo đảm Hệ thống thông tin giám sát trong phòng bệnh về bệnh truyền nhiễm có đầy đủ chức năng phục vụ việc báo cáo thiệt hại về y tế do dịch bệnh gây ra;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.137,
+            0.125,
+            0.909,
+            0.183
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "c) Gửi báo cáo thống kê số liệu thiệt hại về y tế do dịch bệnh gây ra về Cơ quan thường trực Ban Chỉ huy Phòng thủ dân sự Bộ Y tế để tổng hợp báo cáo Ban Chỉ đạo Phòng thủ dân sự quốc gia;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.137,
+            0.184,
+            0.908,
+            0.241
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "d) Tham mưu Bộ Y tế phân công các Viện, Bệnh viện quy định tại khoản 3 Điều này làm đầu mối tổng hợp báo cáo theo quy định tại các điểm b, c và d khoản 1 Điều 5 Thông tư này và gửi về Bộ Y tế (qua Cục Phòng bệnh);"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.137,
+            0.241,
+            0.908,
+            0.298
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "đ) Thực hiện việc công bố số liệu thiệt hại về y tế do dịch bệnh gây ra thuộc phạm vi quản lý của Bộ Y tế theo quy định tại khoản 5 Điều 18 Nghị định số 200/2025/NĐ-CP."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.137,
+            0.299,
+            0.908,
+            0.356
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2. Các đơn vị thuộc, trực thuộc Bộ Y tế, theo chức năng, nhiệm vụ được giao, phối hợp với Cục Phòng bệnh trong việc hướng dẫn, tổng hợp số liệu quy định tại Thông tư này."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.136,
+            0.356,
+            0.909,
+            0.431
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "3. Các Viện Vệ sinh dịch tễ, Viện Pasteur, Viện Sốt rét - Ký sinh trùng - Côn trùng, Bệnh viện Phổi Trung ương tiếp nhận, tổng hợp, phân tích số liệu theo lĩnh vực, địa bàn được phân công phụ trách; thực hiện báo cáo theo quy định tại Điều 10 Thông tư này."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 7,
+          "bbox": [
+            0.197,
+            0.432,
+            0.732,
+            0.452
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Điều 12. Trách nhiệm của Ủy ban nhân dân cấp tỉnh"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.137,
+            0.454,
+            0.907,
+            0.51
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "1. Chỉ đạo các cơ quan chuyên môn, Ủy ban nhân dân cấp xã và cơ quan, đơn vị có liên quan tổ chức thực hiện hướng dẫn việc thống kê, báo cáo thiệt hại về y tế do dịch bệnh gây ra trên địa bàn."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.137,
+            0.51,
+            0.907,
+            0.549
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2. Bảo đảm các điều kiện cần thiết phục vụ việc thu thập, tổng hợp, quản lý và truyền gửi số liệu."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.137,
+            0.55,
+            0.907,
+            0.589
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "3. Chỉ đạo xử lý hoặc kiến nghị cơ quan có thẩm quyền xử lý khó khăn, vướng mắc phát sinh trong quá trình thực hiện."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 11,
+          "bbox": [
+            0.197,
+            0.59,
+            0.627,
+            0.609
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Điều 13. Trách nhiệm của Trạm Y tế cấp xã"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.137,
+            0.61,
+            0.907,
+            0.649
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "1. Tiếp nhận, kiểm tra, đối chiếu và tổng hợp số liệu do các cơ quan, đơn vị có liên quan trên địa bàn cung cấp."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 13,
+          "bbox": [
+            0.137,
+            0.649,
+            0.907,
+            0.688
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2. Yêu cầu cơ quan, đơn vị cung cấp số liệu kiểm tra, xác minh, bổ sung hoặc hiệu chỉnh khi phát hiện số liệu chưa đầy đủ, chưa thống nhất hoặc có sai lệch."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 14,
+          "bbox": [
+            0.137,
+            0.689,
+            0.907,
+            0.727
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "3. Lập báo cáo, trình Ban Chỉ huy Phòng thủ dân sự cấp xã xác nhận và thực hiện chế độ báo cáo theo quy định."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 15,
+          "bbox": [
+            0.197,
+            0.728,
+            0.741,
+            0.747
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Điều 14. Trách nhiệm của cơ sở khám bệnh, chữa bệnh"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 16,
+          "bbox": [
+            0.137,
+            0.748,
+            0.907,
+            0.824
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "1. Thực hiện việc thống kê, tổng hợp, cung cấp và báo cáo số liệu thiệt hại về y tế do dịch bệnh gây ra theo chức năng, nhiệm vụ được giao và quy định tại Thông tư này; chịu trách nhiệm về tính đầy đủ, chính xác và kịp thời của số liệu do mình thống kê, tổng hợp, cung cấp hoặc báo cáo."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 17,
+          "bbox": [
+            0.136,
+            0.824,
+            0.909,
+            0.92
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2. Phối hợp với cơ quan, đơn vị có liên quan kiểm tra, đối chiếu, rà soát, bổ sung, hiệu chỉnh số liệu khi phát hiện số liệu chưa đầy đủ, chưa thống nhất hoặc có sai lệch. Trường hợp bổ sung, hiệu chỉnh số liệu đã báo cáo, cơ quan, đơn vị thực hiện báo cáo phải thông báo và gửi số liệu đã được bổ sung, hiệu chỉnh đến cơ quan, đơn vị đã nhận báo cáo."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 9,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.512,
+            0.035,
+            0.538,
+            0.051
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "10"
+            }
+          ]
+        },
+        {
+          "type": "doc_title",
+          "index": 1,
+          "bbox": [
+            0.379,
+            0.069,
+            0.667,
+            0.109
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Chương V ĐIỀU KHOẢN THI HÀNH"
+            }
+          ],
+          "level": 1
+        },
+        {
+          "type": "paragraph_title",
+          "index": 2,
+          "bbox": [
+            0.196,
+            0.126,
+            0.471,
+            0.147
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Điều 15. Hiệu lực thi hành"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.197,
+            0.149,
+            0.886,
+            0.17
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "1. Thông tư này có hiệu lực thi hành kể từ ngày tháng năm 2027."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.136,
+            0.172,
+            0.908,
+            0.233
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2. Trường hợp văn bản quy phạm pháp luật được dẫn chiếu tại Thông tư này được sửa đổi, bổ sung hoặc thay thế thì thực hiện theo văn bản sửa đổi, bổ sung hoặc thay thế."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 5,
+          "bbox": [
+            0.196,
+            0.235,
+            0.515,
+            0.255
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Điều 16. Trách nhiệm thi hành"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.136,
+            0.258,
+            0.909,
+            0.319
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Chánh Văn phòng Bộ, Cục trưởng Cục Phòng bệnh, Thủ trưởng các cơ quan, đơn vị thuộc, trực thuộc Bộ Y tế và các cơ quan, tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Thông tư này."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.136,
+            0.32,
+            0.909,
+            0.363
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Trong quá trình thực hiện, nếu có khó khăn, vướng mắc, đề nghị các cơ quan, tổ chức, cá nhân phản ánh về Bộ Y tế (qua Cục Phòng bệnh) để xem xét, giải quyết./."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.146,
+            0.396,
+            0.236,
+            0.413
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Nơi nhận:",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.146,
+            0.412,
+            0.392,
+            0.428
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Ban Bí thư Trung ương Đảng;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.146,
+            0.427,
+            0.482,
+            0.444
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Thủ tướng, các Phó Thủ tướng Chính phủ;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.686,
+            0.395,
+            0.87,
+            0.433
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "KT. BỘ TRƯỞNG THỨ TRƯỞNG",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.146,
+            0.442,
+            0.367,
+            0.458
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Các bộ, cơ quan ngang bộ;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 13,
+          "bbox": [
+            0.146,
+            0.457,
+            0.434,
+            0.473
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- HĐND, UBND các tỉnh, thành phố;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 14,
+          "bbox": [
+            0.146,
+            0.472,
+            0.507,
+            0.488
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Văn phòng Trung ương và các Ban của Đảng;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 15,
+          "bbox": [
+            0.147,
+            0.487,
+            0.352,
+            0.504
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Văn phòng Tổng Bí thư;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 16,
+          "bbox": [
+            0.147,
+            0.503,
+            0.365,
+            0.518
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Văn phòng Chủ tịch nước;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 17,
+          "bbox": [
+            0.146,
+            0.516,
+            0.516,
+            0.534
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Hội đồng Dân tộc và các Ủy ban của Quốc hội;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 18,
+          "bbox": [
+            0.147,
+            0.532,
+            0.329,
+            0.548
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Văn phòng Quốc hội;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 19,
+          "bbox": [
+            0.147,
+            0.547,
+            0.352,
+            0.563
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Tòa án nhân dân tối cao;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 20,
+          "bbox": [
+            0.66,
+            0.537,
+            0.898,
+            0.56
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Nguyễn Thị Liên Hương",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 21,
+          "bbox": [
+            0.147,
+            0.562,
+            0.401,
+            0.578
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Viện kiểm sát nhân dân tối cao;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 22,
+          "bbox": [
+            0.147,
+            0.577,
+            0.325,
+            0.593
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Kiểm toán nhà nước;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 23,
+          "bbox": [
+            0.147,
+            0.592,
+            0.392,
+            0.608
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Ngân hàng Chính sách xã hội;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 24,
+          "bbox": [
+            0.146,
+            0.607,
+            0.407,
+            0.623
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Ngân hàng Phát triển Việt Nam;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 25,
+          "bbox": [
+            0.146,
+            0.621,
+            0.53,
+            0.638
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Ủy ban Trung ương Mặt trận Tổ quốc Việt Nam;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 26,
+          "bbox": [
+            0.146,
+            0.637,
+            0.574,
+            0.654
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Cơ quan Trung ương của các tổ chức chính trị - xã hội;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 27,
+          "bbox": [
+            0.146,
+            0.652,
+            0.347,
+            0.668
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Bộ trưởng (để báo cáo);"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 28,
+          "bbox": [
+            0.146,
+            0.667,
+            0.356,
+            0.684
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Các Thứ trưởng Bộ Y tế;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 29,
+          "bbox": [
+            0.146,
+            0.681,
+            0.375,
+            0.698
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Sở Y tế các tỉnh, thành phố;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 30,
+          "bbox": [
+            0.146,
+            0.697,
+            0.508,
+            0.714
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Công báo, Cổng Thông tin điện tử Chính phủ;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 31,
+          "bbox": [
+            0.146,
+            0.712,
+            0.464,
+            0.728
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Các đơn vị thuộc và trực thuộc Bộ Y tế;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 32,
+          "bbox": [
+            0.146,
+            0.727,
+            0.409,
+            0.744
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Cổng Thông tin điện tử Bộ Y tế;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 33,
+          "bbox": [
+            0.146,
+            0.743,
+            0.302,
+            0.759
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Lưu: VT, PB, PC."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "is_full_document": true,
+  "schema": "docvortex.middle",
+  "schema_version": "2.0"
+}

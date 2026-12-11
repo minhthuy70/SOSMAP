@@ -1,0 +1,502 @@
+{
+  "pages": [
+    {
+      "page_idx": 0,
+      "blocks": [
+        {
+          "type": "image",
+          "bbox": [
+            0.922,
+            0.757,
+            0.943,
+            0.775
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_0_image_0.jpg"
+        },
+        {
+          "type": "header",
+          "bbox": [
+            0.069,
+            0.08,
+            0.538,
+            0.102
+          ],
+          "content": "Arson Awareness Week – May 3-9, 2020"
+        },
+        {
+          "type": "doc_title",
+          "bbox": [
+            0.068,
+            0.149,
+            0.631,
+            0.319
+          ],
+          "level": 1,
+          "content": "First Responders: Fire Investigation, Arson Laws and You!"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.674,
+            0.108,
+            1.0,
+            0.351
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_0_image_3.jpg"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.066,
+            0.41,
+            0.914,
+            0.48
+          ],
+          "content": "**The firefighters lay the foundation for the scene examination. If you are cognizant and aware, you can play a vital role in preserving clues for the fire investigators.**"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.07,
+            0.515,
+            0.145,
+            0.555
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_0_image_5.jpg"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.178,
+            0.513,
+            0.47,
+            0.535
+          ],
+          "level": 2,
+          "content": "Responding to the scene:"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.176,
+            0.546,
+            0.751,
+            0.567
+          ],
+          "content": "ĵ Did you see a car speeding away from the scene of the fire?"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.176,
+            0.577,
+            0.789,
+            0.598
+          ],
+          "content": "ĵ Did you observe any weather events that could explain the fire?"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.176,
+            0.609,
+            0.925,
+            0.65
+          ],
+          "content": "ĵ Did you pass a utility truck working on the electric lines down the street on the way to the scene?"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.177,
+            0.66,
+            0.882,
+            0.701
+          ],
+          "content": "ĵ Did you see a familiar person with bystanders that you noticed at another incident?"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.177,
+            0.712,
+            0.694,
+            0.734
+          ],
+          "content": "ĵ Was access to the property made extremely difficult?"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.591,
+            0.756,
+            0.944,
+            0.777
+          ],
+          "content": "Additional information on the back."
+        },
+        {
+          "type": "footer",
+          "bbox": [
+            0.069,
+            0.898,
+            0.134,
+            0.947
+          ],
+          "content": "福"
+        },
+        {
+          "type": "footer",
+          "bbox": [
+            0.056,
+            0.952,
+            0.146,
+            0.975
+          ],
+          "content": "FEMA"
+        },
+        {
+          "type": "footer",
+          "bbox": [
+            0.214,
+            0.898,
+            0.31,
+            0.975
+          ],
+          "content": "U.S. Fire Administration"
+        },
+        {
+          "type": "footer",
+          "bbox": [
+            0.454,
+            0.91,
+            0.933,
+            0.956
+          ],
+          "content": "For more information and free fire-safety resources, visit www.usfa.fema.gov."
+        }
+      ]
+    },
+    {
+      "page_idx": 1,
+      "blocks": [
+        {
+          "type": "header",
+          "bbox": [
+            0.069,
+            0.042,
+            0.388,
+            0.059
+          ],
+          "content": "Arson Awareness Week – May 3-9, 2020"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.069,
+            0.118,
+            0.346,
+            0.141
+          ],
+          "level": 2,
+          "content": "During extinguishment:"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.07,
+            0.154,
+            0.139,
+            0.188
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_1_image_2.jpg"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.179,
+            0.152,
+            0.306,
+            0.17
+          ],
+          "level": 2,
+          "content": "Observation"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.176,
+            0.184,
+            0.534,
+            0.203
+          ],
+          "content": "ĵ What did you observe on your 360?"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.175,
+            0.215,
+            0.738,
+            0.235
+          ],
+          "content": "ĵ Did you see what looked like a possible incendiary device?"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.176,
+            0.246,
+            0.906,
+            0.286
+          ],
+          "content": "ĵ Did you observe holes in the walls, ceiling or flooring that would help the fire spread?"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.176,
+            0.298,
+            0.675,
+            0.318
+          ],
+          "content": "ĵ Was the appliance plugged in before you moved it?"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.175,
+            0.33,
+            0.752,
+            0.35
+          ],
+          "content": "ĵ Were there obvious multiple fires throughout the property?"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.175,
+            0.361,
+            0.932,
+            0.382
+          ],
+          "content": "ĵ Did you discover any tampering or impedance to building fire protection systems?"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.176,
+            0.393,
+            0.737,
+            0.413
+          ],
+          "content": "ĵ Were combustibles too close to an operating heat source?"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.069,
+            0.427,
+            0.13,
+            0.473
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_1_image_11.jpg"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.179,
+            0.424,
+            0.252,
+            0.443
+          ],
+          "level": 2,
+          "content": "Tactics"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.176,
+            0.456,
+            0.599,
+            0.476
+          ],
+          "content": "ĵ Did you implement any flow path controls?"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.176,
+            0.487,
+            0.535,
+            0.508
+          ],
+          "content": "ĵ Did you apply a SLICERS fire attack?"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.176,
+            0.519,
+            0.923,
+            0.56
+          ],
+          "content": "ĵ Did you use the proper hose stream? Hose stream management can positively affect the outcome of a fire investigation."
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.069,
+            0.617,
+            0.231,
+            0.638
+          ],
+          "level": 2,
+          "content": "After the fire:"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.069,
+            0.653,
+            0.135,
+            0.703
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_1_image_17.jpg"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.176,
+            0.65,
+            0.81,
+            0.67
+          ],
+          "content": "ĵ Were any contents obviously missing or removed prior to the fire?"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.175,
+            0.682,
+            0.902,
+            0.702
+          ],
+          "content": "ĵ Did you discover evidence of another crime (burglary, vandalism, homicide)?"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.175,
+            0.713,
+            0.934,
+            0.734
+          ],
+          "content": "ĵ What did the occupants say about the location of origin or the cause of the fire?"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.176,
+            0.745,
+            0.738,
+            0.766
+          ],
+          "content": "ĵ Do not overhaul prior to the arrival of the fire investigator."
+        },
+        {
+          "type": "footer",
+          "bbox": [
+            0.214,
+            0.914,
+            0.413,
+            0.969
+          ],
+          "content": "FEMA ND"
+        },
+        {
+          "type": "footer",
+          "bbox": [
+            0.454,
+            0.911,
+            0.515,
+            0.973
+          ],
+          "content": "★"
+        },
+        {
+          "type": "footer",
+          "bbox": [
+            0.519,
+            0.922,
+            0.788,
+            0.96
+          ],
+          "content": "U.S. Fire Administration Working for a fire-safe America"
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "file_suffix": "pdf",
+    "producer": {
+      "name": "mineru",
+      "version": "4.4.3"
+    },
+    "document": {
+      "title": "First Responders: Fire Investigation, Arson Laws and You!",
+      "authors": [
+        "U.S. Fire Administration"
+      ],
+      "languages": [
+        "en-US"
+      ],
+      "created_at": "2020-03-17T16:36:06-04:00",
+      "modified_at": "2020-03-18T09:36:38-04:00",
+      "creator_application": "Adobe InDesign CC 13.1 (Windows)",
+      "producer_application": "Adobe PDF Library 15.0",
+      "page_count": 2,
+      "page_count_kind": "physical"
+    }
+  },
+  "extensions": {
+    "mineru": {
+      "tier": "standard",
+      "parse_mode": "txt"
+    },
+    "docvortex_layout": {
+      "version": 1,
+      "pages": [
+        {
+          "page_idx": 0,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 1,
+          "width_pt": 612,
+          "height_pt": 792
+        }
+      ]
+    }
+  },
+  "is_full_document": true
+}

@@ -1,0 +1,4762 @@
+{
+  "pages": [
+    {
+      "page_idx": 0,
+      "blocks": [
+        {
+          "type": "image",
+          "bbox": [
+            0.0,
+            0.0,
+            1.0,
+            0.513
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_0_image_0.jpg"
+        },
+        {
+          "type": "doc_title",
+          "bbox": [
+            0.043,
+            0.526,
+            0.956,
+            0.634
+          ],
+          "level": 1,
+          "content": "REMEMBRANCE"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.644,
+            0.483,
+            0.958,
+            0.519
+          ],
+          "content": "**WORLD DAY OF**"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.488,
+            0.643,
+            0.958,
+            0.669
+          ],
+          "content": "**FOR ROAD TRAFFIC VICTIMS**"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.647,
+            0.728,
+            0.955,
+            0.754
+          ],
+          "content": "A guide for organizers"
+        },
+        {
+          "type": "footer",
+          "bbox": [
+            0.467,
+            0.915,
+            0.82,
+            0.963
+          ],
+          "content": "World Health FEVR Organization"
+        },
+        {
+          "type": "footer",
+          "bbox": [
+            0.867,
+            0.915,
+            0.952,
+            0.968
+          ],
+          "content": "RoadP"
+        }
+      ]
+    },
+    {
+      "page_idx": 1,
+      "blocks": [
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.116,
+            0.082,
+            0.381,
+            0.099
+          ],
+          "level": 2,
+          "content": "ACKNOWLEDGEMENTS"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.114,
+            0.105,
+            0.492,
+            0.146
+          ],
+          "content": "WHO, RoadPeace and the European Federation of Road Traffic Victims acknowledge with thanks all those who contributed to this document, in particular:"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.114,
+            0.152,
+            0.508,
+            0.205
+          ],
+          "content": "O the writers – Amy Aeron-Thomas and Brigitte Chaudhry, who gathered information from road victim charities and nongovernmental organizations and used it to draft this document."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.114,
+            0.208,
+            0.486,
+            0.262
+          ],
+          "content": "O the reviewers – Hesham El Sayed, Mable Nakitto, Alice Nganwa, Ian Roberts, Mark Rosenberg, Cathy Silberman, Laura Sminkey, Rochelle Sobel, Christian Thomas and Tami Toroyan."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.114,
+            0.264,
+            0.499,
+            0.333
+          ],
+          "content": "O the production team – Margie Peden (overall management), Meleckidzedeck Khayesi (coordination), Pascale Lanvers-Casasola (administrative support), Aleen Squires (design and layout), Angela Haden (editing) and Florian Zimmermann (proofreading)."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.114,
+            0.336,
+            0.504,
+            0.377
+          ],
+          "content": "Funding for the production of this guide was provided by the FIA Foundation for the Automobile and Society and the Swedish International Development Corporation Agency."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.114,
+            0.388,
+            0.397,
+            0.403
+          ],
+          "content": "Cover picture: Lighting candles in Portugal"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.114,
+            0.405,
+            0.243,
+            0.418
+          ],
+          "content": "© Pedro Costa/Lusa"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.114,
+            0.704,
+            0.351,
+            0.716
+          ],
+          "content": "WHO Library Cataloguing-in-Publication Data"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.114,
+            0.717,
+            0.92,
+            0.739
+          ],
+          "content": "World Day of Remembrance for Road Traffic Victims : a guide for organizers / World Health Organization, RoadPeace and European Federation of Road Traffic Victims."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.114,
+            0.74,
+            0.913,
+            0.761
+          ],
+          "content": "1.Accidents, Traffic - prevention and control. 2.Wounds and injuries - prevention and control. 3.Anniversaries and special events. I.World Health Organization. II.RoadPeace (Organization) III.European Federation of Road Traffic Victims."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.131,
+            0.762,
+            0.244,
+            0.774
+          ],
+          "content": "ISBN 92 4 159452 7"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.417,
+            0.763,
+            0.569,
+            0.774
+          ],
+          "content": "(NLM classification: WA 275)"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.115,
+            0.775,
+            0.312,
+            0.787
+          ],
+          "level": 2,
+          "content": "© World Health Organization 2006"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.114,
+            0.787,
+            0.915,
+            0.83
+          ],
+          "content": "All rights reserved. Publications of the World Health Organization can be obtained from WHO Press, World Health Organization, 20 Avenue Appia, 1211 Geneva 27, Switzerland (tel.: +41 22 791 3264; fax: +41 22 791 4857; e-mail: bookorders@who.int). Requests for permission to reproduce or translate WHO publications – whether for sale or for noncommercial distribution – should be addressed to WHO Press, at the above address (fax: +41 22 791 4806; e-mail: permissions@who.int)."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.114,
+            0.831,
+            0.912,
+            0.863
+          ],
+          "content": "The designations employed and the presentation of the material in this publication do not imply the expression of any opinion whatsoever on the part of the World Health Organization concerning the legal status of any country, territory, city or area or of its authorities, or concerning the delimitation of its frontiers or boundaries. Dotted lines on maps represent approximate border lines for which there may not yet be full agreement."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.114,
+            0.864,
+            0.877,
+            0.895
+          ],
+          "content": "The mention of specific companies or of certain manufacturers’ products does not imply that they are endorsed or recommended by the World Health Organization in preference to others of a similar nature that are not mentioned. Errors and omissions excepted, the names of proprietary products are distinguished by initial capital letters."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.114,
+            0.897,
+            0.93,
+            0.928
+          ],
+          "content": "All reasonable precautions have been taken by the World Health Organization to verify the information contained in this publication. However, the published material is being distributed without warranty of any kind, either expressed or implied. The responsibility for the interpretation and use of the material lies with the reader. In no event shall the World Health Organization be liable for damages arising from its use."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.115,
+            0.929,
+            0.306,
+            0.941
+          ],
+          "content": "Layout and design by Aleen Squires."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.115,
+            0.942,
+            0.211,
+            0.953
+          ],
+          "content": "Printed in France."
+        }
+      ]
+    },
+    {
+      "page_idx": 2,
+      "blocks": [
+        {
+          "type": "text",
+          "bbox": [
+            0.067,
+            0.066,
+            0.637,
+            0.303
+          ],
+          "content": "Nearly every day, a serious road traffic crash somewhere in the world makes banner headlines. For every such news event, many other road traffic crashes – both fatal and non-fatal – go unreported because they have become such “routine” events. More than 3400 people die daily on the world’s roads and tens of thousands are disabled for life. The devastation that these incidents wreak on victims, their families, friends and communities is incalculable."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.069,
+            0.341,
+            0.345,
+            0.377
+          ],
+          "content": "**FOREWORD**"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.064,
+            0.415,
+            0.875,
+            0.477
+          ],
+          "content": "The Day of Remembrance for Road Traffic Victims, fi rst held in 1993 in the United Kingdom and organized since then by nongovernmental organizations in a number of countries, was created as a means to give recognition to victims of road traffic crashes and the plight of their loved ones who must cope with the emotional and practical consequences of these events."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.064,
+            0.485,
+            0.881,
+            0.568
+          ],
+          "content": "On 26 October 2005, the United Nations adopted a resolution which calls for governments to mark the third Sunday in November each year as World Day of Remembrance for Road Traffic Victims. Observation of this day provides an opportunity to draw the public’s attention to road traffic crashes, their consequences and costs, and the measures which can be taken to prevent them. The day also provides an opportunity to remind governments and society of their responsibility to make roads safer."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.064,
+            0.575,
+            0.881,
+            0.692
+          ],
+          "content": "The World Health Organization, RoadPeace and the European Federation of Road Traffic Victims have jointly developed this guide, World Day of Remembrance for Road Traffic Victims: a guide for organizers, to assist individuals and organizations wishing to plan events and develop related advocacy materials to mark the day. As the global road safety movement takes hold in countries around the world, it is anticipated that this remembrance day will grow in strength and visibility. This guide offers suggestions for collaborating with many sectors to ensure that the advocacy opportunity of this day is fully realized. We encourage all those concerned with road traffic crashes and their consequences to use the World Day of Remembrance for Road Traffic Victims as a platform for their advocacy efforts."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.064,
+            0.732,
+            0.377,
+            0.787
+          ],
+          "content": "Dr Etienne Krug Director Department of Injuries and Violence Prevention World Health Organization"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.488,
+            0.732,
+            0.782,
+            0.787
+          ],
+          "content": "Ms Brigitte Chaudhry Founder and President RoadPeace European Federation of Road Traffic Victims"
+        },
+        {
+          "type": "footer",
+          "bbox": [
+            0.491,
+            0.957,
+            0.872,
+            0.97
+          ],
+          "content": "World Day of Remembrance for Road Traffic Victims: a guide for organizers"
+        },
+        {
+          "type": "page_number",
+          "bbox": [
+            0.875,
+            0.959,
+            0.885,
+            0.969
+          ],
+          "content": "1"
+        }
+      ]
+    },
+    {
+      "page_idx": 3,
+      "blocks": [
+        {
+          "type": "text",
+          "bbox": [
+            0.113,
+            0.081,
+            0.771,
+            0.273
+          ],
+          "content": "‘Public remembrance is not for the benefit of victims to remember what happened to them. Victims remember well what happened to them. Public reflection is the act of recognition. It states to the victims and their families that their humanity is valued, that their loss is our loss and that their suffering is shared, if only through recognising the tragedy and error of its occurrence. (Holocaust Memorial Day Booklet 2007)."
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.116,
+            0.348,
+            0.486,
+            0.388
+          ],
+          "level": 2,
+          "content": "INTRODUCTION"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.113,
+            0.403,
+            0.511,
+            0.668
+          ],
+          "content": "Each year 1.2 million people are killed in road traffic crashes around the world, leaving behind shattered families and communities. Most of those killed are young, in the prime of their lives, whose presence and contributions are greatly needed by their families and countries. The impact of such traumatic events is the cumulative toll of suffering, truly unimaginable since each year more millions are added to the millions of people who are already affected and whose suffering is aggravated by inadequate response to their loss (1,2,3,4). As well as the emotional and psychological pain endured, losing a family member can put significant fi nancial strain on a family. In many countries, families are frequently driven into poverty by the cost of prolonged medical care, the loss of a family breadwinner, or the extra funds needed to care for people with disabilities (1,2,3,5,6)."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.528,
+            0.403,
+            0.927,
+            0.606
+          ],
+          "content": "Despite the extent of the problem, the issue of road traffic death and injury and the suffering of victims has been largely ignored until now (1,2,3,5,7,8,9). It has been left mainly to nongovernmental victim organizations to offer assistance to fellow-victims and to try and change attitudes by highlighting the extreme human suffering caused by road traffic crashes and the indifference by society. An annual remembrance day for road traffic victims began to be commemorated by victim organizations, starting in the United Kingdom in 1993, to bring the devastating impact of road deaths and injuries and lack of support to the widest attention; this day is now observed worldwide."
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.12,
+            0.702,
+            0.395,
+            0.95
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_3_image_4.jpg"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.422,
+            0.764,
+            0.64,
+            0.789
+          ],
+          "content": "**A Spanish poster announcing the day of remembrance for traffic victims.**"
+        },
+        {
+          "type": "page_number",
+          "bbox": [
+            0.117,
+            0.959,
+            0.128,
+            0.969
+          ],
+          "content": "2"
+        }
+      ]
+    },
+    {
+      "page_idx": 4,
+      "blocks": [
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.065,
+            0.081,
+            0.44,
+            0.113
+          ],
+          "level": 2,
+          "content": "Why the World Day of Remembrance for Road Traffic Victims?"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.065,
+            0.12,
+            0.463,
+            0.229
+          ],
+          "content": "Observed on the third Sunday in November every year, the Day of Remembrance for Road Traffic Victims was initiated in 1993 by RoadPeace, the United Kingdom charity for road traffic victims (10). Since then, the day has been observed and promoted worldwide by RoadPeace, the European Federation of Road Traffic Victims and its many associated organizations."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.065,
+            0.235,
+            0.439,
+            0.313
+          ],
+          "content": "On 26 October 2005, the United Nations General Assembly adopted resolution 60/5 on improving global road safety. The resolution called for the third Sunday in November to be recognized as an annual day of remembrance for road traffic victims."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.065,
+            0.319,
+            0.454,
+            0.413
+          ],
+          "content": "The World Day of Remembrance for Road Traffic Victims offers an annual opportunity to increase public awareness of the burden of road traffic collisions on communities, and to emphasize the need to initiate and promote efforts to control this major public health and development problem, and to assist victims."
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.083,
+            0.467,
+            0.427,
+            0.516
+          ],
+          "level": 2,
+          "content": "United Nations General Assembly resolution 60/5. Improving global road safety The General Assembly,"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.083,
+            0.523,
+            0.434,
+            0.616
+          ],
+          "content": "…10. Invites Member States and the international community to recognize the third Sunday in November of every year as the World Day of Remembrance for Road Traffic Victims as the appropriate acknowledgement for victims of road traffic crashes and their families;…"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.084,
+            0.62,
+            0.403,
+            0.634
+          ],
+          "content": "2005 (http://daccess-ods.un.org/TMP/9982762.html)."
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.485,
+            0.081,
+            0.77,
+            0.098
+          ],
+          "level": 2,
+          "content": "Why this guide and for whom?"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.484,
+            0.105,
+            0.879,
+            0.213
+          ],
+          "content": "This guide is intended to provide guidance to organizations, institutions and individuals on how to plan and organize events on the World Day of Remembrance for Road Traffic Victims. Examples of events and activities that could take place are presented as ideas, but they would need to be developed to meet the specific objectives of a particular community and country."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.484,
+            0.22,
+            0.884,
+            0.36
+          ],
+          "content": "This guide is written for everyone concerned about road traffic crashes and their consequences. It could be used by nongovernmental organizations, governmental agencies and international institutions interested in organizing an event to commemorate the World Day of Remembrance for Road Traffic Victims. It could also be used by individuals, road crash victims and family members, researchers, doctors, nurses, counsellors, emergency service personnel and members of civil society."
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.485,
+            0.378,
+            0.782,
+            0.395
+          ],
+          "level": 2,
+          "content": "How was this guide developed?"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.484,
+            0.401,
+            0.885,
+            0.526
+          ],
+          "content": "This guide was developed jointly by the World Health Organization, RoadPeace and the European Federation of Road Traffic Victims. It is based primarily on the experiences of nongovernmental organizations of road traffic victims, and the various acts of remembrance observed on the day over the past decade. A list of nongovernmental organizations that provided information is given in Annex 1."
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.461,
+            0.575,
+            1.0,
+            0.897
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_4_image_12.jpg"
+        },
+        {
+          "type": "footer",
+          "bbox": [
+            0.491,
+            0.957,
+            0.873,
+            0.971
+          ],
+          "content": "World Day of Remembrance for Road Traffic Victims: a guide for organizers"
+        },
+        {
+          "type": "page_number",
+          "bbox": [
+            0.874,
+            0.958,
+            0.886,
+            0.969
+          ],
+          "content": "3"
+        }
+      ]
+    },
+    {
+      "page_idx": 5,
+      "blocks": [
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.114,
+            0.082,
+            0.388,
+            0.109
+          ],
+          "level": 2,
+          "content": "A BRIEF HISTORY"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.113,
+            0.123,
+            0.93,
+            0.2
+          ],
+          "content": "The idea of an annual day on which to remember road crash victims came from RoadPeace, the United Kingdom charity for road traffic victims. The third Sunday in November was chosen because it follows Remembrance Sunday, on which all those who have died in wars and confl icts are remembered in the United Kingdom and Commonwealth countries."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.113,
+            0.223,
+            0.513,
+            0.394
+          ],
+          "content": "Remembrance Sunday gives people in the United Kingdom an opportunity to pause and reflect on the sacrifices made by service men and women (11). Wars and road traffic crashes are similar in that the most common victims are young and male, and the injuries equally horrific. The Day of Remembrance for Road Traffic Victims focuses on the devastation caused by road traffic deaths, and on their impact on bereaved families and society. This devastating public health and development problem demands a more appropriate legal and societal response."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.532,
+            0.223,
+            0.933,
+            0.394
+          ],
+          "content": "For many years, the organizations affi liated to the European Federation of Road Traffic Victims promoted and observed this day as the European Day of Remembrance for Road Traffic Victims. Slowly the remembrance day was introduced to other continents and by 2004 many events around the globe marked what had become informally known as World Day of Remembrance for Road Traffic Victims. On 26 October 2005, the United Nations General Assembly called on all Member States around the world to recognize the World Day of Remembrance for Road Traffic Victims."
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.066,
+            0.435,
+            0.784,
+            0.451
+          ],
+          "level": 2,
+          "content": "Key developments in the evolution of the World Day of Remembrance for Road Traffic Victims"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.068,
+            0.516,
+            0.223,
+            0.537
+          ],
+          "level": 2,
+          "content": "1993 ONWARDS>"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.067,
+            0.55,
+            0.267,
+            0.585
+          ],
+          "content": "RoadPeace initiates and promotes the remembrance day in the United Kingdom"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.068,
+            0.587,
+            0.259,
+            0.632
+          ],
+          "content": "• RoadPeace organizes events and conducts publicity nationwide, including issuing press releases and fact sheets."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.068,
+            0.634,
+            0.255,
+            0.679
+          ],
+          "content": "• RoadPeace approaches places of worship and begins to organize a special annual service in London."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.068,
+            0.681,
+            0.263,
+            0.76
+          ],
+          "content": "• From individual church services highlighting this serious issue in the past (notably at Coventry Cathedral in 1992), an annual day of remembrance ensures this is done regularly, prominently and widely."
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.288,
+            0.499,
+            0.441,
+            0.521
+          ],
+          "level": 2,
+          "content": "1995 ONWARDS>"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.283,
+            0.549,
+            0.508,
+            0.584
+          ],
+          "content": "Remembrance day spreads throughout the United Kingdom and to other parts of Europe"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.284,
+            0.585,
+            0.503,
+            0.652
+          ],
+          "content": "• In the United Kingdom, services are held in Bath, Cambridge, Coventry, Leeds, Liverpool, London and Newcastle in 1995, rising quickly to 30 services throughout the United Kingdom each year."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.284,
+            0.654,
+            0.517,
+            0.722
+          ],
+          "content": "• Delegates at the General Assembly of the European Federation of Road Traffic Victims held in May 1995 in Liege, Belgium, support the idea of a common remembrance day and agree to join in its observance."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.284,
+            0.723,
+            0.509,
+            0.812
+          ],
+          "content": "• The day becomes known as the European Day of Remembrance for Road Traffic Victims. Many of the organizations under the umbrella of the European Federation of Road Traffic Victims highlight the problems of road traffic deaths and injuries in their own countries."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.283,
+            0.814,
+            0.512,
+            0.894
+          ],
+          "content": "• Victim organizations from Austria, Luxembourg and the Netherlands are the first to organize remembrance ceremonies and events in 1996, followed gradually by associations in Belgium, Germany, Greece, Italy, Portugal and Spain."
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.534,
+            0.515,
+            0.687,
+            0.537
+          ],
+          "level": 2,
+          "content": "1998 ONWARDS>"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.534,
+            0.553,
+            0.679,
+            0.577
+          ],
+          "content": "Remembrance day goes beyond Europe"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.535,
+            0.579,
+            0.704,
+            0.647
+          ],
+          "content": "• European Day of Remembrance for Road Traffic Victims is adopted and observed in Argentina, Australia, Israel, South Africa and Trinidad."
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.727,
+            0.499,
+            0.881,
+            0.521
+          ],
+          "level": 2,
+          "content": "2003 ONWARDS>"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.726,
+            0.548,
+            0.92,
+            0.572
+          ],
+          "content": "United Nations General Assembly endorses the Day"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.727,
+            0.574,
+            0.921,
+            0.653
+          ],
+          "content": "• WHO hosts a meeting of road victim charities and nongovernmental organizations of road victims; one of the issues discussed is how to achieve recognition of this day by the United Nations."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.727,
+            0.654,
+            0.921,
+            0.743
+          ],
+          "content": "• During discussions on the road safety crisis by the United Nations General Assembly in 2004, the Ambassador of Bangladesh calls for a special day on which to highlight the global toll of road traffic deaths and injuries."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.727,
+            0.744,
+            0.926,
+            0.835
+          ],
+          "content": "• The United Nations General Assembly endorses the World Day of Remembrance for Road Traffic Victims in a resolution adopted on 26 October 2005, calling upon all Member States and the international community to recognize this day."
+        },
+        {
+          "type": "page_number",
+          "bbox": [
+            0.117,
+            0.959,
+            0.128,
+            0.969
+          ],
+          "content": "4"
+        }
+      ]
+    },
+    {
+      "page_idx": 6,
+      "blocks": [
+        {
+          "type": "image",
+          "bbox": [
+            0.071,
+            0.0,
+            0.88,
+            0.352
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [
+            {
+              "bbox": [
+                0.604,
+                0.366,
+                0.875,
+                0.402
+              ],
+              "content": "300 pairs of shoes are a sad marker of the monthly number of road traffic deaths in the United Kingdom."
+            }
+          ],
+          "image_source": "images/page_6_image_0.jpg"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.068,
+            0.424,
+            0.356,
+            0.451
+          ],
+          "level": 2,
+          "content": "GETTING STARTED"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.065,
+            0.465,
+            0.81,
+            0.562
+          ],
+          "content": "There are eight basic steps for planning and preparing for the World Day of Remembrance for Road Traffic Victims. All the steps are interrelated and may be carried out concurrently. For example, publicizing the day can start as soon as objectives and key messages have been developed, and continue throughout the entire preparation process. The eight steps are:"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.067,
+            0.577,
+            0.301,
+            0.593
+          ],
+          "content": "**Step 1: Form a working group**"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.067,
+            0.599,
+            0.451,
+            0.615
+          ],
+          "content": "**Step 2: Develop the objectives and key messages**"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.067,
+            0.622,
+            0.311,
+            0.638
+          ],
+          "content": "**Step 3: Obtain political support**"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.067,
+            0.645,
+            0.31,
+            0.66
+          ],
+          "content": "**Step 4: Expand the partnership**"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.067,
+            0.668,
+            0.247,
+            0.683
+          ],
+          "content": "**Step 5: Secure funding**"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.067,
+            0.69,
+            0.629,
+            0.705
+          ],
+          "content": "**Step 6: Publicize the World Day of Remembrance for Road Traffic Victims**"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.067,
+            0.713,
+            0.273,
+            0.728
+          ],
+          "content": "**Step 7: Organize activities**"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.067,
+            0.735,
+            0.291,
+            0.751
+          ],
+          "content": "**Step 8: Evaluate the process**"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.065,
+            0.764,
+            0.856,
+            0.827
+          ],
+          "content": "It is important that plans should take into account what the event aims to achieve. Is it a commemorative service or gathering, or an event aiming to communicate and learn vital lessons, for example about attitudes to road traffic death and injury and to road victims? The decision on the purpose of the event will infl uence the form it will take and who should be involved in its organization."
+        },
+        {
+          "type": "footer",
+          "bbox": [
+            0.492,
+            0.957,
+            0.872,
+            0.971
+          ],
+          "content": "World Day of Remembrance for Road Traffic Victims: a guide for organizers"
+        },
+        {
+          "type": "page_number",
+          "bbox": [
+            0.875,
+            0.958,
+            0.886,
+            0.969
+          ],
+          "content": "5"
+        }
+      ]
+    },
+    {
+      "page_idx": 7,
+      "blocks": [
+        {
+          "type": "doc_title",
+          "bbox": [
+            0.115,
+            0.083,
+            0.4,
+            0.172
+          ],
+          "level": 1,
+          "content": "STEP 1: FORM A WORKING GROUP"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.114,
+            0.203,
+            0.512,
+            0.317
+          ],
+          "content": "A small working group can be useful to help with planning, organizing and promoting the World Day of Remembrance for Road Traffic Victims, regardless of whether it is being planned as a countrywide, city or local event."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.116,
+            0.329,
+            0.492,
+            0.392
+          ],
+          "content": "Ideally, members of a working group should be drawn from different sectors, and victims should always be included. The group should identify a facilitator or coordinator. Decisions should be made jointly."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.117,
+            0.398,
+            0.423,
+            0.413
+          ],
+          "content": "The main tasks of the working group are to:"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.116,
+            0.421,
+            0.463,
+            0.451
+          ],
+          "content": "develop the objectives and key messages for the day;"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.116,
+            0.455,
+            0.361,
+            0.47
+          ],
+          "content": "identify and elaborate activities;"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.116,
+            0.475,
+            0.339,
+            0.489
+          ],
+          "content": "identify and secure a venue;"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.116,
+            0.494,
+            0.45,
+            0.508
+          ],
+          "content": "develop a programme and related materials;"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.116,
+            0.513,
+            0.374,
+            0.527
+          ],
+          "content": "invite speakers and other guests;"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.116,
+            0.532,
+            0.459,
+            0.546
+          ],
+          "content": "oversee implementation of events on the day;"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.117,
+            0.552,
+            0.267,
+            0.566
+          ],
+          "content": "publicize the day;"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.117,
+            0.57,
+            0.463,
+            0.6
+          ],
+          "content": "conduct an evaluation of the planning process and activities."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.116,
+            0.605,
+            0.507,
+            0.667
+          ],
+          "content": "A regular working group may eventually emerge. It may even have permanent contact details. However small, this group could plan and organize events from year to year for the World Day of Remembrance for Road Traffic Victims."
+        },
+        {
+          "type": "doc_title",
+          "bbox": [
+            0.534,
+            0.083,
+            0.857,
+            0.199
+          ],
+          "level": 1,
+          "content": "STEP 2: DEVELOP THE OBJECTIVES AND KEY MESSAGES"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.534,
+            0.228,
+            0.928,
+            0.265
+          ],
+          "content": "The objectives of observing the World Day of Remembrance for Road Traffic Victims are:"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.534,
+            0.279,
+            0.916,
+            0.31
+          ],
+          "content": "to remember the people killed and empathize with the suffering of bereaved families;"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.534,
+            0.313,
+            0.923,
+            0.406
+          ],
+          "content": "to acknowledge the work of all those involved in the aftermath of road crashes – fi re, police and ambulance personnel, doctors, nurses, counsellors and others who experience the disaster caused by road traffic crashes on a daily basis and are affected by it;"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.534,
+            0.41,
+            0.896,
+            0.456
+          ],
+          "content": "to draw attention to the epidemic scale of road traffic deaths and injuries, and the potential risk to all road users;"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.534,
+            0.46,
+            0.915,
+            0.521
+          ],
+          "content": "to raise awareness of the magnitude and impact of road traffic crashes on families and society, and the need for improved post-crash care and support for the bereaved and injured;"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.534,
+            0.525,
+            0.905,
+            0.572
+          ],
+          "content": "to highlight the potential for preventing road traffic crashes and the importance of a more serious response to law-breaking on the road;"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.535,
+            0.576,
+            0.891,
+            0.606
+          ],
+          "content": "to offer everyone the opportunity to review their contribution to road traffic injury prevention."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.534,
+            0.61,
+            0.904,
+            0.657
+          ],
+          "content": "Organizers are encouraged to select one or more of these objectives, and use them in ways that suit their specific settings and plans."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.534,
+            0.664,
+            0.933,
+            0.711
+          ],
+          "content": "Key messages for the World Day of Remembrance for Road Traffic Victims can be used with relevant data and examples from each country, city, district and community."
+        },
+        {
+          "type": "page_number",
+          "bbox": [
+            0.116,
+            0.958,
+            0.128,
+            0.969
+          ],
+          "content": "6"
+        }
+      ]
+    },
+    {
+      "page_idx": 8,
+      "blocks": [
+        {
+          "type": "header",
+          "bbox": [
+            0.151,
+            0.001,
+            1.0,
+            0.059
+          ],
+          "content": ""
+        },
+        {
+          "type": "doc_title",
+          "bbox": [
+            0.099,
+            0.08,
+            0.704,
+            0.12
+          ],
+          "level": 1,
+          "content": "KEY MESSAGES: EXAMPLES THAT CAN BE ADAPTED TO REFLECT LOCAL CIRCUMSTANCES"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.097,
+            0.182,
+            0.423,
+            0.215
+          ],
+          "level": 2,
+          "content": "Road traffic collisions kill and injure millions of people every year"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.096,
+            0.217,
+            0.479,
+            0.359
+          ],
+          "content": "With over 1.2 million people killed each year, road crashes are a leading cause of death. Over 3400 men, women and children are killed every single day on the world’s roads while walking, cycling, or driving. They will never return home. Another 20–50 million others are injured each year. The sheer size of the death toll is staggering. The tragedy is worsened as it is mainly the young and healthy, those in the prime of life and supporting their families, who are killed."
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.097,
+            0.372,
+            0.434,
+            0.405
+          ],
+          "level": 2,
+          "content": "Road traffic deaths and injuries can be prevented"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.096,
+            0.407,
+            0.485,
+            0.502
+          ],
+          "content": "Road traffic crashes are predictable and thus can be prevented. Many countries have achieved sharp reductions in the number of crashes and casualties by putting in place effective countermeasures. Good practices from one country can be adopted or adapted for another country."
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.097,
+            0.516,
+            0.463,
+            0.549
+          ],
+          "level": 2,
+          "content": "Road traffic injuries cause enormous costs to individuals, families and society"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.096,
+            0.552,
+            0.466,
+            0.693
+          ],
+          "content": "While road traffic deaths are counted in the year they occur, a family remains bereaved forever. The bereaved are not counted or included in road traffic injury data. Many others remain deeply affected by the loss of a friend, colleague, neighbour or member of the community. In addition to the acute impact on families, the cost to countries around the world is about US\\$ 518 billion every year. In low and middle income countries, the annual cost is about US\\$ 65"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.495,
+            0.182,
+            0.872,
+            0.277
+          ],
+          "content": "billion, exceeding the total amount of development assistance received by these countries. The effect on the emergency services, whose work involves facing the consequences of crashes on a daily basis, is also profound. Road traffic injuries leave behind shattered families and communities."
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.496,
+            0.291,
+            0.884,
+            0.34
+          ],
+          "level": 2,
+          "content": "Providing support and care for injured victims and bereaved families should be an integral part of the post-crash response"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.496,
+            0.342,
+            0.874,
+            0.484
+          ],
+          "content": "Just as with any other disease, prevention cannot be the sole focus. Mitigating actions must be included in any strategy. Services for victims, such as access to relevant information, assistance with legal issues, physical therapies, counselling, provision of wheelchairs or other rehabilitative devices, and caregiving assistance need to be planned and provided by government, nongovernmental agencies or the private sector."
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.497,
+            0.498,
+            0.854,
+            0.532
+          ],
+          "level": 2,
+          "content": "Strong political commitment is key to addressing the global road safety crisis"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.495,
+            0.534,
+            0.864,
+            0.629
+          ],
+          "content": "Improvement in road safety does not just happen. It requires political commitment in the form of effective laws, strategies, policies and programmes, and adequate funding to implement them. Governments have a duty to address this major public health and development issue as a matter of urgency."
+        },
+        {
+          "type": "footer",
+          "bbox": [
+            0.0,
+            0.744,
+            0.998,
+            0.963
+          ],
+          "content": "0 C 0"
+        }
+      ]
+    },
+    {
+      "page_idx": 9,
+      "blocks": [
+        {
+          "type": "doc_title",
+          "bbox": [
+            0.114,
+            0.083,
+            0.405,
+            0.172
+          ],
+          "level": 1,
+          "content": "STEP 3: OBTAIN POLITICAL SUPPORT"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.113,
+            0.186,
+            0.513,
+            0.397
+          ],
+          "content": "Political support and commitment are necessary not only for developing and implementing national road safety plans, but also for specific events such as the World Day of Remembrance for Road Traffic Victims. Planners should make an effort to get the support of government for activities to promote road safety, and a fi rm commitment to raise the issue of road traffic injuries higher on the political agenda in a country or city."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.127,
+            0.421,
+            0.492,
+            0.5
+          ],
+          "content": "**In 2001, London’s Mayor Ken Livingstone showed his commitment to the Remembrance Day for Road Traffic Victims by launching a road safety strategy on the Friday before the day. The two events were linked through a press conference.**"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.113,
+            0.528,
+            0.503,
+            0.606
+          ],
+          "content": "A senior politician, government official, member of a royal family, religious leader or celebrity can become a champion to help promote the day and its messages. The relationship should be sustained beyond the day to ensure all-year activities and actions, such as:"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.114,
+            0.613,
+            0.433,
+            0.628
+          ],
+          "content": "improving the rights of road traffic victims;"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.114,
+            0.632,
+            0.459,
+            0.663
+          ],
+          "content": "placing road traffic crashes on the agenda of parliamentary and local government sessions;"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.115,
+            0.667,
+            0.492,
+            0.712
+          ],
+          "content": "encouraging and spearheading the development or implementation of national and local road safety plans of action;"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.114,
+            0.717,
+            0.477,
+            0.762
+          ],
+          "content": "mobilizing fi nancial and human resources for the support of road traffic victims and road safety activities;"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.115,
+            0.767,
+            0.496,
+            0.797
+          ],
+          "content": "garnering political support for national observance of this day."
+        },
+        {
+          "type": "doc_title",
+          "bbox": [
+            0.534,
+            0.082,
+            0.76,
+            0.172
+          ],
+          "level": 1,
+          "content": "STEP 4: EXPAND THE PARTNERSHIP"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.532,
+            0.187,
+            0.922,
+            0.358
+          ],
+          "content": "Road traffic crashes can affect everyone. In planning activities around the World Day of Remembrance for Road Traffic Victims, the potential for attracting partners is therefore huge. Partnership should be expanded to include representatives from governments – both national and local – businesses, institutions and nongovernmental agencies."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.533,
+            0.37,
+            0.93,
+            0.417
+          ],
+          "content": "The aims of the event planned will decide what form it will take and who should be involved – both as organisers and as audience. The most obvious partners are people who:"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.534,
+            0.424,
+            0.93,
+            0.501
+          ],
+          "content": "are directly affected by the aftermath of road crashes, such as road crash victims, emergency service personnel, trauma and rehabilitation professionals, counsellors, therapists, representatives of bereavement and other support groups;"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.534,
+            0.505,
+            0.921,
+            0.551
+          ],
+          "content": "O are working in the field of prevention – engineers, transport researchers and road safety professionals, campaigners and teachers;"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.535,
+            0.555,
+            0.9,
+            0.601
+          ],
+          "content": "are working in the area of road traffic law enforcement and application, for example, police officers, lawyers, magistrates and judges;"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.534,
+            0.605,
+            0.912,
+            0.667
+          ],
+          "content": "represent different road user groups and road user organizations – professional drivers, car drivers, motorcyclists, pedal cyclists, pedestrians and organizations for each of these road users;"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.534,
+            0.67,
+            0.925,
+            0.701
+          ],
+          "content": "are working for fairness and human rights, including representatives of different religions and faith groups."
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.537,
+            0.717,
+            1.0,
+            0.929
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [
+            {
+              "bbox": [
+                0.535,
+                0.937,
+                0.831,
+                0.949
+              ],
+              "content": "Observing World Day of Remembrance in Italy, 2005"
+            }
+          ],
+          "image_source": "images/page_9_image_17.jpg"
+        },
+        {
+          "type": "page_number",
+          "bbox": [
+            0.116,
+            0.958,
+            0.128,
+            0.969
+          ],
+          "content": "8"
+        }
+      ]
+    },
+    {
+      "page_idx": 10,
+      "blocks": [
+        {
+          "type": "text",
+          "bbox": [
+            0.066,
+            0.081,
+            0.448,
+            0.112
+          ],
+          "content": "The key partners for World Day of Remembrance for Road Traffic Victims"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.044,
+            0.126,
+            0.459,
+            0.372
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_10_image_1.jpg"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.081,
+            0.419,
+            0.322,
+            0.436
+          ],
+          "level": 2,
+          "content": "Examples of partnerships"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.081,
+            0.448,
+            0.157,
+            0.463
+          ],
+          "level": 2,
+          "content": "Australia"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.079,
+            0.466,
+            0.453,
+            0.638
+          ],
+          "content": "In Australia, the remembrance day service is held under the auspices of the Road Trauma Support Team Victoria Inc. and is supported by Bicycle Victoria, Country Fire Authority, Epworth Hospital, Leaders of Faith Communities Forum, Metropolitan Ambulance Service, Metropolitan Fire and Emergency Services, Motorcycle Riders Association of Australia, Royal Automobile Club Victoria, State Emergency Service, Transport Accident Commission, Uniting Church Synod of Victoria & Tasmania, Victorian Council of Churches, and the Victoria Police."
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.081,
+            0.649,
+            0.155,
+            0.664
+          ],
+          "level": 2,
+          "content": "Portugal"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.08,
+            0.668,
+            0.454,
+            0.778
+          ],
+          "content": "In Portugal, a Coalition Against Trauma – Estrada Viva – was launched by the Portuguese victim organization on Remembrance Day in 2004 with support from 27 trauma-related organizations such as the Associations for Emergency Medicine, Trauma Professionals, Nurses, Psychologists, Child Safety Professionals and Associations for Families."
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.483,
+            0.082,
+            0.762,
+            0.147
+          ],
+          "level": 2,
+          "content": "STEP 5: SECURE FUNDING"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.482,
+            0.16,
+            0.84,
+            0.237
+          ],
+          "content": "The cost of organizing and conducting an event or several events should be estimated and a budget produced. The basic costs would include:"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.483,
+            0.248,
+            0.871,
+            0.28
+          ],
+          "content": "venue hire (consideration should be given to access for victims in wheelchairs);"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.484,
+            0.284,
+            0.682,
+            0.299
+          ],
+          "content": "producing programmes;"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.483,
+            0.302,
+            0.881,
+            0.333
+          ],
+          "content": "performances, including singing by choirs or vocalists at services;"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.484,
+            0.337,
+            0.61,
+            0.352
+          ],
+          "content": "refreshments;"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.483,
+            0.356,
+            0.875,
+            0.387
+          ],
+          "content": "publicity, including photography, distribution of press releases and articles;"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.483,
+            0.391,
+            0.829,
+            0.438
+          ],
+          "content": "design and maintenance of a specific website dedicated to the observance of World Day of Remembrance for Road Traffic Victims."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.482,
+            0.447,
+            0.831,
+            0.479
+          ],
+          "content": "The following organizations could be approached for sponsorship:"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.482,
+            0.482,
+            0.843,
+            0.499
+          ],
+          "content": "central government ministries and departments;"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.483,
+            0.501,
+            0.627,
+            0.516
+          ],
+          "content": "local authorities;"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.483,
+            0.52,
+            0.624,
+            0.536
+          ],
+          "content": "insurance fi rms;"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.483,
+            0.54,
+            0.714,
+            0.555
+          ],
+          "content": "private fi rms and businesses;"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.483,
+            0.558,
+            0.713,
+            0.575
+          ],
+          "content": "personal injury solicitor fi rms;"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.483,
+            0.578,
+            0.693,
+            0.593
+          ],
+          "content": "philanthropic foundations;"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.483,
+            0.597,
+            0.629,
+            0.613
+          ],
+          "content": "religious groups;"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.483,
+            0.616,
+            0.699,
+            0.631
+          ],
+          "content": "international organizations;"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.483,
+            0.635,
+            0.784,
+            0.651
+          ],
+          "content": "individuals, including bereaved families;"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.483,
+            0.654,
+            0.814,
+            0.67
+          ],
+          "content": "universities and other academic institutions;"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.483,
+            0.674,
+            0.624,
+            0.689
+          ],
+          "content": "tourism groups;"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.484,
+            0.693,
+            0.562,
+            0.708
+          ],
+          "content": "media."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.482,
+            0.711,
+            0.876,
+            0.821
+          ],
+          "content": "Potential sponsors may be approached and requested to support different items of the budget. For example, the media may fund or provide free publicity. There are also in-kind contributions that need to be considered or indicated in the budget. For example, road traffic victims have consistently contributed time and effort to organize events."
+        },
+        {
+          "type": "footer",
+          "bbox": [
+            0.491,
+            0.957,
+            0.872,
+            0.971
+          ],
+          "content": "World Day of Remembrance for Road Traffic Victims: a guide for organizers"
+        },
+        {
+          "type": "page_number",
+          "bbox": [
+            0.875,
+            0.958,
+            0.886,
+            0.969
+          ],
+          "content": "9"
+        }
+      ]
+    },
+    {
+      "page_idx": 11,
+      "blocks": [
+        {
+          "type": "doc_title",
+          "bbox": [
+            0.115,
+            0.083,
+            0.479,
+            0.224
+          ],
+          "level": 1,
+          "content": "STEP 6: PUBLICIZE THE WORLD DAY OF REMEMBRANCE FOR ROAD TRAFFIC VICTIMS"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.114,
+            0.238,
+            0.515,
+            0.282
+          ],
+          "content": "It is important to get as many people as possible involved or interested in the activities that are planned. This can be done by:"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.114,
+            0.286,
+            0.505,
+            0.33
+          ],
+          "content": "posting information on the websites of organizations assisting with planning for the day and other partner organizations;"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.114,
+            0.335,
+            0.443,
+            0.35
+          ],
+          "content": "developing a website dedicated to this day;"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.114,
+            0.354,
+            0.514,
+            0.428
+          ],
+          "content": "producing and sending a press release to national and local newspapers, including local language papers of different communities and faiths, to television and radio stations and to specialist correspondents on religion, health, transport and crime;"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.114,
+            0.432,
+            0.469,
+            0.463
+          ],
+          "content": "publicizing celebrity involvement through media coverage and recognition;"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.114,
+            0.467,
+            0.511,
+            0.512
+          ],
+          "content": "O sending letters of invitation to all relevant organizations, for example, emergency services, faith groups, bereavement and disability support groups;"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.114,
+            0.516,
+            0.514,
+            0.546
+          ],
+          "content": "O sending letters of invitation to relevant governmental and nongovernmental agencies, as well as to embassies;"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.115,
+            0.549,
+            0.508,
+            0.578
+          ],
+          "content": "spreading the message through posters, leaflets and word of mouth."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.114,
+            0.583,
+            0.501,
+            0.658
+          ],
+          "content": "The publicity should give brief details about the day, its objectives, the events planned (with their dates, times, places and the contact details of the organizers). Photographs and programmes of past events may be included where possible."
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.116,
+            0.684,
+            0.299,
+            0.699
+          ],
+          "level": 2,
+          "content": "Involving the media"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.114,
+            0.706,
+            0.503,
+            0.796
+          ],
+          "content": "It is important to involve the media during planning, on the actual day and in follow-up activities. The media not only informs the public about the day but also raises awareness and challenges the public, government and other stakeholders to take appropriate action. Involve all types of media: print, television and radio."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.114,
+            0.802,
+            0.431,
+            0.817
+          ],
+          "content": "Practical ways of involving the media include:"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.116,
+            0.825,
+            0.351,
+            0.84
+          ],
+          "content": "\\* organizing press conferences;"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.116,
+            0.843,
+            0.423,
+            0.858
+          ],
+          "content": "\\* organizing radio or television talk-shows;"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.116,
+            0.862,
+            0.422,
+            0.877
+          ],
+          "content": "writing open letters in the printed media;"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.116,
+            0.88,
+            0.462,
+            0.896
+          ],
+          "content": "arranging for special newspaper supplements;"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.116,
+            0.9,
+            0.333,
+            0.914
+          ],
+          "content": "\\* featuring televised debates."
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.534,
+            0.083,
+            0.88,
+            0.147
+          ],
+          "level": 2,
+          "content": "STEP 7: ORGANIZE ACTIVITIES"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.532,
+            0.161,
+            0.913,
+            0.274
+          ],
+          "content": "All organizations and individuals intending to observe the World Day of Remembrance for Road Traffic Victims are encouraged to explore new activities or adapt those suggested here to their own aims and situations."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.533,
+            0.287,
+            0.917,
+            0.366
+          ],
+          "content": "The examples of previous activities, described in this section, illustrate what can be done. Though the activities are presented separately, they are complementary. Organizers are encouraged to plan for more than one activity, wherever possible."
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.552,
+            0.393,
+            0.938,
+            0.441
+          ],
+          "level": 2,
+          "content": "An example of different activities held on Remembrance Day 2004 by the Association of Self-Mobilized Citizens in Evora, Portugal"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.554,
+            0.453,
+            0.713,
+            0.467
+          ],
+          "level": 2,
+          "content": "Saturday 20.11.2004"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.553,
+            0.471,
+            0.74,
+            0.486
+          ],
+          "content": "22:00 Salesian Auditorium"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.554,
+            0.489,
+            0.691,
+            0.503
+          ],
+          "content": "Show / musical"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.554,
+            0.506,
+            0.893,
+            0.521
+          ],
+          "content": "Presentation of a DVD on road traffic crashes"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.554,
+            0.531,
+            0.701,
+            0.545
+          ],
+          "level": 2,
+          "content": "Sunday 21.11.2004"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.554,
+            0.549,
+            0.734,
+            0.563
+          ],
+          "content": "10:00 St. Vincent Church"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.554,
+            0.566,
+            0.901,
+            0.616
+          ],
+          "content": "Exhibition of work by pupils from all the district schools on the topic of road traffic crashes 10:30 Giraldo Square"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.554,
+            0.618,
+            0.937,
+            0.664
+          ],
+          "content": "Start of all-day memorial ceremony. Each visitor will place a stick in remembrance of a road crash victim – relative, friend, known or unknown victim"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.554,
+            0.671,
+            0.719,
+            0.686
+          ],
+          "content": "10:30 Évora Cathedral"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.554,
+            0.689,
+            0.69,
+            0.703
+          ],
+          "content": "Ringing of bells"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.554,
+            0.71,
+            0.713,
+            0.725
+          ],
+          "content": "10:30 1st May Square"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.554,
+            0.728,
+            0.923,
+            0.758
+          ],
+          "content": "Beginning of all-day display: overturn and sudden brake simulator"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.554,
+            0.765,
+            0.662,
+            0.779
+          ],
+          "content": "11:00 City Hall"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.554,
+            0.783,
+            0.693,
+            0.797
+          ],
+          "content": "Solemn session"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.555,
+            0.805,
+            0.707,
+            0.819
+          ],
+          "content": "12:30 Giraldo Square"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.554,
+            0.822,
+            0.727,
+            0.836
+          ],
+          "content": "Pigeons are released"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.555,
+            0.844,
+            0.662,
+            0.858
+          ],
+          "content": "15:00 City Hall"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.554,
+            0.861,
+            0.811,
+            0.876
+          ],
+          "content": "Session on road safety strategies"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.555,
+            0.883,
+            0.783,
+            0.898
+          ],
+          "content": "17:00 St. Vincent Church, Évora"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.554,
+            0.9,
+            0.797,
+            0.915
+          ],
+          "content": "Concert by the group Cantares"
+        },
+        {
+          "type": "page_number",
+          "bbox": [
+            0.117,
+            0.958,
+            0.136,
+            0.969
+          ],
+          "content": "10"
+        }
+      ]
+    },
+    {
+      "page_idx": 12,
+      "blocks": [
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.067,
+            0.104,
+            0.241,
+            0.12
+          ],
+          "level": 2,
+          "content": "Religious services"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.066,
+            0.127,
+            0.462,
+            0.205
+          ],
+          "content": "Religious services were the fi rst and have remained the most common way of commemorating the World Day of Remembrance for Road Traffic Victims. Religious services can be by and for single religions or for different faith communities. Humanist services can also be organized."
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.081,
+            0.23,
+            0.413,
+            0.245
+          ],
+          "level": 2,
+          "content": "South African inter-denominational service"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.079,
+            0.254,
+            0.446,
+            0.356
+          ],
+          "content": "In 1998, Drive Alive, a road safety and road traffic victim nongovernmental organization from South Africa, organized an inter-denominational service in the Standard Bank Arena in Johannesburg. Leaders of the major religions and the minister of transport were present. The Salvation Army brass band and six choirs performed music as part of this service."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.067,
+            0.39,
+            0.456,
+            0.437
+          ],
+          "content": "Even when events are held in a place of worship of a particular religion, people from all faiths and walks of life can participate in:"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.067,
+            0.444,
+            0.462,
+            0.475
+          ],
+          "content": "giving speeches that include statements of emotional support and advocacy;"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.067,
+            0.479,
+            0.226,
+            0.493
+          ],
+          "content": "reading scriptures;"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.067,
+            0.498,
+            0.445,
+            0.528
+          ],
+          "content": "reading out the names and ages of victims, written down by the bereaved and injured;"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.067,
+            0.532,
+            0.44,
+            0.562
+          ],
+          "content": "leading prayers for those killed and their bereaved families;"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.067,
+            0.567,
+            0.223,
+            0.581
+          ],
+          "content": "reading of poems;"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.067,
+            0.586,
+            0.353,
+            0.601
+          ],
+          "content": "holding a candle-light vigil for victims;"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.067,
+            0.605,
+            0.444,
+            0.636
+          ],
+          "content": "featuring and promoting the day in denominational newsletters that are distributed to congregations;"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.067,
+            0.64,
+            0.455,
+            0.686
+          ],
+          "content": "C) conducting sermons that address the issue of road traffic deaths and injuries, and that promote the day, during the entire week leading up to the actual day."
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.07,
+            0.707,
+            0.281,
+            0.91
+          ],
+          "content": "",
+          "captions": [
+            {
+              "bbox": [
+                0.068,
+                0.919,
+                0.335,
+                0.93
+              ],
+              "content": "Invitations to the Melbourne ceremony in 2005."
+            }
+          ],
+          "footnotes": [],
+          "image_source": "images/page_12_image_13.jpg"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.508,
+            0.105,
+            0.77,
+            0.12
+          ],
+          "level": 2,
+          "content": "Austrian Remembrance Day 2002"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.507,
+            0.13,
+            0.854,
+            0.202
+          ],
+          "content": "In 2002, the remembrance service held in Vienna, Austria, included religious leaders from different faiths. It was organized by Rotes Dreieck, the Austrian organization affi liated to the European Federation of Road Traffic Victims."
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.489,
+            0.214,
+            0.88,
+            0.384
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_12_image_17.jpg"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.506,
+            0.419,
+            0.816,
+            0.448
+          ],
+          "level": 2,
+          "content": "A remembrance ceremony for a victim in Lebanon"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.505,
+            0.451,
+            0.878,
+            0.669
+          ],
+          "content": "In 2005, Youth Association for Social Awareness, organized a remembrance ceremony in memory of Zeina Al Hauch, who passed away in a car crash one day after graduating from school. The ceremony, attended by over 200 parents, students and members of staff took place at Notre Dame De Jamhour School, the school that Zeina Al Hauch attended, in the city of Jamhour. The event started off by observing a minute of silence in remembrance of all road crash victims around the world. Remembrance statements to Zeina were given by her friends and her mother. YASA gave messages on safety. The event was used to launch Zeina Al Hauch Foundation, a humanitarian foundation."
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.489,
+            0.689,
+            0.88,
+            0.844
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_12_image_20.jpg"
+        },
+        {
+          "type": "footer",
+          "bbox": [
+            0.485,
+            0.957,
+            0.864,
+            0.97
+          ],
+          "content": "World Day of Remembrance for Road Traffic Victims: a guide for organizers"
+        },
+        {
+          "type": "page_number",
+          "bbox": [
+            0.868,
+            0.958,
+            0.885,
+            0.969
+          ],
+          "content": "11"
+        }
+      ]
+    },
+    {
+      "page_idx": 13,
+      "blocks": [
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.104,
+            0.08,
+            0.552,
+            0.121
+          ],
+          "level": 2,
+          "content": "EXAMPLES OF ADVOCACY MESSAGES IN A REMEMBRANCE DAY SERVICE"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.104,
+            0.133,
+            0.765,
+            0.25
+          ],
+          "content": "“It is precisely because the scale is increasing, that we must take urgent action. So far it has been largely left to the victims to bring road death and injury onto the agenda, but we are weakened by our tragedies and unsupported fi nancially, so it is a continuous struggle. This is not only unfair, it is also short-sighted and irresponsible towards the many potential future victims”."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.114,
+            0.254,
+            0.609,
+            0.271
+          ],
+          "content": "Source: speech by RoadPeace founder at the 2001 service in London."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.105,
+            0.289,
+            0.771,
+            0.407
+          ],
+          "content": "“This Sunday is the World Remembrance Day for Road Traffic Victims. I invoke the compassion of the Lord for all those who have tragically lost their lives on the road. I ask God to support the injured, often suffering for life, as well as their families, who help them in their trials. I call on the motorists for carefulness and responsibility, so that all drivers will always respect others”."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.115,
+            0.411,
+            0.432,
+            0.428
+          ],
+          "content": "Source: prayer by Pope John Paul II in 2001."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.114,
+            0.447,
+            0.622,
+            0.469
+          ],
+          "content": "**The third world war nobody bothered to declare**"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.112,
+            0.476,
+            0.779,
+            0.67
+          ],
+          "content": "Seventeen million dead, And counting. More than twice the number in the death-camps, Eighteen times the count in Korea. Seventeen Vietnams. A hundred and thirty times the kill at Hiroshima, Eight thousand five hundred Ulsters... The Hundred Years war in a week. The crusades in under thirty seconds. A humdrum holocaust...the third world war nobody bothered to declare."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.114,
+            0.673,
+            0.751,
+            0.721
+          ],
+          "content": "Source: excerpt from Autogeddon (1991) written by the British poet Heathcote Williams. The lines were cited in the 1997 press release for European Day of Remembrance for Road Traffic Victims."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.113,
+            0.741,
+            0.668,
+            0.914
+          ],
+          "content": ".Your children are not your children. They are the sons and daughters of Life’s longing for itself. They come through you but not from you, And though they are with you yet they belong not to you. You may give them your love but not your thoughts, For they have their own thoughts. You may house their bodies but not their souls, For their souls dwell in the house of tomorrow, Which you cannot visit, not even in your dreams.."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.114,
+            0.919,
+            0.616,
+            0.95
+          ],
+          "content": "Source: The Prophet, (1991) by the Lebanese philosopher Khalil Gibran. These lines were cited in ceremonies in South Africa and London."
+        }
+      ]
+    },
+    {
+      "page_idx": 14,
+      "blocks": [
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.067,
+            0.082,
+            0.17,
+            0.098
+          ],
+          "level": 2,
+          "content": "Memorials"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.065,
+            0.106,
+            0.466,
+            0.245
+          ],
+          "content": "Memorials can be both traditional physical sites – monuments, gardens, special buildings and statues – and Internet-based. Some of the nongovernmental organizations of road traffic victims have set up Internet memorials for people killed or injured in road traffic crashes, and have worked with authorities to get local or national memorials to road traffic victims erected in some countries. The following can be done on the occasion of World Day of Remembrance for Road Traffic Victims:"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.067,
+            0.252,
+            0.332,
+            0.267
+          ],
+          "content": "o launching or unveiling a memorial;"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.067,
+            0.271,
+            0.349,
+            0.286
+          ],
+          "content": "o planting a tree in a memorial garden;"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.067,
+            0.29,
+            0.436,
+            0.32
+          ],
+          "content": "o laying wreaths and placing other commemorative objects at a memorial;"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.067,
+            0.325,
+            0.424,
+            0.34
+          ],
+          "content": "o exhibiting photographs or flowers at memorials;"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.067,
+            0.344,
+            0.397,
+            0.359
+          ],
+          "content": "o inviting entries to Internet-based memorials."
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.082,
+            0.394,
+            0.302,
+            0.409
+          ],
+          "level": 2,
+          "content": "Lighting candles in Portugal"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.081,
+            0.412,
+            0.43,
+            0.537
+          ],
+          "content": "The Portuguese Association of Self-Mobilized Citizens launched Estrada Viva Liga contra o Trauma (Living Streets Coalition against Trauma) on remembrance day in 2004 and also set up a memorial dedicated to road traffic injury victims. Lighting candles was one of the events organized by one of the Estrada Viva organizations in Evora, Portugal, in 2004 (see cover photo)."
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.079,
+            0.555,
+            0.422,
+            0.584
+          ],
+          "level": 2,
+          "content": "Memorial gardens opened in Johannesburg, South Africa"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.078,
+            0.588,
+            0.451,
+            0.79
+          ],
+          "content": "On 21 November 2004, Drive Alive in collaboration with the World Health Organization and Johannesburg City Parks opened a memorial garden in Orange Farm Garden, a huge informal settlement. This was the fourth garden of remembrance opened by Drive Alive. The other three are Edison Park in Sunninghill, Rose Park in Lenasia and Mofolo Park in Soweto. Trees were donated by Johannesburg City Parks, and benches donated in memory of Drive Alive members were put in place. Memorial plaques are attached to the trees in memory of loved ones killed on South African roads, and to create awareness of road safety in South African communities."
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.071,
+            0.804,
+            0.325,
+            0.915
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_14_image_11.jpg"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.498,
+            0.09,
+            0.745,
+            0.104
+          ],
+          "level": 2,
+          "content": "Personal stories on the Internet"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.496,
+            0.109,
+            0.879,
+            0.202
+          ],
+          "content": "Salim and Salimah, an Oman-based nongovernmental organization with a mission to reduce unnecessary deaths and injuries to children as a result of road traffic crashes, set up a “personal stories” web page, where relatives can relate their stories. (www.salimandsalimah.org/personal.htm)."
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.49,
+            0.209,
+            0.815,
+            0.313
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_14_image_14.jpg"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.486,
+            0.35,
+            0.785,
+            0.366
+          ],
+          "level": 2,
+          "content": "Moments of silence and sounds"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.485,
+            0.373,
+            0.883,
+            0.558
+          ],
+          "content": "Observing a moment of silence is another way of remembering road crash victims. For example, in 2004, a one-minute silence was held throughout Argentina at noon on the World Day of Remembrance for Road Traffic Victims. In Spain, a one-minute silence is observed each year on the day in many parts of the country. Ringing of bells can be used in religious settings to draw attention to the gravity of the problem of road traffic injuries. Bells can be rung at a specific time or sounds on a sound system may suddenly be broken as a symbolic representation of a disaster – this was done in Portugal in 2005."
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.486,
+            0.578,
+            0.725,
+            0.594
+          ],
+          "level": 2,
+          "content": "Seminars and workshops"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.485,
+            0.601,
+            0.878,
+            0.725
+          ],
+          "content": "Seminars may be organized, in collaboration with academic institutions and other interested partners, to present research fi ndings or discuss any issues relating to road traffic injuries – trauma treatment, bereavement support, investigation of crashes, road risks, road safety measures, etc. They can be held before and during the World Day of Remembrance for Road Traffic Victims. Examples of topics covered in past seminars are:"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.486,
+            0.732,
+            0.789,
+            0.747
+          ],
+          "content": "Road safety strategies (Portugal, 2004);"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.486,
+            0.751,
+            0.831,
+            0.767
+          ],
+          "content": "War and RoadPeace (United Kingdom, 2004);"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.486,
+            0.77,
+            0.811,
+            0.785
+          ],
+          "content": "The day after a road crash (Greece, 2004);"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.486,
+            0.789,
+            0.814,
+            0.804
+          ],
+          "content": "Bereavement (Belgium, 2003, 2004, 2005);"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.486,
+            0.808,
+            0.86,
+            0.839
+          ],
+          "content": "Care for young road victims and bereaved siblings (Belgium, 2005)."
+        },
+        {
+          "type": "footer",
+          "bbox": [
+            0.485,
+            0.957,
+            0.864,
+            0.97
+          ],
+          "content": "World Day of Remembrance for Road Traffic Victims: a guide for organizers"
+        },
+        {
+          "type": "page_number",
+          "bbox": [
+            0.869,
+            0.958,
+            0.886,
+            0.969
+          ],
+          "content": "13"
+        }
+      ]
+    },
+    {
+      "page_idx": 15,
+      "blocks": [
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.116,
+            0.083,
+            0.343,
+            0.098
+          ],
+          "level": 2,
+          "content": "Exhibitions and displays"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.114,
+            0.106,
+            0.51,
+            0.23
+          ],
+          "content": "Exhibitions and displays can be held to highlight specific topics on road traffic deaths and injuries, and the situation of bereaved families. Exhibitions have the advantage that they can be held for longer periods, and so provide the chance to have a greater impact. In some cases, victim organizations have held exhibitions for several days and even a month. Below are examples of exhibitions and displays held in the past:"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.114,
+            0.236,
+            0.499,
+            0.251
+          ],
+          "content": "displaying hundreds of names of victims on boards;"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.115,
+            0.256,
+            0.488,
+            0.301
+          ],
+          "content": "presenting statistics on the number of road traffic deaths and giving time counts using an electronic death clock;"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.114,
+            0.305,
+            0.483,
+            0.335
+          ],
+          "content": "displaying images and objects (clothes, shoes) of road traffic victims;"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.114,
+            0.34,
+            0.511,
+            0.355
+          ],
+          "content": "displaying overhead electronic motorway traffic signs;"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.115,
+            0.36,
+            0.292,
+            0.374
+          ],
+          "content": "mounting silhouettes;"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.114,
+            0.379,
+            0.462,
+            0.394
+          ],
+          "content": "presenting exhibitions of paintings by children;"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.114,
+            0.397,
+            0.499,
+            0.428
+          ],
+          "content": "holding exhibitions of photographs of bereaved and injured, and of road traffic crash scenes."
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.131,
+            0.475,
+            0.397,
+            0.504
+          ],
+          "level": 2,
+          "content": "A display of 80-metre high images in London, England"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.13,
+            0.508,
+            0.495,
+            0.663
+          ],
+          "content": "In 2003, in the week leading up to Remembrance Day, RoadPeace organized a display of 80-metre high images of road victims, projected onto City Hall in London. In addition to photographs, statistics on the scale and nature of road crashes in London, in the United Kingdom, in Europe and worldwide were also projected, along with the RoadPeace “Remember me” plaque. The message “War on the roads” appeared between the figures, together with details of the RoadPeace web site."
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.549,
+            0.092,
+            0.743,
+            0.107
+          ],
+          "level": 2,
+          "content": "Display of pairs of shoes"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.547,
+            0.111,
+            0.927,
+            0.189
+          ],
+          "content": "RoadPeace and road safety officers they work with have often used displays of shoes to draw attention to this disaster – 300 pairs to show the monthly and 70 pairs the weekly number of road traffic deaths in the United Kingdom (see photo on page 5)."
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.536,
+            0.234,
+            0.778,
+            0.25
+          ],
+          "level": 2,
+          "content": "Marches and processions"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.534,
+            0.257,
+            0.908,
+            0.351
+          ],
+          "content": "Marches and processions could be part of other activities: speeches, open-air gatherings, laying of fl owers at memorial sites, visits or stops at hospitals or homes of the bereaved, and so on. Here are some examples of marches and processions held by road victim organizations in recent years:"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.535,
+            0.357,
+            0.927,
+            0.419
+          ],
+          "content": "a “March in white” of young people, to represent those killed and injured on the roads in Luxembourg, organized by the Association Nationale des Victimes de la Route, 2004 (see photo opposite);"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.536,
+            0.423,
+            0.93,
+            0.453
+          ],
+          "content": "a march to a cemetery in Rome, Italy, organized by Associazione Italiana delle Vittime della Strada, 2005;"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.536,
+            0.457,
+            0.926,
+            0.503
+          ],
+          "content": "a procession through Buenos Aires in Argentina with placards and candles, organized by Familiares y Victimas de Accidentes de Transito, 2004;"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.535,
+            0.507,
+            0.903,
+            0.568
+          ],
+          "content": "a procession that included the release of pigeons as a sign of remembrance in a square in Evora, Portugal, 2004, organized by the Associação de Cidadãos Auto-Mobilizados."
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.119,
+            0.687,
+            0.385,
+            0.813
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_15_image_19.jpg"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.402,
+            0.726,
+            0.578,
+            0.881
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_15_image_20.jpg"
+        },
+        {
+          "type": "page_number",
+          "bbox": [
+            0.117,
+            0.958,
+            0.136,
+            0.969
+          ],
+          "content": "14"
+        }
+      ]
+    },
+    {
+      "page_idx": 16,
+      "blocks": [
+        {
+          "type": "text",
+          "bbox": [
+            0.884,
+            0.014,
+            0.899,
+            0.109
+          ],
+          "content": "Photo: ©Charles Caratini"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.071,
+            0.0,
+            0.881,
+            0.39
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [
+            {
+              "bbox": [
+                0.518,
+                0.401,
+                0.875,
+                0.439
+              ],
+              "content": "54 people marched dressed in white through the streets of the city of Luxemburg in 2004 to demonstrate that 54 people were killed on the streets of this small country in one year."
+            }
+          ],
+          "image_source": "images/page_16_image_1.jpg"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.067,
+            0.422,
+            0.258,
+            0.438
+          ],
+          "level": 2,
+          "content": "Concerts and music"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.065,
+            0.445,
+            0.459,
+            0.632
+          ],
+          "content": "Concerts can be held to mark the day and may be dedicated to a specific victim or all road crash victims. A concert can be performed by one choir or band or be a major concert with many musicians. Concerts can be held in prestigious venues. Speeches would normally refer to the day and be delivered by invited dignitaries. Sometimes music is specially composed for the day. This was the case for Remembrance Day in the United Kingdom, where three international musicians produced a CD entitled Remember me. Among the compositions was Song for Athene, composed by John Tavener in memory of a young cycling victim – Athene Hariades."
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.086,
+            0.666,
+            0.307,
+            0.681
+          ],
+          "level": 2,
+          "content": "Concert in London, England"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.084,
+            0.684,
+            0.439,
+            0.826
+          ],
+          "content": "A concert was held in London, England, on 26 November 2004 at the renowned Wigmore Hall in memory of 18 year old Christopher Gray, tragically killed in a road crash, and all other road crash victims. The concert was organized by RoadPeace and was attended by, among others, the road safety ambassador for London’s Mayor, a WHO representative and a diplomat from the French Embassy."
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.519,
+            0.503,
+            0.882,
+            0.866
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [
+            {
+              "bbox": [
+                0.519,
+                0.875,
+                0.883,
+                0.9
+              ],
+              "content": "The programme for the 2004 memorial concert held at Wigmore Hall, London, UK."
+            }
+          ],
+          "image_source": "images/page_16_image_7.jpg"
+        },
+        {
+          "type": "footer",
+          "bbox": [
+            0.485,
+            0.957,
+            0.864,
+            0.971
+          ],
+          "content": "World Day of Remembrance for Road Traffic Victims: a guide for organizers"
+        },
+        {
+          "type": "page_number",
+          "bbox": [
+            0.869,
+            0.958,
+            0.886,
+            0.969
+          ],
+          "content": "15"
+        }
+      ]
+    },
+    {
+      "page_idx": 17,
+      "blocks": [
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.115,
+            0.103,
+            0.387,
+            0.12
+          ],
+          "level": 2,
+          "content": "Dissemination of information"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.114,
+            0.127,
+            0.456,
+            0.158
+          ],
+          "content": "On the day, and during the week leading up to it, information can be disseminated by:"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.114,
+            0.165,
+            0.497,
+            0.211
+          ],
+          "content": "O issuing press releases with information on the scale of the road traffic injury problem and its impact on families and society;"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.114,
+            0.215,
+            0.475,
+            0.23
+          ],
+          "content": "distributing transcripts of testimonies by victims;"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.114,
+            0.234,
+            0.463,
+            0.249
+          ],
+          "content": "showing road safety documentaries and fi lms;"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.114,
+            0.254,
+            0.489,
+            0.269
+          ],
+          "content": "distributing calendars, with road safety messages;"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.114,
+            0.273,
+            0.35,
+            0.287
+          ],
+          "content": "radio or television talk-shows;"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.114,
+            0.292,
+            0.411,
+            0.307
+          ],
+          "content": "distributing learning packs for children;"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.113,
+            0.31,
+            0.495,
+            0.361
+          ],
+          "content": "writing open letters in the local and national press. All types of media should be involved – print, television and radio."
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.115,
+            0.38,
+            0.244,
+            0.396
+          ],
+          "level": 2,
+          "content": "Competitions"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.113,
+            0.404,
+            0.506,
+            0.59
+          ],
+          "content": "Poster or essay competitions can be organized for schoolchildren and young people. Topics need to be selected and instructions given to potential participants. The criteria for evaluating the essays need to be developed and applied. Results of the evaluation should be communicated to all entrants. The winning posters and essays may be given prizes. They may be shown or read at religious services or seminars organized for the World Day of Remembrance for Road Traffic Victims. The challenge for the organizers is to ensure that a competitive spirit does not get in the way of promoting partnership and collaboration."
+        },
+        {
+          "type": "doc_title",
+          "bbox": [
+            0.534,
+            0.083,
+            0.92,
+            0.147
+          ],
+          "level": 1,
+          "content": "STEP 8: EVALUATE THE PROCESS"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.532,
+            0.161,
+            0.917,
+            0.236
+          ],
+          "content": "An evaluation of the process leading to the World Day of Remembrance for Road Traffic Victims, and of the results of the activities of the day, is important for:"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.533,
+            0.249,
+            0.865,
+            0.264
+          ],
+          "content": "determining if the objectives were achieved;"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.534,
+            0.268,
+            0.876,
+            0.298
+          ],
+          "content": "highlighting strengths and opportunities to be explored;"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.534,
+            0.303,
+            0.8,
+            0.318
+          ],
+          "content": "indicating mistakes to be avoided;"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.534,
+            0.322,
+            0.927,
+            0.368
+          ],
+          "content": "determining how the activities helped in sustaining or strengthening road safety work in the country or city or community;"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.534,
+            0.372,
+            0.842,
+            0.387
+          ],
+          "content": "providing information for future planning;"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.534,
+            0.391,
+            0.914,
+            0.407
+          ],
+          "content": "identifying issues to follow up in the months ahead."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.533,
+            0.409,
+            0.913,
+            0.535
+          ],
+          "content": "Organizers are encouraged to conduct an evaluation soon after the day. A sample evaluation form has been prepared (Annex 2) for organizers to use. They should modify it to suit their own context. Organizers are urged to keep a record of what they have done for future information and use, including lists of activities and sponsors, timetables and examples of invitations, programmes, press releases and press cuttings."
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.07,
+            0.614,
+            0.512,
+            0.829
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [
+            {
+              "bbox": [
+                0.07,
+                0.838,
+                0.36,
+                0.85
+              ],
+              "content": "Children’s road safety picture competition in Egypt"
+            },
+            {
+              "bbox": [
+                0.513,
+                0.616,
+                0.526,
+                0.693
+              ],
+              "content": "© Abdullah Hameed"
+            }
+          ],
+          "image_source": "images/page_17_image_20.jpg"
+        },
+        {
+          "type": "page_number",
+          "bbox": [
+            0.117,
+            0.958,
+            0.136,
+            0.97
+          ],
+          "content": "16"
+        }
+      ]
+    },
+    {
+      "page_idx": 18,
+      "blocks": [
+        {
+          "type": "text",
+          "bbox": [
+            0.064,
+            0.074,
+            0.601,
+            0.28
+          ],
+          "content": "The World Day of Remembrance for Road Traffic Victims presents an annual opportunity to remember the many millions of people killed in road traffic crashes worldwide, and draw attention to the devastating effect of bereavement and injury on victims, victims’ families and society. This guide suggests ways of participating in the organization and commemoration of this special day."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.068,
+            0.339,
+            0.384,
+            0.375
+          ],
+          "content": "**CONCLUSION**"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.065,
+            0.416,
+            0.466,
+            0.509
+          ],
+          "content": "It is our hope that the recognition and endorsement by the United Nations General Assembly of this day as a global remembrance day, will help bring about worldwide awareness of the increasing problem of road traffic crashes, their serious consequences and the urgent need for action."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.065,
+            0.515,
+            0.451,
+            0.626
+          ],
+          "content": "The remembrance day will promote the sharing of knowledge, and a greater commitment to road safety. We hope that collaboration between all relevant stakeholders and partners will lead to better care and support for victims, a reduction in the number of future victims, and improvement in road safety globally, regionally, nationally and locally."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.484,
+            0.416,
+            0.887,
+            0.569
+          ],
+          "content": "We look forward to the participation of countries throughout the world in commemorating the World Day of Remembrance for Road Traffic Victims. If this happens, it will represent a lasting memorial to all those killed and injured, and to the courage, endurance and generosity of victims, survivors and affected families."
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.07,
+            0.657,
+            0.492,
+            0.862
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_18_image_5.jpg"
+        },
+        {
+          "type": "footer",
+          "bbox": [
+            0.485,
+            0.957,
+            0.864,
+            0.971
+          ],
+          "content": "World Day of Remembrance for Road Traffic Victims: a guide for organizers"
+        },
+        {
+          "type": "page_number",
+          "bbox": [
+            0.868,
+            0.958,
+            0.886,
+            0.969
+          ],
+          "content": "17"
+        }
+      ]
+    },
+    {
+      "page_idx": 19,
+      "blocks": [
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.117,
+            0.082,
+            0.326,
+            0.108
+          ],
+          "level": 2,
+          "content": "REFERENCES"
+        },
+        {
+          "type": "ref_text",
+          "bbox": [
+            0.117,
+            0.12,
+            0.63,
+            0.133
+          ],
+          "content": "1. Haegi M. A new deal for road crash victims. British Medical Journal, 2002, 324:1110."
+        },
+        {
+          "type": "ref_text",
+          "bbox": [
+            0.116,
+            0.139,
+            0.59,
+            0.152
+          ],
+          "content": "2. Browning R. Where are the protests. British Medical Journal, 2002, 324:1165."
+        },
+        {
+          "type": "ref_text",
+          "bbox": [
+            0.116,
+            0.158,
+            0.589,
+            0.171
+          ],
+          "content": "3. RoadPeace. Road crash not road accident. Briefi ng sheet. RoadPeace, 2006."
+        },
+        {
+          "type": "ref_text",
+          "bbox": [
+            0.116,
+            0.177,
+            0.768,
+            0.19
+          ],
+          "content": "4. RoadPeace. A road death is not a normal death; aggravated bereavement. Briefi ng sheet. RoadPeace, 2006."
+        },
+        {
+          "type": "ref_text",
+          "bbox": [
+            0.116,
+            0.196,
+            0.733,
+            0.209
+          ],
+          "content": "5. Peden M et al. World report on road traffic injury prevention. Geneva, World Health Organization, 2004."
+        },
+        {
+          "type": "ref_text",
+          "bbox": [
+            0.116,
+            0.215,
+            0.92,
+            0.24
+          ],
+          "content": "6. Aeron-Thomas et al. The involvement and impact of road crashes on the poor: Bangladesh and India case studies. Unpublished project report. Transport Research Laboratory, 2004 (PPR 010)."
+        },
+        {
+          "type": "ref_text",
+          "bbox": [
+            0.117,
+            0.246,
+            0.924,
+            0.271
+          ],
+          "content": "7. Commission for Global Road Safety. Make roads safe: a new priority for sustainable development. London, Commission for Global Road Safety, 2006."
+        },
+        {
+          "type": "ref_text",
+          "bbox": [
+            0.117,
+            0.277,
+            0.921,
+            0.301
+          ],
+          "content": "8. Adams J. What kills you matters – not numbers. Social Affairs Unit, 2005 (http://www.socialaffairsunit.org.uk/blog/archives/000512.php,accessed 29 June 2006)."
+        },
+        {
+          "type": "ref_text",
+          "bbox": [
+            0.117,
+            0.308,
+            0.925,
+            0.344
+          ],
+          "content": "9. Haegi M, Chaudhry B, Barry J. Impact of death and injury. Research into the principal causes of the decline in quality of life and living standards suffered by road crash victims and victim families. Proposals for Improvements. Geneva, Fédération Européenne des Victimes de la Route, 1997."
+        },
+        {
+          "type": "ref_text",
+          "bbox": [
+            0.118,
+            0.35,
+            0.917,
+            0.364
+          ],
+          "content": "10. RoadPeace. RoadPeace’s Day of Remembrance for Road Traffic Victims is adopted by the United Nations. SafetyFirst, 2006, 23: 4–6."
+        },
+        {
+          "type": "ref_text",
+          "bbox": [
+            0.118,
+            0.369,
+            0.847,
+            0.394
+          ],
+          "content": "11. Remembrance Sunday. London, Royal British Legion, 2006 (http://www.britishlegion.org.uk/index.cfm?asset\\_id=508933,accessed 10 August 2006)."
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.116,
+            0.425,
+            0.255,
+            0.45
+          ],
+          "level": 2,
+          "content": "ANNEX 1"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.116,
+            0.465,
+            0.549,
+            0.479
+          ],
+          "content": "Selected nongovernmental organizations of road crash victims"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.116,
+            0.486,
+            0.346,
+            0.499
+          ],
+          "level": 2,
+          "content": "Nongovernmental organization"
+        },
+        {
+          "type": "table",
+          "bbox": [
+            0.115,
+            0.49,
+            0.93,
+            0.799
+          ],
+          "content": "| Nongovernmental organization | Web address |\n| --- | --- |\n| Associação de Cidadãos Auto-Mobilizados, Portugal | www.aca-m.org |\n| Association for Safe International Road Travel, United States of America | www.asirt.org |\n| Association nationale des Victimes de la Route, Luxembourg | www.avr.lu |\n| Associazione Familiari e Vittime della Strada, Italy | www.vittimestrada.org |\n| Dignitas, Germany | www.dignitas-ev.de |\n| Drive Alive, South Africa | www.drivealive.org.za |\n| European Federation of Road Traffi c Victims, Switzerland | www.fevr.org |\n| Familiares y Victimas de Accidentes di Transito, Argentina | www.favat.org.ar |\n| Hellenic Association for Road Traffi c Victim Support, Greece | www.efthita.org |\n| Ligue contre la Violence Routiere, France | www.violenceroutiere.org |\n| Parents d'Enfants Victimes de la Route, Belgium | www.pevr.be |\n| Prevention de Accidentes de Trafi co, Spain | www.pat-apat.org |\n| RoadCross, Switzerland | www.roadcross.ch |\n| RoadPeace, United Kingdom | www.roadpeace.org |\n| Salim and Salimah, Oman | www.salimandsalimah.org/personal.htm |\n| STOP- ACCIDENTES, Spain | www.stopaccidentes.org |\n| Vereniging Verkeersslachtoffers, Netherlands | www.verkeersslachtoffers.nl |\n| Youth Association for Social Awareness, Lebanon | www.yasalebanon.com |",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_19_table_15.jpg"
+        },
+        {
+          "type": "page_number",
+          "bbox": [
+            0.117,
+            0.958,
+            0.136,
+            0.969
+          ],
+          "content": "18"
+        }
+      ]
+    },
+    {
+      "page_idx": 20,
+      "blocks": [
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.067,
+            0.082,
+            0.21,
+            0.108
+          ],
+          "level": 2,
+          "content": "ANNEX 2"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.067,
+            0.128,
+            0.291,
+            0.144
+          ],
+          "level": 2,
+          "content": "Sample evaluation form"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.065,
+            0.15,
+            0.866,
+            0.183
+          ],
+          "content": "Use this form to evaluate the process and outcome of activities you planned for the World Day of Remembrance for Road Traffic Victims. This evaluation is for your own use and not meant to be sent to WHO."
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.068,
+            0.195,
+            0.303,
+            0.209
+          ],
+          "level": 2,
+          "content": "1 Administrative information"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.068,
+            0.214,
+            0.226,
+            0.228
+          ],
+          "content": "Name of organization:"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.068,
+            0.236,
+            0.132,
+            0.251
+          ],
+          "content": "Country:"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.497,
+            0.236,
+            0.532,
+            0.251
+          ],
+          "content": "City:"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.068,
+            0.259,
+            0.109,
+            0.273
+          ],
+          "content": "Year:"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.067,
+            0.29,
+            0.191,
+            0.305
+          ],
+          "level": 2,
+          "content": "2 Preparation"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.065,
+            0.309,
+            0.817,
+            0.34
+          ],
+          "content": "How adequate did you plan for the day? Review how well you organized activities, noting your strengths and weaknesses, and identifying what needs to be improved in future."
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.067,
+            0.468,
+            0.172,
+            0.483
+          ],
+          "level": 2,
+          "content": "3 Activities"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.066,
+            0.487,
+            0.866,
+            0.519
+          ],
+          "content": "(a) Briefly describe the activities that were conducted. Include the following details: type of activity, specific audience for which it was organized, number of people who attended, duration of event."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.066,
+            0.641,
+            0.724,
+            0.658
+          ],
+          "content": "(b) Briefly describe the impact the event had on the audience and in your community or setting."
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.067,
+            0.756,
+            0.178,
+            0.771
+          ],
+          "level": 2,
+          "content": "4 Follow-up"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.066,
+            0.774,
+            0.592,
+            0.791
+          ],
+          "content": "What plans do you have to follow-up on the activities that were conducted?"
+        },
+        {
+          "type": "footer",
+          "bbox": [
+            0.485,
+            0.957,
+            0.864,
+            0.971
+          ],
+          "content": "World Day of Remembrance for Road Traffic Victims: a guide for organizers"
+        },
+        {
+          "type": "page_number",
+          "bbox": [
+            0.868,
+            0.958,
+            0.886,
+            0.969
+          ],
+          "content": "19"
+        }
+      ]
+    },
+    {
+      "page_idx": 21,
+      "blocks": [
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.115,
+            0.082,
+            0.287,
+            0.098
+          ],
+          "level": 2,
+          "content": "Provide feedback"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.113,
+            0.106,
+            0.48,
+            0.169
+          ],
+          "content": "We have tried to make this guide easy to follow, but we know that there is always room for improvement. We would appreciate your comments and suggestions. In particular:"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.114,
+            0.174,
+            0.425,
+            0.206
+          ],
+          "content": "Did the guide give you ideas or help with organizing a remembrance day?"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.114,
+            0.209,
+            0.48,
+            0.24
+          ],
+          "content": "Is the guide easy to understand, or are parts of it difficult or confusing?"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.114,
+            0.244,
+            0.442,
+            0.275
+          ],
+          "content": "Are there ways in which the guide could be improved in the future?"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.114,
+            0.305,
+            0.325,
+            0.321
+          ],
+          "level": 2,
+          "content": "You can contact us at:"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.114,
+            0.328,
+            0.323,
+            0.343
+          ],
+          "level": 2,
+          "content": "World Health Organization"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.114,
+            0.344,
+            0.443,
+            0.453
+          ],
+          "content": "Department of Injuries and Violence Prevention 20 Avenue Appia Geneva 27 CH-1211 Switzerland E-mail: traffic@who.int Fax: +41 22 791 4332 www.who.int/injuries\\_violence\\_prevention"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.115,
+            0.462,
+            0.211,
+            0.476
+          ],
+          "level": 2,
+          "content": "RoadPeace"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.114,
+            0.478,
+            0.362,
+            0.602
+          ],
+          "content": "PO Box 2579 London NW10 3PW United Kingdom E-mail: info@roadpeace.org Fax: +44 20 8838 5103 www.roadpeace.org www.worlddayofremembrance.org"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.115,
+            0.611,
+            0.458,
+            0.626
+          ],
+          "level": 2,
+          "content": "European Federation of Road Traffic Victims"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.116,
+            0.626,
+            0.227,
+            0.641
+          ],
+          "content": "PO Box 53318"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.115,
+            0.641,
+            0.261,
+            0.657
+          ],
+          "content": "London NW10 3WT"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.116,
+            0.657,
+            0.236,
+            0.672
+          ],
+          "content": "United Kingdom"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.115,
+            0.673,
+            0.302,
+            0.688
+          ],
+          "content": "E-mail: president@fevr.org"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.115,
+            0.688,
+            0.294,
+            0.703
+          ],
+          "content": "Fax: + 44-20-8964 1800"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.114,
+            0.704,
+            0.214,
+            0.719
+          ],
+          "content": "www.fevr.org"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.537,
+            0.083,
+            0.887,
+            0.277
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [
+            {
+              "bbox": [
+                0.534,
+                0.287,
+                0.91,
+                0.332
+              ],
+              "content": "Home Office Minister Baroness Scotland (middle) laid flowers at the Liverpool memorial to road victims, which was launched on the morning of World Remembrance Day in 2005 by Liverpool City Council in collaboration with RoadPeace."
+            }
+          ],
+          "image_source": "images/page_21_image_17.jpg"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.537,
+            0.367,
+            0.895,
+            0.543
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [
+            {
+              "bbox": [
+                0.534,
+                0.552,
+                0.879,
+                0.587
+              ],
+              "content": "Remembrance day ceremony in Luxembourg is regularly attended by dignitaries, like this one in 2002, where Princess Sibilla and Prince Guillaume, himself a victim, were present."
+            }
+          ],
+          "image_source": "images/page_21_image_19.jpg"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.114,
+            0.753,
+            0.663,
+            0.783
+          ],
+          "content": "This document may be downloaded from www.who.int/violence\\_injury\\_prevention/publications/road\\_traffic/en/index.html"
+        },
+        {
+          "type": "page_number",
+          "bbox": [
+            0.116,
+            0.958,
+            0.136,
+            0.969
+          ],
+          "content": "20"
+        }
+      ]
+    },
+    {
+      "page_idx": 22,
+      "blocks": []
+    },
+    {
+      "page_idx": 23,
+      "blocks": [
+        {
+          "type": "text",
+          "bbox": [
+            0.079,
+            0.07,
+            0.498,
+            0.138
+          ],
+          "content": "The aim of a common Day of Remembrance is to offer solidarity and friendship to our fellow bereaved, draw attention to the devastation caused by road danger and call for an end to the carnage."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.08,
+            0.14,
+            0.472,
+            0.171
+          ],
+          "content": "**Brigitte Chaudhry,** Founder RoadPeace, UK, and President, European Federation of Road Traffic Victims"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.079,
+            0.184,
+            0.497,
+            0.301
+          ],
+          "content": "Modern societies tolerate enormous numbers of victims of wholly preventable technical risks. Manslaughter and injury touch on the ethical basis of any religion, and the Day of Remembrance offers religious authorities the chance to remind us of our violated brothers and sisters, and our duty to support their Day."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.079,
+            0.304,
+            0.486,
+            0.319
+          ],
+          "content": "**Rolf Strassfeld,** Board Member, RoadCross, Switzerland"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.079,
+            0.332,
+            0.484,
+            0.414
+          ],
+          "content": "In South Africa, with the fourth worst road crash record in the world and hardly a family not affected, we need to devote one day each year to remember those who lost their lives on our roads and families whose child or breadwinner were killed."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.079,
+            0.417,
+            0.43,
+            0.447
+          ],
+          "content": "**Moira Winslow,** Founder and President, Drive Alive, South Africa"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.079,
+            0.461,
+            0.503,
+            0.546
+          ],
+          "content": "Close relatives are given the opportunity to express their grief for the loss of their loved ones and to talk about them. Others are reminded to honour these people by promising to behave correctly on the road in order to prevent future tragedies."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.079,
+            0.549,
+            0.44,
+            0.579
+          ],
+          "content": "**Charalampos Katoglou,** Board Member, Hellenic Association for Road Traffic Victim Support, Greece"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.079,
+            0.593,
+            0.504,
+            0.73
+          ],
+          "content": "A radio announcement: “Good news, the road is clear after a serious crash.” But what happens to the victims, their families? Again names added to the long list of those affected, destroyed families, people who suffer... we remember them all on World Day and commit to a culture of road safety, respect, and responsibility towards every road user. **Angelika Oidtman,** Founder & President, Dignitas, Germany"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.079,
+            0.74,
+            0.503,
+            0.794
+          ],
+          "content": "This day is important because lack of information about this catastrophe provokes social indifference. **Jeanne Picard,** Vice President, STOP-ACCIDENTES, Spain"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.525,
+            0.07,
+            0.944,
+            0.152
+          ],
+          "content": "The Remembrance Day creates a link between all victims. Other people prefer that one should forget, but that is worse. Such a commemoration is very important to families, who need to speak of their tragedy, light candles, celebrate a ritual..."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.526,
+            0.154,
+            0.914,
+            0.186
+          ],
+          "content": "**Jeannot Mersch,** President, Association nationale des Victimes de la Route, Luxembourg"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.525,
+            0.195,
+            0.954,
+            0.358
+          ],
+          "content": "The conspiracy of silence over deaths on the roads is part of a collective victimization, and of corruption of the memory. This is why we believe that remembering the fallen and talking about them – with pain, with sadness, with love – is more than an individual therapy; it is collective prophylaxis. That is why we remember those lost lives, and we evoke the names of real people, who deserved to be alive today, to have fulfi lled their dreams, instead of having been extinguished, prematurely and violently."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.525,
+            0.359,
+            0.945,
+            0.39
+          ],
+          "content": "**Manuel Joao Ramos,** Founder and President, Associação de Cidadãos Auto-Mobilizados, Portugal"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.525,
+            0.402,
+            0.924,
+            0.484
+          ],
+          "content": "This day is important as comfort to the bereaved, who seem forgotten by the justice system, the authorities and modern society, and also to raise awareness of this wholly preventable worldwide disaster."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.526,
+            0.487,
+            0.938,
+            0.519
+          ],
+          "content": "**Anne-Lise Cloetta,** International Relations, Prevención de (Accidentes) de Tráfico, Spain"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.525,
+            0.531,
+            0.934,
+            0.663
+          ],
+          "content": "The number of people killed and injured on the roads represents by far the largest of all humanmade disasters. The Remembrance Day makes clear to society that this toll is totally unacceptable – both in respect of human misery and economic cost; it also offers the opportunity to share the loss with others, which may help in the process of accepting it."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.526,
+            0.666,
+            0.861,
+            0.696
+          ],
+          "content": "**Hans van Maanen,** Board Member, Vereniging Verkeersslachtoffers, Netherlands"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.526,
+            0.709,
+            0.945,
+            0.759
+          ],
+          "content": "Road victims, like other victims, also need a special day, when they feel that they are not alone and that their suffering is considered by the community."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.526,
+            0.761,
+            0.948,
+            0.793
+          ],
+          "content": "**Jacques Duhayon,** Board Member, Association de Parents pour la Protection des Enfants sur la Route, Belgium"
+        },
+        {
+          "type": "footer",
+          "bbox": [
+            0.08,
+            0.871,
+            0.193,
+            0.882
+          ],
+          "content": "ISBN 9241594527"
+        },
+        {
+          "type": "footer",
+          "bbox": [
+            0.083,
+            0.883,
+            0.209,
+            0.952
+          ],
+          "content": "5789241694522"
+        },
+        {
+          "type": "footer",
+          "bbox": [
+            0.46,
+            0.915,
+            0.665,
+            0.963
+          ],
+          "content": "World Health Organization"
+        },
+        {
+          "type": "footer",
+          "bbox": [
+            0.707,
+            0.925,
+            0.81,
+            0.959
+          ],
+          "content": "FEVR"
+        },
+        {
+          "type": "footer",
+          "bbox": [
+            0.858,
+            0.916,
+            0.944,
+            0.967
+          ],
+          "content": "G 一"
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "file_suffix": "pdf",
+    "producer": {
+      "name": "mineru",
+      "version": "4.4.3"
+    },
+    "document": {
+      "title": "40793_OMS-co.indd",
+      "authors": [
+        "Claude DUCHENE"
+      ],
+      "created_at": "2007-02-08T09:18:16Z",
+      "modified_at": "2007-02-15T16:53:24+01:00",
+      "creator_application": "InDesign: pictwpstops filter 1.0",
+      "producer_application": "Brisque Normalizer 4.1",
+      "page_count": 24,
+      "page_count_kind": "physical"
+    }
+  },
+  "extensions": {
+    "mineru": {
+      "tier": "standard",
+      "parse_mode": "txt"
+    },
+    "docvortex_layout": {
+      "version": 1,
+      "pages": [
+        {
+          "page_idx": 0,
+          "width_pt": 595,
+          "height_pt": 842
+        },
+        {
+          "page_idx": 1,
+          "width_pt": 595,
+          "height_pt": 842
+        },
+        {
+          "page_idx": 2,
+          "width_pt": 595,
+          "height_pt": 842
+        },
+        {
+          "page_idx": 3,
+          "width_pt": 595,
+          "height_pt": 842
+        },
+        {
+          "page_idx": 4,
+          "width_pt": 595,
+          "height_pt": 842
+        },
+        {
+          "page_idx": 5,
+          "width_pt": 595,
+          "height_pt": 842
+        },
+        {
+          "page_idx": 6,
+          "width_pt": 595,
+          "height_pt": 842
+        },
+        {
+          "page_idx": 7,
+          "width_pt": 595,
+          "height_pt": 842
+        },
+        {
+          "page_idx": 8,
+          "width_pt": 595,
+          "height_pt": 842
+        },
+        {
+          "page_idx": 9,
+          "width_pt": 595,
+          "height_pt": 842
+        },
+        {
+          "page_idx": 10,
+          "width_pt": 595,
+          "height_pt": 842
+        },
+        {
+          "page_idx": 11,
+          "width_pt": 595,
+          "height_pt": 842
+        },
+        {
+          "page_idx": 12,
+          "width_pt": 595,
+          "height_pt": 842
+        },
+        {
+          "page_idx": 13,
+          "width_pt": 595,
+          "height_pt": 842
+        },
+        {
+          "page_idx": 14,
+          "width_pt": 595,
+          "height_pt": 842
+        },
+        {
+          "page_idx": 15,
+          "width_pt": 595,
+          "height_pt": 842
+        },
+        {
+          "page_idx": 16,
+          "width_pt": 595,
+          "height_pt": 842
+        },
+        {
+          "page_idx": 17,
+          "width_pt": 595,
+          "height_pt": 842
+        },
+        {
+          "page_idx": 18,
+          "width_pt": 595,
+          "height_pt": 842
+        },
+        {
+          "page_idx": 19,
+          "width_pt": 595,
+          "height_pt": 842
+        },
+        {
+          "page_idx": 20,
+          "width_pt": 595,
+          "height_pt": 842
+        },
+        {
+          "page_idx": 21,
+          "width_pt": 595,
+          "height_pt": 842
+        },
+        {
+          "page_idx": 22,
+          "width_pt": 595,
+          "height_pt": 842
+        },
+        {
+          "page_idx": 23,
+          "width_pt": 595,
+          "height_pt": 842
+        }
+      ]
+    }
+  },
+  "is_full_document": true
+}

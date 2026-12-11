@@ -1,0 +1,3383 @@
+{
+  "metadata": {
+    "file_suffix": "pdf",
+    "producer": {
+      "name": "mineru",
+      "version": "4.4.3"
+    },
+    "document": {
+      "title": "Campus Fire Fatalities in Residential Buildings (2000-2015)",
+      "authors": [
+        "U.S. Fire Administration"
+      ],
+      "languages": [
+        "en"
+      ],
+      "created_at": "2015-11-06T13:26:10-05:00",
+      "modified_at": "2015-11-06T13:39:31-05:00",
+      "creator_application": "Adobe InDesign CS6 (Windows)",
+      "producer_application": "Adobe PDF Library 10.0.1",
+      "page_count": 12,
+      "page_count_kind": "physical"
+    }
+  },
+  "extensions": {
+    "mineru": {
+      "tier": "standard",
+      "parse_mode": "txt"
+    },
+    "docvortex_layout": {
+      "version": 1,
+      "pages": [
+        {
+          "page_idx": 0,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 1,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 2,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 3,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 4,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 5,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 6,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 7,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 8,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 9,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 10,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 11,
+          "width_pt": 612,
+          "height_pt": 792
+        }
+      ]
+    }
+  },
+  "pages": [
+    {
+      "page_idx": 0,
+      "blocks": [
+        {
+          "type": "image",
+          "index": 0,
+          "bbox": [
+            0.0,
+            0.494,
+            1.0,
+            1.0
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 0,
+              "bbox": [
+                0.0,
+                0.494,
+                1.0,
+                1.0
+              ],
+              "image_path": "images/page_0_image_0.jpg",
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.055,
+            0.041,
+            0.327,
+            0.068
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "U.S. Fire Administration",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "doc_title",
+          "index": 2,
+          "bbox": [
+            0.055,
+            0.092,
+            0.846,
+            0.287
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Campus Fire Fatalities in Residential Buildings (2000-2015)"
+            }
+          ],
+          "level": 1
+        },
+        {
+          "type": "image",
+          "index": 3,
+          "bbox": [
+            0.056,
+            0.39,
+            0.14,
+            0.453
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 3,
+              "bbox": [
+                0.056,
+                0.39,
+                0.14,
+                0.453
+              ],
+              "image_path": "images/page_0_image_3.jpg",
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.147,
+            0.404,
+            0.292,
+            0.443
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "FEMA"
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 5,
+          "bbox": [
+            0.878,
+            0.389,
+            0.935,
+            0.451
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 5,
+              "bbox": [
+                0.878,
+                0.389,
+                0.935,
+                0.451
+              ],
+              "image_path": "images/page_0_image_5.jpg",
+              "content": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 1,
+      "blocks": [
+        {
+          "type": "header",
+          "index": 0,
+          "bbox": [
+            0.569,
+            0.0,
+            1.0,
+            0.065
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "1"
+            }
+          ]
+        },
+        {
+          "type": "header",
+          "index": 1,
+          "bbox": [
+            0.057,
+            0.025,
+            0.444,
+            0.066
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Campus Fire Fatalities in Residential Buildings (2000-2015)"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 2,
+          "bbox": [
+            0.055,
+            0.088,
+            0.259,
+            0.108
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Executive Summary"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.052,
+            0.118,
+            0.49,
+            0.26
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "The goal of this report is to reveal the factors that are leading to the unnecessary fire deaths of college students. This study provides comprehensive information about campus fire fatalities to college and university fire and safety officials along with the local fire and emergency service organizations that serve these institutions so they can better plan to reduce and prevent injuries and deaths on college campuses in the future."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.052,
+            0.269,
+            0.489,
+            0.358
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "This report examines data from fatal campus fires and the fatalities that resulted from these fires, beginning with the horrific fire that took place in January 2000 at a Seton Hall University dormitory, where three students and 67 others were injured, through May 2015."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.052,
+            0.367,
+            0.489,
+            0.456
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "During the last 16 academic years from 2000 through 2015, there have been 85 fatal fires in dormitories, fraternities, sororities and off-campus housing, resulting in 118 fatalities — an average of approximately seven per school year."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.053,
+            0.465,
+            0.488,
+            0.503
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "An astonishing 94 percent of fatal campus fires examined took place in off-campus housing."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.052,
+            0.511,
+            0.488,
+            0.566
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Smoke alarms were either missing or had been tampered with (disconnected or battery removed) in 58 percent of fatal campus fires."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.053,
+            0.575,
+            0.489,
+            0.611
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Fire sprinklers were not present in any of the 85 fatal campus fires."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 9,
+          "bbox": [
+            0.055,
+            0.622,
+            0.193,
+            0.642
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Methodology"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.053,
+            0.652,
+            0.489,
+            0.759
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "The preliminary research for this report began with an analysis of campus fire fatalities from three sources: (1) Center for Campus Fire Safety — Fire Fatality Data; (2) Campus Firewatch Campus-Related Fatal Firelog, and (3) USA Today’s Report on College Fires, published in August 2006."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.052,
+            0.768,
+            0.491,
+            0.945
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "The next step was to establish criteria for what constitutes a fatality. For this report, a campus fire death must meet the following criteria: (1) occurred in an on-campus residence hall, family housing, or college-owned off-campus dwelling fire; (2) occurred in an off-campus residential dwelling unit fire that is located 5 miles or less from the campus that the student attends (includes a rented house, duplex, apartment, rooming house, or privately owned residence hall that is not the student’s permanent family residence); or (3) any"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.508,
+            0.118,
+            0.945,
+            0.173
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "A disproportionate number of fatal campus fires occurred on the weekend — 70 percent on Friday, Saturday and Sunday."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 13,
+          "bbox": [
+            0.508,
+            0.182,
+            0.945,
+            0.219
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Males were more likely than females to die in campus fires, accounting for 67 percent of all victims."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 14,
+          "bbox": [
+            0.508,
+            0.228,
+            0.945,
+            0.3
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Alcohol was a factor in 76 percent of all fatal campus fires — fires where at least one of the students was drinking and, according to reports, legally drunk, which is at or above 0.08 percent blood alcohol concentration (BAC)."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 15,
+          "bbox": [
+            0.508,
+            0.309,
+            0.946,
+            0.397
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Smoking (29 percent) was the leading cause of fatal fires in campus housing, followed by intentional actions (16 percent), electrical (11 percent) and cooking (9 percent), with 18 percent of the fires classified as cause undetermined."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 16,
+          "bbox": [
+            0.508,
+            0.406,
+            0.945,
+            0.462
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "The adage “nothing good happens after midnight” rings true for fatal campus fires, with 73 percent occurring between midnight and 6 a.m."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 17,
+          "bbox": [
+            0.508,
+            0.47,
+            0.946,
+            0.56
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "April was the peak month (13 percent) for fatal fires in campus housing, with January, May and October at 12 percent each. Predictably, the least number of fires occurred in June, July and August, when there are fewer students enrolled in classes at colleges and universities."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 18,
+          "bbox": [
+            0.507,
+            0.652,
+            0.946,
+            0.863
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "person enrolled as a student at an institution of higher learning or any student visiting another student’s college or university who died in a residential dwelling unit fire. Those not considered campus-related fire victims: (1) suicide victims by fire; (2) students murdered by means other than fire; (3) family members visiting or living with the student; (4) nonstudents who live with students in off-campus housing; (5) graduated or former students; (6) students living with a spouse or their children in a permanent residence; and (7) students on vacation. This includes spring, semester or summer break and holidays."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 19,
+          "bbox": [
+            0.507,
+            0.872,
+            0.945,
+            0.944
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Initially, the scope of this project was to look at all campus fire fatalities, but in an effort to be consistent with reports based on the U.S. Fire Administration’s (USFA’s) National Fire Incident Reporting System data and to com-"
+            }
+          ]
+        },
+        {
+          "type": "page_number",
+          "index": 20,
+          "bbox": [
+            0.925,
+            0.956,
+            0.941,
+            0.97
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 2,
+      "blocks": [
+        {
+          "type": "header",
+          "index": 0,
+          "bbox": [
+            0.57,
+            0.0,
+            1.0,
+            0.065
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "TAL"
+            }
+          ]
+        },
+        {
+          "type": "header",
+          "index": 1,
+          "bbox": [
+            0.056,
+            0.025,
+            0.445,
+            0.066
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Campus Fire Fatalities in Residential Buildings (2000-2015)"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.052,
+            0.087,
+            0.489,
+            0.177
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "pare campus fire fatalities with the general population, only residential deaths are included in this report. This excludes college fatalities that occurred in classrooms, administrative buildings, science laboratories, dining halls and campus settings. This eliminated two fatalities."
+            }
+          ],
+          "continues_prev": true
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.052,
+            0.185,
+            0.491,
+            0.467
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Much of the preliminary information collected was valuable but incomplete and was comprised of sporadic information included in early media reports. An exhaustive Internet search for updates on incidents was followed by hundreds of calls and email communiques to collect myriad facts from each fatal fire. The officials interviewed were comprised of mostly state and local fire investigators and fire marshals, along with local and university fire chiefs, campus fire safety staff, registrars, local police, and university staff. Several fatalities were not included in this report when it was discovered during research that the students had graduated, were not enrolled in school at the time of the fire, or were living in their permanent residence with their family. In this report, "
+            },
+            {
+              "type": "text",
+              "content": "campus",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " represents both on- and off-campus residential housing."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.053,
+            0.474,
+            0.488,
+            0.494
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "The following information was obtained for each fatality:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.054,
+            0.504,
+            0.218,
+            0.521
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Date of incident."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 6,
+          "bbox": [
+            0.054,
+            0.545,
+            0.462,
+            0.565
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "On-Campus Versus Off-Campus Housing"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "chart",
+          "index": 7,
+          "bbox": [
+            0.056,
+            0.57,
+            0.484,
+            0.818
+          ],
+          "content": [
+            {
+              "type": "chart_body",
+              "index": 7,
+              "bbox": [
+                0.056,
+                0.57,
+                0.484,
+                0.818
+              ],
+              "image_path": "images/page_2_chart_7.jpg",
+              "content": ""
+            },
+            {
+              "type": "chart_footnote",
+              "index": 8,
+              "bbox": [
+                0.055,
+                0.819,
+                0.17,
+                0.834
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Source: USFA Data."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.053,
+            0.842,
+            0.487,
+            0.88
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "More than nine in 10 fatal campus fires (94 percent) took place in off-campus housing."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.053,
+            0.888,
+            0.49,
+            0.944
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "The appeal of independent living coupled with saving money draws students to the outskirts of campus searching for off-campus housing. The strict dormitory"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.509,
+            0.087,
+            0.764,
+            0.105
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Day of the week of incident."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.509,
+            0.106,
+            0.598,
+            0.122
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Name."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 13,
+          "bbox": [
+            0.509,
+            0.123,
+            0.581,
+            0.14
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "•\t Age."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 14,
+          "bbox": [
+            0.51,
+            0.14,
+            0.607,
+            0.157
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• Gender."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 15,
+          "bbox": [
+            0.51,
+            0.158,
+            0.695,
+            0.175
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "•\t College/University."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 16,
+          "bbox": [
+            0.509,
+            0.175,
+            0.945,
+            0.209
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "State (50 states or District of Columbia) for mapping purposes."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 17,
+          "bbox": [
+            0.51,
+            0.21,
+            0.612,
+            0.226
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Address."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 18,
+          "bbox": [
+            0.51,
+            0.227,
+            0.618,
+            0.243
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "ZIP code."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 19,
+          "bbox": [
+            0.51,
+            0.244,
+            0.662,
+            0.261
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "•\t Time of alarm."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 20,
+          "bbox": [
+            0.51,
+            0.262,
+            0.674,
+            0.278
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "On/Off campus."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 21,
+          "bbox": [
+            0.509,
+            0.279,
+            0.859,
+            0.296
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "•\t Alcohol or drugs as a factor in the death."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 22,
+          "bbox": [
+            0.509,
+            0.296,
+            0.944,
+            0.331
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Cause of fire — arson, cooking, smoking, electrical, candles, heating, other or undetermined."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 23,
+          "bbox": [
+            0.51,
+            0.332,
+            0.945,
+            0.366
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Presence of functional smoke alarms — yes, no, or yes/tampered and rendered inoperable."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 24,
+          "bbox": [
+            0.51,
+            0.366,
+            0.814,
+            0.384
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "•\t Presence of a fire sprinkler system."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 25,
+          "bbox": [
+            0.507,
+            0.394,
+            0.946,
+            0.535
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "No individual incidents were referenced in this report. The officials interviewed for this report were informed that the USFA will not publish, post or release any information about a single incident or the individual(s) who died in the fire. Only aggregate data from multiple events to analyze the major factors will be published. Most of this information is readily available from the aforementioned resources."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 26,
+          "bbox": [
+            0.507,
+            0.575,
+            0.946,
+            0.665
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "rules are absent from these dwellings. At many colleges, especially those in an urban environment, students have little choice and are forced to live in an enclave of homes offered up by some landlords who see dollar signs when renting a house."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 27,
+          "bbox": [
+            0.507,
+            0.673,
+            0.946,
+            0.867
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Why are these deaths occurring in off-campus dwellings? The answer is a lack of control. From the fire safety features to the electrical system and everything in between, colleges and universities control the building maintenance. The school also controls what the students bring into that building and, more importantly, what they don’t bring in, such as halogen lamps, hot plates, electric frying pans, toaster ovens, and space heaters. The college, to some extent, can control the student’s behavior in on-campus housing, especially for the two biggest factors involved in fatalities — drinking and smoking."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 28,
+          "bbox": [
+            0.507,
+            0.874,
+            0.946,
+            0.945
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "There have been no fire fatalities in an on-campus dormitory in more than a decade (April 2005). This is due to an increased emphasis on fire safety, such as fire sprinkler systems and monitored smoke and fire alarms."
+            }
+          ]
+        },
+        {
+          "type": "page_number",
+          "index": 29,
+          "bbox": [
+            0.925,
+            0.956,
+            0.941,
+            0.97
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 3,
+      "blocks": [
+        {
+          "type": "header",
+          "index": 0,
+          "bbox": [
+            0.058,
+            0.026,
+            0.444,
+            0.066
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Campus Fire Fatalities in Residential Buildings (2000-2015)"
+            }
+          ]
+        },
+        {
+          "type": "header",
+          "index": 1,
+          "bbox": [
+            0.568,
+            0.0,
+            1.0,
+            0.065
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "日"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 2,
+          "bbox": [
+            0.055,
+            0.088,
+            0.394,
+            0.108
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Campus Fire Fatalities by Gender"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "chart",
+          "index": 4,
+          "bbox": [
+            0.058,
+            0.134,
+            0.484,
+            0.342
+          ],
+          "content": [
+            {
+              "type": "chart_caption",
+              "index": 3,
+              "bbox": [
+                0.058,
+                0.117,
+                0.418,
+                0.135
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Figure 2. Campus Fire Fatalities by Gender"
+                }
+              ]
+            },
+            {
+              "type": "chart_body",
+              "index": 4,
+              "bbox": [
+                0.058,
+                0.134,
+                0.484,
+                0.342
+              ],
+              "image_path": "images/page_3_chart_4.jpg",
+              "content": ""
+            },
+            {
+              "type": "chart_footnote",
+              "index": 5,
+              "bbox": [
+                0.056,
+                0.345,
+                0.169,
+                0.359
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Source: USFA Data."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 6,
+          "bbox": [
+            0.055,
+            0.372,
+            0.478,
+            0.392
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Alcohol as a Factor in Fatal Campus Fires"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "chart",
+          "index": 8,
+          "bbox": [
+            0.057,
+            0.437,
+            0.485,
+            0.647
+          ],
+          "content": [
+            {
+              "type": "chart_caption",
+              "index": 7,
+              "bbox": [
+                0.058,
+                0.401,
+                0.442,
+                0.436
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Figure 3. Alcohol as a Factor in Fatal Campus Fires (2000-2015)"
+                }
+              ]
+            },
+            {
+              "type": "chart_body",
+              "index": 8,
+              "bbox": [
+                0.057,
+                0.437,
+                0.485,
+                0.647
+              ],
+              "image_path": "images/page_3_chart_8.jpg",
+              "content": ""
+            },
+            {
+              "type": "chart_footnote",
+              "index": 9,
+              "bbox": [
+                0.056,
+                0.65,
+                0.169,
+                0.664
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Source: USFA Data."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.508,
+            0.118,
+            0.945,
+            0.172
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Males were more likely than females to die in campus fires, accounting for 79 of the 118 fatalities or 67 percent of all victims."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.508,
+            0.402,
+            0.946,
+            0.594
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Alcohol was a factor in 76 percent of all fatal campus fires — fires where at least one of the students was drinking and, according to reports, legally drunk, which is at or above 0.08 percent BAC. Students under the influence of alcohol or drugs are more likely to participate in risky behaviors that could cause fires. Additionally, students under the influence may respond more slowly to sounds of smoke alarms or not respond at all. A 2005 study, by Abraham Hasofer et al., showed that blood alcohol levels as low as 0.05 percent had a very significant effect in slowing down the response of all subjects."
+            },
+            {
+              "type": "text",
+              "content": "1",
+              "styles": [
+                "superscript"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "page_footnote",
+          "index": 12,
+          "bbox": [
+            0.054,
+            0.907,
+            0.945,
+            0.938
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "1 Hasofer, Abraham, Thomas, Ian, Ball, Michelle and Bruck, Dorothy. (2005). Statistical Modelling of the Effect of Alcohol and Sound Intensity on Response to Fire Alarms. In: 8th International Symposium of the International Association for Fire Safety Science, September 2005."
+            }
+          ]
+        },
+        {
+          "type": "page_number",
+          "index": 13,
+          "bbox": [
+            0.925,
+            0.956,
+            0.94,
+            0.97
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "3"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 4,
+      "blocks": [
+        {
+          "type": "header",
+          "index": 0,
+          "bbox": [
+            0.057,
+            0.025,
+            0.444,
+            0.066
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Campus Fire Fatalities in Residential Buildings (2000-2015)"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 1,
+          "bbox": [
+            0.055,
+            0.088,
+            0.349,
+            0.108
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Cause of Fatal Campus Fires"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "paragraph_title",
+          "index": 2,
+          "bbox": [
+            0.058,
+            0.116,
+            0.481,
+            0.136
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Figure 4. Cause of Fatal Campus Fires (2000-2015)"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "chart",
+          "index": 3,
+          "bbox": [
+            0.056,
+            0.127,
+            0.484,
+            0.343
+          ],
+          "content": [
+            {
+              "type": "chart_body",
+              "index": 3,
+              "bbox": [
+                0.056,
+                0.127,
+                0.484,
+                0.343
+              ],
+              "image_path": "images/page_4_chart_3.jpg",
+              "content": ""
+            },
+            {
+              "type": "chart_footnote",
+              "index": 4,
+              "bbox": [
+                0.055,
+                0.347,
+                0.17,
+                0.361
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Source: USFA Data."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.052,
+            0.372,
+            0.49,
+            0.495
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Smoking (29 percent) was the leading cause of fatal fires in campus housing. In about half (52 percent) of the fatalities where smoking was determined to be the cause of the fire, smoking materials smoldered in a couch over time. A third of the couches were located outside the dwelling, either on a porch or deck. Cigarette and other smoldering fires are generally started by careless"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.508,
+            0.118,
+            0.946,
+            0.258
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "actions before people retire for the night; such fires may go unnoticed and grow while residents are sleeping. The problem is so prevalent in college towns that local ordinances have been passed in many communities banning upholstered furniture outside residences. During the last 15 years, the campus fire fatality data show that there have been more than 50 couch fires on a porch or deck, resulting in a dozen deaths."
+            }
+          ],
+          "continues_prev": true
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.508,
+            0.266,
+            0.945,
+            0.337
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Smoking is now prohibited in most college residence halls. Along with intricate alarm systems and fire suppression equipment, the problem of smoking-caused deaths is virtually nonexistent on campus."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.508,
+            0.345,
+            0.947,
+            0.503
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Additionally, many off-campus rentals forbid smoking inside. This has resulted in students tossing their smoking materials just outside the door as they walk in. One-quarter of smoking-related campus fatalities have begun just outside the door when smoking materials were discarded in unsafe containers, such as a plastic bag filled with garbage, a can containing combustible and flammable materials, and in one particular case a bag of charcoal briquettes adjacent to a can of lighter fluid."
+            }
+          ]
+        },
+        {
+          "type": "chart",
+          "index": 10,
+          "bbox": [
+            0.059,
+            0.536,
+            0.929,
+            0.753
+          ],
+          "content": [
+            {
+              "type": "chart_caption",
+              "index": 9,
+              "bbox": [
+                0.054,
+                0.511,
+                0.359,
+                0.532
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Age of Campus Fire Fatalities"
+                }
+              ]
+            },
+            {
+              "type": "chart_body",
+              "index": 10,
+              "bbox": [
+                0.059,
+                0.536,
+                0.929,
+                0.753
+              ],
+              "image_path": "images/page_4_chart_10.jpg",
+              "content": ""
+            },
+            {
+              "type": "chart_footnote",
+              "index": 11,
+              "bbox": [
+                0.055,
+                0.756,
+                0.17,
+                0.771
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Source: USFA Data."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.052,
+            0.778,
+            0.491,
+            0.85
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "The majority of colleges and universities require freshmen to reside in student housing, where they are afforded all the security and protections that come with on-campus residential life. Nearly half (49 percent) of"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 13,
+          "bbox": [
+            0.508,
+            0.778,
+            0.945,
+            0.833
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "the campus fire fatalities were 20 and 21 years old, the age of most sophomores and juniors, with their first foray into independent life ending tragically."
+            }
+          ],
+          "continues_prev": true
+        },
+        {
+          "type": "page_number",
+          "index": 14,
+          "bbox": [
+            0.925,
+            0.956,
+            0.941,
+            0.97
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "4"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 5,
+      "blocks": [
+        {
+          "type": "header",
+          "index": 0,
+          "bbox": [
+            0.057,
+            0.025,
+            0.444,
+            0.066
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Campus Fire Fatalities in Residential Buildings (2000-2015)"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 1,
+          "bbox": [
+            0.055,
+            0.087,
+            0.592,
+            0.108
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Alerting/Suppression Systems in Fatal Campus Fires"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.058,
+            0.116,
+            0.424,
+            0.152
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Figure 6. Functional Smoke Alarms in Fatal Campus Fires (2000-2015)",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "chart",
+          "index": 3,
+          "bbox": [
+            0.058,
+            0.159,
+            0.483,
+            0.345
+          ],
+          "content": [
+            {
+              "type": "chart_body",
+              "index": 3,
+              "bbox": [
+                0.058,
+                0.159,
+                0.483,
+                0.345
+              ],
+              "image_path": "images/page_5_chart_3.jpg",
+              "content": ""
+            },
+            {
+              "type": "chart_footnote",
+              "index": 4,
+              "bbox": [
+                0.055,
+                0.347,
+                0.17,
+                0.361
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Source: USFA Data."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.052,
+            0.373,
+            0.489,
+            0.529
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "According to the National Fire Protection Association, the risk of dying in a home fire is cut in half in homes with working smoke alarms. More than half (58 percent) of fatal campus fires occurred in residences where smoke alarms were either missing or had been tampered with (disconnected or battery removed). This lack of early warning is a considerable factor in residential fatal fires. Additionally, an automatic fire sprinkler system was not present in any of the 85 fatal campus fires."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.052,
+            0.535,
+            0.491,
+            0.605
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "A too common theme among these fatal fires is that students get annoyed when smoke alarms activate while cooking and remove the batteries, and students rarely replace them after cooking."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.508,
+            0.118,
+            0.945,
+            0.206
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "While the smoke from one or two cigarettes isn’t enough to activate a smoke alarm, a party situation with multi-ple smokers in a poorly ventilated room may be enough. Again, students disconnect or remove the batteries at the very time when they are at the most risk — a party."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.508,
+            0.211,
+            0.945,
+            0.282
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "With respect to off-campus housing fatal fires, the students aren’t the only ones to blame. Some rental homes are in disrepair with many rentals lacking working smoke alarms or not providing two exits from a room."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.508,
+            0.288,
+            0.946,
+            0.445
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Sadly, some off-campus houses are very old, poorly maintained, and equipped with inadequate wiring to handle the electric power requirements of today’s student. A student’s room may contain a coffee maker, space heater, computer, printer, television, power chargers for several devices, refrigerator, and toaster oven connected to a labyrinth of extension cords and overloaded power strips. It’s easy to see how the cause of 11 percent of fatal campus fires was electrical. (See Figure 4.)"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.507,
+            0.45,
+            0.946,
+            0.555
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "The Boston Globe Spotlight Team published an eye-opening series titled “"
+            },
+            {
+              "type": "hyperlink",
+              "url": "http://www.bostonglobe.com/metro/2014/06/03/spotlight/JQkKTGYuGlukVcCWFkN33H/story.html",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Shadow Campus"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": "” that exposed a situation which endangers college students living in substandard and often dangerous off-campus housing in the Boston area — home to more than 100 colleges and universities."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 11,
+          "bbox": [
+            0.053,
+            0.614,
+            0.613,
+            0.655
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Comparing Fatal Campus Fires in Residential Buildings With the Civilian Fatal Fires in Residential Buildings"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.053,
+            0.665,
+            0.488,
+            0.72
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "This section looks at fatal campus fires from 2000-2015 and compares them to all fatal fires in residential buildings from 2011-2013."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 13,
+          "bbox": [
+            0.052,
+            0.729,
+            0.489,
+            0.854
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "The lifestyle of a college student differs greatly from that of civilians in the general population. For many, it’s the first time they’ve lived away from home, and they are embracing the independence, and in some cases the new responsibilities, that come with this freedom. For most students, the last fire safety training they received was in grade school."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 14,
+          "bbox": [
+            0.052,
+            0.862,
+            0.489,
+            0.934
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Not much can go wrong in terms of fire safety when students are safely ensconced in an on-campus residential hall protected by fire doors, an intricate alarm system, and in many cases sprinklers. But when the calendar"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 15,
+          "bbox": [
+            0.508,
+            0.666,
+            0.944,
+            0.703
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "reaches Friday in the middle of the night, the choices they make could test even the most resilient fire safety plan."
+            }
+          ],
+          "continues_prev": true
+        },
+        {
+          "type": "text",
+          "index": 16,
+          "bbox": [
+            0.507,
+            0.712,
+            0.946,
+            0.871
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "A look at Figures 7 and 8 show when fatal fires occurred by day of the week in residential buildings and in campus residences, respectively. Percentages of fatal fires in residential buildings ranged from 13.3-15.2 percent by day of the week, with the slightest increase on the weekend. A disproportionate number of fatal campus fires occurred on the weekend — 71 percent on Friday, Saturday and Sunday, compared with 45 percent of the fatal campus fires in residential buildings."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 17,
+          "bbox": [
+            0.508,
+            0.879,
+            0.944,
+            0.917
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "The time of fatal fires in residential buildings and campus housing differs immensely. See Figures 9-12."
+            }
+          ]
+        },
+        {
+          "type": "page_number",
+          "index": 18,
+          "bbox": [
+            0.925,
+            0.956,
+            0.941,
+            0.97
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 6,
+      "blocks": [
+        {
+          "type": "header",
+          "index": 0,
+          "bbox": [
+            0.058,
+            0.026,
+            0.444,
+            0.066
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Campus Fire Fatalities in Residential Buildings (2000-2015)"
+            }
+          ]
+        },
+        {
+          "type": "chart",
+          "index": 2,
+          "bbox": [
+            0.078,
+            0.125,
+            0.91,
+            0.321
+          ],
+          "content": [
+            {
+              "type": "chart_caption",
+              "index": 1,
+              "bbox": [
+                0.059,
+                0.095,
+                0.7,
+                0.113
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Figure 7. Fatal Fires in Residential Buildings by Day of the Week (2011-2013)"
+                }
+              ]
+            },
+            {
+              "type": "chart_body",
+              "index": 2,
+              "bbox": [
+                0.078,
+                0.125,
+                0.91,
+                0.321
+              ],
+              "image_path": "images/page_6_chart_2.jpg",
+              "content": ""
+            },
+            {
+              "type": "chart_footnote",
+              "index": 3,
+              "bbox": [
+                0.056,
+                0.325,
+                0.545,
+                0.34
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Source: USFA analyses — “Civilian Fire Fatalities in Residential Buildings (2011-2013).”"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "chart",
+          "index": 5,
+          "bbox": [
+            0.086,
+            0.379,
+            0.908,
+            0.576
+          ],
+          "content": [
+            {
+              "type": "chart_caption",
+              "index": 4,
+              "bbox": [
+                0.059,
+                0.35,
+                0.574,
+                0.368
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Figure 8. Fatal Campus Fires by Day of the Week (2000-2015)"
+                }
+              ]
+            },
+            {
+              "type": "chart_body",
+              "index": 5,
+              "bbox": [
+                0.086,
+                0.379,
+                0.908,
+                0.576
+              ],
+              "image_path": "images/page_6_chart_5.jpg",
+              "content": ""
+            },
+            {
+              "type": "chart_footnote",
+              "index": 6,
+              "bbox": [
+                0.056,
+                0.582,
+                0.169,
+                0.595
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Source: USFA Data."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "chart",
+          "index": 8,
+          "bbox": [
+            0.107,
+            0.641,
+            0.881,
+            0.857
+          ],
+          "content": [
+            {
+              "type": "chart_caption",
+              "index": 7,
+              "bbox": [
+                0.059,
+                0.606,
+                0.681,
+                0.625
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Figure 9. Fatal Fires in Residential Buildings by Time of Alarm (2011-2013)"
+                }
+              ]
+            },
+            {
+              "type": "chart_body",
+              "index": 8,
+              "bbox": [
+                0.107,
+                0.641,
+                0.881,
+                0.857
+              ],
+              "image_path": "images/page_6_chart_8.jpg",
+              "content": ""
+            },
+            {
+              "type": "chart_footnote",
+              "index": 9,
+              "bbox": [
+                0.055,
+                0.864,
+                0.572,
+                0.878
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Source: USFA topical report — “Civilian Fire Fatalities in Residential Buildings (2011-2013).”"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "page_number",
+          "index": 10,
+          "bbox": [
+            0.926,
+            0.956,
+            0.94,
+            0.97
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "6"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 7,
+      "blocks": [
+        {
+          "type": "header",
+          "index": 0,
+          "bbox": [
+            0.058,
+            0.026,
+            0.444,
+            0.066
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Campus Fire Fatalities in Residential Buildings (2000-2015)"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 1,
+          "bbox": [
+            0.058,
+            0.087,
+            0.665,
+            0.105
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Figure 10. Fatal Campus Fires — Time of Alarm Hour by Hour (2000-2015)"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "chart",
+          "index": 2,
+          "bbox": [
+            0.099,
+            0.116,
+            0.879,
+            0.358
+          ],
+          "content": [
+            {
+              "type": "chart_body",
+              "index": 2,
+              "bbox": [
+                0.099,
+                0.116,
+                0.879,
+                0.358
+              ],
+              "image_path": "images/page_7_chart_2.jpg",
+              "content": ""
+            },
+            {
+              "type": "chart_caption",
+              "index": 3,
+              "bbox": [
+                0.471,
+                0.364,
+                0.576,
+                0.379
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Time of Alarm"
+                }
+              ]
+            },
+            {
+              "type": "chart_caption",
+              "index": 4,
+              "bbox": [
+                0.055,
+                0.383,
+                0.792,
+                0.398
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Percent distribution of fatal fires in on-campus and off-campus residential buildings (2000-2015) hour by hour. Source: USFA Data."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.053,
+            0.41,
+            0.49,
+            0.62
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "The percentage distribution of fatal fires in residential buildings by time of alarm also differs immensely from that of fatal campus fires. Figures 9-12 show that fatal fires in residential buildings peaked in the early morning hours, but not as drastically as the fatal campus fires, where almost three-quarters (73 percent) of the fires occurred between midnight and 6 a.m., compared to 40 percent of fatal fires in residential buildings that occurred during this same time frame. Figure 10 shows that for fatal campus fires, no deaths occurred from 10 a.m. to 9 p.m., which is coincidentally when classes are in session and before party time."
+            }
+          ]
+        },
+        {
+          "type": "chart",
+          "index": 7,
+          "bbox": [
+            0.514,
+            0.447,
+            0.94,
+            0.628
+          ],
+          "content": [
+            {
+              "type": "chart_caption",
+              "index": 6,
+              "bbox": [
+                0.515,
+                0.408,
+                0.883,
+                0.443
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Figure 11. Fatal Civilian Fires in Residential Buildings by Time of Alarm (2011-2013)"
+                }
+              ]
+            },
+            {
+              "type": "chart_body",
+              "index": 7,
+              "bbox": [
+                0.514,
+                0.447,
+                0.94,
+                0.628
+              ],
+              "image_path": "images/page_7_chart_7.jpg",
+              "content": ""
+            },
+            {
+              "type": "chart_footnote",
+              "index": 8,
+              "bbox": [
+                0.511,
+                0.632,
+                0.944,
+                0.658
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Source: USFA topical report — “Civilian Fire Fatalities in Residential Buildings (2011-2013).”"
+                }
+              ]
+            },
+            {
+              "type": "chart_footnote",
+              "index": 9,
+              "bbox": [
+                0.515,
+                0.665,
+                0.914,
+                0.7
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Figure 12. Fatal Campus Fires by Time of Alarm (2000-2015)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "chart",
+          "index": 10,
+          "bbox": [
+            0.514,
+            0.705,
+            0.94,
+            0.896
+          ],
+          "content": [
+            {
+              "type": "chart_body",
+              "index": 10,
+              "bbox": [
+                0.514,
+                0.705,
+                0.94,
+                0.896
+              ],
+              "image_path": "images/page_7_chart_10.jpg",
+              "content": ""
+            },
+            {
+              "type": "chart_footnote",
+              "index": 11,
+              "bbox": [
+                0.512,
+                0.898,
+                0.625,
+                0.911
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Source: USFA Data."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "page_number",
+          "index": 12,
+          "bbox": [
+            0.926,
+            0.956,
+            0.94,
+            0.97
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "7"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 8,
+      "blocks": [
+        {
+          "type": "header",
+          "index": 0,
+          "bbox": [
+            0.057,
+            0.025,
+            0.444,
+            0.066
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Campus Fire Fatalities in Residential Buildings (2000-2015)"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 1,
+          "bbox": [
+            0.058,
+            0.087,
+            0.633,
+            0.105
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Figure 13. Fatal Fires in Residential Buildings by Month (2011-2013)"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "chart",
+          "index": 2,
+          "bbox": [
+            0.105,
+            0.114,
+            0.883,
+            0.298
+          ],
+          "content": [
+            {
+              "type": "chart_body",
+              "index": 2,
+              "bbox": [
+                0.105,
+                0.114,
+                0.883,
+                0.298
+              ],
+              "image_path": "images/page_8_chart_2.jpg",
+              "content": ""
+            },
+            {
+              "type": "chart_footnote",
+              "index": 3,
+              "bbox": [
+                0.054,
+                0.302,
+                0.572,
+                0.317
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Source: USFA topical report — “Civilian Fire Fatalities in Residential Buildings (2011-2013).”"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.053,
+            0.325,
+            0.491,
+            0.463
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Civilian residential fatal fires occurred more frequently in the colder months, tracking the overall monthly residential fire incidence (Figure 13). The winter peak occurred during January (14 percent). Residential fatal fires were lowest from June through September. Figure 13 shows that fatal campus fires were common at the end of the school year in April (13 percent) and May (12  percent) and at the start of the school year in Sep-"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.508,
+            0.324,
+            0.945,
+            0.446
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "tember (11 percent) and October (12 percent). As with fatal fires in residential buildings, there was also a peak during the winter months — January (12 percent) and February (11 percent) — due to heating and increased indoor activities. Predictably, the least number of fires occurred in June, July and August, when there are fewer students enrolled in classes at colleges and universities."
+            }
+          ],
+          "continues_prev": true
+        },
+        {
+          "type": "chart",
+          "index": 7,
+          "bbox": [
+            0.085,
+            0.491,
+            0.909,
+            0.662
+          ],
+          "content": [
+            {
+              "type": "chart_caption",
+              "index": 5,
+              "bbox": [
+                0.058,
+                0.468,
+                0.504,
+                0.487
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Figure 14. Fatal Campus Fires by Month (2000-2015)"
+                }
+              ]
+            },
+            {
+              "type": "chart_body",
+              "index": 7,
+              "bbox": [
+                0.085,
+                0.491,
+                0.909,
+                0.662
+              ],
+              "image_path": "images/page_8_chart_7.jpg",
+              "content": ""
+            },
+            {
+              "type": "chart_footnote",
+              "index": 8,
+              "bbox": [
+                0.055,
+                0.665,
+                0.169,
+                0.679
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Source: USFA Data."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.052,
+            0.69,
+            0.49,
+            0.763
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Smoking (28 percent) was the leading cause of campus fire fatalities. According to the USFA’s “Civilian Fire Fatalities in Residential Buildings (2011-2013)” topical report, the leading causes of residential building fatal"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.508,
+            0.69,
+            0.943,
+            0.728
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "fires were unintentional/careless actions (15 percent) and smoking (14 percent)."
+            }
+          ],
+          "continues_prev": true
+        },
+        {
+          "type": "page_number",
+          "index": 11,
+          "bbox": [
+            0.925,
+            0.956,
+            0.941,
+            0.97
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "8"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 9,
+      "blocks": [
+        {
+          "type": "header",
+          "index": 0,
+          "bbox": [
+            0.058,
+            0.026,
+            0.444,
+            0.065
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Campus Fire Fatalities in Residential Buildings (2000-2015)"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 1,
+          "bbox": [
+            0.055,
+            0.088,
+            0.566,
+            0.108
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "U.S. Fire Administration Campus Fire Fatality Data"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.054,
+            0.119,
+            0.49,
+            0.191
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "The graphs preceding this section are based on statistics derived from the 85 fatal fires, whereas the following seven charts (Figures 15-21) reflect the 118 campus fire fatalities that occurred from January 2000 through May 2015."
+            }
+          ]
+        },
+        {
+          "type": "chart",
+          "index": 4,
+          "bbox": [
+            0.513,
+            0.156,
+            0.939,
+            0.335
+          ],
+          "content": [
+            {
+              "type": "chart_caption",
+              "index": 3,
+              "bbox": [
+                0.514,
+                0.117,
+                0.922,
+                0.152
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Figure 15. Functional Smoke Alarms for Campus Fire Fatalities (2000-2015)"
+                }
+              ]
+            },
+            {
+              "type": "chart_body",
+              "index": 4,
+              "bbox": [
+                0.513,
+                0.156,
+                0.939,
+                0.335
+              ],
+              "image_path": "images/page_9_chart_4.jpg",
+              "content": ""
+            },
+            {
+              "type": "chart_footnote",
+              "index": 5,
+              "bbox": [
+                0.511,
+                0.337,
+                0.625,
+                0.35
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Source: USFA Data."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "chart",
+          "index": 7,
+          "bbox": [
+            0.087,
+            0.388,
+            0.908,
+            0.585
+          ],
+          "content": [
+            {
+              "type": "chart_caption",
+              "index": 6,
+              "bbox": [
+                0.059,
+                0.361,
+                0.579,
+                0.379
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Figure 16. Campus Fire Fatalities by Day of Week (2000-2015)"
+                }
+              ]
+            },
+            {
+              "type": "chart_body",
+              "index": 7,
+              "bbox": [
+                0.087,
+                0.388,
+                0.908,
+                0.585
+              ],
+              "image_path": "images/page_9_chart_7.jpg",
+              "content": ""
+            },
+            {
+              "type": "chart_footnote",
+              "index": 8,
+              "bbox": [
+                0.056,
+                0.592,
+                0.169,
+                0.605
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Source: USFA Data."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "chart",
+          "index": 10,
+          "bbox": [
+            0.058,
+            0.656,
+            0.484,
+            0.83
+          ],
+          "content": [
+            {
+              "type": "chart_caption",
+              "index": 9,
+              "bbox": [
+                0.059,
+                0.616,
+                0.439,
+                0.651
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Figure 17. Alcohol as a Factor in Campus Fire Fatalities (2000-2015)"
+                }
+              ]
+            },
+            {
+              "type": "chart_body",
+              "index": 10,
+              "bbox": [
+                0.058,
+                0.656,
+                0.484,
+                0.83
+              ],
+              "image_path": "images/page_9_chart_10.jpg",
+              "content": ""
+            },
+            {
+              "type": "chart_footnote",
+              "index": 11,
+              "bbox": [
+                0.055,
+                0.833,
+                0.169,
+                0.846
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Source: USFA Data."
+                }
+              ]
+            },
+            {
+              "type": "chart_footnote",
+              "index": 12,
+              "bbox": [
+                0.515,
+                0.616,
+                0.895,
+                0.651
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Figure 18. Location of Campus Fire Fatalities (2000-2015)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "chart",
+          "index": 13,
+          "bbox": [
+            0.513,
+            0.656,
+            0.939,
+            0.86
+          ],
+          "content": [
+            {
+              "type": "chart_body",
+              "index": 13,
+              "bbox": [
+                0.513,
+                0.656,
+                0.939,
+                0.86
+              ],
+              "image_path": "images/page_9_chart_13.jpg",
+              "content": ""
+            },
+            {
+              "type": "chart_footnote",
+              "index": 14,
+              "bbox": [
+                0.511,
+                0.864,
+                0.625,
+                0.877
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Source: USFA Data."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "page_number",
+          "index": 15,
+          "bbox": [
+            0.926,
+            0.956,
+            0.94,
+            0.97
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "9"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 10,
+      "blocks": [
+        {
+          "type": "header",
+          "index": 0,
+          "bbox": [
+            0.057,
+            0.025,
+            0.444,
+            0.066
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Campus Fire Fatalities in Residential Buildings (2000-2015)"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.058,
+            0.086,
+            0.419,
+            0.122
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Figure 19. Cause of Campus Fire Fatalities (2000-2015)"
+            }
+          ]
+        },
+        {
+          "type": "chart",
+          "index": 2,
+          "bbox": [
+            0.058,
+            0.129,
+            0.485,
+            0.315
+          ],
+          "content": [
+            {
+              "type": "chart_body",
+              "index": 2,
+              "bbox": [
+                0.058,
+                0.129,
+                0.485,
+                0.315
+              ],
+              "image_path": "images/page_10_chart_2.jpg",
+              "content": ""
+            },
+            {
+              "type": "chart_footnote",
+              "index": 3,
+              "bbox": [
+                0.056,
+                0.322,
+                0.169,
+                0.335
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Source: USFA Data."
+                }
+              ]
+            },
+            {
+              "type": "chart_footnote",
+              "index": 4,
+              "bbox": [
+                0.514,
+                0.086,
+                0.917,
+                0.123
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Figure 20. Campus Fire Fatalities in Residential Buildings by Time of Alarm (2000-2015)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "chart",
+          "index": 5,
+          "bbox": [
+            0.512,
+            0.128,
+            0.941,
+            0.328
+          ],
+          "content": [
+            {
+              "type": "chart_body",
+              "index": 5,
+              "bbox": [
+                0.512,
+                0.128,
+                0.941,
+                0.328
+              ],
+              "image_path": "images/page_10_chart_5.jpg",
+              "content": ""
+            },
+            {
+              "type": "chart_footnote",
+              "index": 6,
+              "bbox": [
+                0.512,
+                0.329,
+                0.625,
+                0.343
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Source: USFA Data."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "chart",
+          "index": 8,
+          "bbox": [
+            0.061,
+            0.384,
+            0.919,
+            0.636
+          ],
+          "content": [
+            {
+              "type": "chart_caption",
+              "index": 7,
+              "bbox": [
+                0.058,
+                0.354,
+                0.762,
+                0.372
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Figure 21. Campus Fire Fatalities in Residential Buildings Hour by Hour (2000-2015)"
+                }
+              ]
+            },
+            {
+              "type": "chart_body",
+              "index": 8,
+              "bbox": [
+                0.061,
+                0.384,
+                0.919,
+                0.636
+              ],
+              "image_path": "images/page_10_chart_8.jpg",
+              "content": ""
+            },
+            {
+              "type": "chart_footnote",
+              "index": 9,
+              "bbox": [
+                0.056,
+                0.66,
+                0.169,
+                0.674
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Source: USFA Data."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 10,
+          "bbox": [
+            0.055,
+            0.687,
+            0.172,
+            0.706
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Conclusion"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.053,
+            0.717,
+            0.489,
+            0.772
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "As of the publication of this report, November 2015, there hasn’t been a campus fire fatality in nearly a year, with the most recent death occurring on Halloween in 2014."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.053,
+            0.78,
+            0.49,
+            0.853
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "During the last five years, there’s been an average of five campus fire deaths, compared to the first five full academic years of this report (2000-2004) where twice as many college students died in fire annually."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 13,
+          "bbox": [
+            0.053,
+            0.861,
+            0.489,
+            0.916
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "On-campus residential housing has become safer, with modern alarm systems and fire sprinklers protecting students. The last fire fatality in an on-campus dor-"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 14,
+          "bbox": [
+            0.508,
+            0.717,
+            0.945,
+            0.79
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "mitory took place in April 2005. There’s still room for improvement, as too many colleges hide behind building codes that allow residence halls to remain without sprinklers because of their age."
+            }
+          ],
+          "continues_prev": true
+        },
+        {
+          "type": "text",
+          "index": 15,
+          "bbox": [
+            0.507,
+            0.798,
+            0.946,
+            0.906
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Off-campus living remains the highest risk for fatal fires, with more than 90 percent of campus fire deaths occurring in these dwellings. Colleges need to work with the surrounding neighborhoods. Universities are often the financial juggernaut in these towns and cities, and they have the ability to effect change."
+            }
+          ]
+        },
+        {
+          "type": "page_number",
+          "index": 16,
+          "bbox": [
+            0.916,
+            0.955,
+            0.941,
+            0.97
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "10"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 11,
+      "blocks": [
+        {
+          "type": "header",
+          "index": 0,
+          "bbox": [
+            0.056,
+            0.025,
+            0.445,
+            0.066
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Campus Fire Fatalities in Residential Buildings (2000-2015)"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.052,
+            0.087,
+            0.491,
+            0.195
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "“Ex malo bonum,” the Latin phrase meaning “out of bad comes good,” has taken hold on many college campuses. Parents who have lost their children to campus fires have become advocates for improving off-campus living and encouraging local leaders to implement change through fire safety ordinances and legislation."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.052,
+            0.203,
+            0.491,
+            0.327
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "One example is the "
+            },
+            {
+              "type": "text",
+              "content": "Kerry Rose Fire Sprinkler Notification Act",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": ", which requires public and private colleges in New York state to provide written information on fire safety and sprinkler systems to students residing in college owned or operated housing. Kerry Rose Fitzsimmons and Eva Block were Marist College students who died in an off-campus fire along with a friend in January 2012."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.052,
+            0.336,
+            0.49,
+            0.424
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "The Peter Talen Smoke Alarm Ordinance, which requires all rental properties in Madison, Wisconsin, to have working smoke alarms, came to fruition through the work of his family. Talen died in an off-campus house fire in November 2007."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.052,
+            0.434,
+            0.491,
+            0.576
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Highlighting the leading dangers involved in campus fatal fires results in describing this sad, stereotypical scenario. There’s a party in an unsafe and crowded off-campus house. The batteries have been removed from the smoke alarms. Exits are blocked with clutter. People are drinking and smoking in the wee hours of the morning. An antiquated electrical system powers many electronic devices."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.052,
+            0.585,
+            0.491,
+            0.621
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "A partygoer decides to cook and falls asleep while waiting for the oil to heat up. A smoker believes his"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.507,
+            0.088,
+            0.947,
+            0.264
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "cigarette is extinguished, and unbeknownst to him, it falls between the cushions of the sofa. Another smoker arrives home and tosses his smoking materials in a plastic bucket outside the door. A student plugs in his mobile phone, tablet and computer into a power strip that gets covered by a rug. Chilled by the walk back to her apartment, a student arrives home and turns on the space heater, which is covered by a comforter. Sound ridiculous? These are what caused fatal campus fires during the last decade."
+            }
+          ],
+          "continues_prev": true
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.507,
+            0.272,
+            0.946,
+            0.414
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "The goal of this report is to reveal the factors that are leading to the unnecessary fire deaths of college students. This study provides comprehensive information about campus fire fatalities to college and university fire and safety officials along with the local fire and emergency service organizations that serve these institutions so they can better plan to reduce and prevent injuries and deaths on college campuses in the future."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.507,
+            0.423,
+            0.947,
+            0.6
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Fire safety training needs to be provided to students, especially those embarking in off-campus living. The off-campus landlords need to see the value in providing fire-safe environments for their renters. Students need to be more aware of their surroundings, especially at parties; they must ensure that they have two ways out of every room, have functioning smoke alarms, and think before they drink and smoke. Schools, parents and students must partner to reduce residential fire injuries and deaths in and around college campuses."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.509,
+            0.608,
+            0.821,
+            0.627
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "One student fire death is one too many."
+            }
+          ]
+        },
+        {
+          "type": "page_number",
+          "index": 10,
+          "bbox": [
+            0.915,
+            0.956,
+            0.941,
+            0.97
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "11"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "is_full_document": true,
+  "schema": "docvortex.middle",
+  "schema_version": "2.0"
+}

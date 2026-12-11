@@ -1,0 +1,980 @@
+{
+  "metadata": {
+    "file_suffix": "pdf",
+    "producer": {
+      "name": "mineru",
+      "version": "4.4.3"
+    },
+    "document": {
+      "title": "235-236         09-067512.indd",
+      "created_at": "2010-02-18T14:18:50+01:00",
+      "modified_at": "2010-02-18T14:18:51+01:00",
+      "creator_application": "Adobe InDesign CS4 (6.0.4)",
+      "producer_application": "Adobe PDF Library 9.0",
+      "page_count": 2,
+      "page_count_kind": "physical"
+    }
+  },
+  "extensions": {
+    "mineru": {
+      "tier": "standard",
+      "parse_mode": "txt"
+    },
+    "docvortex_layout": {
+      "version": 1,
+      "pages": [
+        {
+          "page_idx": 0,
+          "width_pt": 595,
+          "height_pt": 842
+        },
+        {
+          "page_idx": 1,
+          "width_pt": 595,
+          "height_pt": 842
+        }
+      ]
+    }
+  },
+  "pages": [
+    {
+      "page_idx": 0,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.882,
+            0.947,
+            0.907,
+            0.959
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "235"
+            }
+          ]
+        },
+        {
+          "type": "doc_title",
+          "index": 1,
+          "bbox": [
+            0.091,
+            0.079,
+            0.868,
+            0.13
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Khat, driver impairment and road traffic injuries: a view from Ethiopia"
+            }
+          ],
+          "level": 1
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.089,
+            0.133,
+            0.476,
+            0.151
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "William Eckersley,"
+            },
+            {
+              "type": "text",
+              "content": "a",
+              "styles": [
+                "superscript"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " Ruth Salmon "
+            },
+            {
+              "type": "text",
+              "content": "b",
+              "styles": [
+                "superscript"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " & Mulugeta Gebru "
+            },
+            {
+              "type": "text",
+              "content": "a",
+              "styles": [
+                "superscript"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 3,
+          "bbox": [
+            0.09,
+            0.178,
+            0.204,
+            0.195
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Introduction"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.089,
+            0.201,
+            0.353,
+            0.382
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Globally, road crashes are the ninth single biggest cause of death, killing 1.2 million people annually. The World Health Organization estimates that this could rise to 2.4 million by 2020, with 85% of this increase being in low- and middle-income countries. Road traffic crashes cost developing countries a staggering 1–2% of their gross domestic product."
+            },
+            {
+              "type": "text",
+              "content": "1",
+              "styles": [
+                "superscript"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " However, relative to the burden of disease, road safety research receives little funding – especially in low- and middle-income countries."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.089,
+            0.382,
+            0.354,
+            0.633
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "While driver impairment is recognized as a significant global cause of road crashes, research into impairment has focused on issues of concern to high-income countries. Issues of primary concern to low-income countries have been neglected. One of these is the stimulant effect of the leaf khat (Catha edulis, also spelled qat or kat), commonly chewed by drivers in Ethiopia and other countries in eastern Africa and the Arabian peninsula. While there is sufficient evidence that khat may be a major contributor to road traffic crashes in this part of the world, its effects are still poorly understood. More research is urgently needed to inform policy in the countries where it is chewed."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 6,
+          "bbox": [
+            0.09,
+            0.645,
+            0.297,
+            0.663
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Road safety in Ethiopia"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.089,
+            0.668,
+            0.354,
+            0.852
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Ethiopia has some of the most dangerous roads in the world and has pursued an ambitious road expansion policy in the past 10 years. The Ethiopian National Road Safety Coordination Office cites a road crash fatality rate of 114 deaths per 10 000 vehicles per year but the real figure may be higher due to underreporting. This compares to a road fatality rate of one death per 10 000 vehicles per year in the United Kingdom of Great Britain and Northern Ireland and an average fatality rate"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.368,
+            0.178,
+            0.629,
+            0.206
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "of 60 per 10 000 vehicles across 39 sub-Saharan African countries."
+            },
+            {
+              "type": "text",
+              "content": "2",
+              "styles": [
+                "superscript"
+              ]
+            }
+          ],
+          "continues_prev": true
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.366,
+            0.206,
+            0.631,
+            0.442
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Officially, 81% of crashes in Ethiopia are attributed to driver error."
+            },
+            {
+              "type": "text",
+              "content": "3",
+              "styles": [
+                "superscript"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " Driver impairment is rarely recorded as a contributory factor and the traffic police have virtually no equipment to measure alcohol or drug use. In spite of this, police and government officials told us that they believe khat use is a major cause of driver error and crashes. The general public also identifies khat use by drivers as a danger. Most people avoid travelling at night, primarily because this is when truck drivers are likely to be tired and/ or driving under the influence of khat. These drivers are regarded as so dangerous that their trucks are commonly referred to across Ethiopia as “al Qaeda”."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 10,
+          "bbox": [
+            0.368,
+            0.454,
+            0.58,
+            0.472
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "A natural amphetamine"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.367,
+            0.477,
+            0.631,
+            0.616
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Khat is cultivated predominantly in eastern Africa and is consumed by an estimated 20 million people every day on the Arabian peninsula and in eastern Africa. For centuries khat has been integral to social life in these areas and it is common for the streets to empty in the early afternoon as people retire to chew the leaf – a practice typically lasting several hours."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.367,
+            0.615,
+            0.631,
+            0.753
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "The principal constituents responsible for the stimulant effects of khat are widely thought to be the alkaloids cathinone and cathine, which are structurally related to amphetamine. The subjective effects of khat are reasonably well understood; it initially leads to euphoria, feelings of alertness and excitability, typically followed by irritability and insomnia and, later, lethargy."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 13,
+          "bbox": [
+            0.367,
+            0.753,
+            0.632,
+            0.851
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "In Ethiopia the consumption of khat is legal and its production earns valuable income for many farmers. While it is generally associated with the predominantly Muslim eastern region of Ethiopia, khat is increasingly chewed by highlanders in the central"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 14,
+          "bbox": [
+            0.644,
+            0.178,
+            0.91,
+            0.305
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "plateau and north, particularly by those using it to stay awake for long periods including students and commercial drivers. However, its growing use is widely condemned by the Ethiopian Orthodox church. Other commentators have blamed the consumption of khat for social problems such as mental illness and marriage breakdown."
+            }
+          ],
+          "continues_prev": true
+        },
+        {
+          "type": "paragraph_title",
+          "index": 15,
+          "bbox": [
+            0.647,
+            0.317,
+            0.893,
+            0.334
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Khat and driver impairment"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 16,
+          "bbox": [
+            0.645,
+            0.34,
+            0.91,
+            0.588
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "In interviews and discussions about road safety with drivers, pedestrians, traffic police officers and transport policy-makers, we found that khat use was consistently raised as an important contributor to Ethiopia’s high crash rates. We were consistently told that it increased driver confidence and vehicle speed while also making drivers irritable and impairing concentration. Traffic police officers regarded the practice of relying on khat to stay awake as especially dangerous because it leads to a misplaced sense of alertness. One officer told us that high levels of khat consumption cause hallucinations that can lead drivers to swerve to avoid imaginary objects."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 17,
+          "bbox": [
+            0.644,
+            0.587,
+            0.911,
+            0.853
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "We know of only one study that seeks to understand the relationship between chewing khat and driver impairment. The study researched cathinone and cathine levels in the blood and urine of 19 African/Middle Eastern khat users who had been stopped by the police in Germany, on suspicion of driving under the influence of drugs. As the majority of these individuals exhibited marked impairment of psychophysical functions, the authors concluded that chewing khat may severely impair driving ability. Notably, however, the authors did not find a clear correlation between alkaloid levels and impaired driving and suggested that levels of habituation and withdrawal symptoms are important factors that"
+            }
+          ]
+        },
+        {
+          "type": "page_footnote",
+          "index": 18,
+          "bbox": [
+            0.09,
+            0.878,
+            0.517,
+            0.892
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "a Jerusalem Children and Community Development Organisation, Addis Ababa, Ethiopia."
+            }
+          ]
+        },
+        {
+          "type": "page_footnote",
+          "index": 19,
+          "bbox": [
+            0.09,
+            0.891,
+            0.448,
+            0.905
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "b Steer Davies Gleave, 28–32 Upper Ground, London, SE1 9PD, England."
+            }
+          ]
+        },
+        {
+          "type": "page_footnote",
+          "index": 20,
+          "bbox": [
+            0.091,
+            0.903,
+            0.432,
+            0.917
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Correspondence to Ruth Salmon (e-mail: ruth.salmon@sdgworld.net)."
+            }
+          ]
+        },
+        {
+          "type": "page_footnote",
+          "index": 21,
+          "bbox": [
+            0.09,
+            0.916,
+            0.775,
+            0.93
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "(Submitted: 21 May 2009 – Revised version received: 31 August 2009 – Accepted: 1 September 2009 – Published online: 21 January 2010 )"
+            }
+          ]
+        },
+        {
+          "type": "footer",
+          "index": 22,
+          "bbox": [
+            0.091,
+            0.945,
+            0.453,
+            0.96
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Bull World Health Organ 2010;88:235–236 | doi:10.2471/BLT.09.067512"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 1,
+      "blocks": [
+        {
+          "type": "header",
+          "index": 0,
+          "bbox": [
+            0.099,
+            0.033,
+            0.312,
+            0.062
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Perspectives Khat and driver impairment in Ethiopia"
+            }
+          ]
+        },
+        {
+          "type": "header",
+          "index": 1,
+          "bbox": [
+            0.779,
+            0.048,
+            0.906,
+            0.062
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "William Eckersley et al."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.09,
+            0.082,
+            0.351,
+            0.109
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "may also govern khat’s influence on driver impairment."
+            },
+            {
+              "type": "text",
+              "content": "5",
+              "styles": [
+                "superscript"
+              ]
+            }
+          ],
+          "continues_prev": true
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.089,
+            0.109,
+            0.354,
+            0.331
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Driving while chewing, or having recently chewed, khat is implicitly outlawed in Ethiopia under a federal law banning “driving under the influence of mind-affecting drugs”. However, many of the traffic police officers we interviewed were not aware of this law. Further, there is no readily available technology that tests for khat consumption. A simple method is to ask a driver to stick out his/her tongue and check if it is stained green. However, this test does not provide an accurate guide of the quantity of khat consumed and the drug’s effects are likely to outlast such staining."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 4,
+          "bbox": [
+            0.091,
+            0.344,
+            0.259,
+            0.361
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "The global context"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.089,
+            0.367,
+            0.352,
+            0.478
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "In considering appropriate responses to khat consumption, lessons can be drawn from international experience of dealing with driving under the influence of other drugs. There is growing awareness of the influence of a range of medicinal and recreational drugs – both legal and illegal – on road safety."
+            },
+            {
+              "type": "text",
+              "content": "6",
+              "styles": [
+                "superscript"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.089,
+            0.477,
+            0.353,
+            0.59
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "As it is legally available and integral to social life for many people, khat use in Ethiopia is comparable to alcohol use in many high-income countries. However, unlike khat, the impairment effects of alcohol on driving are well understood. This has provided evidence on which countries have built extensive"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.367,
+            0.082,
+            0.631,
+            0.262
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "regulatory frameworks and responses, such as public education campaigns, permitted driver blood-alcohol concentrations and testing technologies. Similar responses might prove to be appropriate for khat. However, as with alcohol, responses must be based on thorough understanding of the effects of khat on driver impairment, an appreciation of the social context of its use and consideration of the practicality of regulation. Currently, this evidence is not available for khat."
+            }
+          ],
+          "continues_prev": true
+        },
+        {
+          "type": "paragraph_title",
+          "index": 8,
+          "bbox": [
+            0.368,
+            0.275,
+            0.56,
+            0.292
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Road safety research"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.367,
+            0.298,
+            0.631,
+            0.491
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Globally, relative to the scale of the health problems caused by road crashes, there has been insufficient investment in research and interventions to reduce road traffic injury. Existing research has been skewed towards issues that concern high-income countries, such as alcohol and, more recently, the use of mobile phones while driving. We suggest that khat-related impairment could be an overlooked contributor to the extraordinarily high traffic crash and fatality rates in Ethiopia and other countries in eastern Africa."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.367,
+            0.491,
+            0.631,
+            0.589
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "What is now needed is empirical research that identifies the impairment effects of khat grounded in social understanding of how khat is used. We propose two research questions: (i) What is the relationship between the consumption of khat and driver impairment? In"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.645,
+            0.082,
+            0.909,
+            0.165
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "particular, is it safe for a driver to chew a small amount of khat? And if so, what is a “safe” amount? (ii) Given that khat is often used by drivers to help them stay awake, what are the effects of khat combined with fatigue?"
+            }
+          ],
+          "continues_prev": true
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.645,
+            0.164,
+            0.909,
+            0.273
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "We also propose three social research questions, which need to be answered to inform effective policy responses: (i) Which drivers chew khat? (ii) When, and under what circumstances, do they chew it? (iii) What beliefs do drivers have about the effects of khat on their driving ability?"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 13,
+          "bbox": [
+            0.644,
+            0.273,
+            0.909,
+            0.48
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Without further research, Ethiopian policy-makers will remain inadequately informed about the real impact of khat on drivers and will be unable to design meaningful legislation or effective road safety education campaigns. The public will remain unaware of the risks of chewing khat and driving, and will be unable to make informed decisions such as whether or not to board a bus if a driver is chewing khat. Road building continues apace in Ethiopia but the contribution of khat use to the country’s poor road safety record is not yet understood. ■"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 14,
+          "bbox": [
+            0.646,
+            0.491,
+            0.785,
+            0.505
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Acknowledgements"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 15,
+          "bbox": [
+            0.646,
+            0.505,
+            0.909,
+            0.549
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "We thank Mahateme Mikre and Daniel Hailu for their invaluable assistance with interviewing informants."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 16,
+          "bbox": [
+            0.646,
+            0.559,
+            0.893,
+            0.575
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Competing interests:",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " None declared."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 17,
+          "bbox": [
+            0.091,
+            0.619,
+            0.184,
+            0.635
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "References"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "ref_text",
+          "index": 18,
+          "bbox": [
+            0.092,
+            0.64,
+            0.49,
+            0.687
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "1. World report on road traffic injury prevention. Geneva: World Health Organization; 2004 Available from: http://www.who.int/violence_injury_prevention/publications/road_traffic/world_report/en/index.html [accessed 20 January 2010]."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 19,
+          "bbox": [
+            0.091,
+            0.687,
+            0.486,
+            0.723
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2. Global status report on road safety: time for action. Geneva: World Health Organization; 2009 Available from: www.who.int/violence_injury_prevention/road_safety_status/2009 [accessed 20 January 2010]."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 20,
+          "bbox": [
+            0.091,
+            0.723,
+            0.485,
+            0.759
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "3. How safe are Ethiopian roads? Addis Ababa: Ethiopian Roads Authority; 2005 Available from: http://www.era.gov.et/roadsafety.htm [accessed 20 January 2010]."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 21,
+          "bbox": [
+            0.508,
+            0.639,
+            0.886,
+            0.687
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "4. Assessment of khat. Report of the: 34th expert committee on drug dependence. Geneva: World Health Organization; 2006 (WHO 34th ECDD 2006/4.4). Available from: http://www.who.int/medicines/areas/quality_safety/4.4KhatCritReview.pdf [accessed 20 January 2010]."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 22,
+          "bbox": [
+            0.508,
+            0.687,
+            0.887,
+            0.723
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "5. Toennes SW, Kauert GF. Driving under the influence of khat-alkaloid concentrations and observations in forensic cases. Forensic Sci Int 2004;140:85-90. PMID:15013169 doi:10.1016/j.forsciint.2003.11.028"
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 23,
+          "bbox": [
+            0.508,
+            0.723,
+            0.905,
+            0.76
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "6. Drug use, impaired driving and traffic accidents. Lisbon: European Monitoring Centre for Drugs and Drug Addiction; 2008. Available from: http://www.emcdda.europa.eu/publications/insights/driving [accessed 20 January 2010]."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 24,
+          "bbox": [
+            0.1,
+            0.814,
+            0.174,
+            0.829
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Corrigenda"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "ref_text",
+          "index": 25,
+          "bbox": [
+            0.099,
+            0.839,
+            0.62,
+            0.877
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "In volume 88, Number 1, January 2010, the footer for pages 22–30 should be “Bull World Health Organ 2010;88:22–30” and the footer for pages 58–65 should be “Bull World Health Organ 2010;88:58–65”."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 26,
+          "bbox": [
+            0.1,
+            0.881,
+            0.619,
+            0.909
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Also in volume 88, Number 1, January 2010, page 49, the affiliation for David Carmena should read: Medical Research Council, Imperial College London, Du Cane Road, London, W12 0NN, England."
+            }
+          ]
+        },
+        {
+          "type": "page_number",
+          "index": 27,
+          "bbox": [
+            0.092,
+            0.947,
+            0.117,
+            0.959
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "236"
+            }
+          ]
+        },
+        {
+          "type": "footer",
+          "index": 28,
+          "bbox": [
+            0.547,
+            0.945,
+            0.908,
+            0.959
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Bull World Health Organ 2010;88:235–236 | doi:10.2471/BLT.09.067512"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "is_full_document": true,
+  "schema": "docvortex.middle",
+  "schema_version": "2.0"
+}

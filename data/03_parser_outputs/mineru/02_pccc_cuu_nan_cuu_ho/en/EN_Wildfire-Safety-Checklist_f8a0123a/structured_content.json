@@ -1,0 +1,969 @@
+{
+  "pages": [
+    {
+      "page_idx": 0,
+      "blocks": [
+        {
+          "type": "header",
+          "bbox": [
+            0.044,
+            0.035,
+            0.224,
+            0.079
+          ],
+          "content": "\\+ American Red Cross"
+        },
+        {
+          "type": "header",
+          "bbox": [
+            0.756,
+            0.036,
+            0.955,
+            0.078
+          ],
+          "content": "[Be Red Cross Ready](https://www.redcross.org/get-help/how-to-prepare-for-emergencies.html) Prepare so you can protect."
+        },
+        {
+          "type": "doc_title",
+          "bbox": [
+            0.041,
+            0.13,
+            0.268,
+            0.17
+          ],
+          "level": 1,
+          "content": "Wildfire"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.041,
+            0.177,
+            0.279,
+            0.197
+          ],
+          "level": 2,
+          "content": "Preparedness Checklist"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.038,
+            0.216,
+            0.731,
+            0.288
+          ],
+          "content": "A wildfire is an unplanned fire in a natural area. Wildfires affect everyone. They can spread fast, harm us, and destroy our homes. Climate change is making parts of the US warmer and drier, causing wildfires to grow bigger and become more destructive. More people are living in areas at risk for wildfires. But we can take action to prepare. Prepare now to protect yourself, your loved ones, and your home."
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.795,
+            0.166,
+            0.915,
+            0.285
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_0_image_5.jpg"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.39,
+            0.337,
+            0.608,
+            0.358
+          ],
+          "level": 2,
+          "content": "What to Do: Before"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.042,
+            0.397,
+            0.104,
+            0.445
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_0_image_7.jpg"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.116,
+            0.396,
+            0.381,
+            0.414
+          ],
+          "level": 2,
+          "content": "Be Ready to Evacuate Quickly"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.115,
+            0.416,
+            0.426,
+            0.449
+          ],
+          "content": "Evacuate means going from an unsafe place to a safe place."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.115,
+            0.451,
+            0.463,
+            0.467
+          ],
+          "content": "• You may have to leave your home quickly to stay safe."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.115,
+            0.469,
+            0.456,
+            0.502
+          ],
+          "content": "• Know where you will go, how you will get there, and where you will stay."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.115,
+            0.505,
+            0.412,
+            0.537
+          ],
+          "content": "• Have different escape routes from your home and community."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.115,
+            0.54,
+            0.457,
+            0.572
+          ],
+          "content": "• Practice these routes so everyone in your household is familiar with them."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.115,
+            0.575,
+            0.427,
+            0.608
+          ],
+          "content": "• Be sure to understand how your community will respond to a wildfire."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.115,
+            0.611,
+            0.423,
+            0.626
+          ],
+          "content": "• Have an evacuation plan for pets and livestock."
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.519,
+            0.511,
+            0.582,
+            0.558
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_0_image_16.jpg"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.115,
+            0.628,
+            0.481,
+            0.661
+          ],
+          "content": "• Ensure your gas tank is full and you are ready to leave at a moment’s notice."
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.519,
+            0.397,
+            0.582,
+            0.445
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_0_image_18.jpg"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.519,
+            0.585,
+            0.581,
+            0.633
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_0_image_19.jpg"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.042,
+            0.684,
+            0.103,
+            0.731
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_0_image_20.jpg"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.116,
+            0.683,
+            0.326,
+            0.7
+          ],
+          "level": 2,
+          "content": "Plan to Stay Connected"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.114,
+            0.702,
+            0.441,
+            0.735
+          ],
+          "content": "The most important information will come from your local government."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.115,
+            0.738,
+            0.465,
+            0.77
+          ],
+          "content": "• Authorities will let you know when you should leave to stay safe."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.115,
+            0.774,
+            0.402,
+            0.806
+          ],
+          "content": "• Sign up for free emergency alerts from your local government."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.115,
+            0.809,
+            0.421,
+            0.841
+          ],
+          "content": "• Have a backup battery or a way to charge your cell phone."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.115,
+            0.844,
+            0.319,
+            0.859
+          ],
+          "content": "• Have a battery-powered radio."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.115,
+            0.861,
+            0.462,
+            0.877
+          ],
+          "content": "• Plan to monitor weather conditions and fires near you."
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.519,
+            0.783,
+            0.581,
+            0.831
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_0_image_28.jpg"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.594,
+            0.396,
+            0.802,
+            0.414
+          ],
+          "level": 2,
+          "content": "Learn Emergency Skills"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.594,
+            0.416,
+            0.765,
+            0.431
+          ],
+          "content": "• Learn First Aid and CPR."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.594,
+            0.434,
+            0.951,
+            0.485
+          ],
+          "content": "• Utilities may be offline. Be ready to live without power, gas, and water. Plan for your electrical needs, including cell phones and medical equipment."
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.594,
+            0.51,
+            0.835,
+            0.527
+          ],
+          "level": 2,
+          "content": "Understand Health Impacts"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.594,
+            0.53,
+            0.958,
+            0.564
+          ],
+          "content": "• Wildfire smoke is a mixture of air pollutants that are harmful to your health. Learn how to reduce your exposure."
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.594,
+            0.585,
+            0.94,
+            0.602
+          ],
+          "level": 2,
+          "content": "Gather Emergency Supplies in Advance"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.592,
+            0.604,
+            0.943,
+            0.655
+          ],
+          "content": "Gather food, water, and medicine. Stores and pharmacies might be closed. Organize belongings into a Go-Kit in case you need to leave quickly."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.593,
+            0.657,
+            0.926,
+            0.69
+          ],
+          "content": "• Go-Kit: 3 days of supplies that you can easily carry with you."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.594,
+            0.693,
+            0.869,
+            0.725
+          ],
+          "content": "• Have a 1-month supply of medication in a child-proof container."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.593,
+            0.728,
+            0.934,
+            0.762
+          ],
+          "content": "• Keep personal, financial, and medical records safe and easy to access (hard copies, or securely backed up)."
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.594,
+            0.783,
+            0.814,
+            0.8
+          ],
+          "level": 2,
+          "content": "Create Defensible Space"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.594,
+            0.802,
+            0.941,
+            0.852
+          ],
+          "content": "• Creating defensible space means reducing flammable materials (grass, trees, shrubs) within a certain distance of your home."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.593,
+            0.855,
+            0.938,
+            0.889
+          ],
+          "content": "• By changing how you take care of your home and land, you can reduce the chance of your home catching fire."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.593,
+            0.89,
+            0.934,
+            0.942
+          ],
+          "content": "• Use the National Fire Protection Association (NFPA) defensible zone concept. For more information, see [**Firewise.org**](https://www.nfpa.org/Public-Education/Fire-causes-and-risks/Wildfire/Firewise-USA)."
+        }
+      ]
+    },
+    {
+      "page_idx": 1,
+      "blocks": [
+        {
+          "type": "footer",
+          "bbox": [
+            0.189,
+            0.955,
+            0.809,
+            0.967
+          ],
+          "content": "Hazard and Protective Actions Icons are used courtesy of FEMA and are available at [community.fema.gov/ProtectiveActions/s/protective-actions-icons](https://community.fema.gov/ProtectiveActions/s/protective-actions-icons)"
+        },
+        {
+          "type": "footer",
+          "bbox": [
+            0.239,
+            0.928,
+            0.758,
+            0.942
+          ],
+          "content": "Copyright © 2021 by the American National Red Cross. Version 1. Published August 1, 2021."
+        },
+        {
+          "type": "header",
+          "bbox": [
+            0.751,
+            0.031,
+            0.958,
+            0.046
+          ],
+          "content": "Wildfire Preparedness Checklist"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.042,
+            0.074,
+            0.104,
+            0.121
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_1_image_3.jpg"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.115,
+            0.073,
+            0.438,
+            0.09
+          ],
+          "level": 2,
+          "content": "Get Involved with Community Efforts"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.114,
+            0.092,
+            0.485,
+            0.126
+          ],
+          "content": "• Be a good neighbor. People cause most wildfires. Do your part and practice prevention."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.115,
+            0.129,
+            0.339,
+            0.144
+          ],
+          "content": "• Wildfires affect entire communities."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.599,
+            0.073,
+            0.944,
+            0.125
+          ],
+          "content": "Everyone needs to work together to manage vegetation and use fire-resistant construction. Find out about efforts in your area and get involved."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.593,
+            0.126,
+            0.931,
+            0.16
+          ],
+          "content": "• Check with your neighbors before a fire to see if they need assistance evacuating."
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.391,
+            0.204,
+            0.608,
+            0.225
+          ],
+          "level": 2,
+          "content": "What to Do: During"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.042,
+            0.26,
+            0.104,
+            0.308
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_1_image_10.jpg"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.122,
+            0.261,
+            0.436,
+            0.279
+          ],
+          "level": 2,
+          "content": "Pay Attention to Your Surroundings"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.122,
+            0.28,
+            0.473,
+            0.313
+          ],
+          "content": "• Keep track of the weather, fires near you, and listen to instructions from local authorities."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.122,
+            0.316,
+            0.402,
+            0.332
+          ],
+          "content": "• Be ready to leave quickly with your Go-Kit."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.593,
+            0.26,
+            0.903,
+            0.275
+          ],
+          "content": "• You might not get an official notice to evacuate."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.593,
+            0.278,
+            0.931,
+            0.312
+          ],
+          "content": "• Be ready to leave if local authorities advise, or if you feel you are in danger."
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.4,
+            0.373,
+            0.598,
+            0.393
+          ],
+          "level": 2,
+          "content": "What to Do: After"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.041,
+            0.432,
+            0.104,
+            0.479
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_1_image_17.jpg"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.123,
+            0.431,
+            0.212,
+            0.448
+          ],
+          "level": 2,
+          "content": "Stay Safe"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.122,
+            0.451,
+            0.487,
+            0.466
+          ],
+          "content": "• Wait for officials to say it is safe before going back home."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.122,
+            0.469,
+            0.482,
+            0.52
+          ],
+          "content": "• Avoid hot ash, charred trees, smoldering debris, and live embers. The ground may contain heat pockets that can burn you or spark another fire."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.122,
+            0.522,
+            0.487,
+            0.555
+          ],
+          "content": "• Avoid damaged or fallen power lines, poles, and downed wires. They can electrocute you."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.122,
+            0.557,
+            0.471,
+            0.626
+          ],
+          "content": "• Watch for pits in the ground filled with ash. They may have hot embers underneath that could burn you. Mark them for safety, and warn your family and neighbors to keep clear of the pits."
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.041,
+            0.647,
+            0.104,
+            0.695
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_1_image_23.jpg"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.123,
+            0.647,
+            0.238,
+            0.665
+          ],
+          "level": 2,
+          "content": "Stay Healthy"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.122,
+            0.667,
+            0.485,
+            0.7
+          ],
+          "content": "• Wildfires can make drinking water unsafe. Check with your local health department about drinking water safety."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.122,
+            0.703,
+            0.464,
+            0.735
+          ],
+          "content": "• When in doubt, throw it out! Throw out food that was exposed to heat, smoke, fumes, or chemicals."
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.519,
+            0.43,
+            0.581,
+            0.478
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_1_image_27.jpg"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.122,
+            0.738,
+            0.455,
+            0.771
+          ],
+          "content": "• Ask your healthcare provider or doctor about using refrigerated medicines."
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.519,
+            0.683,
+            0.582,
+            0.731
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_1_image_29.jpg"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.594,
+            0.43,
+            0.73,
+            0.448
+          ],
+          "level": 2,
+          "content": "Cleanup Safely"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.593,
+            0.45,
+            0.941,
+            0.465
+          ],
+          "content": "• Follow public health rules and wear safety equipment."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.594,
+            0.468,
+            0.793,
+            0.482
+          ],
+          "content": "• Avoid direct contact with ash."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.593,
+            0.485,
+            0.958,
+            0.571
+          ],
+          "content": "• Protect yourself against ash when you clean up. Wear gloves, long-sleeved shirts, long pants, shoes and socks to protect your skin. Wear goggles to protect your eyes. Limit how much ash you breathe in by wearing an N95 respirator."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.593,
+            0.574,
+            0.94,
+            0.607
+          ],
+          "content": "• Wash off ash that gets on your skin or in your eyes or mouth as soon as you can."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.593,
+            0.61,
+            0.933,
+            0.66
+          ],
+          "content": "• Children, pregnant women, and people with asthma, heart or lung conditions should not breathe in dust from ash."
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.593,
+            0.682,
+            0.785,
+            0.698
+          ],
+          "level": 2,
+          "content": "Take Care of Yourself"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.593,
+            0.701,
+            0.957,
+            0.717
+          ],
+          "content": "• It’s normal to have a lot of bad feelings, stress or anxiety."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.594,
+            0.719,
+            0.955,
+            0.751
+          ],
+          "content": "• Eat healthy food and get enough sleep to help you deal with stress."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.593,
+            0.755,
+            0.959,
+            0.788
+          ],
+          "content": "• You can contact the Disaster Distress Helpline for free if you need to talk to someone. Call or text **1-800-985-5990**."
+        },
+        {
+          "type": "footer",
+          "bbox": [
+            0.076,
+            0.881,
+            0.874,
+            0.905
+          ],
+          "content": "For more information, visit [redcross.org/prepare](https://www.redcross.org/get-help/how-to-prepare-for-emergencies.html) [Download the Emergency App](https://www.redcross.org/get-help/how-to-prepare-for-emergencies/mobile-apps.html)"
+        },
+        {
+          "type": "footer",
+          "bbox": [
+            0.883,
+            0.879,
+            0.919,
+            0.908
+          ],
+          "content": ""
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "file_suffix": "pdf",
+    "producer": {
+      "name": "mineru",
+      "version": "4.4.3"
+    },
+    "document": {
+      "title": "Wildfire Preparedness Checklist",
+      "authors": [
+        "American Red Cross"
+      ],
+      "subject": "Wildfire Preparedness Checklist",
+      "keywords": [
+        "Wildfire Preparedness Checklist"
+      ],
+      "description": "Wildfire Preparedness Checklist",
+      "languages": [
+        "en-US"
+      ],
+      "created_at": "2021-10-12T09:30:46-07:00",
+      "modified_at": "2021-10-12T17:00:34-07:00",
+      "creator_application": "Adobe InDesign 16.4 (Macintosh)",
+      "producer_application": "Adobe PDF Library 16.0",
+      "page_count": 2,
+      "page_count_kind": "physical"
+    }
+  },
+  "extensions": {
+    "mineru": {
+      "tier": "standard",
+      "parse_mode": "txt"
+    },
+    "docvortex_layout": {
+      "version": 1,
+      "pages": [
+        {
+          "page_idx": 0,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 1,
+          "width_pt": 612,
+          "height_pt": 792
+        }
+      ]
+    }
+  },
+  "is_full_document": true
+}

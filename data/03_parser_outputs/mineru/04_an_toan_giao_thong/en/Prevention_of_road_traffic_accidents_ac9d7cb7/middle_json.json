@@ -1,0 +1,1484 @@
+{
+  "metadata": {
+    "file_suffix": "pdf",
+    "producer": {
+      "name": "mineru",
+      "version": "4.4.3"
+    },
+    "document": {
+      "authors": [
+        "Kodak Capture Software"
+      ],
+      "created_at": "2013-11-11T14:48:05+01:00",
+      "modified_at": "2013-11-11T14:48:05+01:00",
+      "producer_application": "ABBYY FineReader 10",
+      "page_count": 6,
+      "page_count_kind": "physical"
+    }
+  },
+  "extensions": {
+    "mineru": {
+      "tier": "standard",
+      "parse_mode": "ocr"
+    },
+    "docvortex_layout": {
+      "version": 1,
+      "pages": [
+        {
+          "page_idx": 0,
+          "width_pt": 568,
+          "height_pt": 826
+        },
+        {
+          "page_idx": 1,
+          "width_pt": 566,
+          "height_pt": 824
+        },
+        {
+          "page_idx": 2,
+          "width_pt": 568,
+          "height_pt": 826
+        },
+        {
+          "page_idx": 3,
+          "width_pt": 569,
+          "height_pt": 826
+        },
+        {
+          "page_idx": 4,
+          "width_pt": 566,
+          "height_pt": 824
+        },
+        {
+          "page_idx": 5,
+          "width_pt": 571,
+          "height_pt": 827
+        }
+      ]
+    }
+  },
+  "pages": [
+    {
+      "page_idx": 0,
+      "blocks": [
+        {
+          "type": "header",
+          "index": 0,
+          "bbox": [
+            0.064,
+            0.021,
+            0.15,
+            0.075
+          ],
+          "content": []
+        },
+        {
+          "type": "header",
+          "index": 1,
+          "bbox": [
+            0.171,
+            0.027,
+            0.488,
+            0.043
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "WORLD HEALTH ORGANIZATION"
+            }
+          ]
+        },
+        {
+          "type": "header",
+          "index": 2,
+          "bbox": [
+            0.171,
+            0.053,
+            0.571,
+            0.069
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "ORGANISATION MONDIALE DE LA SANTÉ"
+            }
+          ]
+        },
+        {
+          "type": "header",
+          "index": 3,
+          "bbox": [
+            0.813,
+            0.042,
+            0.963,
+            0.098
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "EB57/24\n4 December 1975\nINDEXED"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.08,
+            0.091,
+            0.233,
+            0.106
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "EXECUTIVE BOARD"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.081,
+            0.12,
+            0.291,
+            0.135
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Fifty-seventh Session"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.081,
+            0.148,
+            0.338,
+            0.163
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Provisional agenda item 20"
+            }
+          ]
+        },
+        {
+          "type": "doc_title",
+          "index": 7,
+          "bbox": [
+            0.35,
+            0.189,
+            0.701,
+            0.205
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "PREVENTION OF ROAD TRAFFIC ACCIDENTS"
+            }
+          ],
+          "level": 1
+        },
+        {
+          "type": "image",
+          "index": 8,
+          "bbox": [
+            0.78,
+            0.097,
+            0.952,
+            0.215
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 8,
+              "bbox": [
+                0.78,
+                0.097,
+                0.952,
+                0.215
+              ],
+              "image_path": "images/page_0_image_8.jpg",
+              "content": "Li\n0313\nWHO\nIBRAPY\nJ"
+            }
+          ],
+          "sub_type": "seal"
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.184,
+            0.252,
+            0.873,
+            0.34
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "The present document is a report on developments in the implementation of resolution WHA27.59 on road traffic accident prevention. Other intergovernmental and nongovernmental organizations have been working for several years on different aspects of road safety, in close cooperation with WHO. This cooperation has been strengthened and the role of WHO-enlarged in joint activities."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.184,
+            0.35,
+            0.863,
+            0.395
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Tentative proposals for the prevention of road traffic accidents, which is of concern both to developed and developing countries, are suggested."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.079,
+            0.434,
+            0.968,
+            0.492
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Since the adoption of resolution WHA27.59 by the Twenty-seventh World Health Assembly, special attention has been given to the problem of road traffic accidents at headquarters and in the regions. It has been recognized that the health aspects of traffic accidents is of world-wide concern."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 12,
+          "bbox": [
+            0.081,
+            0.504,
+            0.424,
+            0.519
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "1. Activities at WHO headquarters"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "paragraph_title",
+          "index": 13,
+          "bbox": [
+            0.081,
+            0.531,
+            0.806,
+            0.547
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "1.1 To develop appropriate medical standards for the licensing of drivers"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 14,
+          "bbox": [
+            0.078,
+            0.559,
+            0.978,
+            0.673
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "(a) The various units concerned in WHO are participating in the preparation of guiding principles for the medical examination of applicants for motor vehicle permits, which were proposed to the ECE Division of Transport and revised at their request. This led to the adoption by the ECE on 1 April 1975 of an international agreement on minimum requirements for the issue and validity of driving permits, in which the minimum standards of physical and mental fitness were based on WHO's proposals. These minimum standards are to be revised periodically by a joint ECE/WHO working group in accordance with new medical knowledge and the findings of research in road traffic accidents."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 15,
+          "bbox": [
+            0.078,
+            0.683,
+            0.948,
+            0.742
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "(b) Vision is one of the most frequently discussed points, the standards at present adopted in various countries being neither consistent nor satisfactory. The first International Congress on Vision and Road Safety, organized by Prévention routière internationale (PRI) in Paris in 1975, was co-sponsored by WHO and IAATM."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 16,
+          "bbox": [
+            0.078,
+            0.753,
+            0.984,
+            0.895
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "The main scientific finding of this Congress was that accidents could be predicted to a certain extent through a dynamic instead of a static evaluation of visual parameters (essentially dynamic visual acuity and the visual field) and that vision has to be understood and explored through a more global approach than at present. To summarize and to put the results of this Congress in a practical form, an informal working group of ophthalmologists and investigators was convened on 29-30 September 1975 at WHO headquarters. The group reached the conclusion that the minimum visual standard adopted by UN/ECE should be recommended for all countries and that for the future kinetic visual acuity and mesonic vision must be considered together with the development of appropriate instrumentation for mass screening."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 1,
+      "blocks": [
+        {
+          "type": "header",
+          "index": 0,
+          "bbox": [
+            0.035,
+            0.037,
+            0.112,
+            0.068
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "EB57/24\npage 2"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.034,
+            0.08,
+            0.92,
+            0.125
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "(c) The behaviour of the driver is of critical importance, but it seems difficult at present to introduce specific standards for it. The development of further research on psychosocial factors and driving is a priority for the future."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.035,
+            0.136,
+            0.911,
+            0.166
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "1.2 Means of developing increasingly effective educational and other programmes designed to encourage responsible use of vehicles and roads"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.035,
+            0.178,
+            0.872,
+            0.222
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "The most important general preventive action is probably to inculcate a sense of responsibility, not of guilt. In this field there are many fundamental questions not clearly elucidated, such as:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.083,
+            0.234,
+            0.834,
+            0.25
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Are road traffic accidents and occupational accidents similar or different?"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.084,
+            0.262,
+            0.874,
+            0.29
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Do road safety and road accidents have to be approached as a whole or sector by sector?"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.035,
+            0.303,
+            0.918,
+            0.362
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "These fundamental questions were discussed during meetings with ILO, ECE, and the non-governmental organization concerned. In the field of road traffic accidents the view was that educational programmes should be applied widely but in close connexion with other ongoing educational programmes, particularly at school."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.035,
+            0.373,
+            0.93,
+            0.459
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "(a) Road safety for children requires the general education of the public on safety, and this problem is one of the items of the ECE group of experts on road traffic safety, in which WHO participated. At the session in May, 1975, during which a first aid kit was adopted, road safety education in schools was also proposed and the group decided to discuss it on the basis of work already done by the international organizations and the comments of WHO and IAATM."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.083,
+            0.471,
+            0.717,
+            0.487
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "The main aim of safety education of children has been defined as:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.082,
+            0.499,
+            0.91,
+            0.528
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "(i) To acquire the knowledge necessary to observe the road traffic rules for safety on the road or in the street;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.076,
+            0.541,
+            0.709,
+            0.557
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "(ii) To ensure correct behaviour in various traffic situations;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.067,
+            0.568,
+            0.94,
+            0.655
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "(iii) To create a correct attitude in traffic and develop an awareness of the importance and usefulness of road traffic safety measures. It is essential that the programme and the methods used for road safety instructions should be incorporated in and be the same as those used for other subjects on the school curriculum. The grading of instructions should cover: lower grade (from 5 to 10 years old), inter-grade (from 10 to 15 years old), and high grade (15 years old and over)."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.035,
+            0.665,
+            0.921,
+            0.709
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "(b) Public information on the magnitude and severity of the problem was given in the special issue of World Health in October 1975, the different aspects of accidents being stressed in a series of articles."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 13,
+          "bbox": [
+            0.034,
+            0.72,
+            0.92,
+            0.779
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "(c) With a view to informing all those responsible for road traffic safety, WHO has encouraged IAATM to prepare an illustrated booklet, entitled \"To See and to be Seen in Traffic\". The possibility of publishing this booklet with the help of Prévention routière internationale is under discussion."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 14,
+          "bbox": [
+            0.034,
+            0.791,
+            0.929,
+            0.864
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "In most countries the role of medical personnel both in the examination of drivers for the issue of licences and in information about the risks to drivers from certain diseases or to the use of drugs and alcohol is under-estimated. For these reasons, jointly with IAATM, the general outline of an International Physician Guide for Medical Examination of Drivers has been drafted."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 2,
+      "blocks": [
+        {
+          "type": "header",
+          "index": 0,
+          "bbox": [
+            0.867,
+            0.055,
+            0.944,
+            0.085
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "EB57/24\npage 3"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.072,
+            0.097,
+            0.961,
+            0.2
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "(d) First aid requires both equipment and training. WHO, together with IAATM, on the request of the ECE group of experts on road safety, studied the question of a first aid kit to be available in all automobiles. The contents and design of such a kit were agreed on at a workshop held by WHO, IAATM and the League of Red Cross Societies in Geneva on 15-17 April 1975. The workshop also discussed first aid procedures at the scene of an accident. A report of the discussion has been prepared and the proposal for the first aid kit has been adopted as a draft recommendation by the ECE group of experts."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.072,
+            0.211,
+            0.973,
+            0.341
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "In the field of training, a programme of first aid films launched after the last Joint ILO/WHO Committee on the Health of Seafarers (1973) has been adapted to the problem of road accident prevention. Thirty-five films are planned for 1975-1976. The following films are so far available: injection techniques, resuscitation, transporting a casualty, foreign bodies in the eye, immobilization of fracture of the upper limb, immobilization of fracture of the lower limb, and immobilization of fracture of the spine, clavicle or shoulder bone. These films were prepared by WHO in conjunction with the League of Red Cross Societies and ILO. A copy of the films is available in each regional office in French and in English. A version in Arabic, Portuguese and Spanish is in preparation."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 3,
+          "bbox": [
+            0.074,
+            0.351,
+            0.926,
+            0.381
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "1.3 Means of promoting and coordinating further research required on human and medical factors involved in traffic accidents"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.073,
+            0.392,
+            0.974,
+            0.508
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "(a) The human and medical factors involved in traffic accidents fall within the sphere of such disciplines as psychiatry, psychology, internal medicine and public health. Any approach therefore must be multi-disciplinary and will require the bringing together of the capabilities of these disciplines in considering any research required in this area. For example, on the question of vision, research on the parameters involved and on new mass screening equipment is needed, and studies will be undertaken with the help of PRI and co-ordinated by WHO. Further research areas will be identified and may include psychometric measurements, for the investigation of human factors contributing to accidents, etc."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.073,
+            0.518,
+            0.982,
+            0.605
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "(b) One of the main points of research and application is ergonomics and biomechanics. A consultation on ergonomics and biomechanics applied to the safe design of vehicles was convened in October 1974 at headquarters with the participation of ILO, ECE, the International Union of Public Transport, the International Ergonomics Association, ISO and IAATM. The consultation selected the main fields in which WHO has a role to play in promoting, coordinating and eventually undertaking research."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.073,
+            0.616,
+            0.945,
+            0.689
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "The tolerance to collision for occupants of cars and for pedestrians has been highlighted particularly by studies on side impacts, and this is at present under investigation by OECD. Coordination has been established with this organization, which has also recommended that WHO, jointly with ILO, pay special attention to vibration, fatigue and some environmental factors and particularly the occupational health of drivers."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.073,
+            0.699,
+            0.953,
+            0.744
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "This research and its applications require a good knowledge of anthropometric data, which at present are not easily accessible. The feasibility and usefulness of a data bank on anthropometry is under study (including visual parameters)."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.072,
+            0.755,
+            0.963,
+            0.813
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Another important point is the question of safety belts and restraint systems. More biomechanical and ergonomical data are necessary and it has been planned with IAATM to have the problem of seat belts and other restraint systems on cars as the item of the agenda at the next meeting of the VIth International Conference of IAATM in Australia in 1977."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.072,
+            0.824,
+            0.971,
+            0.868
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "From the consultation on ergonomics and biomechanics and from comments received from the ECE group of experts, it seems that WHO can provide a neutral platform for discussion between constructors of vehicles, and biomedical experts."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 3,
+      "blocks": [
+        {
+          "type": "header",
+          "index": 0,
+          "bbox": [
+            0.03,
+            0.06,
+            0.107,
+            0.091
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "EB57/24\npage 4"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.029,
+            0.103,
+            0.903,
+            0.163
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "The abovementioned problems were discussed during the Vth International Conference of the International Association for Accidents and Traffic Medicine, held in London in September 1975 and co-sponsored by WHO. During the Conference, a working party was organized by WHO with ECE, OECD, IAATM and PRI to coordinate activities."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.03,
+            0.174,
+            0.92,
+            0.204
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "1.4 The influence of alcohol and psychotropic drugs and their interaction on driver skills and traffic accidents"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.028,
+            0.216,
+            0.919,
+            0.287
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Data relevant to the study of such influence has been and continues to be collected by WHO; they show that in susceptible individuals many psychoactive drugs, when taken either alone or in combination with alcohol, can impair driving skills. During this investigation WHO has explored the activities undertaken by several international organizations in this field."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.028,
+            0.3,
+            0.91,
+            0.344
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "This interaction must be considered within the context of human behaviour patterns and psycho-social aspects of health in general which are briefly touched on in a document before the Executive Board under Agenda Item 18 (Document EB57/22)."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.027,
+            0.355,
+            0.936,
+            0.582
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "OECD has already undertaken very broad studies on alcohol, drugs and accidents, and the report of these studies, which are fundamental for further complementary action by WHO, will be available in November 1976. PRI has decided to organize an international congress on alcohol, drugs and driving in January 1977. To avoid any unnecessary duplication, advantage was taken of the expertise available at the Vth International Conference of the International Association for Accident and Traffic Medicine and Third International Conference on Drug Abuse of the International Council on Alcohol and Addictions, held in London on 1-5 September 1975. A working group of selected experts attending the Conference was convened to plan the implementation of the resolution, in the light of the data already available in some developed countries. For example, one study has found that 10% of all drivers in accidents involving personal injuries had taken alcohol. Another has found that as many as 52.6% of hospitalized traffic accident cases involved drivers under the influence of alcohol. In addition, tranquillizing agents such as diazepam have been found in approximately 20% of hospitalized traffic accident victims, and among these over 10% had also taken alcohol. Alcohol related and other drug-related accidents appear to be steadily increasing in both developed and developing countries."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.027,
+            0.593,
+            0.878,
+            0.623
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "The group recommended that, when experts meet to study the influence of alcohol and psychotropic drugs, particular attention should be given to:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.074,
+            0.634,
+            0.878,
+            0.664
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "(1) fact-finding on the characteristics and consequences of drug use in countries where prescriptions are not required;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.076,
+            0.676,
+            0.931,
+            0.706
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "(2) physicians' prescribing habits, including cross-cultural differences in physicians' prescription of psychoactive drugs;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.076,
+            0.717,
+            0.859,
+            0.747
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "(3) a comparison of the extent to which self-medication occurs in developed and developing countries; and"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.076,
+            0.758,
+            0.896,
+            0.789
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "(4) the attitudes of health professionals, including pharmacists and dispensers, on these and other aspects of psychoactive drug use."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.026,
+            0.801,
+            0.898,
+            0.86
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "The above-mentioned recommendations of the group will be taken into account in any meeting of experts convened by WHO on this subject. Explorations are presently under way to obtain possible financial support from extrabudgetary resources. In the interim, background information and documentation are being collected."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 12,
+          "bbox": [
+            0.028,
+            0.871,
+            0.268,
+            0.887
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2. Regional Activities"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 13,
+          "bbox": [
+            0.027,
+            0.899,
+            0.906,
+            0.929
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2.1 So far only the American and European Regional Offices have developed a programme on road traffic accidents. The former organized seminars in Mexico and Venezuela in 1972 and"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 4,
+      "blocks": [
+        {
+          "type": "header",
+          "index": 0,
+          "bbox": [
+            0.844,
+            0.05,
+            0.921,
+            0.064
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "EB57/24"
+            }
+          ]
+        },
+        {
+          "type": "page_number",
+          "index": 1,
+          "bbox": [
+            0.844,
+            0.065,
+            0.912,
+            0.08
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "page 5"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.052,
+            0.094,
+            0.942,
+            0.126
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "in Jamaica in 1973, and a programme has been established for the period 1973-1977 along the following lines:"
+            }
+          ],
+          "continues_prev": true
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.052,
+            0.137,
+            0.942,
+            0.211
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "(a) Short-term consultants visit each country and study the situation together with those national agencies responsible for carrying out activities designed to solve the problem. Through them they stimulate interest in national meetings which may culminate in the establishment of an effective coordination mechanism that will make it possible to adopt practical and effective measures."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.052,
+            0.221,
+            0.95,
+            0.253
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Such national meetings have been carried out in Argentina, Brazil, Colombia, Mexico and Peru, chosen because they have both the greatest population and the greatest problems."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.052,
+            0.263,
+            0.948,
+            0.309
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "(b) Epidemiological studies are being undertaken in six or seven selected countries in the Americas, similar to those made on child mortality, with a view to ascertaining the true magnitude of the problem and to providing a basis for more refined preventive measures."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.053,
+            0.319,
+            0.958,
+            0.351
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "(c) Schools of public health are being encouraged to study the problem and to organize courses for the training of all types of personnel."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.053,
+            0.362,
+            0.917,
+            0.378
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2.2 In the European Region activities in this field started approximately 15 years ago."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.052,
+            0.39,
+            0.958,
+            0.477
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "The Regional Office has collaborated actively with ECE in its programme on medical standards for licensing drivers and its programme on the ergonomic aspects of vehicle construction. The opportunity is taken at liaison meetings to discuss ongoing educational programmes with the nongovernmental organizations active in this field. There has also been increasing cooperation with road traffic safety institutes in various European countries, particularly Austria, the Netherlands and the United Kingdom."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.05,
+            0.488,
+            0.959,
+            0.574
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "As early as 1967 the Regional Office began promoting and coordinating research on the human and medical factors involved in traffic accidents by convening a symposium on the subject. Recently, studies have been undertaken to define high-risk groups. In November 1975 a conference was held on the epidemiology of road traffic accidents, from which it is hoped new areas for investigation will emerge, particularly in the field of human and medical factors."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.051,
+            0.586,
+            0.974,
+            0.686
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "In relation to the influence of alcohol and psychotropic drugs and their interaction on driver skills and traffic accidents, the Regional Office has cooperated closely with OECD, which has for many years had a road research programme, one of the important aspects of which has been the relationship of alcohol and driving. The Regional Office has given special consideration to the effect of alcohol and drugs on human behaviour, particularly in relation to accidents. It has also collaborated with the International Institute for Applied Systems Analysis (IIASA) in Vienna, and an initial report on traffic safety research has been produced."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 11,
+          "bbox": [
+            0.054,
+            0.697,
+            0.199,
+            0.713
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "3. Proposals"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.051,
+            0.725,
+            0.948,
+            0.769
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "While the prevention of road traffic accidents constitutes a public health problem requiring a wide variety of expertise, there are also technical, legal and economic problems which call for a broad collaborative approach."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 13,
+          "bbox": [
+            0.051,
+            0.781,
+            0.959,
+            0.853
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "In view of its multi-disciplinary nature, the prevention of road traffic accidents requires a co-ordination not only within headquarters and the regional offices, but also with other organizations inside and outside the United Nations system. Greater attention will have to be paid to the human and psycho-social factors as well as to specific problems in the developing countries."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 14,
+          "bbox": [
+            0.05,
+            0.865,
+            0.956,
+            0.937
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "The general orientations of a possible future programme could be based on an assessment of the results of activities already undertaken, the activities of other intergovernmental and nongovernmental organizations and the felt needs of governments and other organizations in this area. At the same time, in addition to the application of already known technology, research is required in various areas on well-defined objectives."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 5,
+      "blocks": [
+        {
+          "type": "header",
+          "index": 0,
+          "bbox": [
+            0.034,
+            0.057,
+            0.111,
+            0.088
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "EB57/24\npage 6"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.083,
+            0.101,
+            0.35,
+            0.116
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "The main lines would cover:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.086,
+            0.128,
+            0.278,
+            0.143
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "(i) Public health"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.14,
+            0.157,
+            0.907,
+            0.201
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Epidemiology and statistics including the development of new methods covering psychosocial factors and biomechanics and the development of a programme of prevention of road traffic accidents through public health services."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 4,
+          "bbox": [
+            0.077,
+            0.212,
+            0.316,
+            0.227
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "(ii) Medical standards"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.142,
+            0.241,
+            0.857,
+            0.256
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Periodical revision of minimum health requirements for driving licences."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.142,
+            0.268,
+            0.865,
+            0.284
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Improvement of visual standards, on the basis of the results of research."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 7,
+          "bbox": [
+            0.068,
+            0.296,
+            0.335,
+            0.312
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "(iii) Safe design of cars"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.141,
+            0.324,
+            0.84,
+            0.354
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Working groups on ergonomics and biomechanics held in conjunction with constructors and specialists."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.143,
+            0.367,
+            0.705,
+            0.382
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Research and application of knowledge on driver fatigue."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.077,
+            0.394,
+            0.732,
+            0.41
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "(iv) Alcohol and drugs: their interaction with traffic accidents."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.086,
+            0.422,
+            0.572,
+            0.438
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "(v) Human and psychosocial aspects of accidents."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.077,
+            0.45,
+            0.4,
+            0.466
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "(vi) Education and information."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 13,
+          "bbox": [
+            0.068,
+            0.478,
+            0.884,
+            0.494
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "(vii) Close co-ordination with intergovernmental and nongovernmental organizations."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 14,
+          "bbox": [
+            0.403,
+            0.582,
+            0.537,
+            0.594
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "*    *    *"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "is_full_document": true,
+  "schema": "docvortex.middle",
+  "schema_version": "2.0"
+}

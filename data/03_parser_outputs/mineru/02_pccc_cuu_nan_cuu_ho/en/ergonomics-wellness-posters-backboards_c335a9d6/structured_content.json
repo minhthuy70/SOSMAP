@@ -1,0 +1,402 @@
+{
+  "pages": [
+    {
+      "page_idx": 0,
+      "blocks": [
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.065,
+            0.04,
+            0.601,
+            0.092
+          ],
+          "level": 2,
+          "content": "Work Smarter"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.0,
+            0.112,
+            0.398,
+            0.307
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_0_image_1.jpg"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.401,
+            0.115,
+            0.683,
+            0.31
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_0_image_2.jpg"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.687,
+            0.114,
+            1.0,
+            0.309
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_0_image_3.jpg"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.064,
+            0.316,
+            0.899,
+            0.34
+          ],
+          "content": "**Use backboards, stair chairs and stretchers correctly.**"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.684,
+            0.35,
+            0.935,
+            0.362
+          ],
+          "content": "Photos courtesy of Phoenix Fire Department."
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.064,
+            0.373,
+            0.927,
+            0.394
+          ],
+          "level": 2,
+          "content": "Follow these tips to improve your safety and fitness on the job."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.063,
+            0.399,
+            0.935,
+            0.429
+          ],
+          "content": "Reduce your risk of injury while lifting, bending and carrying. The following devices, used correctly, will help you lift safely and avoid injury."
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.065,
+            0.435,
+            0.167,
+            0.449
+          ],
+          "level": 2,
+          "content": "Backboards"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.063,
+            0.456,
+            0.488,
+            0.483
+          ],
+          "content": "ĵ Backboards are sometimes used to prevent further spinal injury."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.064,
+            0.484,
+            0.488,
+            0.499
+          ],
+          "content": "ĵ Maintain neutral spine during all backboard activity."
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.065,
+            0.512,
+            0.163,
+            0.526
+          ],
+          "level": 2,
+          "content": "Stair chairs"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.064,
+            0.533,
+            0.488,
+            0.561
+          ],
+          "content": "ĵ Stair chairs are appropriate for narrow stairways and small landings."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.064,
+            0.561,
+            0.489,
+            0.602
+          ],
+          "content": "ĵ Teach personnel about storage location and use. They may not be used as often as stretchers/gurneys and backboards for transfers."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.064,
+            0.603,
+            0.488,
+            0.63
+          ],
+          "content": "ĵ Use correct lifting techniques, maintain neutral spine, and hinge at the hips."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.064,
+            0.631,
+            0.488,
+            0.658
+          ],
+          "content": "ĵ Pivot or move feet to change direction rather than twisting."
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.065,
+            0.666,
+            0.155,
+            0.679
+          ],
+          "level": 2,
+          "content": "Stretchers"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.064,
+            0.686,
+            0.488,
+            0.714
+          ],
+          "content": "ĵ Make sure all personnel are familiar with stretcher operations."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.064,
+            0.715,
+            0.489,
+            0.744
+          ],
+          "content": "ĵ Maintain neutral spine and use proper lifting and bending techniques during all stretcher activity."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.509,
+            0.456,
+            0.934,
+            0.484
+          ],
+          "content": "ĵ Do not lift any higher than necessary; avoid excessive shoulder shrug and elbow flexion."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.509,
+            0.484,
+            0.935,
+            0.512
+          ],
+          "content": "ĵ Use eye contact and verbal communication with lifting partners."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.51,
+            0.533,
+            0.934,
+            0.561
+          ],
+          "content": "ĵ Keep hips, knees and ankles aligned and facing the same direction during lift and carry."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.51,
+            0.561,
+            0.934,
+            0.588
+          ],
+          "content": "ĵ Keep tool or equipment as close to the body as possible."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.509,
+            0.589,
+            0.935,
+            0.616
+          ],
+          "content": "ĵ Keep chest wide and open to prevent shoulder impingement."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.51,
+            0.616,
+            0.712,
+            0.63
+          ],
+          "content": "ĵ Maintain neutral wrist."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.51,
+            0.631,
+            0.743,
+            0.645
+          ],
+          "content": "ĵ Stop to adjust if necessary."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.509,
+            0.687,
+            0.867,
+            0.7
+          ],
+          "content": "ĵ Use the power grip, underhanded position."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.51,
+            0.701,
+            0.855,
+            0.714
+          ],
+          "content": "ĵ Keep stretcher on hips and close to body."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.51,
+            0.715,
+            0.934,
+            0.743
+          ],
+          "content": "ĵ Keep upper arms and forearms close to the body to reduce compressive forces on the back."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.079,
+            0.76,
+            0.919,
+            0.817
+          ],
+          "content": "Download or order your free copy\\* of the U.S. Fire Administration’s “Emergency Services Ergonomics and Wellness” handbook to learn more corrective measures to help increase the safety of emergency responders, reduce the costs of worker’s compensation claims, maximize the longevity of emergency service careers, and assist with sending personnel into healthy retirements."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.081,
+            0.822,
+            0.241,
+            0.834
+          ],
+          "content": "\\*Quantity restrictions apply."
+        },
+        {
+          "type": "footer",
+          "bbox": [
+            0.065,
+            0.914,
+            0.241,
+            0.955
+          ],
+          "content": "FEMA"
+        },
+        {
+          "type": "footer",
+          "bbox": [
+            0.276,
+            0.911,
+            0.493,
+            0.959
+          ],
+          "content": "U.S. Fire Administration"
+        },
+        {
+          "type": "footer",
+          "bbox": [
+            0.757,
+            0.92,
+            0.921,
+            0.951
+          ],
+          "content": "Visit usfa.fema.gov to learn more."
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "file_suffix": "pdf",
+    "producer": {
+      "name": "mineru",
+      "version": "4.4.3"
+    },
+    "document": {
+      "title": "Work Smarter poster - Use backboards, stair chairs and stretchers correctly.",
+      "authors": [
+        "U.S. Fire Administration"
+      ],
+      "languages": [
+        "en"
+      ],
+      "created_at": "2021-02-04T15:21:41-05:00",
+      "modified_at": "2021-02-05T09:28:53-05:00",
+      "creator_application": "Adobe LiveCycle Designer 11.0",
+      "producer_application": "Adobe LiveCycle Designer 11.0",
+      "page_count": 1,
+      "page_count_kind": "physical"
+    }
+  },
+  "extensions": {
+    "mineru": {
+      "tier": "standard",
+      "parse_mode": "txt"
+    },
+    "docvortex_layout": {
+      "version": 1,
+      "pages": [
+        {
+          "page_idx": 0,
+          "width_pt": 792,
+          "height_pt": 1224
+        }
+      ]
+    }
+  },
+  "is_full_document": true
+}

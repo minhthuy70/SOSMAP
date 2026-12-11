@@ -1,0 +1,696 @@
+{
+  "pages": [
+    {
+      "page_idx": 0,
+      "blocks": [
+        {
+          "type": "header",
+          "bbox": [
+            0.202,
+            0.074,
+            0.344,
+            0.096
+          ],
+          "content": "CHÍNH PHỦ"
+        },
+        {
+          "type": "doc_title",
+          "bbox": [
+            0.416,
+            0.073,
+            0.915,
+            0.117
+          ],
+          "level": 1,
+          "content": "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.168,
+            0.132,
+            0.379,
+            0.153
+          ],
+          "content": "Số: 435/2026/NĐ-CP"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.49,
+            0.133,
+            0.843,
+            0.154
+          ],
+          "content": "Hà Nội, ngày 05 tháng 12 năm 2026"
+        },
+        {
+          "type": "doc_title",
+          "bbox": [
+            0.46,
+            0.184,
+            0.599,
+            0.204
+          ],
+          "level": 1,
+          "content": "NGHỊ ĐỊNH"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.144,
+            0.202,
+            0.904,
+            0.285
+          ],
+          "content": "**Sửa đổi, bổ sung một số điều của Nghị định số 130/2024/NĐ-CP ngày 10 tháng 10 năm 2024 của Chính phủ quy định về thu phí sử dụng đường bộ cao tốc đối với phương tiện lưu thông trên tuyến đường bộ cao tốc thuộc sở hữu toàn dân do Nhà nước đại diện chủ sở hữu và trực tiếp quản lý, khai thác**"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.198,
+            0.312,
+            0.692,
+            0.335
+          ],
+          "content": "Căn cứ [Luật Tổ chức Chính phủ số 63/2025/QH15](https://thuvienphapluat.vn/van-ban/Bo-may-hanh-chinh/Luat-To-chuc-Chinh-phu-2025-so-63-2025-QH15-639242.aspx);"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.137,
+            0.342,
+            0.909,
+            0.383
+          ],
+          "content": "Căn cứ Luật Phí và lệ phí số [97/2015/QH13](https://luatvietnam.vn/thue/luat-phi-va-le-phi-2015-97-2015-qh13-101327-d1.html) đã được sửa đổi, bổ sung bởi [Luật số 89/2025/QH15](https://thuvienphapluat.vn/van-ban/Tai-chinh-nha-nuoc/Luat-ngan-sach-nha-nuoc-2025-so-89-2025-QH15-650061.aspx);"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.198,
+            0.392,
+            0.607,
+            0.414
+          ],
+          "content": "Căn cứ [Luật Đường bộ](https://thuvienphapluat.vn/van-ban/Giao-thong-Van-tai/Luat-giao-thong-duong-bo-2008-23-2008-QH12-82203.aspx) số 35/2024/QH15;"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.198,
+            0.421,
+            0.705,
+            0.443
+          ],
+          "content": "Căn cứ [Luật Ngân sách nhà nước số 89/2025/QH15](https://thuvienphapluat.vn/van-ban/Tai-chinh-nha-nuoc/Luat-ngan-sach-nha-nuoc-2025-so-89-2025-QH15-650061.aspx);"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.135,
+            0.451,
+            0.909,
+            0.531
+          ],
+          "content": "Căn cứ [Luật Quản lý, sử dụng tài sản công số 15/2017/QH14](https://thuvienphapluat.vn/van-ban/Tai-chinh-nha-nuoc/Luat-Quan-ly-su-dung-tai-san-cong-2017-322220.aspx) đã được sửa đổi, bổ sung một số điều theo Luật số [64/2020/QH14](https://thuvienphapluat.vn/van-ban/Dau-tu/Luat-Dau-tu-theo-hinh-thuc-doi-tac-cong-tu-so-64-2020-QH14-374160.aspx), Luật số [07/2022/QH15](https://thuvienphapluat.vn/van-ban/So-huu-tri-tue/Luat-So-huu-tri-tue-sua-doi-2022-458435.aspx), Luật số [24/2023/QH15](https://thuvienphapluat.vn/van-ban/Cong-nghe-thong-tin/Luat-Vien-thong-24-2023-QH15-535782.aspx), Luật số [31/2024/QH15](https://thuvienphapluat.vn/van-ban/Bat-dong-san/Luat-Dat-dai-2024-31-2024-QH15-523642.aspx), Luật số [43/2024/QH15](https://thuvienphapluat.vn/van-ban/Bo-may-hanh-chinh/Luat-sua-doi-Luat-Dat-dai-Luat-Nha-o-Luat-Kinh-doanh-bat-dong-san-Luat-Cac-to-chuc-tin-dung-2024-612195.aspx), Luật số [56/2024/QH15](https://thuvienphapluat.vn/van-ban/Thue-Phi-Le-Phi/Luat-sua-doi-Luat-Chung-khoan-Ke-toan-Ngan-sach-Nha-nuoc-Thue-thu-nhap-ca-nhan-2024-622318.aspx), Luật số [90/2025/QH15](https://thuvienphapluat.vn/van-ban/Dau-tu/Luat-sua-doi-Luat-Dau-thau-Luat-Dau-tu-theo-phuong-thuc-doi-tac-cong-tu-2025-so-90-2025-QH15-662379.aspx);"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.198,
+            0.539,
+            0.607,
+            0.561
+          ],
+          "content": "Theo đề nghị của Bộ trưởng Bộ Xây dựng;"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.135,
+            0.568,
+            0.91,
+            0.668
+          ],
+          "content": "Chính phủ ban hành Nghị định sửa đổi, bổ sung một số điều của Nghị định số 130/2024/NĐ-CP ngày 10 tháng 10 năm 2024 của Chính phủ quy định về thu phí sử dụng đường bộ cao tốc đối với phương tiện lưu thông trên tuyến đường bộ cao tốc thuộc sở hữu toàn dân do Nhà nước đại diện chủ sở hữu và trực tiếp quản lý, khai thác."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.197,
+            0.683,
+            0.521,
+            0.707
+          ],
+          "content": "**Điều 1. Sửa đổi, bổ sung Điều 3**"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.198,
+            0.714,
+            0.88,
+            0.737
+          ],
+          "content": "**\"Điều 3. Điều kiện thực hiện việc thu phí sử dụng đường bộ cao tốc**"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.137,
+            0.745,
+            0.908,
+            0.787
+          ],
+          "content": "Đường bộ cao tốc thuộc sở hữu toàn dân do Nhà nước đại diện chủ sở hữu và trực tiếp quản lý, khai thác được triển khai thu phí gồm:"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.199,
+            0.794,
+            0.654,
+            0.816
+          ],
+          "content": "1. Đường bộ cao tốc đáp ứng các điều kiện sau:"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.137,
+            0.822,
+            0.909,
+            0.866
+          ],
+          "content": "a) Được thiết kế, đầu tư xây dựng theo quy chuẩn, tiêu chuẩn kỹ thuật về đường cao tốc và các quy chuẩn, tiêu chuẩn kỹ thuật khác có liên quan;"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.136,
+            0.872,
+            0.909,
+            0.934
+          ],
+          "content": "b) Có hệ thống thiết bị lắp đặt tại các điểm thu được kết nối liên thông với Hệ thống điều hành và trung tâm dữ liệu thanh toán tiền phí sử dụng đường bộ cao tốc do Bộ Xây dựng đầu tư, tổ chức quản lý, vận hành, khai thác;"
+        }
+      ]
+    },
+    {
+      "page_idx": 1,
+      "blocks": [
+        {
+          "type": "page_number",
+          "bbox": [
+            0.515,
+            0.044,
+            0.532,
+            0.06
+          ],
+          "content": "2"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.137,
+            0.078,
+            0.908,
+            0.121
+          ],
+          "content": "c) Hoàn thành bàn giao, đưa vào khai thác theo quy định của Luật Đường bộ, quy định của pháp luật về xây dựng và quy định khác của pháp luật có liên quan;"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.137,
+            0.127,
+            0.909,
+            0.17
+          ],
+          "content": "d) Có Đề án khai thác tài sản được người có thẩm quyền phê duyệt theo quy định của pháp luật về quản lý, sử dụng tài sản công."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.136,
+            0.175,
+            0.911,
+            0.333
+          ],
+          "content": "2. Đường bộ cao tốc đã được quyết định chủ trương đầu tư trước ngày Luật Đường bộ có hiệu lực thi hành, khi đưa vào khai thác mà chưa đáp ứng quy định tại khoản 1 Điều 45, khoản 2 Điều 47 của Luật Đường bộ thì việc thu phí sẽ được triển khai thực hiện sau khi hoàn thành việc xây dựng, lắp đặt hạ tầng trạm thu phí, thiết bị phục vụ việc thu phí; đường ra, đường vào, bãi đỗ xe, khu vực vệ sinh, không gian nghỉ ngơi của trạm dừng nghỉ; cơ sở hạ tầng kỹ thuật, thiết bị công nghệ để quản lý, điều hành giao thông; có Đề án khai thác tài sản được người có thẩm quyền phê duyệt theo quy định của pháp luật về quản lý, sử dụng tài sản công.\"."
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.198,
+            0.338,
+            0.532,
+            0.361
+          ],
+          "level": 2,
+          "content": "Điều 2. Sửa đổi, bổ sung Điều 10"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.136,
+            0.369,
+            0.909,
+            0.45
+          ],
+          "content": "**\"Điều 10. Quản lý và sử dụng phí sử dụng đường bộ cao tốc đối với phương tiện lưu thông trên tuyến đường bộ cao tốc thuộc phạm vi quản lý của Bộ Xây dựng trong trường hợp cơ quan quản lý đường bộ trực tiếp tổ chức khai thác tài sản kết cấu hạ tầng giao thông đường bộ cao tốc**"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.136,
+            0.457,
+            0.908,
+            0.499
+          ],
+          "content": "1. Cơ quan quản lý thu mở tài khoản phí chờ nộp ngân sách tại Kho bạc Nhà nước để quản lý phí sử dụng đường bộ cao tốc."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.136,
+            0.506,
+            0.908,
+            0.546
+          ],
+          "content": "2. Toàn bộ phí sử dụng đường bộ cao tốc thu được phải nộp vào ngân sách nhà nước, cụ thể:"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.136,
+            0.554,
+            0.91,
+            0.75
+          ],
+          "content": "a) Nhà cung cấp dịch vụ thanh toán tiền sử dụng đường bộ chuyển toàn bộ số tiền phí sử dụng đường bộ thu được vào tài khoản phí chờ nộp ngân sách nhà nước của cơ quan quản lý thu mở tại Kho bạc Nhà nước. Thời hạn chuyển tiền không quá 48 giờ kể từ thời điểm chốt số liệu theo quy định tại Nghị định số 119/2024/NĐ-CP ngày 30 tháng 9 năm 2024 của Chính phủ; trong đó, số tiền đã phát sinh trên tài khoản nhận tiền phí của nhà cung cấp dịch vụ thanh toán tiền sử dụng đường bộ phải được chuyển trong thời hạn không quá 24 giờ kể từ thời điểm chốt số liệu. Trường hợp hệ thống ngân hàng nghỉ làm việc vào ngày lễ, ngày nghỉ, dẫn đến không thể thực hiện việc chuyển tiền, nhà cung cấp dịch vụ thanh toán tiền sử dụng đường bộ thực hiện chuyển tiền vào ngày làm việc tiếp theo."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.135,
+            0.756,
+            0.911,
+            0.913
+          ],
+          "content": "Trong trường hợp giao dịch chuyển tiền bị gián đoạn do sự cố kỹ thuật của hệ thống thanh toán, hệ thống ngân hàng hoặc sự kiện bất khả kháng theo quy định của pháp luật, thời gian xử lý sự cố không tính vào thời hạn hoàn thành giao dịch. Nhà cung cấp dịch vụ thanh toán tiền sử dụng đường bộ có trách nhiệm thông báo bằng văn bản hoặc thư điện tử cho cơ quan quản lý thu về nguyên nhân gián đoạn và thời gian dự kiến khắc phục, đồng thời lập biên bản hoặc nhật ký hệ thống để xác nhận sự kiện gián đoạn và thực hiện lệnh chuyển tiền ngay sau khi sự cố được khắc phục;"
+        }
+      ]
+    },
+    {
+      "page_idx": 2,
+      "blocks": [
+        {
+          "type": "page_number",
+          "bbox": [
+            0.515,
+            0.044,
+            0.531,
+            0.06
+          ],
+          "content": "3"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.135,
+            0.078,
+            0.909,
+            0.158
+          ],
+          "content": "b) Trên cơ sở đối soát số liệu thu phí hàng tháng, cơ quan quản lý thu nộp toàn bộ số tiền thu phí sử dụng đường bộ cao tốc thu được vào ngân sách nhà nước. Thời gian chuyển tiền không quá ngày 20 của tháng tiếp theo và chi tiết theo mục lục ngân sách nhà nước hiện hành."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.136,
+            0.165,
+            0.91,
+            0.264
+          ],
+          "content": "3. Đối với các tuyến đường bộ cao tốc do ngân sách trung ương và ngân sách địa phương hợp vốn đầu tư được chuyển giao cho Bộ Xây dựng quản lý, vận hành, khai thác, toàn bộ phí sử dụng đường bộ cao tốc được nộp vào ngân sách trung ương. Việc quản lý, phân chia sử dụng khoản thu thực hiện theo quy định của pháp luật về ngân sách nhà nước.\"."
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.199,
+            0.27,
+            0.527,
+            0.293
+          ],
+          "level": 2,
+          "content": ".Điều 3. Thay thế một số cụm từ"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.198,
+            0.301,
+            0.827,
+            0.323
+          ],
+          "content": "1. Thay thế cụm \"mức phí\" bằng cụm từ \"mức thu phí\" tại Điều 9."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.137,
+            0.33,
+            0.908,
+            0.372
+          ],
+          "content": "2. Thay thế cụm từ \"Bộ Giao thông vận tải\" bằng cụm từ \"Bộ Xây dựng\" tại khoản 2 Điều 1; Điều 9; khoản 6, khoản 7 Điều 12."
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.198,
+            0.379,
+            0.489,
+            0.401
+          ],
+          "level": 2,
+          "content": "Điều 4. Điều khoản thi hành"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.198,
+            0.41,
+            0.854,
+            0.432
+          ],
+          "content": "1. Nghị định này có hiệu lực thi hành từ ngày 01 tháng 02 năm 2027."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.135,
+            0.439,
+            0.91,
+            0.558
+          ],
+          "content": "2. Đối với các tuyến đường bộ cao tốc được cơ quan có thẩm quyền phê duyệt tổ chức thu phí theo pháp luật về quản lý, sử dụng tài sản công phát sinh sau ngày Nghị định này có hiệu lực, cơ quan có thẩm quyền ký kết hợp đồng tổ chức đàm phán với đơn vị vận hành Hệ thống điều hành và trung tâm dữ liệu thanh toán phí sử dụng đường bộ cao tốc để mở rộng phạm vi cung cấp dịch vụ các tuyến đường bộ cao tốc phát sinh và điều chỉnh hợp đồng."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.137,
+            0.566,
+            0.908,
+            0.607
+          ],
+          "content": "3. Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố và tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./."
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.143,
+            0.623,
+            0.233,
+            0.639
+          ],
+          "level": 2,
+          "content": "Nơi nhận:"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.135,
+            0.638,
+            0.381,
+            0.655
+          ],
+          "content": "\\- Ban Bí thư Trung ương Đảng;"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.671,
+            0.621,
+            0.86,
+            0.642
+          ],
+          "content": "**TM. CHÍNH PHỦ**"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.135,
+            0.654,
+            0.47,
+            0.67
+          ],
+          "content": "\\- Thủ tướng, các Phó Thủ tướng Chính phủ;"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.668,
+            0.641,
+            0.863,
+            0.661
+          ],
+          "content": "**KT. THỦ TƯỚNG**"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.135,
+            0.669,
+            0.355,
+            0.684
+          ],
+          "content": "\\- Các bộ, cơ quan ngang bộ;"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.665,
+            0.66,
+            0.866,
+            0.68
+          ],
+          "content": "**PHÓ THỦ TƯỚNG**"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.135,
+            0.683,
+            0.422,
+            0.699
+          ],
+          "content": "\\- HĐND, UBND các tỉnh, thành phố;"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.135,
+            0.699,
+            0.495,
+            0.716
+          ],
+          "content": "\\- Văn phòng Trung ương và các Ban của Đảng;"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.135,
+            0.714,
+            0.338,
+            0.73
+          ],
+          "content": "\\- Văn phòng Tổng Bí thư;"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.135,
+            0.729,
+            0.352,
+            0.744
+          ],
+          "content": "\\- Văn phòng Chủ tịch nước;"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.135,
+            0.743,
+            0.505,
+            0.76
+          ],
+          "content": "\\- Hội đồng Dân tộc và các Ủy ban của Quốc hội;"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.135,
+            0.759,
+            0.317,
+            0.775
+          ],
+          "content": "\\- Văn phòng Quốc hội;"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.135,
+            0.774,
+            0.338,
+            0.789
+          ],
+          "content": "\\- Tòa án nhân dân tối cao;"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.135,
+            0.788,
+            0.39,
+            0.805
+          ],
+          "content": "\\- Viện kiểm sát nhân dân tối cao;"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.135,
+            0.804,
+            0.312,
+            0.82
+          ],
+          "content": "\\- Kiểm toán nhà nước;"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.134,
+            0.818,
+            0.518,
+            0.835
+          ],
+          "content": "\\- Ủy ban Trung ương Mặt trận Tổ quốc Việt Nam;"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.134,
+            0.834,
+            0.555,
+            0.85
+          ],
+          "content": "\\- Cơ quan trung ương của các tổ chức chính trị - xã hội;"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.647,
+            0.705,
+            0.885,
+            0.773
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_2_image_28.jpg"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.689,
+            0.797,
+            0.843,
+            0.818
+          ],
+          "content": "**Phạm Gia Túc**"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.135,
+            0.849,
+            0.433,
+            0.866
+          ],
+          "content": "\\- VPCP: BTCN, các PCN, Trợ lý TTg,"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.14,
+            0.864,
+            0.331,
+            0.88
+          ],
+          "content": "các Vụ, Cục, Công báo;"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.135,
+            0.879,
+            0.289,
+            0.896
+          ],
+          "content": "\\- Lưu: VT, CN. pvc"
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "file_suffix": "pdf",
+    "producer": {
+      "name": "mineru",
+      "version": "4.4.3"
+    },
+    "document": {
+      "authors": [
+        "Ms.Huong"
+      ],
+      "languages": [
+        "en-US"
+      ],
+      "created_at": "2026-12-03T02:14:00Z",
+      "modified_at": "2026-12-07T17:01:27+07:00",
+      "creator_application": "Microsoft Office Word",
+      "producer_application": "VGCASignService 1.0.11 ©2014 VGCA - Ban Co yeu Chinh phu; modified using iTextSharp™ 5.5.5 ©2000-2014 iText Group NV (AGPL-version)",
+      "page_count": 3,
+      "page_count_kind": "physical"
+    }
+  },
+  "extensions": {
+    "mineru": {
+      "tier": "standard",
+      "parse_mode": "txt"
+    },
+    "docvortex_layout": {
+      "version": 1,
+      "pages": [
+        {
+          "page_idx": 0,
+          "width_pt": 595,
+          "height_pt": 842
+        },
+        {
+          "page_idx": 1,
+          "width_pt": 595,
+          "height_pt": 842
+        },
+        {
+          "page_idx": 2,
+          "width_pt": 595,
+          "height_pt": 842
+        }
+      ]
+    }
+  },
+  "is_full_document": true
+}

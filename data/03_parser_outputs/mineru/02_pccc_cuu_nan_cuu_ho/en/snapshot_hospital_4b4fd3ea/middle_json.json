@@ -1,0 +1,829 @@
+{
+  "metadata": {
+    "file_suffix": "pdf",
+    "producer": {
+      "name": "mineru",
+      "version": "4.4.3"
+    },
+    "document": {
+      "title": "Hospital Fires (2012-2014)",
+      "authors": [
+        "U.S. Fire Administration"
+      ],
+      "languages": [
+        "en-US"
+      ],
+      "created_at": "2016-09-28T12:00:35-04:00",
+      "modified_at": "2016-10-03T15:00:20-04:00",
+      "creator_application": "Adobe InDesign CC 2015 (Windows)",
+      "producer_application": "Adobe PDF Library 15.0",
+      "page_count": 2,
+      "page_count_kind": "physical"
+    }
+  },
+  "extensions": {
+    "mineru": {
+      "tier": "standard",
+      "parse_mode": "txt"
+    },
+    "docvortex_layout": {
+      "version": 1,
+      "pages": [
+        {
+          "page_idx": 0,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 1,
+          "width_pt": 612,
+          "height_pt": 792
+        }
+      ]
+    }
+  },
+  "pages": [
+    {
+      "page_idx": 0,
+      "blocks": [
+        {
+          "type": "aside_text",
+          "index": 0,
+          "bbox": [
+            0.031,
+            0.026,
+            0.065,
+            0.317
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "NFIRS Data Snapshot"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 1,
+          "bbox": [
+            0.252,
+            0.026,
+            0.778,
+            0.064
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Hospital Fires (2012-2014)"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.09,
+            0.076,
+            0.944,
+            0.131
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "For each year from 2012 to 2014, an estimated 5,700 medical facility fires were reported to fire departments in the United States. Nearly a fifth of those (1,100 fires) were in hospitals. It is estimated that these fires caused fewer than five deaths, 25 injuries and $5 million in property loss per year."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "index": 4,
+          "bbox": [
+            0.108,
+            0.189,
+            0.645,
+            0.306
+          ],
+          "content": [
+            {
+              "type": "table_caption",
+              "index": 3,
+              "bbox": [
+                0.136,
+                0.144,
+                0.617,
+                0.185
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Loss Measures for Hospitals and All Other Medical Facility Fires (Three-Year Average, 2012-2014)"
+                }
+              ]
+            },
+            {
+              "type": "table_body",
+              "index": 4,
+              "bbox": [
+                0.108,
+                0.189,
+                0.645,
+                0.306
+              ],
+              "image_path": "images/page_0_table_4.jpg",
+              "content": "<table><tbody><tr><td>Loss Measure</td><td>Hospital Fires</td><td>All Other Medical Facility Fires</td></tr><tr><td>Average Loss:</td><td></td><td></td></tr><tr><td>Fatalities/1,000 Fires</td><td>0.4</td><td>0.6</td></tr><tr><td>Injuries/1,000 Fires</td><td>17.3</td><td>19.6</td></tr><tr><td>Dollar Loss/Fire</td><td>$6,030</td><td>$11,290</td></tr></tbody></table>"
+            },
+            {
+              "type": "table_footnote",
+              "index": 5,
+              "bbox": [
+                0.106,
+                0.314,
+                0.362,
+                0.328
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Source: National Fire Incident Reporting System (NFIRS) 5.0."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.668,
+            0.144,
+            0.928,
+            0.27
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "The average number of fatalities per 1,000 hospital fires was lower than the same measure for all other medical facility fires. In addition, the number of injuries was also lower than that of other medical facilities."
+            },
+            {
+              "type": "text",
+              "content": "2",
+              "styles": [
+                "superscript"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.09,
+            0.347,
+            0.355,
+            0.58
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "The majority of hospital fires were fires that were confined to cooking pots (60 percent). Confined fires are smaller fires that rarely result in death, serious injury or large content losses."
+            },
+            {
+              "type": "text",
+              "content": "3",
+              "styles": [
+                "superscript"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " Fires in trash bins, incinerators or compactors composed 10 percent of hospital fires, while 3 percent were fuel burner or chimney fires. Nonconfined fires, generally larger structure fires, made up 27 percent of hospital fires."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.454,
+            0.35,
+            0.871,
+            0.371
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Hospital Fires by Incident Type (2012-2014)"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.384,
+            0.532,
+            0.47,
+            0.545
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Source: NFIRS 5.0."
+            }
+          ]
+        },
+        {
+          "type": "chart",
+          "index": 10,
+          "bbox": [
+            0.384,
+            0.372,
+            0.942,
+            0.542
+          ],
+          "content": [
+            {
+              "type": "chart_body",
+              "index": 10,
+              "bbox": [
+                0.384,
+                0.372,
+                0.942,
+                0.542
+              ],
+              "image_path": "images/page_0_chart_10.jpg",
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "chart",
+          "index": 12,
+          "bbox": [
+            0.122,
+            0.621,
+            0.914,
+            0.828
+          ],
+          "content": [
+            {
+              "type": "chart_caption",
+              "index": 11,
+              "bbox": [
+                0.305,
+                0.598,
+                0.728,
+                0.619
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Hospital Fires by Time of Alarm (2012-2014)"
+                }
+              ]
+            },
+            {
+              "type": "chart_body",
+              "index": 12,
+              "bbox": [
+                0.122,
+                0.621,
+                0.914,
+                0.828
+              ],
+              "image_path": "images/page_0_chart_12.jpg",
+              "content": ""
+            },
+            {
+              "type": "chart_footnote",
+              "index": 13,
+              "bbox": [
+                0.106,
+                0.828,
+                0.414,
+                0.853
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Source: NFIRS 5.0. Note: Total percentages do not add up to 100 percent due to rounding."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 14,
+          "bbox": [
+            0.104,
+            0.858,
+            0.914,
+            0.913
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Hospital fires occurred most frequently from 8 a.m. to 6 p.m., accounting for 60 percent of the fires. The fires peaked between the hour of noon and 1 p.m. This period of high fire incidence coincides with lunchtime meal preparations, as cooking is the leading cause of hospital fires."
+            }
+          ]
+        },
+        {
+          "type": "footer",
+          "index": 15,
+          "bbox": [
+            0.699,
+            0.925,
+            0.881,
+            0.975
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "PART FEMA"
+            }
+          ]
+        },
+        {
+          "type": "footer",
+          "index": 16,
+          "bbox": [
+            0.902,
+            0.929,
+            0.941,
+            0.971
+          ],
+          "content": []
+        }
+      ]
+    },
+    {
+      "page_idx": 1,
+      "blocks": [
+        {
+          "type": "aside_text",
+          "index": 0,
+          "bbox": [
+            0.031,
+            0.025,
+            0.066,
+            0.317
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "NFIRS Data Snapshot"
+            }
+          ]
+        },
+        {
+          "type": "chart",
+          "index": 2,
+          "bbox": [
+            0.184,
+            0.06,
+            0.854,
+            0.326
+          ],
+          "content": [
+            {
+              "type": "chart_caption",
+              "index": 1,
+              "bbox": [
+                0.346,
+                0.036,
+                0.688,
+                0.056
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Causes of Hospital Fires (2012-2014)"
+                }
+              ]
+            },
+            {
+              "type": "chart_body",
+              "index": 2,
+              "bbox": [
+                0.184,
+                0.06,
+                0.854,
+                0.326
+              ],
+              "image_path": "images/page_1_chart_2.jpg",
+              "content": ""
+            },
+            {
+              "type": "chart_footnote",
+              "index": 3,
+              "bbox": [
+                0.106,
+                0.325,
+                0.191,
+                0.337
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "S NFIRS 5 0 ource: . ."
+                }
+              ]
+            },
+            {
+              "type": "chart_footnote",
+              "index": 4,
+              "bbox": [
+                0.106,
+                0.332,
+                0.686,
+                0.348
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Note: Percentages are adjusted for those fires with unknown values of cause. Ten percent of hospital fires had unknown values of cause."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.106,
+            0.355,
+            0.45,
+            0.373
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "The leading causes of all hospital fires were:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.106,
+            0.378,
+            0.309,
+            0.395
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• Cooking (68 percent)."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.106,
+            0.396,
+            0.403,
+            0.413
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• Electrical malfunction (6 percent)."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.107,
+            0.414,
+            0.294,
+            0.431
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• Heating (5 percent)."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.106,
+            0.436,
+            0.466,
+            0.49
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "While cooking was the leading reported cause of hospital fires overall, it only accounted for 6 percent of all nonconfined hospital fires."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.106,
+            0.49,
+            0.471,
+            0.508
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Nonconfined fires are larger, more serious fires."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.528,
+            0.355,
+            0.865,
+            0.39
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "The leading causes of nonconfined hospital fires were:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.529,
+            0.395,
+            0.835,
+            0.413
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• Electrical malfunction (22 percent)."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 13,
+          "bbox": [
+            0.529,
+            0.414,
+            0.748,
+            0.431
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• Appliances (13 percent)."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 14,
+          "bbox": [
+            0.529,
+            0.432,
+            0.807,
+            0.449
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Intentional actions (12 percent)."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 15,
+          "bbox": [
+            0.529,
+            0.45,
+            0.797,
+            0.467
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• Other equipment (11 percent)."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 16,
+          "bbox": [
+            0.527,
+            0.471,
+            0.889,
+            0.526
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Eighty-four percent of all hospital fires were limited to the object of origin. Only 3 percent extended beyond the room of origin."
+            }
+          ]
+        },
+        {
+          "type": "chart",
+          "index": 18,
+          "bbox": [
+            0.185,
+            0.57,
+            0.851,
+            0.725
+          ],
+          "content": [
+            {
+              "type": "chart_caption",
+              "index": 17,
+              "bbox": [
+                0.278,
+                0.546,
+                0.755,
+                0.565
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Extent of Fire Spread in Hospital Fires (2012-2014)"
+                }
+              ]
+            },
+            {
+              "type": "chart_body",
+              "index": 18,
+              "bbox": [
+                0.185,
+                0.57,
+                0.851,
+                0.725
+              ],
+              "image_path": "images/page_1_chart_18.jpg",
+              "content": ""
+            },
+            {
+              "type": "chart_footnote",
+              "index": 19,
+              "bbox": [
+                0.092,
+                0.723,
+                0.176,
+                0.735
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Source: NFIRS 5.0."
+                }
+              ]
+            },
+            {
+              "type": "chart_footnote",
+              "index": 20,
+              "bbox": [
+                0.092,
+                0.734,
+                0.399,
+                0.747
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Note: Total percentages do not add up to 100 percent due to rounding."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 21,
+          "bbox": [
+            0.091,
+            0.753,
+            0.874,
+            0.789
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "For more information on hospitals, including patient experience and quality of care data, please visit: https://www.medicare.gov/hospitalcompare/About/What-Is-HOS.html."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 22,
+          "bbox": [
+            0.091,
+            0.8,
+            0.722,
+            0.817
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "For additional fire statistics, please visit http://www.usfa.fema.gov/data/statistics/."
+            }
+          ]
+        },
+        {
+          "type": "page_footnote",
+          "index": 23,
+          "bbox": [
+            0.091,
+            0.825,
+            0.366,
+            0.837
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Sources: NFIRS 5.0 and the National Fire Protection Association."
+            }
+          ]
+        },
+        {
+          "type": "page_footnote",
+          "index": 24,
+          "bbox": [
+            0.093,
+            0.835,
+            0.653,
+            0.893
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Notes: 1 Medical facilities are defined by Property Use codes 311 to 343. Hospitals are defined by Property Use code 331. Fires are defined as a subset of nonresidential building fires in NFIRS by using Incident Types 111 to 123 (excluding Incident Type 112). For Incident Types 113 to 118, the Structure Type is 1, 2 or null, and for Incident Types 111 and 120 to 123, the Structure Type is 1 or 2. Aid Types 3 (mutual aid given) and 4 (automatic aid given) were excluded to avoid double counting of incidents. Estimates of fires are rounded to the nearest 100, deaths to the nearest five, injuries to the nearest 25, and dollar loss to the nearest million dollars."
+            }
+          ]
+        },
+        {
+          "type": "page_footnote",
+          "index": 25,
+          "bbox": [
+            0.132,
+            0.892,
+            0.653,
+            0.932
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2 The average loss measures computed from the NFIRS data alone in the table differ from the average loss measures computed from national estimates. Average loss for fatalities and injuries is computed per 1,000 fires. Average dollar loss is computed per fire and rounded to the nearest $10. The 2012 and 2013 dollar-loss values were adjusted to 2014 dollars. 3 In NFIRS, confined fires are defined by Incident Types 113 to 118."
+            }
+          ]
+        },
+        {
+          "type": "footer",
+          "index": 26,
+          "bbox": [
+            0.7,
+            0.925,
+            0.881,
+            0.975
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "PARTA FEMA"
+            }
+          ]
+        },
+        {
+          "type": "footer",
+          "index": 27,
+          "bbox": [
+            0.902,
+            0.929,
+            0.941,
+            0.971
+          ],
+          "content": []
+        }
+      ]
+    }
+  ],
+  "is_full_document": true,
+  "schema": "docvortex.middle",
+  "schema_version": "2.0"
+}

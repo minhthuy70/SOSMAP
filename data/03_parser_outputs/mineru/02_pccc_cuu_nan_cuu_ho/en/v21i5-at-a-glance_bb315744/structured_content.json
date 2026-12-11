@@ -1,0 +1,364 @@
+{
+  "pages": [
+    {
+      "page_idx": 0,
+      "blocks": [
+        {
+          "type": "header",
+          "bbox": [
+            0.069,
+            0.026,
+            0.371,
+            0.051
+          ],
+          "content": "Topical Fire Report Series"
+        },
+        {
+          "type": "header",
+          "bbox": [
+            0.679,
+            0.038,
+            0.924,
+            0.056
+          ],
+          "content": "July 2021 | Volume 21, Issue 5"
+        },
+        {
+          "type": "header",
+          "bbox": [
+            0.069,
+            0.06,
+            0.254,
+            0.085
+          ],
+          "content": "At a Glance"
+        },
+        {
+          "type": "doc_title",
+          "bbox": [
+            0.068,
+            0.099,
+            0.872,
+            0.186
+          ],
+          "level": 1,
+          "content": "Cooking Fires in Residential Buildings (2017-2019)"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.304,
+            0.235,
+            0.735,
+            0.254
+          ],
+          "level": 2,
+          "content": "These fires caused an estimated annual average of:"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.09,
+            0.24,
+            0.271,
+            0.325
+          ],
+          "content": "Each year, from 2017 to 2019, fire departments in the United States r e s p o n d e d t o a n estimated average of"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.094,
+            0.33,
+            0.268,
+            0.368
+          ],
+          "content": "**187,500**"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.091,
+            0.37,
+            0.267,
+            0.405
+          ],
+          "content": "**cooking fires in residential buildings.**"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.309,
+            0.255,
+            0.476,
+            0.368
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [
+            {
+              "bbox": [
+                0.356,
+                0.369,
+                0.43,
+                0.387
+              ],
+              "content": "deaths"
+            }
+          ],
+          "image_source": "images/page_0_image_8.jpg"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.509,
+            0.289,
+            0.699,
+            0.343
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [
+            {
+              "bbox": [
+                0.566,
+                0.373,
+                0.647,
+                0.394
+              ],
+              "content": "injuries"
+            }
+          ],
+          "image_source": "images/page_0_image_10.jpg"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.729,
+            0.251,
+            0.91,
+            0.362
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [
+            {
+              "bbox": [
+                0.739,
+                0.373,
+                0.901,
+                0.395
+              ],
+              "content": "in property loss"
+            }
+          ],
+          "image_source": "images/page_0_image_12.jpg"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.127,
+            0.437,
+            0.302,
+            0.547
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_0_image_14.jpg"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.09,
+            0.575,
+            0.341,
+            0.628
+          ],
+          "content": "Cooking was, by far, the leading cause of all residential building fires and injuries."
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.414,
+            0.427,
+            0.586,
+            0.524
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_0_image_16.jpg"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.374,
+            0.536,
+            0.626,
+            0.639
+          ],
+          "content": "Confined fires, those fires involving the contents of a cooking vessel without fire extension beyond the vessel, accounted for 93% of residential building cooking fires."
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.671,
+            0.422,
+            0.897,
+            0.555
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_0_image_18.jpg"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.666,
+            0.564,
+            0.902,
+            0.634
+          ],
+          "content": "In 83% of nonconfined cooking fires in residential buildings, the fires were limited to the object or room of fire origin."
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.076,
+            0.666,
+            0.276,
+            0.791
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_0_image_20.jpg"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.282,
+            0.681,
+            0.483,
+            0.784
+          ],
+          "content": "T he leading speci f ic factor contributing to ignition in nonconfined cooking fires in residential buildings was unattended equipment (37%)."
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.519,
+            0.666,
+            0.626,
+            0.798
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_0_image_22.jpg"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.637,
+            0.684,
+            0.91,
+            0.787
+          ],
+          "content": "Smoke alarms and automatic extinguishing systems (AESs) were present in 67% and 9%, respec tively, of nonconfined cooking fires in occupied residential buildings."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.074,
+            0.812,
+            0.924,
+            0.855
+          ],
+          "content": "The topical reports are designed to explore facets of the U.S. fire problem as depicted through data collected in the U.S. Fire Administration’s National Fire Incident Reporting System. Each topical report briefly addresses the nature of the specific fire or fire-related topic, highlights important findings from the data, and may suggest other resources to consider for further information."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.069,
+            0.864,
+            0.409,
+            0.883
+          ],
+          "content": "To read the full report, visit: [**usfa.fema.gov**](http://www.usfa.fema.gov)."
+        },
+        {
+          "type": "footer",
+          "bbox": [
+            0.054,
+            0.923,
+            0.231,
+            0.974
+          ],
+          "content": "FEMA AND"
+        },
+        {
+          "type": "footer",
+          "bbox": [
+            0.273,
+            0.925,
+            0.519,
+            0.973
+          ],
+          "content": "U.S. Fire Administration Working for a fire-safe America"
+        },
+        {
+          "type": "footer",
+          "bbox": [
+            0.737,
+            0.915,
+            0.929,
+            0.978
+          ],
+          "content": "National Fire Data Center 16825 S. Seton Ave. Emmitsburg, MD 21727 [usfa.fema.gov](http://www.usfa.fema.gov)"
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "file_suffix": "pdf",
+    "producer": {
+      "name": "mineru",
+      "version": "4.4.3"
+    },
+    "document": {
+      "title": "Cooking Fires in Residential Buildings (2017-2019) at a Glance",
+      "authors": [
+        "U.S. Fire Administration/National Fire Data Center"
+      ],
+      "languages": [
+        "en-US"
+      ],
+      "created_at": "2021-07-08T15:23:14-04:00",
+      "modified_at": "2021-08-04T07:30:43-04:00",
+      "creator_application": "Adobe InDesign 16.2 (Windows)",
+      "producer_application": "Adobe PDF Library 15.0",
+      "page_count": 1,
+      "page_count_kind": "physical"
+    }
+  },
+  "extensions": {
+    "mineru": {
+      "tier": "standard",
+      "parse_mode": "txt"
+    },
+    "docvortex_layout": {
+      "version": 1,
+      "pages": [
+        {
+          "page_idx": 0,
+          "width_pt": 612,
+          "height_pt": 792
+        }
+      ]
+    }
+  },
+  "is_full_document": true
+}

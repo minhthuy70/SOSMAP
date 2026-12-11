@@ -1,0 +1,4889 @@
+{
+  "metadata": {
+    "file_suffix": "pdf",
+    "producer": {
+      "name": "mineru",
+      "version": "4.4.3"
+    },
+    "document": {
+      "title": "Residential Building Fires (2017-2019)",
+      "authors": [
+        "U.S. Fire Administration/National Fire Data Center"
+      ],
+      "languages": [
+        "en-US"
+      ],
+      "created_at": "2021-04-26T08:38:23-04:00",
+      "modified_at": "2021-04-26T11:17:01-04:00",
+      "creator_application": "Adobe InDesign 16.1 (Windows)",
+      "producer_application": "Adobe PDF Library 15.0",
+      "page_count": 18,
+      "page_count_kind": "physical"
+    }
+  },
+  "extensions": {
+    "mineru": {
+      "tier": "standard",
+      "parse_mode": "txt"
+    },
+    "docvortex_layout": {
+      "version": 1,
+      "pages": [
+        {
+          "page_idx": 0,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 1,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 2,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 3,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 4,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 5,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 6,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 7,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 8,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 9,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 10,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 11,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 12,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 13,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 14,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 15,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 16,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 17,
+          "width_pt": 612,
+          "height_pt": 792
+        }
+      ]
+    }
+  },
+  "pages": [
+    {
+      "page_idx": 0,
+      "blocks": [
+        {
+          "type": "header",
+          "index": 0,
+          "bbox": [
+            0.069,
+            0.026,
+            0.371,
+            0.051
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Topical Fire Report Series"
+            }
+          ]
+        },
+        {
+          "type": "header",
+          "index": 1,
+          "bbox": [
+            0.675,
+            0.038,
+            0.922,
+            0.056
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "May 2021 | Volume 21, Issue 2"
+            }
+          ]
+        },
+        {
+          "type": "doc_title",
+          "index": 2,
+          "bbox": [
+            0.072,
+            0.094,
+            0.866,
+            0.138
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Residential Building Fires (2017-2019)"
+            }
+          ],
+          "level": 1
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.082,
+            0.201,
+            0.242,
+            0.483
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "These topical reports are designed to explore facets of the U.S. fire problem as depicted through data collected in the U.S. Fire Administration’s (USFA’s) National Fire Incident Reporting System (NFIRS). Each topical report briefly addresses the nature of the specific fire or firerelated topic, highlights important findings from the data, and may suggest other resources to consider for further information. Also included are recent examples of fire incidents that demonstrate some of the issues addressed in the report or that put the report topic in context."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 4,
+          "bbox": [
+            0.262,
+            0.2,
+            0.354,
+            0.221
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Findings"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.261,
+            0.225,
+            0.915,
+            0.29
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "ĵ Each year, an estimated 368,500 residential building fires were reported to fire departments within the United States from 2017 to 2019. These fires caused an estimated 2,770 deaths, 11,650 injuries and $8.1 billion in property loss. From 2017 to 2019, 77% of all fire deaths and 75% of all fire injuries occurred in residential buildings."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.261,
+            0.289,
+            0.914,
+            0.321
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "ĵ At 51%, cooking was the leading cause of residential building fires. Nearly all (93%) residential building cooking fires were small, confined fires."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.261,
+            0.32,
+            0.914,
+            0.352
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "ĵ Residential building fire incidence was higher in the cooler months, peaking in January at 10%."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.261,
+            0.351,
+            0.914,
+            0.384
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "ĵ Residential building fires occurred most frequently in the early evening, peaking during the dinner hours from 5 to 8 p.m., when cooking fire incidence is high."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.261,
+            0.384,
+            0.914,
+            0.415
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "ĵ Nonconfined residential building fires most often started in cooking areas and kitchens (21%)."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.261,
+            0.415,
+            0.915,
+            0.463
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "ĵ In 50% of nonconfined residential building fires, the fire extended beyond the room of origin. The leading causes of these larger fires were unintentional or careless actions (21%), electrical malfunctions (14%), open flames (10%) and intentional actions (9%)."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.261,
+            0.463,
+            0.914,
+            0.494
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "The leading reported factor contributing to ignition category in nonconfined residential building fires was misuse of material or product (37%)."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.261,
+            0.494,
+            0.914,
+            0.525
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "ĵ Smoke alarms were not present in 21% of nonconfined fires in occupied residential buildings."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 13,
+          "bbox": [
+            0.26,
+            0.525,
+            0.914,
+            0.559
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "ĵ Automatic extinguishing systems (AESs), including residential sprinklers, were present in only 5% of nonconfined fires in occupied residential buildings."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 14,
+          "bbox": [
+            0.066,
+            0.585,
+            0.931,
+            0.635
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Each year from 2017 to 2019, fire departments responded to an estimated 368,500 fires in residential buildings across the nation. , These fires resulted in an annual average of 2,770 deaths, 11,650 injuries and $8.1 billion in property loss."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 15,
+          "bbox": [
+            0.066,
+            0.644,
+            0.931,
+            0.695
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "The residential building portion of the fire problem is of great national importance, as it accounts for the vast majority of civilian casualties. National estimates for 2017 to 2019 show that 77% of all fire deaths and 75% of all fire injuries occurred in residential buildings."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 16,
+          "bbox": [
+            0.066,
+            0.703,
+            0.932,
+            0.817
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "The term “residential buildings” includes what are commonly referred to as “homes,” whether they are 1- or 2-family dwellings or multifamily buildings. It also includes manufactured housing, hotels and motels, residential hotels, dormitories, assisted living facilities, and halfway houses — residences for formerly institutionalized individuals (patients with mental disabilities, drug addictions, or those formerly incarcerated) that are designed to facilitate their readjustment to private life. The term “residential buildings” does not include institutions, such as prisons, nursing homes, juvenile care facilities or hospitals, even though people may reside in these facilities for short or long periods of time."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 17,
+          "bbox": [
+            0.066,
+            0.824,
+            0.931,
+            0.876
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "As part of a series of topical reports that address fires in types of residential buildings, this report addresses the characteristics of all residential building fires as reported to NFIRS. The focus is on fires reported from 2017 to 2019, the most recent data available at the time of the analysis. NFIRS data is used for the analyses throughout this report."
+            }
+          ]
+        },
+        {
+          "type": "footer",
+          "index": 18,
+          "bbox": [
+            0.054,
+            0.923,
+            0.231,
+            0.973
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "FEMA"
+            }
+          ]
+        },
+        {
+          "type": "footer",
+          "index": 19,
+          "bbox": [
+            0.273,
+            0.923,
+            0.542,
+            0.975
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "U.S. Fire Administration Working for a fire-safe America"
+            }
+          ]
+        },
+        {
+          "type": "footer",
+          "index": 20,
+          "bbox": [
+            0.631,
+            0.915,
+            0.828,
+            0.978
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "National Fire Data Center 16825 S. Seton Ave. Emmitsburg, MD 21727 "
+            },
+            {
+              "type": "hyperlink",
+              "url": "http://www.usfa.fema.gov",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "usfa.fema.gov"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 1,
+      "blocks": [
+        {
+          "type": "header",
+          "index": 0,
+          "bbox": [
+            0.069,
+            0.035,
+            0.485,
+            0.05
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "TFRS Volume 21, Issue 2 | Residential Building Fires (2017-2019)"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.053,
+            0.087,
+            0.945,
+            0.138
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "For the purpose of this report, the term “residential fires” is synonymous with “residential building fires.” “Residential fires” is used throughout the body of this report; the findings, tables, figures, headings and endnotes reflect the full category “residential building fires.”"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 2,
+          "bbox": [
+            0.055,
+            0.148,
+            0.172,
+            0.169
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Type of fire"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.053,
+            0.172,
+            0.946,
+            0.27
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Building fires are divided into 2 classes of severity in NFIRS: “confined fires” and “nonconfined fires.” Confined building fires are small fire incidents that are limited in extent to specific types of equipment or objects, staying within pots, fireplaces or certain other noncombustible containers. Confined fires rarely result in serious injury or large content loss and are expected to have no significant accompanying property loss due to flame damage. Nonconfined fires extend beyond certain types of equipment or objects. They are generally larger fires resulting in more serious injury and larger losses of property and content."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.053,
+            0.278,
+            0.945,
+            0.329
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Of the 2 classes of severity, nonconfined fires accounted for 49% of residential fires. The smaller, confined fires accounted for the remaining 51% of residential fires. Cooking fires were the predominant type of confined fires in residential buildings (Table 1)."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "index": 6,
+          "bbox": [
+            0.056,
+            0.366,
+            0.942,
+            0.571
+          ],
+          "content": [
+            {
+              "type": "table_caption",
+              "index": 5,
+              "bbox": [
+                0.06,
+                0.349,
+                0.593,
+                0.366
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Table 1. Residential building fires by type of incident (2017-2019)"
+                }
+              ]
+            },
+            {
+              "type": "table_body",
+              "index": 6,
+              "bbox": [
+                0.056,
+                0.366,
+                0.942,
+                0.571
+              ],
+              "image_path": "images/page_1_table_6.jpg",
+              "content": "<table><tbody><tr><td>Incident type</td><td>Percent</td></tr><tr><td>Nonconfined fires</td><td>49.4</td></tr><tr><td>Confined fires</td><td>50.6</td></tr><tr><td>Cooking fire, confined to container</td><td>38.8</td></tr><tr><td>Chimney or flue fire, confined to chimney or flue</td><td>3.8</td></tr><tr><td>Incinerator overload or malfunction, fire confined</td><td>0.1</td></tr><tr><td>Fuel burner/boiler malfunction, fire confined</td><td>2.1</td></tr><tr><td>Commercial compactor fire, confined to rubbish</td><td>0.2</td></tr><tr><td>Trash or rubbish fire, contained</td><td>5.6</td></tr><tr><td>Total</td><td>100.0</td></tr></tbody></table>"
+            },
+            {
+              "type": "table_footnote",
+              "index": 7,
+              "bbox": [
+                0.055,
+                0.575,
+                0.161,
+                0.589
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Source: NFIRS 5.0."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 8,
+          "bbox": [
+            0.055,
+            0.613,
+            0.208,
+            0.631
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Loss measures"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.053,
+            0.636,
+            0.945,
+            0.687
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Table 2 presents losses, averaged over the 3-year period from 2017 to 2019, for residential and nonresidential building fires reported to NFIRS."
+            },
+            {
+              "type": "text",
+              "content": "7",
+              "styles": [
+                "superscript"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " The average number of fatalities and injuries per 1,000 residential fires was notably higher than the same loss measures for nonresidential building fires."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "index": 11,
+          "bbox": [
+            0.058,
+            0.728,
+            0.941,
+            0.863
+          ],
+          "content": [
+            {
+              "type": "table_caption",
+              "index": 10,
+              "bbox": [
+                0.061,
+                0.707,
+                0.877,
+                0.725
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Table 2. Loss measures for residential and nonresidential building fires (3-year average, 2017-2019)"
+                }
+              ]
+            },
+            {
+              "type": "table_body",
+              "index": 11,
+              "bbox": [
+                0.058,
+                0.728,
+                0.941,
+                0.863
+              ],
+              "image_path": "images/page_1_table_11.jpg",
+              "content": "<table><tbody><tr><td>Measure</td><td>Residential building fires</td><td>Confined residential building fires</td><td>Nonconfined residential building fires</td><td>Nonresidential building fires</td></tr><tr><td>Average loss</td><td></td><td></td><td></td><td></td></tr><tr><td>Fatalities/1,000 fires</td><td>6.2</td><td>0.0</td><td>12.5</td><td>0.9</td></tr><tr><td>Injuries/1,000 fires</td><td>25.4</td><td>5.9</td><td>45.5</td><td>9.1</td></tr><tr><td>Dollar loss/fire</td><td>$18,720</td><td>$230</td><td>$37,660</td><td>$35,740</td></tr></tbody></table>"
+            },
+            {
+              "type": "table_footnote",
+              "index": 12,
+              "bbox": [
+                0.056,
+                0.866,
+                0.162,
+                0.88
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Source: NFIRS 5.0."
+                }
+              ]
+            },
+            {
+              "type": "table_footnote",
+              "index": 13,
+              "bbox": [
+                0.054,
+                0.879,
+                0.944,
+                0.932
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Notes: 1.\tAverage loss for fatalities and injuries is computed per 1,000 fires. Average dollar loss is computed per fire and rounded to the nearest $10. 2.\tIn 2018, there was 1 confined fire incident with a reported civilian fire death. By definition, confined fires should not have reported fire deaths. This death was excluded from the calculation of the fatalities/1,000 confined residential building fires. 3. The 2017 and 2018 dollar-loss values were adjusted to 2019 dollars."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "page_number",
+          "index": 14,
+          "bbox": [
+            0.93,
+            0.962,
+            0.944,
+            0.975
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 2,
+      "blocks": [
+        {
+          "type": "header",
+          "index": 0,
+          "bbox": [
+            0.069,
+            0.035,
+            0.485,
+            0.05
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "TFRS Volume 21, Issue 2 | Residential Building Fires (2017-2019)"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 1,
+          "bbox": [
+            0.055,
+            0.088,
+            0.188,
+            0.108
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Property use"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.053,
+            0.112,
+            0.945,
+            0.18
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Figure 1 presents the percentage distribution of fire losses by property use (i.e., 1- and 2-family residential buildings, multifamily residential buildings, and other residential buildings).  Consistent with the fact that the majority of residential fires took place in 1- and 2-family residential buildings (63%), the percentages of fatalities (80%), injuries (62%) and dollar loss (74%) were also highest in these types of residences."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.053,
+            0.189,
+            0.945,
+            0.258
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "One explanation for the higher percentages of fires and subsequent losses in 1- and 2-family dwellings may be that more stringent building and fire codes, which require detection and suppression systems, as well as regular fire inspections, are imposed on multifamily dwellings and other residential buildings. In addition, multifamily dwellings and other residential buildings may be professionally maintained more often."
+            }
+          ]
+        },
+        {
+          "type": "chart",
+          "index": 5,
+          "bbox": [
+            0.064,
+            0.294,
+            0.933,
+            0.643
+          ],
+          "content": [
+            {
+              "type": "chart_caption",
+              "index": 4,
+              "bbox": [
+                0.061,
+                0.278,
+                0.458,
+                0.295
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Figure 1. Fire losses by property use (2017-2019)"
+                }
+              ]
+            },
+            {
+              "type": "chart_body",
+              "index": 5,
+              "bbox": [
+                0.064,
+                0.294,
+                0.933,
+                0.643
+              ],
+              "image_path": "images/page_2_chart_5.jpg",
+              "content": ""
+            },
+            {
+              "type": "chart_footnote",
+              "index": 6,
+              "bbox": [
+                0.055,
+                0.646,
+                0.162,
+                0.659
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Source: NFIRS 5.0."
+                }
+              ]
+            },
+            {
+              "type": "chart_footnote",
+              "index": 7,
+              "bbox": [
+                0.055,
+                0.659,
+                0.457,
+                0.673
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Notes:\t 1.\tTotal percent of fires does not add up to 100% due to rounding."
+                }
+              ]
+            },
+            {
+              "type": "chart_footnote",
+              "index": 8,
+              "bbox": [
+                0.101,
+                0.672,
+                0.477,
+                0.685
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "2. The 2017 and 2018 dollar-loss values were adjusted to 2019 dollars."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "page_number",
+          "index": 9,
+          "bbox": [
+            0.929,
+            0.962,
+            0.944,
+            0.975
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "3"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 3,
+      "blocks": [
+        {
+          "type": "header",
+          "index": 0,
+          "bbox": [
+            0.069,
+            0.035,
+            0.485,
+            0.05
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "TFRS Volume 21, Issue 2 | Residential Building Fires (2017-2019)"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 1,
+          "bbox": [
+            0.054,
+            0.087,
+            0.417,
+            0.108
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "When residential building fires occur"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.052,
+            0.113,
+            0.945,
+            0.181
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "As shown in Figure 2, residential fires occurred most frequently in the early evening, peaking during the dinner hours from 5 to 8 p.m., when cooking fire incidence is high. , Cooking fires, discussed next in the “Causes of residential building fires” section, accounted for 51% of residential fires. Fires then declined throughout the night, reaching the lowest point during the early to midmorning hours (4 to 6 a.m.)."
+            }
+          ]
+        },
+        {
+          "type": "chart",
+          "index": 4,
+          "bbox": [
+            0.066,
+            0.225,
+            0.929,
+            0.526
+          ],
+          "content": [
+            {
+              "type": "chart_caption",
+              "index": 3,
+              "bbox": [
+                0.061,
+                0.2,
+                0.584,
+                0.218
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Figure 2. Residential building fires by time of alarm (2017-2019)"
+                }
+              ]
+            },
+            {
+              "type": "chart_body",
+              "index": 4,
+              "bbox": [
+                0.066,
+                0.225,
+                0.929,
+                0.526
+              ],
+              "image_path": "images/page_3_chart_4.jpg",
+              "content": ""
+            },
+            {
+              "type": "chart_footnote",
+              "index": 5,
+              "bbox": [
+                0.055,
+                0.55,
+                0.161,
+                0.563
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Source: NFIRS 5.0."
+                }
+              ]
+            },
+            {
+              "type": "chart_footnote",
+              "index": 6,
+              "bbox": [
+                0.054,
+                0.562,
+                0.359,
+                0.577
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Note:\t Total does not add up to 100% due to rounding."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.052,
+            0.599,
+            0.945,
+            0.668
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Figure 3 illustrates that residential fire incidence was higher in the cooler months, peaking in January at 10%. The increase in fires in the cooler months may be explained by the increase in heating fires. In addition, the increase may also be due to more indoor activities in general, as well as more indoor seasonal and holiday activities. During the spring and summer months, fire incidence was generally lower, reaching a low in August and September."
+            }
+          ]
+        },
+        {
+          "type": "page_number",
+          "index": 8,
+          "bbox": [
+            0.929,
+            0.962,
+            0.944,
+            0.975
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "4"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 4,
+      "blocks": [
+        {
+          "type": "header",
+          "index": 0,
+          "bbox": [
+            0.069,
+            0.035,
+            0.485,
+            0.05
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "TFRS Volume 21, Issue 2 | Residential Building Fires (2017-2019)"
+            }
+          ]
+        },
+        {
+          "type": "chart",
+          "index": 2,
+          "bbox": [
+            0.065,
+            0.114,
+            0.931,
+            0.385
+          ],
+          "content": [
+            {
+              "type": "chart_caption",
+              "index": 1,
+              "bbox": [
+                0.062,
+                0.088,
+                0.526,
+                0.105
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Figure 3. Residential building fires by month (2017-2019)"
+                }
+              ]
+            },
+            {
+              "type": "chart_body",
+              "index": 2,
+              "bbox": [
+                0.065,
+                0.114,
+                0.931,
+                0.385
+              ],
+              "image_path": "images/page_4_chart_2.jpg",
+              "content": ""
+            },
+            {
+              "type": "chart_footnote",
+              "index": 3,
+              "bbox": [
+                0.055,
+                0.404,
+                0.161,
+                0.417
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Source: NFIRS 5.0."
+                }
+              ]
+            },
+            {
+              "type": "chart_footnote",
+              "index": 4,
+              "bbox": [
+                0.054,
+                0.416,
+                0.359,
+                0.431
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Note:\t Total does not add up to 100% due to rounding."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 5,
+          "bbox": [
+            0.055,
+            0.454,
+            0.399,
+            0.475
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Causes of residential building fires"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.053,
+            0.478,
+            0.944,
+            0.514
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Cooking was the leading cause and accounted for 51% of all residential fires, as shown in Figure 4.12 Nearly all of these cooking fires (93%) were small, confined fires with limited damage."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.052,
+            0.523,
+            0.945,
+            0.608
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "The next 3 causes combined accounted for nearly one quarter of residential fires: fires caused by heating (9%); other unintentional or careless actions, a miscellaneous group (7%); and electrical malfunctions, such as short circuits and wiring problems (7%). Unintentional or careless actions include misuse of material or product; abandoned or discarded materials or products; heat source placed too close to combustibles; and other miscellaneous, unintentional actions. Intentional actions (4%) and open flames (4%) together caused an additional 8% of residential fires.1"
+            }
+          ]
+        },
+        {
+          "type": "page_number",
+          "index": 8,
+          "bbox": [
+            0.929,
+            0.961,
+            0.944,
+            0.975
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 5,
+      "blocks": [
+        {
+          "type": "header",
+          "index": 0,
+          "bbox": [
+            0.069,
+            0.035,
+            0.485,
+            0.05
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "TFRS Volume 21, Issue 2 | Residential Building Fires (2017-2019)"
+            }
+          ]
+        },
+        {
+          "type": "chart",
+          "index": 2,
+          "bbox": [
+            0.099,
+            0.112,
+            0.909,
+            0.535
+          ],
+          "content": [
+            {
+              "type": "chart_caption",
+              "index": 1,
+              "bbox": [
+                0.061,
+                0.088,
+                0.523,
+                0.105
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Figure 4. Causes of residential building fires (2017-2019)"
+                }
+              ]
+            },
+            {
+              "type": "chart_body",
+              "index": 2,
+              "bbox": [
+                0.099,
+                0.112,
+                0.909,
+                0.535
+              ],
+              "image_path": "images/page_5_chart_2.jpg",
+              "content": ""
+            },
+            {
+              "type": "chart_caption",
+              "index": 3,
+              "bbox": [
+                0.487,
+                0.542,
+                0.761,
+                0.56
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Percent of residential building fires"
+                }
+              ]
+            },
+            {
+              "type": "chart_footnote",
+              "index": 4,
+              "bbox": [
+                0.055,
+                0.574,
+                0.162,
+                0.588
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Source: NFIRS 5.0."
+                }
+              ]
+            },
+            {
+              "type": "chart_footnote",
+              "index": 5,
+              "bbox": [
+                0.055,
+                0.586,
+                0.945,
+                0.639
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Notes:\t 1.\tCauses are listed in order of the USFA Structure Fire Cause Hierarchy for ease of comparison of fire causes across different aspects of the fire problem. Fires are assigned to 1 of 16 cause groupings using a hierarchy of definitions, as shown in this figure. A fire is included in the highest category into which it fits. If it does not fit the top category, then the second one is considered, and if not that one, the third and so on. For example, if the fire is judged to be intentionally set and a match was used to ignite it, it is classified as intentional and not open flame because intentional is higher in the hierarchy."
+                }
+              ]
+            },
+            {
+              "type": "chart_footnote",
+              "index": 6,
+              "bbox": [
+                0.101,
+                0.638,
+                0.684,
+                0.652
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "2.\tTotal percent of residential building fires with cause determined does not add up to 100% due to rounding."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.052,
+            0.68,
+            0.946,
+            0.83
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "However, when looking at the different types of property use (i.e., 1- and 2-family, multifamily, and other residential buildings), there are striking differences in the prevalence of cooking as a fire cause. Cooking accounted for 74% of multifamily residential building fires and 58% of other residential building fires, but only 37% of 1- and 2-family building fires. The most persuasive explanation for this difference may be that the smaller confined fires in 1- and 2-family dwellings are not reported as often to fire departments. They are small and contained, and they do not cause much damage. In addition, only the residents hear the smoke alarm if it is activated. However, these same confined fires in multifamily residences may be reported if someone else in the complex hears the alarm or smells the fire. Alternatively, if it is a newer complex, the alarms are connected to the building alarm system, and the fire department may be called automatically."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.052,
+            0.839,
+            0.946,
+            0.924
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Heating and electrical malfunctions played a larger role in 1- and 2-family fires than in multifamily fires. One reason for this may be that many 1- and 2-family residential buildings have fireplaces, chimneys and fireplace-related equipment that most other types of residential properties do not have."
+            },
+            {
+              "type": "text",
+              "content": "14",
+              "styles": [
+                "superscript"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " This heating equipment difference may also be the explanation for the slight increase in confined chimney and flue fires (a component of heating fires) seen in 1- and 2-family fires (5%) as compared to multifamily fires (less than 1%)."
+            }
+          ]
+        },
+        {
+          "type": "page_number",
+          "index": 9,
+          "bbox": [
+            0.93,
+            0.961,
+            0.944,
+            0.975
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "6"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 6,
+      "blocks": [
+        {
+          "type": "header",
+          "index": 0,
+          "bbox": [
+            0.069,
+            0.035,
+            0.485,
+            0.05
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "TFRS Volume 21, Issue 2 | Residential Building Fires (2017-2019)"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 1,
+          "bbox": [
+            0.054,
+            0.087,
+            0.433,
+            0.108
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Fire spread in residential building fires"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.052,
+            0.112,
+            0.944,
+            0.148
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "As shown in Figure 5, 56% of residential fires were limited to the object of origin. Included in these fires were those coded as “confined fires” in NFIRS. In addition, 25% of fires extended beyond the room of origin."
+            }
+          ]
+        },
+        {
+          "type": "chart",
+          "index": 3,
+          "bbox": [
+            0.062,
+            0.179,
+            0.935,
+            0.47
+          ],
+          "content": [
+            {
+              "type": "chart_body",
+              "index": 3,
+              "bbox": [
+                0.062,
+                0.179,
+                0.935,
+                0.47
+              ],
+              "image_path": "images/page_6_chart_3.jpg",
+              "content": ""
+            },
+            {
+              "type": "chart_footnote",
+              "index": 4,
+              "bbox": [
+                0.055,
+                0.474,
+                0.161,
+                0.487
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Source: NFIRS 5.0."
+                }
+              ]
+            },
+            {
+              "type": "chart_footnote",
+              "index": 5,
+              "bbox": [
+                0.054,
+                0.487,
+                0.359,
+                0.502
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Note:\t Total does not add up to 100% due to rounding."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 6,
+          "bbox": [
+            0.055,
+            0.524,
+            0.199,
+            0.544
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Confined fires"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.052,
+            0.549,
+            0.945,
+            0.634
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "NFIRS allows abbreviated reporting for confined fires, and many reporting details of these fires are not required, nor are they reported. (Not all fires limited to the object of origin are counted as confined fires. ) For example, a fire contained to a chair or clothes dryer is not defined as a “confined fire” in NFIRS because of the greater potential for spread. Unlike fires in pots or chimneys, there is no container to stop the fire, even though the fire did not spread beyond the object of origin."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.052,
+            0.642,
+            0.945,
+            0.694
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "As previously discussed, however, it is known that confined fires accounted for 51% of all residential fires. Confined cooking fires — those cooking fires confined to a pot or the oven, for example — accounted for the majority of these confined fires (Table 1)."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.052,
+            0.703,
+            0.945,
+            0.755
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "In addition, the number of confined residential fires was greatest from 5 to 8 p.m. These fires accounted for 62% of all residential fires occurring in this time period. Moreover, confined cooking fires accounted for 79% of the confined fires and 49% of all fires in residential buildings that occurred between 5 and 8 p.m."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.052,
+            0.764,
+            0.945,
+            0.799
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Like all residential fires, confined residential fires peaked in January, then steadily declined until reaching the lowest incidences in July and August."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 11,
+          "bbox": [
+            0.054,
+            0.809,
+            0.236,
+            0.829
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Nonconfined fires"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.052,
+            0.833,
+            0.945,
+            0.869
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "The next sections of this topical report address nonconfined residential fires — the larger and more serious fires — where more detailed fire data are available, as they are required to be reported in NFIRS."
+            }
+          ]
+        },
+        {
+          "type": "page_number",
+          "index": 13,
+          "bbox": [
+            0.929,
+            0.961,
+            0.944,
+            0.975
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "7"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 7,
+      "blocks": [
+        {
+          "type": "header",
+          "index": 0,
+          "bbox": [
+            0.069,
+            0.035,
+            0.485,
+            0.05
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "TFRS Volume 21, Issue 2 | Residential Building Fires (2017-2019)"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 1,
+          "bbox": [
+            0.055,
+            0.088,
+            0.475,
+            0.107
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Causes of nonconfined residential building fires"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.053,
+            0.111,
+            0.945,
+            0.162
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "While cooking was the leading cause of residential fires overall, it only accounted for 8% of all nonconfined residential fires. At 17%, careless or other unintentional actions was the leading cause of nonconfined residential fires. The second leading cause of these fires was electrical malfunction at 16% (Figure 6)."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.061,
+            0.181,
+            0.632,
+            0.199
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Figure 6. Causes of nonconfined residential building fires (2017-2019)",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "chart",
+          "index": 4,
+          "bbox": [
+            0.084,
+            0.205,
+            0.911,
+            0.598
+          ],
+          "content": [
+            {
+              "type": "chart_body",
+              "index": 4,
+              "bbox": [
+                0.084,
+                0.205,
+                0.911,
+                0.598
+              ],
+              "image_path": "images/page_7_chart_4.jpg",
+              "content": ""
+            },
+            {
+              "type": "chart_footnote",
+              "index": 5,
+              "bbox": [
+                0.055,
+                0.602,
+                0.162,
+                0.616
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Source: NFIRS 5.0."
+                }
+              ]
+            },
+            {
+              "type": "chart_footnote",
+              "index": 6,
+              "bbox": [
+                0.055,
+                0.615,
+                0.945,
+                0.667
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Notes:\t 1.\tCauses are listed in order of the USFA Structure Fire Cause Hierarchy for ease of comparison of fire causes across different aspects of the fire problem. Fires are assigned to 1 of 16 cause groupings using a hierarchy of definitions, as shown in this figure. A fire is included in the highest category into which it fits. If it does not fit the top category, then the second one is considered, and if not that one, the third, and so on. For example, if the fire is judged to be intentionally set and a match was used to ignite it, it is classified as intentional and not open flame because intentional is higher in the hierarchy."
+                }
+              ]
+            },
+            {
+              "type": "chart_footnote",
+              "index": 7,
+              "bbox": [
+                0.101,
+                0.664,
+                0.429,
+                0.678
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "2.\tTotal percentages do not add up to 100% due to rounding."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 8,
+          "bbox": [
+            0.054,
+            0.706,
+            0.658,
+            0.725
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Where nonconfined residential building fires start (area of fire origin)"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.053,
+            0.729,
+            0.945,
+            0.795
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Nonconfined residential fires most often started in cooking areas and kitchens (21%), as shown in Table 3. Bedrooms (12%) and family rooms or living rooms (6%) were the next most common areas of fire origin in the home. Smaller but not minor percentages of fires started in garages and carports (5%), exterior wall surfaces (5%), vacant spaces and attics (5%), and laundry areas (5%)."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.052,
+            0.803,
+            0.946,
+            0.934
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Note that these areas of origin do not include areas associated with confined fires. Cooking was the leading cause of all residential fires at 51%, and it is not surprising that kitchens were the leading area of fire origin. The percentages were not identical between cooking and kitchen fires because some cooking fires started outside the kitchen, some areas of origin for cooking fires were not reported (as is the case in most confined cooking fires), and some kitchen fires did not start due to cooking. In fact, only 36% of nonconfined residential fires that started in the kitchen were cooking fires. Other unintentional or careless actions accounted for 19%, equipment misoperation or failure accounted for 11%, heat from other sources (such as flames/torches or hot materials) accounted for 9%, and appliances (such as freezers and refrigerators) accounted for 6% of kitchen fires as did electrical malfunctions (6%)."
+            }
+          ]
+        },
+        {
+          "type": "page_number",
+          "index": 11,
+          "bbox": [
+            0.93,
+            0.961,
+            0.944,
+            0.975
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "8"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 8,
+      "blocks": [
+        {
+          "type": "header",
+          "index": 0,
+          "bbox": [
+            0.069,
+            0.035,
+            0.485,
+            0.05
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "TFRS Volume 21, Issue 2 | Residential Building Fires (2017-2019)"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.062,
+            0.088,
+            0.784,
+            0.105
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Table 3. Leading areas of fire origin in nonconfined residential building fires (2017-2019)",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "index": 2,
+          "bbox": [
+            0.057,
+            0.107,
+            0.941,
+            0.208
+          ],
+          "content": [
+            {
+              "type": "table_body",
+              "index": 2,
+              "bbox": [
+                0.057,
+                0.107,
+                0.941,
+                0.208
+              ],
+              "image_path": "images/page_8_table_2.jpg",
+              "content": "<table><tbody><tr><td>Areas of fire origin</td><td>Percent (unknowns apportioned)</td></tr><tr><td>Cooking area, kitchen</td><td>20.6</td></tr><tr><td>Bedrooms</td><td>12.4</td></tr><tr><td>Common room, den, family room, living room, lounge</td><td>6.4</td></tr></tbody></table>"
+            },
+            {
+              "type": "table_footnote",
+              "index": 3,
+              "bbox": [
+                0.056,
+                0.211,
+                0.161,
+                0.225
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Source: NFIRS 5.0."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 4,
+          "bbox": [
+            0.054,
+            0.248,
+            0.595,
+            0.267
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "How nonconfined residential building fires start (heat source)"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.053,
+            0.272,
+            0.945,
+            0.34
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Figure 7 shows sources of heat categories for nonconfined residential fires. Heat from powered equipment accounted for 49% of nonconfined residential fires. This category includes electrical arcing (17%); radiated or conducted heat from operating equipment (14%); heat from other powered equipment (13%); and spark, ember or flame from operating equipment (5%)."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.054,
+            0.349,
+            0.945,
+            0.4
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Heat from open flame or smoking materials accounted for 16% of nonconfined residential fires. This category includes items such as cigarettes (5%), other miscellaneous open flame or smoking materials (4%), lighters and matches (combined, 3%), and candles (3%)."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.054,
+            0.41,
+            0.944,
+            0.445
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "The third largest category pertains to hot or smoldering objects (15%). This category includes miscellaneous hot or smoldering objects (7%) and hot embers or ashes (6%)."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.061,
+            0.465,
+            0.852,
+            0.483
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Figure 7. Sources of heat in nonconfined residential building fires by major category (2017-2019)",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "chart",
+          "index": 9,
+          "bbox": [
+            0.1,
+            0.492,
+            0.892,
+            0.788
+          ],
+          "content": [
+            {
+              "type": "chart_body",
+              "index": 9,
+              "bbox": [
+                0.1,
+                0.492,
+                0.892,
+                0.788
+              ],
+              "image_path": "images/page_8_chart_9.jpg",
+              "content": ""
+            },
+            {
+              "type": "chart_footnote",
+              "index": 10,
+              "bbox": [
+                0.418,
+                0.785,
+                0.793,
+                0.802
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Percent of nonconfined residential building fires"
+                }
+              ]
+            },
+            {
+              "type": "chart_footnote",
+              "index": 11,
+              "bbox": [
+                0.055,
+                0.805,
+                0.161,
+                0.819
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Source: NFIRS 5.0."
+                }
+              ]
+            },
+            {
+              "type": "chart_footnote",
+              "index": 12,
+              "bbox": [
+                0.054,
+                0.818,
+                0.631,
+                0.834
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Note:\t Total percent of all nonconfined residential building fires does not add up to 100% due to rounding."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "page_number",
+          "index": 13,
+          "bbox": [
+            0.93,
+            0.961,
+            0.944,
+            0.975
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "9"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 9,
+      "blocks": [
+        {
+          "type": "header",
+          "index": 0,
+          "bbox": [
+            0.069,
+            0.035,
+            0.485,
+            0.05
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "TFRS Volume 21, Issue 2 | Residential Building Fires (2017-2019)"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 1,
+          "bbox": [
+            0.054,
+            0.088,
+            0.558,
+            0.108
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "What ignites first in nonconfined residential building fires"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.052,
+            0.112,
+            0.946,
+            0.23
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "As shown in Figure 8, 33% of the items first ignited in nonconfined residential fires, where the item was determined, fell under the “structural component, finish” category. This category includes structural members or framing and exterior sidewall coverings. The second leading category of items first ignited in nonconfined residential fires was “general materials,” which accounted for 19% of these fires. “General materials” includes items such as electrical wire, cable insulation, and trash or rubbish. The next 3 leading categories of nonconfined residential fires were “organic materials” at 13%, plus “furniture, utensils” at 12% and “soft goods, wearing apparel” at 11%. These categories include items such as cooking materials, upholstered sofas and chairs, and clothing and bedding."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.053,
+            0.238,
+            0.945,
+            0.273
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "The specific items most often first ignited in nonconfined residential fires were cooking materials (10%); electrical wires, cable insulation (9%); structural members and framing (9%); and exterior sidewall coverings (7%)."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.06,
+            0.294,
+            0.865,
+            0.312
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Figure 8. Item first ignited in nonconfined residential building fires by major category (2017-2019)",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "chart",
+          "index": 5,
+          "bbox": [
+            0.069,
+            0.32,
+            0.92,
+            0.626
+          ],
+          "content": [
+            {
+              "type": "chart_body",
+              "index": 5,
+              "bbox": [
+                0.069,
+                0.32,
+                0.92,
+                0.626
+              ],
+              "image_path": "images/page_9_chart_5.jpg",
+              "content": ""
+            },
+            {
+              "type": "chart_footnote",
+              "index": 6,
+              "bbox": [
+                0.055,
+                0.635,
+                0.161,
+                0.649
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Source: NFIRS 5.0."
+                }
+              ]
+            },
+            {
+              "type": "chart_footnote",
+              "index": 7,
+              "bbox": [
+                0.054,
+                0.648,
+                0.796,
+                0.663
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Note:\t Total percent of nonconfined residential building fires with item first ignited determined does not add up to 100% due to rounding."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 8,
+          "bbox": [
+            0.054,
+            0.685,
+            0.509,
+            0.704
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Fire spread in nonconfined residential building fires"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.052,
+            0.709,
+            0.946,
+            0.794
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Figure 9 shows the extent of fire spread in nonconfined residential fires. In 50% of nonconfined fires, the fire was limited to the object or room of fire origin. In 37% of nonconfined fires, the fire was limited to the room of origin; in another 13% of fires, the fire was limited to the object of origin. (Note that a fire limited to a sofa or bed is not defined as a “confined fire” because of the greater potential for spread. Unlike fires in pots or chimneys, there is no container to stop the fire, even though the fire did not spread beyond the object of origin.)"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.052,
+            0.802,
+            0.946,
+            0.853
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "In another 50% of nonconfined residential fires, the fire extended beyond the room of origin. The leading causes of these larger fires were unintentional or careless actions (21%), electrical malfunctions (14%), open flames (10%), and intentional actions (9%)."
+            }
+          ]
+        },
+        {
+          "type": "page_number",
+          "index": 11,
+          "bbox": [
+            0.922,
+            0.961,
+            0.944,
+            0.975
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "10"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 10,
+      "blocks": [
+        {
+          "type": "header",
+          "index": 0,
+          "bbox": [
+            0.069,
+            0.035,
+            0.485,
+            0.05
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "TFRS Volume 21, Issue 2 | Residential Building Fires (2017-2019)"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.061,
+            0.087,
+            0.74,
+            0.105
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Figure 9. Extent of fire spread in nonconfined residential building fires (2017-2019)",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "chart",
+          "index": 2,
+          "bbox": [
+            0.063,
+            0.087,
+            0.934,
+            0.39
+          ],
+          "content": [
+            {
+              "type": "chart_body",
+              "index": 2,
+              "bbox": [
+                0.063,
+                0.087,
+                0.934,
+                0.39
+              ],
+              "image_path": "images/page_10_chart_2.jpg",
+              "content": ""
+            },
+            {
+              "type": "chart_footnote",
+              "index": 3,
+              "bbox": [
+                0.055,
+                0.393,
+                0.161,
+                0.408
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Source: NFIRS 5.0."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 4,
+          "bbox": [
+            0.054,
+            0.431,
+            0.681,
+            0.451
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Factors contributing to ignition in nonconfined residential building fires"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.053,
+            0.455,
+            0.945,
+            0.523
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Table 4 shows the categories of factors contributing to ignition in nonconfined residential fires. The leading category was the misuse of material or product (37%). In this category, the leading specific factors contributing to ignition were a heat source too close to combustible materials (14%) and abandoned or discarded materials, such as matches or cigarettes (11%)."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.053,
+            0.531,
+            0.945,
+            0.584
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Electrical failures and malfunctions contributed to 24% of nonconfined residential fires. Operational deficiency was the third leading category at 14%. Unattended equipment was the leading factor in the operational deficiency category and accounted for 7% of all nonconfined residential fires."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "index": 8,
+          "bbox": [
+            0.056,
+            0.643,
+            0.942,
+            0.839
+          ],
+          "content": [
+            {
+              "type": "table_caption",
+              "index": 7,
+              "bbox": [
+                0.059,
+                0.603,
+                0.889,
+                0.639
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Table 4. Factors contributing to ignition for nonconfined residential building fires by major category (where factors contributing to ignition are specified, 2017-2019)"
+                }
+              ]
+            },
+            {
+              "type": "table_body",
+              "index": 8,
+              "bbox": [
+                0.056,
+                0.643,
+                0.942,
+                0.839
+              ],
+              "image_path": "images/page_10_table_8.jpg",
+              "content": "<table><tbody><tr><td>Factors contributing to ignition category</td><td>Percent of nonconfined residential building fires (unknowns apportioned)</td></tr><tr><td>Misuse of material or product</td><td>36.7</td></tr><tr><td>Electrical failure, malfunction</td><td>23.7</td></tr><tr><td>Operational deficiency</td><td>14.2</td></tr><tr><td>Fire spread or control</td><td>10.8</td></tr><tr><td>Mechanical failure, malfunction</td><td>7.4</td></tr><tr><td>Other factors contributing to ignition</td><td>6.1</td></tr><tr><td>Natural condition</td><td>3.9</td></tr><tr><td>Design, manufacture, installation deficiency</td><td>1.6</td></tr></tbody></table>"
+            },
+            {
+              "type": "table_footnote",
+              "index": 9,
+              "bbox": [
+                0.056,
+                0.842,
+                0.162,
+                0.856
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Source: NFIRS 5.0."
+                }
+              ]
+            },
+            {
+              "type": "table_footnote",
+              "index": 10,
+              "bbox": [
+                0.055,
+                0.855,
+                0.622,
+                0.869
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Notes:\t 1.\tIncludes only incidents where factors that contributed to the ignition of the fire were specified."
+                }
+              ]
+            },
+            {
+              "type": "table_footnote",
+              "index": 11,
+              "bbox": [
+                0.1,
+                0.868,
+                0.662,
+                0.883
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "2.\tMultiple factors contributing to fire ignition may be noted for each incident; the total will exceed 100%."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "page_number",
+          "index": 12,
+          "bbox": [
+            0.922,
+            0.961,
+            0.943,
+            0.975
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "11"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 11,
+      "blocks": [
+        {
+          "type": "header",
+          "index": 0,
+          "bbox": [
+            0.069,
+            0.035,
+            0.485,
+            0.05
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "TFRS Volume 21, Issue 2 | Residential Building Fires (2017-2019)"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 1,
+          "bbox": [
+            0.054,
+            0.087,
+            0.618,
+            0.108
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Alerting/suppression systems in residential building fires"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.053,
+            0.113,
+            0.945,
+            0.164
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Fire fatalities and injuries have declined over the last 40 years, partly due to new technologies to detect and extinguish fires. Smoke alarms are present in most homes. In addition, the use of residential sprinklers is widely supported by the fire service and is gaining support within residential communities."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.053,
+            0.173,
+            0.946,
+            0.274
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Smoke alarm data is available for both confined and nonconfined fires, although for confined fires, the data is very limited in scope. Since different levels of data are reported on smoke alarms in confined and nonconfined fires, the analyses are performed separately. Note that the data presented in Tables 5, 6 and 7 are the raw counts from the NFIRS dataset and are not scaled to national estimates of smoke alarms in residential fires. In addition, NFIRS does not allow for the determination of the type of smoke alarm (i.e., photoelectric or ionization) or the location of the smoke alarm with respect to the area of fire origin."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 4,
+          "bbox": [
+            0.054,
+            0.284,
+            0.364,
+            0.302
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Smoke alarms in nonconfined fires"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.053,
+            0.307,
+            0.946,
+            0.376
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Overall, smoke alarms were reported as present in 43% of nonconfined residential fires (Table 5). In 26% of nonconfined residential fires, there were no smoke alarms present. In another 31% of these fires, firefighters were unable to determine if a smoke alarm was present. Thus, smoke alarms were potentially missing in 26% to 57% of fires with the ability to spread and possibly result in fatalities."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "index": 7,
+          "bbox": [
+            0.057,
+            0.415,
+            0.941,
+            0.52
+          ],
+          "content": [
+            {
+              "type": "table_caption",
+              "index": 6,
+              "bbox": [
+                0.061,
+                0.396,
+                0.779,
+                0.413
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Table 5. Presence of smoke alarms in nonconfined residential building fires (2017-2019)"
+                }
+              ]
+            },
+            {
+              "type": "table_body",
+              "index": 7,
+              "bbox": [
+                0.057,
+                0.415,
+                0.941,
+                0.52
+              ],
+              "image_path": "images/page_11_table_7.jpg",
+              "content": "<table><tbody><tr><td>Presence of smoke alarms</td><td>Percent</td></tr><tr><td>Present</td><td>43.1</td></tr><tr><td>None present</td><td>26.1</td></tr><tr><td>Undetermined</td><td>30.8</td></tr><tr><td>Total</td><td>100.0</td></tr></tbody></table>"
+            },
+            {
+              "type": "table_footnote",
+              "index": 8,
+              "bbox": [
+                0.056,
+                0.523,
+                0.16,
+                0.536
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Source: NFIRS 5.0."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.052,
+            0.559,
+            0.946,
+            0.66
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "While 16% of all nonconfined residential fires occurred in residential buildings that are "
+            },
+            {
+              "type": "text",
+              "content": "not",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " currently or routinely occupied, these buildings — which are under construction, undergoing major renovations, vacant and the like — are unlikely to have alerting and suppression systems that are in place and, if in place, that are operational. In fact, only 8% of all nonconfined fires in unoccupied residential buildings were reported as having smoke alarms that operated. As a result, the detailed smoke alarm analyses in the next section focus on nonconfined fires in occupied residential buildings only."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 10,
+          "bbox": [
+            0.054,
+            0.67,
+            0.65,
+            0.69
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Smoke alarms in nonconfined fires in occupied residential buildings"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.053,
+            0.693,
+            0.945,
+            0.779
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Smoke alarms were reported as present in 49% of nonconfined fires in occupied residential buildings (Table 6). In 21% of nonconfined fires in occupied residential buildings, there were no smoke alarms present. In another 30% of these fires, firefighters were unable to determine if a smoke alarm was present; unfortunately, in 50% of fires where the presence of a smoke alarm was undetermined, either the flames involved the building of origin or spread beyond it. The fires were so large and destructive that it is unlikely the presence of a smoke alarm could be determined."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.053,
+            0.787,
+            0.944,
+            0.821
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "When smoke alarms were present (49%) and the alarm’s operational status is considered, the percentage of smoke alarms reported as present consisted of:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 13,
+          "bbox": [
+            0.054,
+            0.831,
+            0.321,
+            0.848
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "ĵ Present and operated — 30%."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 14,
+          "bbox": [
+            0.053,
+            0.846,
+            0.734,
+            0.865
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "ĵ Present but did not operate — 11% (fire too small, 7%; alarm failed to operate, 5%).16"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 15,
+          "bbox": [
+            0.054,
+            0.865,
+            0.455,
+            0.881
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "ĵ Present but operational status unknown — 8%."
+            }
+          ]
+        },
+        {
+          "type": "page_number",
+          "index": 16,
+          "bbox": [
+            0.922,
+            0.961,
+            0.944,
+            0.975
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "12"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 12,
+      "blocks": [
+        {
+          "type": "header",
+          "index": 0,
+          "bbox": [
+            0.069,
+            0.035,
+            0.485,
+            0.05
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "TFRS Volume 21, Issue 2 | Residential Building Fires (2017-2019)"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.052,
+            0.087,
+            0.945,
+            0.155
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "When the subset of incidents where smoke alarms were reported as present was analyzed separately as a whole, smoke alarms were reported to have operated in 61% of the incidents and failed to operate in 10%. In another 13% of this subset, the fire was too small to activate the alarm. The operational status of the alarm was undetermined in 16% of these incidents."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.052,
+            0.165,
+            0.946,
+            0.266
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "At least 21% of nonconfined fires in occupied residential buildings had no smoke alarms present — and perhaps more if fires without information on smoke alarms could be factored in. A large proportion of reported fires without smoke alarms may reflect the effectiveness of the alarms themselves; smoke alarms do not prevent fires, but they may prevent a fire from being reported if it is detected at an early stage and extinguished before the fire department becomes involved. Alternatively, fires in homes without smoke alarms may "
+            },
+            {
+              "type": "text",
+              "content": "not",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " be detected at an early stage, causing them to grow large, require fire department intervention, and thus be reported."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.052,
+            0.275,
+            0.946,
+            0.377
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "If a fire occurs, properly installed and maintained smoke alarms provide an early warning signal to everyone in a home. Smoke alarms help save lives and property. The USFA continues to partner with other government agencies and fire service organizations to improve and develop new smoke alarm technologies. More information on smoke alarm technologies, performance, training bulletins, and public education and outreach materials can be found at "
+            },
+            {
+              "type": "hyperlink",
+              "url": "http://www.usfa.fema.gov/prevention/technology/smoke_fire_alarms.html",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "http://www.usfa.fema.gov/prevention/technology/smoke_fire_alarms.html"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": ". Additionally, the USFA’s position statement on home smoke alarms is available at "
+            },
+            {
+              "type": "hyperlink",
+              "url": "https://www.usfa.fema.gov/about/smoke_alarms_position.html",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "https://www.usfa.fema.gov/about/smoke_alarms_position.html"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": "."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "index": 5,
+          "bbox": [
+            0.056,
+            0.415,
+            0.941,
+            0.738
+          ],
+          "content": [
+            {
+              "type": "table_caption",
+              "index": 4,
+              "bbox": [
+                0.059,
+                0.395,
+                0.881,
+                0.414
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Table 6. NFIRS smoke alarm data for nonconfined fires in occupied residential buildings (2017-2019)"
+                }
+              ]
+            },
+            {
+              "type": "table_body",
+              "index": 5,
+              "bbox": [
+                0.056,
+                0.415,
+                0.941,
+                0.738
+              ],
+              "image_path": "images/page_12_table_5.jpg",
+              "content": "<table><tr><td>Presence of smoke alarms</td><td>Smoke alarm operational status</td><td>Smoke alarm effectiveness</td><td>Count</td><td>Percent</td></tr><tr><td rowspan=\"8\">Present</td><td>Fire too small to activate smoke alarm</td><td></td><td>21,072</td><td>6.6</td></tr><tr><td rowspan=\"5\">Smoke alarm operated</td><td>Smoke alarm alerted occupants, occupants responded</td><td>68,760</td><td>21.4</td></tr><tr><td>Smoke alarm alerted occupants, occupants failed to respond</td><td>2,990</td><td>0.9</td></tr><tr><td>No occupants</td><td>11,684</td><td>3.6</td></tr><tr><td>Smoke alarm failed to alert occupants</td><td>2,083</td><td>0.6</td></tr><tr><td>Undetermined</td><td>9,995</td><td>3.1</td></tr><tr><td>Smoke alarm failed to operate</td><td></td><td>15,057</td><td>4.7</td></tr><tr><td>Undetermined</td><td></td><td>25,107</td><td>7.8</td></tr><tr><td colspan=\"3\">None present</td><td>68,712</td><td>21.4</td></tr><tr><td colspan=\"3\">Undetermined</td><td>95,336</td><td>29.7</td></tr><tr><td colspan=\"3\">Total reported incidents</td><td>320,796</td><td>100.0</td></tr></table>"
+            },
+            {
+              "type": "table_footnote",
+              "index": 6,
+              "bbox": [
+                0.055,
+                0.742,
+                0.162,
+                0.756
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Source: NFIRS 5.0."
+                }
+              ]
+            },
+            {
+              "type": "table_footnote",
+              "index": 7,
+              "bbox": [
+                0.055,
+                0.755,
+                0.944,
+                0.796
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Notes:\t 1. The data presented in this table are raw data counts from the NFIRS dataset summed (not averaged) from 2017 to 2019. They do not represent national estimates of smoke alarms in nonconfined fires in occupied residential buildings. They are presented for informational purposes. 2. Total percent does not add up to 100% due to rounding."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 8,
+          "bbox": [
+            0.054,
+            0.824,
+            0.33,
+            0.842
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Smoke alarms in confined fires"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.052,
+            0.847,
+            0.946,
+            0.932
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Less information about smoke alarm status is collected for confined fires, but the data still give important insights about the effectiveness of alerting occupants in these types of fires. The analyses presented here do not differentiate between occupied and unoccupied residential buildings, as this data detail is not required when reporting confined fires in NFIRS. However, an assumption may be made that confined fires are fires in occupied housing, as these types of fires are unlikely to be reported in residential buildings that are not occupied."
+            }
+          ]
+        },
+        {
+          "type": "page_number",
+          "index": 10,
+          "bbox": [
+            0.922,
+            0.961,
+            0.944,
+            0.975
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "13"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 13,
+      "blocks": [
+        {
+          "type": "header",
+          "index": 0,
+          "bbox": [
+            0.069,
+            0.035,
+            0.485,
+            0.05
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "TFRS Volume 21, Issue 2 | Residential Building Fires (2017-2019)"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.052,
+            0.087,
+            0.946,
+            0.185
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Smoke alarms alerted occupants in 45% of the reported confined residential fires (Table 7). In other words, residents received a warning from a smoke alarm in almost half of these fires. The data suggest that smoke alarms may alert residents to confined fires, as the early alerting allowed the occupants to extinguish the fires, or the fires self-extinguished. If this is the case, it is an example of the contribution to overall safety and the ability to rapidly respond to fires in early stages that smoke alarms afford. Details on smoke alarm effectiveness for confined fires are needed to pursue this analysis further."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.054,
+            0.191,
+            0.944,
+            0.225
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Occupants were not alerted by smoke alarms in 16% of confined residential fires. In 40% of these confined fires, the smoke alarm effectiveness was unknown.20"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "index": 4,
+          "bbox": [
+            0.057,
+            0.262,
+            0.941,
+            0.359
+          ],
+          "content": [
+            {
+              "type": "table_caption",
+              "index": 3,
+              "bbox": [
+                0.06,
+                0.241,
+                0.742,
+                0.258
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Table 7. NFIRS smoke alarm data for confined residential building fires (2017-2019)"
+                }
+              ]
+            },
+            {
+              "type": "table_body",
+              "index": 4,
+              "bbox": [
+                0.057,
+                0.262,
+                0.941,
+                0.359
+              ],
+              "image_path": "images/page_13_table_4.jpg",
+              "content": "<table><tbody><tr><td>Smoke alarm effectiveness</td><td>Count</td><td>Percent</td></tr><tr><td>Smoke alarm alerted occupants</td><td>175,171</td><td>44.7</td></tr><tr><td>Smoke alarm did not alert occupants</td><td>61,081</td><td>15.6</td></tr><tr><td>Unknown</td><td>155,571</td><td>39.7</td></tr><tr><td>Total reported incidents</td><td>391,823</td><td>100.0</td></tr></tbody></table>"
+            },
+            {
+              "type": "table_footnote",
+              "index": 5,
+              "bbox": [
+                0.056,
+                0.362,
+                0.161,
+                0.375
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Source: NFIRS 5.0."
+                }
+              ]
+            },
+            {
+              "type": "table_footnote",
+              "index": 6,
+              "bbox": [
+                0.055,
+                0.374,
+                0.944,
+                0.401
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Note: The data presented in this table are raw data counts from the NFIRS dataset summed (not averaged) from 2017 to 2019. They do not represent national estimates of smoke alarms in confined residential building fires. They are presented for informational purposes."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 7,
+          "bbox": [
+            0.054,
+            0.423,
+            0.813,
+            0.442
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Automatic extinguishing systems in nonconfined fires in occupied residential buildings"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.053,
+            0.446,
+            0.945,
+            0.512
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "AES data are available for both confined and nonconfined fires, although for confined fires, the data is also very limited in scope. In confined residential building fires, an AES was present in only 1% of reported incidents."
+            },
+            {
+              "type": "text",
+              "content": "21",
+              "styles": [
+                "superscript"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " In addition, the following AES analyses focus on nonconfined fires in occupied residential buildings only, as even fewer AESs are present in unoccupied housing."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.054,
+            0.518,
+            0.944,
+            0.552
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Residential sprinklers are the primary AES in residences but are not yet widely installed. In fact, AESs were reported as present in only 5% of nonconfined fires in occupied residential buildings (Table 8)."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.053,
+            0.559,
+            0.945,
+            0.625
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Residential sprinkler systems help to reduce the risk of deaths and injuries, homeowner insurance premiums, and uninsured property losses. Yet many homes do not have AESs, although they are often found in hotels and businesses. Sprinklers are required by code in hotels and many multifamily residences. In addition, there are major movements in the U.S. fire service to require sprinklers in all new homes."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.053,
+            0.631,
+            0.945,
+            0.713
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "USFA and fire service officials across the nation are working to promote and advance residential fire sprinklers. More information on costs and benefits, performance, training bulletins, and public education and outreach materials regarding residential sprinklers is available at "
+            },
+            {
+              "type": "hyperlink",
+              "url": "http://www.usfa.fema.gov/prevention/technology/home_fire_sprinklers.html",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "http://www.usfa.fema.gov/prevention/technology/home_fire_sprinklers.html"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": ". Additionally, the USFA’s position statement on residential sprinklers is available at "
+            },
+            {
+              "type": "hyperlink",
+              "url": "http://www.usfa.fema.gov/about/sprinklers_position.html",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "http://www.usfa.fema.gov/about/sprinklers_position.html"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": "."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.058,
+            0.728,
+            0.938,
+            0.761
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Table 8. NFIRS automatic extinguishing system data for nonconfined fires in occupied residential building fires (2017-2019)",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "index": 13,
+          "bbox": [
+            0.056,
+            0.765,
+            0.941,
+            0.881
+          ],
+          "content": [
+            {
+              "type": "table_body",
+              "index": 13,
+              "bbox": [
+                0.056,
+                0.765,
+                0.941,
+                0.881
+              ],
+              "image_path": "images/page_13_table_13.jpg",
+              "content": "<table><tbody><tr><td>Automatic extinguishing system presence</td><td>Count</td><td>Percent</td></tr><tr><td>AES present</td><td>14,990</td><td>4.7</td></tr><tr><td>Partial system present</td><td>615</td><td>0.2</td></tr><tr><td>AES not present</td><td>277,388</td><td>86.5</td></tr><tr><td>Unknown</td><td>27,803</td><td>8.7</td></tr><tr><td>Total reported incidents</td><td>320,796</td><td>100.0</td></tr></tbody></table>"
+            },
+            {
+              "type": "table_footnote",
+              "index": 14,
+              "bbox": [
+                0.055,
+                0.884,
+                0.162,
+                0.897
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Source: NFIRS 5.0."
+                }
+              ]
+            },
+            {
+              "type": "table_footnote",
+              "index": 15,
+              "bbox": [
+                0.054,
+                0.895,
+                0.944,
+                0.935
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Note: 1. The data presented in this table are raw data counts from the NFIRS dataset summed (not averaged) from 2017 to 2019. They do not represent national estimates of AESs in nonconfined fires in occupied residential buildings. They are presented for informational purposes. 2. Total percent does not add up to 100% due to rounding."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "page_number",
+          "index": 16,
+          "bbox": [
+            0.922,
+            0.962,
+            0.944,
+            0.975
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "14"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 14,
+      "blocks": [
+        {
+          "type": "header",
+          "index": 0,
+          "bbox": [
+            0.069,
+            0.035,
+            0.485,
+            0.05
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "TFRS Volume 21, Issue 2 | Residential Building Fires (2017-2019)"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 1,
+          "bbox": [
+            0.055,
+            0.088,
+            0.156,
+            0.107
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Examples"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.054,
+            0.113,
+            0.651,
+            0.13
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "The following are recent examples of residential fires reported by the media:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.054,
+            0.14,
+            0.946,
+            0.208
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "ĵ March 2021: A single-family house fire in Plymouth, Massachusetts, led to an estimated $223,000 in damages to the home. Upon arrival on scene, firefighters found the front porch and front interior of the house in flames. After the fire was extinguished, firefighters determined that the fire was accidental and likely the result of improper disposal of smoking materials on the front porch. No injuries were reported."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.053,
+            0.217,
+            0.945,
+            0.285
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "ĵ March 2021: A 9-year old boy was transported to a hospital after being burned in a Carroll County, Ohio, mobile home fire. The fire started in the kitchen by unattended food left in hot cooking oil. The mobile home sustained smoke damage as well as minor fire damage. The residents had to vacate the mobile home because of the fire. No other injuries were reported."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.053,
+            0.295,
+            0.945,
+            0.362
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "ĵ March 2021: An early morning high-rise apartment fire in the Medical District of Memphis, Tennessee, led to the death of 1 elderly man. Upon arrival, firefighters were able to extinguish the fire within 21 minutes. The fire started on the ninth floor and spread to the eighth floor. An additional woman who suffered smoke inhalation was taken to the hospital as a precaution. The cause of the fire has not yet been reported."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 6,
+          "bbox": [
+            0.054,
+            0.372,
+            0.586,
+            0.392
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "NFIRS data specifications for residential building fires"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.054,
+            0.397,
+            0.944,
+            0.431
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Data for this report were extracted from NFIRS annual Public Data Release files for 2017, 2018 and 2019. Only Version 5.0 data were extracted."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.054,
+            0.441,
+            0.569,
+            0.459
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Residential building fires were defined using the following criteria:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.054,
+            0.469,
+            0.944,
+            0.503
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "ĵ Aid Types 3 (mutual aid given) and 4 (automatic aid given) were excluded to avoid counting a single incident more than once."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.054,
+            0.514,
+            0.511,
+            0.532
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "ĵ Incident Types 111 to 123 (excluding Incident Type 112):"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "index": 11,
+          "bbox": [
+            0.085,
+            0.541,
+            0.942,
+            0.781
+          ],
+          "content": [
+            {
+              "type": "table_body",
+              "index": 11,
+              "bbox": [
+                0.085,
+                0.541,
+                0.942,
+                0.781
+              ],
+              "image_path": "images/page_14_table_11.jpg",
+              "content": "<table><tbody><tr><td>Incident Type</td><td>Description</td></tr><tr><td>111</td><td>Building fire</td></tr><tr><td>113</td><td>Cooking fire, confined to container</td></tr><tr><td>114</td><td>Chimney or flue fire, confined to chimney or flue</td></tr><tr><td>115</td><td>Incinerator overload or malfunction, fire confined</td></tr><tr><td>116</td><td>Fuel burner/boiler malfunction, fire confined</td></tr><tr><td>117</td><td>Commercial compactor fire, confined to rubbish</td></tr><tr><td>118</td><td>Trash or rubbish fire, contained</td></tr><tr><td>120</td><td>Fire in mobile property used as a fixed structure, other</td></tr><tr><td>121</td><td>Fire in mobile home used as fixed residence</td></tr><tr><td>122</td><td>Fire in motor home, camper, recreational vehicle</td></tr><tr><td>123</td><td>Fire in portable building, fixed location</td></tr></tbody></table>"
+            },
+            {
+              "type": "table_footnote",
+              "index": 12,
+              "bbox": [
+                0.083,
+                0.786,
+                0.582,
+                0.803
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Note: Incident Types 113 to 118 do not specify if the structure is a building."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "page_number",
+          "index": 13,
+          "bbox": [
+            0.922,
+            0.961,
+            0.944,
+            0.975
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "15"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 15,
+      "blocks": [
+        {
+          "type": "header",
+          "index": 0,
+          "bbox": [
+            0.069,
+            0.035,
+            0.485,
+            0.05
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "TFRS Volume 21, Issue 2 | Residential Building Fires (2017-2019)"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 1,
+          "bbox": [
+            0.054,
+            0.087,
+            0.525,
+            0.105
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "ĵ Property Use Series 400, which consists of the following:"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "table",
+          "index": 2,
+          "bbox": [
+            0.085,
+            0.115,
+            0.942,
+            0.315
+          ],
+          "content": [
+            {
+              "type": "table_body",
+              "index": 2,
+              "bbox": [
+                0.085,
+                0.115,
+                0.942,
+                0.315
+              ],
+              "image_path": "images/page_15_table_2.jpg",
+              "content": "<table><tbody><tr><td>Property Use</td><td>Description</td></tr><tr><td>400</td><td>Residential, other</td></tr><tr><td>419</td><td>One- or two-family dwelling, detached, manufactured home, mobile home not in transit, duplex</td></tr><tr><td>429</td><td>Multifamily dwelling</td></tr><tr><td>439</td><td>Boarding/rooming house, residential hotels</td></tr><tr><td>449</td><td>Hotel/motel, commercial</td></tr><tr><td>459</td><td>Residential board and care</td></tr><tr><td>460</td><td>Dormitory-type residence, other</td></tr><tr><td>462</td><td>Sorority house, fraternity house</td></tr><tr><td>464</td><td>Barracks, dormitory</td></tr></tbody></table>"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.054,
+            0.326,
+            0.207,
+            0.343
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "ĵ Structure type:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.082,
+            0.354,
+            0.346,
+            0.37
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "For Incident Types 113 to 118:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.111,
+            0.37,
+            0.345,
+            0.386
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "f 1 — Enclosed building, or"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.112,
+            0.387,
+            0.475,
+            0.403
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "f 2 — Fixed portable or mobile structure, or"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.112,
+            0.404,
+            0.456,
+            0.419
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "f Structure type not specified (null entry)."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.083,
+            0.42,
+            0.412,
+            0.435
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "For Incident Types 111 and 120 to 123:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.112,
+            0.436,
+            0.346,
+            0.452
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "f 1 — Enclosed building, or"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.111,
+            0.453,
+            0.454,
+            0.469
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "f 2 — Fixed portable or mobile structure."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.052,
+            0.48,
+            0.945,
+            0.58
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "The analyses contained in this report reflect the current methodologies used by the USFA. The USFA is committed to providing the best and most current information on the U.S. fire problem and continually examines its data and methodology to fulfill this goal. Because of this commitment, data collection strategies and methodological changes are possible and do occur. As a result, analyses and estimates of the fire problem may change slightly over time. Previous analyses and estimates on specific issues (or similar issues) may have used different methodologies or data definitions and may not be directly comparable to the current ones."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.052,
+            0.589,
+            0.946,
+            0.675
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Information regarding the USFA’s national estimates for residential building fires, as well as the data sources used to derive the estimates, can be found in the document “Data Sources and National Estimates Methodology Overview for the U.S. Fire Administration’s Topical Fire Report Series (Volume 21),” "
+            },
+            {
+              "type": "hyperlink",
+              "url": "http://www.usfa.fema.gov/downloads/pdf/statistics/data_sources_and_national_estimates_methodology_vol21.pdf",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "http://www.usfa.fema.gov/downloads/pdf/statistics/data_sources_and_national_estimates_methodology_vol21.pdf"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": ". This document also addresses the specific NFIRS data elements analyzed in the topical reports, as well as “unknown” data entries and missing data."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 13,
+          "bbox": [
+            0.061,
+            0.689,
+            0.937,
+            0.707
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "To request additional information, visit: "
+            },
+            {
+              "type": "hyperlink",
+              "url": "https://www.usfa.fema.gov/contact.html",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "https://www.usfa.fema.gov/contact.html"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": ". "
+            },
+            {
+              "type": "hyperlink",
+              "url": "http://apps.usfa.fema.gov/contact/dataReportEval?reportTitle= Residential%20Building%20Fires%20(2017-2019)",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Provide feedback on this report."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 14,
+          "bbox": [
+            0.055,
+            0.724,
+            0.125,
+            0.741
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Notes:"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 15,
+          "bbox": [
+            0.053,
+            0.747,
+            0.945,
+            0.86
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "1",
+              "styles": [
+                "superscript"
+              ]
+            },
+            {
+              "type": "text",
+              "content": "National estimates are based on 2017 to 2019 native Version 5.0 data from NFIRS, residential structure fire loss estimates from the National Fire Protection Association’s (NFPA’s) annual surveys of fire loss, and the USFA’s residential building fire loss estimates: "
+            },
+            {
+              "type": "hyperlink",
+              "url": "http://www.usfa.fema.gov/data/statistics/order_download_data.html",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "http://www.usfa.fema.gov/data/statistics/order_download_data.html"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": ". Further information on the USFA’s residential building fire loss estimates can be found in the “National Estimates Methodology for Building Fires and Losses,” August 2012, "
+            },
+            {
+              "type": "hyperlink",
+              "url": "http://www.usfa.fema.gov/downloads/pdf/statistics/national_estimate_methodology.pdf",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "http://www.usfa.fema.gov/downloads/pdf/statistics/national_estimate_methodology.pdf"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": ". For detailed information regarding the NFPA’s survey methodology, see the NFPA’s “Methodology used in calculating national estimates from the NFPA’s fire experience survey,” September 2020, "
+            },
+            {
+              "type": "hyperlink",
+              "url": "https://www.nfpa.org/-/media/Files/News-and-Research/Fire-statistics-and-reports/US-Fire-Problem/Methodsfirelossandothers.ashx",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "https://www.nfpa.org/-/media/Files/News-and-Research/Fire-statistics-and-reports/US-Fire-Problem/Methodsfirelossandothers.ashx"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": ". In this topical report, fires are rounded to the nearest 100, deaths to the nearest 5, injuries to the nearest 25 and dollar loss to the nearest $100 million."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 16,
+          "bbox": [
+            0.052,
+            0.859,
+            0.946,
+            0.93
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2",
+              "styles": [
+                "superscript"
+              ]
+            },
+            {
+              "type": "text",
+              "content": "In NFIRS Version 5.0, a structure is a constructed item of which a building is 1 type. In previous versions of the NFIRS, the term “residential structure” commonly referred to buildings where people live. To coincide with this concept, the definition of a residential structure fire for the NFIRS 5.0 includes only those fires where the NFIRS 5.0 structure type is 1 or 2 (enclosed building and fixed portable or mobile structure) with a residential property use. Such structures are referred to as “residential buildings” to distinguish these buildings from other structures on residential properties that may include fences, sheds and other uninhabitable structures. In addition, confined fire incidents that have a"
+            }
+          ]
+        },
+        {
+          "type": "page_number",
+          "index": 17,
+          "bbox": [
+            0.922,
+            0.961,
+            0.944,
+            0.975
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "16"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 16,
+      "blocks": [
+        {
+          "type": "header",
+          "index": 0,
+          "bbox": [
+            0.069,
+            0.035,
+            0.485,
+            0.05
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "TFRS Volume 21, Issue 2 | Residential Building Fires (2017-2019)"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.053,
+            0.088,
+            0.944,
+            0.129
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "residential property use but do not have a structure type specified are presumed to occur in buildings. Nonconfined fire incidents that have a residential property use without a structure type specified are considered to be invalid incidents (structure type is a required field) and are not included."
+            }
+          ],
+          "continues_prev": true
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.054,
+            0.13,
+            0.945,
+            0.185
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "3",
+              "styles": [
+                "superscript"
+              ]
+            },
+            {
+              "type": "text",
+              "content": "The percentages shown here are derived from the national estimates of residential building fires as explained in Endnote 1 and the summary data resulting from the NFPA’s annual fire loss surveys (Ahrens, Marty and Evarts, Ben, “Fire Loss in the United States During 2019,” NFPA, September 2020; Evarts, Ben, “Fire Loss in the United States During 2018,” NFPA, October 2019; Evarts, Ben, “Fire Loss in the United States During 2017,” NFPA, October 2018)."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.054,
+            0.185,
+            0.945,
+            0.268
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "4",
+              "styles": [
+                "superscript"
+              ]
+            },
+            {
+              "type": "text",
+              "content": "Fire department participation in the NFIRS is voluntary; however, some states do require their departments to participate in the state system. Additionally, if a fire department is a recipient of a Fire Act Grant, participation is required. From 2017 to 2019, 68% of the NFPA’s annual average estimated 1,309,800 fires to which fire departments responded were captured in the NFIRS. Thus, the NFIRS is not representative of all fire incidents in the U.S. and is not a “complete” census of fire incidents. Although the NFIRS does not represent 100% of the incidents reported to fire departments each year, the enormous dataset exhibits stability from one year to the next without radical changes. Results based on the full dataset are generally similar to those based on part of the data."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.054,
+            0.269,
+            0.523,
+            0.282
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "5",
+              "styles": [
+                "superscript"
+              ]
+            },
+            {
+              "type": "text",
+              "content": "In the NFIRS, confined fires are defined by Incident Type codes 113 to 118."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.054,
+            0.282,
+            0.945,
+            0.352
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "6",
+              "styles": [
+                "superscript"
+              ]
+            },
+            {
+              "type": "text",
+              "content": "The NFIRS distinguishes between “content” and “property” loss. Content loss includes losses to the contents of a structure due to damage by fire, smoke, water and overhaul. Property loss includes losses to the structure itself or to the property itself. Total loss is the sum of the content loss and the property loss. For confined fires, the expectation is that the fire did not spread beyond the container (or rubbish for Incident Type code 118), and hence, there was no property damage (damage to the structure itself) from the flames. However, there could be property damage as a result of smoke, water and overhaul."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.054,
+            0.352,
+            0.944,
+            0.395
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "7",
+              "styles": [
+                "superscript"
+              ]
+            },
+            {
+              "type": "text",
+              "content": "The average fire death and fire injury loss rates computed from the national estimates do not agree with average fire death and fire injury loss rates computed from NFIRS data alone. The fire death rate computed from national estimates is (1,000 x (2,770/368,500)) = 7.5 deaths per 1,000 residential building fires, and the fire injury rate is (1,000 x (11,650/368,500)) = 31.6 injuries per 1,000 residential building fires."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.054,
+            0.394,
+            0.944,
+            0.449
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "8",
+              "styles": [
+                "superscript"
+              ]
+            },
+            {
+              "type": "text",
+              "content": "“1- and 2-family residential buildings” include detached dwellings, manufactured homes, mobile homes not in transit, and duplexes. “Multifamily residential buildings” include apartments, town houses, row houses, condominiums and other tenement properties. “Other residential buildings” include boarding/rooming houses, hotels/motels, residential board and care facilities, dormitory-type residences, sorority/fraternity houses, and barracks."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.054,
+            0.449,
+            0.943,
+            0.477
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "9",
+              "styles": [
+                "superscript"
+              ]
+            },
+            {
+              "type": "text",
+              "content": "For the purposes of this report, the time of the fire alarm is used as an approximation for the general time at which the fire started. However, in the NFIRS, it is the time at which the fire was reported to the fire department."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.054,
+            0.477,
+            0.944,
+            0.505
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "10"
+            },
+            {
+              "type": "text",
+              "content": "USFA",
+              "styles": [
+                "subscript"
+              ]
+            },
+            {
+              "type": "text",
+              "content": ", “Cooking Fires in Residential Buildings (2014-2016),” Volume 19, Issue 9, December 2018, "
+            },
+            {
+              "type": "hyperlink",
+              "url": "https://www.usfa.fema.gov/downloads/pdf/statistics/v19i9.pdf",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "https://www.usfa.fema.gov/downloads/pdf/statistics/v19i9.pdf"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": "."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.055,
+            0.505,
+            0.944,
+            0.532
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "11"
+            },
+            {
+              "type": "text",
+              "content": "USFA",
+              "styles": [
+                "subscript"
+              ]
+            },
+            {
+              "type": "text",
+              "content": ", “Heating Fires in Residential Buildings (2013-2015),” Volume 18, Issue 7, October 2017, "
+            },
+            {
+              "type": "hyperlink",
+              "url": "https://www.usfa.fema.gov/downloads/pdf/statistics/v18i7.pdf",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "https://www.usfa.fema.gov/downloads/pdf/statistics/v18i7.pdf"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": "."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.054,
+            0.533,
+            0.944,
+            0.574
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "12"
+            },
+            {
+              "type": "text",
+              "content": "The",
+              "styles": [
+                "subscript"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " USFA Structure Fire Cause Methodology was used to determine the cause of residential building fires. The cause methodology and definitions can be found in the document “National Fire Incident Reporting System Version 5.0 Fire Data Analysis Guidelines and Issues,” July 2011, "
+            },
+            {
+              "type": "hyperlink",
+              "url": "https://www.usfa.fema.gov/downloads/pdf/nfirs/nfirs_data_analysis_guidelines_issues.pdf",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "https://www.usfa.fema.gov/downloads/pdf/nfirs/nfirs_data_analysis_guidelines_issues.pdf"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": "."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.054,
+            0.574,
+            0.944,
+            0.63
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "13"
+            },
+            {
+              "type": "text",
+              "content": "Fires",
+              "styles": [
+                "subscript"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " caused by intentional actions include, but are not limited to, fires that are deemed to be arson. Intentional fires are those fires that are deliberately set and include fires that result from the deliberate misuse of a heat source and fires of an incendiary nature (arson) that require fire service intervention. For information and statistics on arson fires only, refer to the Uniform Crime Reporting Program arson statistics from the U.S. Department of Justice, FBI, Criminal Justice Information Services Division, "
+            },
+            {
+              "type": "hyperlink",
+              "url": "https://www.fbi.gov/about-us/cjis/ucr/ucr",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "https://www.fbi.gov/about-us/cjis/ucr/ucr"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": "."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 13,
+          "bbox": [
+            0.054,
+            0.63,
+            0.944,
+            0.7
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "14"
+            },
+            {
+              "type": "text",
+              "content": "The",
+              "styles": [
+                "subscript"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " American Housing Survey does not indicate the number of fireplaces, chimneys and fireplace-related equipment, however, it does collect data on fireplaces, etc., as the primary heating unit, which applies to this analysis. U.S. Department of Housing and Urban Development and U.S. Census Bureau, 2019 American Housing Survey – Table Creator, select “2019 (Year) National (Area) Housing Unit Characteristics (Table); Units by Structure Type (Variable 1),” "
+            },
+            {
+              "type": "hyperlink",
+              "url": "https://www.census.gov/programs-surveys/ahs/data/interactive/ahstablecreator.html?s_areas=00000&s_year=2019&s_tablename=TABLE0&s_bygroup1=3&s_bygroup2=1&s_filtergroup1=1&s_filtergroup2=1",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "https://www.census.gov/programs-surveys/ahs/data/interactive/ahstablecreator.html?s_areas=00000&s_year=2019&s_tablename=TABLE0&s_bygroup1=3&s_bygroup2=1&s_filtergroup1=1&s_filtergroup2=1"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": "."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 14,
+          "bbox": [
+            0.054,
+            0.699,
+            0.944,
+            0.74
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "15"
+            },
+            {
+              "type": "text",
+              "content": "As",
+              "styles": [
+                "subscript"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " noted previously, confined building fires are small fire incidents that are limited in scope, are confined to noncombustible containers, rarely result in serious injury or large content loss, and are expected to have no significant accompanying property loss due to flame damage. In the NFIRS, confined fires are defined by Incident Type codes 113 to 118."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 15,
+          "bbox": [
+            0.055,
+            0.741,
+            0.357,
+            0.755
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "16"
+            },
+            {
+              "type": "text",
+              "content": "Total",
+              "styles": [
+                "subscript"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " does not add up to 11% due to rounding."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 16,
+          "bbox": [
+            0.054,
+            0.755,
+            0.944,
+            0.782
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "17"
+            },
+            {
+              "type": "text",
+              "content": "Here",
+              "styles": [
+                "subscript"
+              ]
+            },
+            {
+              "type": "text",
+              "content": ", "
+            },
+            {
+              "type": "text",
+              "content": "at least",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " 21% of nonconfined fires in occupied residential buildings had no smoke alarms present — the 21% that were known to not have smoke alarms and some portion (or as many as all) of the fires where the smoke alarm presence was undetermined."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 17,
+          "bbox": [
+            0.054,
+            0.783,
+            0.945,
+            0.838
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "18"
+            },
+            {
+              "type": "text",
+              "content": "Greene",
+              "styles": [
+                "subscript"
+              ]
+            },
+            {
+              "type": "text",
+              "content": ", Michael and Andres, Craig, “2004-2005 National Sample Survey of Unreported Residential Fires,” Division of Hazard Analysis, Directorate for Epidemiology, U.S. Consumer Product Safety Commission, July 2009. The “2004-2005 National Sample Survey of Unreported Residential Fires,” however, suggests that this may not be the case. It is observed that “if this conjecture is true, it would suggest that the percentage decrease in fire department-attended fires would have been greater than unattended fires in the 20 year period between the surveys.”"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 18,
+          "bbox": [
+            0.054,
+            0.838,
+            0.944,
+            0.879
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "19"
+            },
+            {
+              "type": "text",
+              "content": "In",
+              "styles": [
+                "subscript"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " confined fires, the entry “smoke alarm did not alert occupants” can mean no smoke alarm was present; the smoke alarm was present but did not operate; the smoke alarm was present and operated, but the occupant(s) was already aware of the fire; or there were no occupants present at the time of the fire."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 19,
+          "bbox": [
+            0.055,
+            0.88,
+            0.366,
+            0.894
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "20"
+            },
+            {
+              "type": "text",
+              "content": "Total",
+              "styles": [
+                "subscript"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " does not add up to 100% due to rounding."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 20,
+          "bbox": [
+            0.053,
+            0.894,
+            0.944,
+            0.923
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "21"
+            },
+            {
+              "type": "text",
+              "content": "As",
+              "styles": [
+                "subscript"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " confined fire codes are designed to capture fires contained to noncombustible containers, it is not recommended to code a fire incident as a small-, low- or no-loss confined fire incident if the automatic extinguishing system (AES) operated and contained the fire as a result. The preferred"
+            }
+          ]
+        },
+        {
+          "type": "page_number",
+          "index": 21,
+          "bbox": [
+            0.922,
+            0.961,
+            0.944,
+            0.975
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "17"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 17,
+      "blocks": [
+        {
+          "type": "header",
+          "index": 0,
+          "bbox": [
+            0.069,
+            0.035,
+            0.485,
+            0.049
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "TFRS Volume 21, Issue 2 | Residential Building Fires (2017-2019)"
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 1,
+          "bbox": [
+            0.054,
+            0.088,
+            0.942,
+            0.115
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "method is to code the fire as a standard fire incident with fire spread confined to the object of origin and provide the relevant information on AES presence and operation."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 2,
+          "bbox": [
+            0.055,
+            0.116,
+            0.943,
+            0.143
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "22"
+            },
+            {
+              "type": "text",
+              "content": "Harbert",
+              "styles": [
+                "subscript"
+              ]
+            },
+            {
+              "type": "text",
+              "content": ", Rich, “Plymouth House Fire Linked to Smoking,” "
+            },
+            {
+              "type": "hyperlink",
+              "url": "http://www.wickedlocal.com",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "www.wickedlocal.com"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": ", March 15, 2021, "
+            },
+            {
+              "type": "hyperlink",
+              "url": "https://www.wickedlocal.com/story/old-colony-memorial/2021/03/15/plymouth-house-fire-linked-smoking/4694725001/",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "https://www.wickedlocal.com/story/old-colony-memorial/2021/03/15/plymouth-house-fire-linked-smoking/4694725001/"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": "."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 3,
+          "bbox": [
+            0.056,
+            0.144,
+            0.943,
+            0.171
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "23“Hot Grease Fire Injures 9-Year-Old Carroll County Boy,” "
+            },
+            {
+              "type": "hyperlink",
+              "url": "http://www.cantonrep.com",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "www.cantonrep.com"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": ", March 11, 2021, "
+            },
+            {
+              "type": "hyperlink",
+              "url": "https://www.cantonrep.com/story/news/2021/03/11/cooking-oil-fire-injures-9-year-old-malvern-area-boy/4645435001/",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "https://www.cantonrep.com/story/news/2021/03/11/cooking-oil-fire-injures-9-year-old-malvern-area-boy/4645435001/"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": "."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 4,
+          "bbox": [
+            0.055,
+            0.171,
+            0.942,
+            0.199
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "24"
+            },
+            {
+              "type": "text",
+              "content": "Wilborn",
+              "styles": [
+                "subscript"
+              ]
+            },
+            {
+              "type": "text",
+              "content": ", Quametra, “One Man Dead, Another Person Injured After Fire at Medical District High-Rise Apartment Building,” wreg.com, March 12, 2021, "
+            },
+            {
+              "type": "hyperlink",
+              "url": "https://wreg.com/news/one-man-dead-another-person-injured-after-fire-at-medical-district-high-rise-apartment-building/",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "https://wreg.com/news/one-man-dead-another-person-injured-after-fire-at-medical-district-high-rise-apartment-building/"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": "."
+            }
+          ]
+        },
+        {
+          "type": "page_number",
+          "index": 5,
+          "bbox": [
+            0.922,
+            0.962,
+            0.944,
+            0.974
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "18"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "is_full_document": true,
+  "schema": "docvortex.middle",
+  "schema_version": "2.0"
+}

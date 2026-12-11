@@ -1,0 +1,2460 @@
+{
+  "pages": [
+    {
+      "page_idx": 0,
+      "blocks": [
+        {
+          "type": "doc_title",
+          "bbox": [
+            0.561,
+            0.145,
+            0.91,
+            0.34
+          ],
+          "level": 1,
+          "content": "HOW TO PREPARE FOR A WILDFIRE"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.001,
+            0.371,
+            1.0,
+            0.995
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_0_image_1.jpg"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.669,
+            0.888,
+            0.944,
+            0.944
+          ],
+          "content": "AMERICA'S PrepareAthon!"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.738,
+            0.943,
+            0.934,
+            0.959
+          ],
+          "content": "BE SMART. TAKE PART. PREPARE."
+        }
+      ]
+    },
+    {
+      "page_idx": 1,
+      "blocks": [
+        {
+          "type": "header",
+          "bbox": [
+            0.088,
+            0.046,
+            0.271,
+            0.137
+          ],
+          "content": "WILDFIRE BASICS"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.295,
+            0.044,
+            0.9,
+            0.158
+          ],
+          "content": "**Wildfires can occur anywhere and can destroy homes, businesses, infrastructure, natural resources, and agriculture. How to Prepare for a Wildfire explains how to protect yourself and your property, and details the steps to take now so that you can act quickly when you, your home, or your business is in danger.**"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.214,
+            0.199,
+            0.276,
+            0.217
+          ],
+          "level": 2,
+          "content": "WHAT"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.295,
+            0.198,
+            0.886,
+            0.305
+          ],
+          "content": "A wildfire is an unplanned, unwanted fire burning in a natural area, such as a forest, grassland, or prairie. As building development expands into these areas, homes and business may be situated in or near areas susceptible to wildfires. This is called the wildland urban interface. Wildfires can damage natural resources, destroy homes, and threaten the safety of the public and the firefighters who protect forests and communities."
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.213,
+            0.327,
+            0.275,
+            0.346
+          ],
+          "level": 2,
+          "content": "WHEN"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.295,
+            0.326,
+            0.912,
+            0.398
+          ],
+          "content": "Wildfires can occur at any time throughout the year, but the potential is always higher during periods with little or no rainfall, which make brush, grass, and trees dry and burn more easily. High winds can also contribute to spreading the fire. Your community may have a designated wildfire season when the risk is particularly high."
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.205,
+            0.421,
+            0.276,
+            0.44
+          ],
+          "level": 2,
+          "content": "WHERE"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.296,
+            0.42,
+            0.894,
+            0.491
+          ],
+          "content": "Wildfires can occur anywhere in the country. They can start in remote wilderness areas, in national parks, or even in your backyard. Wildfires can start from natural causes, such as lightning, but most are caused by humans, either accidentally— from cigarettes, campfires, or outdoor burning—or intentionally."
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.199,
+            0.514,
+            0.275,
+            0.533
+          ],
+          "level": 2,
+          "content": "IMPACT"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.295,
+            0.513,
+            0.912,
+            0.585
+          ],
+          "content": "Federal suppression costs typically range from \\$1 billion to nearly \\$2 billion each year.<sup>1</sup> The destruction caused by wildfires depends on the size of the fire, the landscape, the amount of fuel—such as trees and structures—in the path of the fire, and the direction and intensity of the wind."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.296,
+            0.608,
+            0.738,
+            0.625
+          ],
+          "content": "\\- Wildfires can cause death or injury to people and animals."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.296,
+            0.63,
+            0.624,
+            0.646
+          ],
+          "content": "\\- Structures may be damaged or destroyed."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.296,
+            0.65,
+            0.905,
+            0.667
+          ],
+          "content": "\\- Transportation, gas, power, communications, and other services may be disrupted."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.296,
+            0.671,
+            0.804,
+            0.702
+          ],
+          "content": "\\- Flying embers can set fire to buildings more than a mile away from the wildfire itself."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.296,
+            0.707,
+            0.904,
+            0.724
+          ],
+          "content": "\\- Smoke can cause health issues for people, even for those far away from the fire."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.296,
+            0.73,
+            0.914,
+            0.747
+          ],
+          "content": "\\- Extensive acreage can be burned, damaging watersheds and critical natural areas."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.296,
+            0.754,
+            0.874,
+            0.788
+          ],
+          "content": "\\- Flash flooding and mudslides can result from fire damage to the surrounding landscape."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.296,
+            0.795,
+            0.882,
+            0.829
+          ],
+          "content": "\\- Wildfires can affect the land for many years, including causing changes to the soil that increase the risk of future floods."
+        },
+        {
+          "type": "aside_text",
+          "bbox": [
+            0.945,
+            0.701,
+            0.964,
+            0.927
+          ],
+          "content": "America's PrepareAthon! www.ready.gov/prepare"
+        },
+        {
+          "type": "page_footnote",
+          "bbox": [
+            0.297,
+            0.945,
+            0.822,
+            0.959
+          ],
+          "content": "1 National Interagency Fire Center, www.nifc.gov/fireInfo/fireInfo\\_documents/SuppCosts.pdf"
+        },
+        {
+          "type": "page_number",
+          "bbox": [
+            0.949,
+            0.943,
+            0.962,
+            0.957
+          ],
+          "content": "2"
+        }
+      ]
+    },
+    {
+      "page_idx": 2,
+      "blocks": [
+        {
+          "type": "text",
+          "bbox": [
+            0.092,
+            0.047,
+            0.272,
+            0.129
+          ],
+          "content": "**KNOW THE RISK**"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.083,
+            0.143,
+            0.254,
+            0.191
+          ],
+          "content": "Frequency of Wildfires Greater or Equal to 300 Acres"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.086,
+            0.335,
+            0.273,
+            0.407
+          ],
+          "content": "Counties where largest wildfires were less than 300 acres"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.148,
+            0.434,
+            0.257,
+            0.488
+          ],
+          "content": "Counties with no recorded wildfires"
+        },
+        {
+          "type": "header",
+          "bbox": [
+            0.297,
+            0.097,
+            0.666,
+            0.117
+          ],
+          "content": "Wildfire Activity by County: 1994–2013"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.301,
+            0.145,
+            0.912,
+            0.48
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_2_image_5.jpg"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.092,
+            0.569,
+            0.268,
+            0.62
+          ],
+          "level": 2,
+          "content": "YOUR GOAL FOR PROTECTION"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.156,
+            0.645,
+            0.275,
+            0.683
+          ],
+          "level": 2,
+          "content": "PERSONAL PROTECTION"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.299,
+            0.644,
+            0.398,
+            0.664
+          ],
+          "level": 2,
+          "content": "EVACUATE"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.296,
+            0.665,
+            0.9,
+            0.737
+          ],
+          "content": "When a wildfire threatens your area, the best action to protect yourself and your family is to evacuate early to avoid being trapped. If there is smoke, drive carefully because visibility may be reduced. Keep your headlights on and watch for other vehicles and fleeing wildlife or livestock."
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.157,
+            0.756,
+            0.276,
+            0.793
+          ],
+          "level": 2,
+          "content": "PROPERTY PROTECTION"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.299,
+            0.756,
+            0.776,
+            0.775
+          ],
+          "level": 2,
+          "content": "DEFENSIBLE SPACE AND FIRE-RESISTANT MATERIALS"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.297,
+            0.776,
+            0.898,
+            0.866
+          ],
+          "content": "Your goal now, before a fire happens, is to make your home or business and the surrounding area more resistant to catching fire and burning. This means reducing the amount of material that can burn easily in and around your home or business by clearing away debris and other flammable materials, and using fire-resistant materials for landscaping and construction."
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.091,
+            0.884,
+            0.411,
+            0.904
+          ],
+          "level": 2,
+          "content": "RISK MANAGEMENT INSURANCE"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.297,
+            0.905,
+            0.868,
+            0.942
+          ],
+          "content": "Review your homeowners or renters insurance policy to ensure that you have adequate coverage for your property and personal belongings."
+        },
+        {
+          "type": "aside_text",
+          "bbox": [
+            0.945,
+            0.7,
+            0.963,
+            0.929
+          ],
+          "content": "America's PrepareAthon! www.ready.gov/prepare"
+        },
+        {
+          "type": "page_number",
+          "bbox": [
+            0.949,
+            0.943,
+            0.962,
+            0.957
+          ],
+          "content": "3"
+        }
+      ]
+    },
+    {
+      "page_idx": 3,
+      "blocks": [
+        {
+          "type": "header",
+          "bbox": [
+            0.09,
+            0.045,
+            0.27,
+            0.105
+          ],
+          "content": "EMERGENCY NOTIFICATIONS"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.296,
+            0.041,
+            0.902,
+            0.158
+          ],
+          "content": "**The National Weather Service (NWS) of the National Oceanic and Atmospheric Administration (NOAA) issues notices when weather conditions such as strong wind, low relative humidity, and high temperatures make wildfires more likely. During these dangerous periods, NWS urges everyone to use extreme caution because a simple spark can cause a major wildfire.**"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.297,
+            0.195,
+            0.874,
+            0.285
+          ],
+          "content": "Watches, warnings, and evacuation notices are science-based predictions that are intended to provide adequate time for evacuation. Individuals who delay leaving may find themselves trapped. Download the Be Smart. Know Your Alerts and Warnings document at **www.ready.gov/prepare** for a summary of available notifications."
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.072,
+            0.302,
+            0.275,
+            0.322
+          ],
+          "level": 2,
+          "content": "FIRE WEATHER WATCH"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.297,
+            0.304,
+            0.86,
+            0.338
+          ],
+          "content": "NWS issues a **fire weather watch** when potentially dangerous fire weather conditions are possible over the next 12 to 72 hours."
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.093,
+            0.347,
+            0.276,
+            0.384
+          ],
+          "level": 2,
+          "content": "FIRE WEATHER/ RED FLAG WARNING"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.297,
+            0.348,
+            0.889,
+            0.421
+          ],
+          "content": "NWS issues a **fire weather warning** or **red flag** when fire danger exists and weather patterns that support wildfires are either occurring or expected to occur within 24 hours. Authorities may issue a fire weather watch before a warning, but a warning may also be the initial notification."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.297,
+            0.43,
+            0.855,
+            0.502
+          ],
+          "content": "Your community may also use the National Fire Danger Rating System to provide a daily estimate of the fire danger (i.e., low, moderate, high, very high, and extreme). For more information, visit: **www.fs.usda.gov/detail/inyo/home/?cid=stelprdb5173311**."
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.088,
+            0.51,
+            0.275,
+            0.53
+          ],
+          "level": 2,
+          "content": "EVACUATION NOTICE"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.296,
+            0.512,
+            0.912,
+            0.585
+          ],
+          "content": "If the danger is imminent, local authorities may issue an evacuation notice to alert residents that a fire is nearby and it is important to leave the area. Evacuation orders vary by state and community and may range from voluntary to mandatory. When authorities issue a mandatory evacuation notice, leave the area immediately."
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.092,
+            0.657,
+            0.265,
+            0.794
+          ],
+          "level": 2,
+          "content": "PROTECT YOURSELF BEFORE A WILDFIRE"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.212,
+            0.823,
+            0.276,
+            0.842
+          ],
+          "level": 2,
+          "content": "KNOW"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.298,
+            0.656,
+            0.604,
+            0.685
+          ],
+          "level": 2,
+          "content": "TAKE ACTION NOW!"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.295,
+            0.69,
+            0.908,
+            0.788
+          ],
+          "content": "**Protecting yourself today means having sources for information, preparing your home or workplace, developing an emergency communications plan, and knowing what to do when a wildfire is approaching your home or community. Taking action today can save lives and property.**"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.296,
+            0.822,
+            0.91,
+            0.876
+          ],
+          "content": "**Know how to stay informed.** Receiving timely information about weather conditions or other emergency events can make all the difference in knowing when to take action to be safe."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.297,
+            0.881,
+            0.881,
+            0.9
+          ],
+          "content": "\\- Monitor the weather reports provided by your local news radio and TV stations."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.298,
+            0.905,
+            0.879,
+            0.959
+          ],
+          "content": "\\- Many communities have text or email alerting systems for emergency notifications. To find out what alerts are available in your area, do an Internet search with your town, city, or county name and the word “alerts.”"
+        },
+        {
+          "type": "aside_text",
+          "bbox": [
+            0.945,
+            0.697,
+            0.963,
+            0.955
+          ],
+          "content": "America's PrepareAthon! www.ready.gov/prepare 4"
+        }
+      ]
+    },
+    {
+      "page_idx": 4,
+      "blocks": [
+        {
+          "type": "text",
+          "bbox": [
+            0.298,
+            0.042,
+            0.884,
+            0.166
+          ],
+          "content": "\\- Consider buying a NOAA Weather Radio (NWR) All Hazards receiver, which receives broadcast alerts directly from NWS. You can purchase these at many retail outlets, such as electronics and big box stores, or online. Some NWR receivers are designed to work with external notification devices with visual and vibrating alerts for people who are deaf or hard of hearing. For more information on NWR receivers, visit **www.nws.noaa.gov/nwr/nwrrcvr.htm#programming**."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.297,
+            0.172,
+            0.911,
+            0.225
+          ],
+          "content": "\\- Think about how you will stay informed if there is a power outage. Have extra batteries for a battery-operated radio and your cell phone. Consider having a hand crank radio or cell phone charger."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.296,
+            0.248,
+            0.9,
+            0.3
+          ],
+          "content": "**Know your evacuation routes; plan your transportation and a place to stay.** To ensure you will be able to act quickly should you need to evacuate, you need to plan ahead."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.297,
+            0.306,
+            0.905,
+            0.376
+          ],
+          "content": "\\- Know your community’s local evacuation plan and identify several escape routes for your location in case roads are blocked; include plans to evacuate people with disabilities and others with access or functional needs, as well as pets, service animals, and livestock."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.297,
+            0.383,
+            0.869,
+            0.418
+          ],
+          "content": "\\- If you will evacuate by car, keep your car fueled and in good condition. Keep emergency supplies and a change of clothes in your car."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.297,
+            0.424,
+            0.907,
+            0.511
+          ],
+          "content": "\\- If you will need to share transportation, make arrangements now. If you will need to use public transportation, including paratransit, contact your local government emergency management agency to ask how an evacuation will work, how you will get current information during an evacuation, the location of staging areas, and other information."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.297,
+            0.518,
+            0.907,
+            0.57
+          ],
+          "content": "\\- If you need to relocate for an extended period of time, identify a place away from home where you could go if you had to leave. Consider family or friends who live outside of the local area."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.297,
+            0.576,
+            0.909,
+            0.665
+          ],
+          "content": "\\- If you expect to go to a shelter after evacuating, download the American Red Cross Shelter Finder App at **www.redcross.org/mobile-apps/shelter-finder-app**. This app displays a map of all open American Red Cross shelters and provides the capacity and the current population of each shelter. You can also text SHELTER + your ZIP code to 43362 (4FEMA) to find the nearest shelter in your area."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.296,
+            0.67,
+            0.841,
+            0.705
+          ],
+          "content": "\\- If you have pets and plan to go to a shelter, call to inquire whether it can accommodate pets. Shelters will accept service animals."
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.18,
+            0.728,
+            0.275,
+            0.746
+          ],
+          "level": 2,
+          "content": "PRACTICE PRACTICE"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.178,
+            0.728,
+            0.912,
+            0.906
+          ],
+          "content": "**Practice how you will communicate with family members.** In a dangerous situation, your first thoughts will be the safety of your family and friends. In case you are not together when authorities issue a fire weather watch or fire weather/ red flag warning, practice how you will communicate with each other. Remember that sending texts is often faster than making a phone call. Keep important numbers written down in your wallet, not just on your phone. It is sometimes easier to reach people outside of your local area during an emergency, so choose an out-of-town contact for all family members to call or use social media. Decide where your household members will meet. Visit **www.ready.gov/make-a-plan** for instructions on developing a Household Communications Plan."
+        },
+        {
+          "type": "aside_text",
+          "bbox": [
+            0.945,
+            0.701,
+            0.963,
+            0.927
+          ],
+          "content": "America's PrepareAthon! www.ready.gov/prepare"
+        },
+        {
+          "type": "page_number",
+          "bbox": [
+            0.949,
+            0.943,
+            0.962,
+            0.956
+          ],
+          "content": "5"
+        }
+      ]
+    },
+    {
+      "page_idx": 5,
+      "blocks": [
+        {
+          "type": "text",
+          "bbox": [
+            0.295,
+            0.045,
+            0.904,
+            0.134
+          ],
+          "content": "**Practice how to use an ABC-type fire extinguisher.** Make sure that each family member knows how to use an ABC-type fire extinguisher and knows where it is kept in the house. ABC fire extinguishers use a chemical to extinguish ordinary combustibles, flammable liquids, and electrical fires. Be sure to inspect them periodically and replace them as frequently as indicated in the owner’s manual."
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.296,
+            0.156,
+            0.489,
+            0.172
+          ],
+          "level": 2,
+          "content": "Practice fire prevention"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.296,
+            0.18,
+            0.904,
+            0.232
+          ],
+          "content": "\\- Use caution any time you use fire. Dispose of charcoal briquettes and fireplace ashes properly, never leave any outdoor fire unattended, and make sure that outdoor fires are fully extinguished and cold to the touch before leaving the area."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.296,
+            0.239,
+            0.911,
+            0.255
+          ],
+          "content": "\\- Do not use welders or any equipment that creates sparks outside on dry, windy days."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.296,
+            0.261,
+            0.909,
+            0.296
+          ],
+          "content": "\\- Do not park vehicles in tall, dry grass if a fire weather watch or fire weather/red flag warning has been issued. Exhaust systems are very hot and can ignite dry grass."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.297,
+            0.303,
+            0.874,
+            0.336
+          ],
+          "content": "\\- Store combustible or flammable materials in approved safety containers away from the house."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.296,
+            0.344,
+            0.905,
+            0.397
+          ],
+          "content": "\\- Keep the gas grill and propane tank at least 15 feet away from any structure. Clear a 15-foot area around the grill. Do not use the grill during potentially dangerous fire weather conditions. Always have a fire extinguisher or hose nearby."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.296,
+            0.403,
+            0.909,
+            0.437
+          ],
+          "content": "\\- Learn how you and your family can prevent a wildfire by using fire and equipment responsibly at **www.SmokeyBear.com**."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.295,
+            0.461,
+            0.886,
+            0.531
+          ],
+          "content": "**Practice first aid skills and emergency response actions through training classes.** In most circumstances, when someone is hurt, a person on the scene provides the first assistance, before professional help arrives. Learn and practice response skills now so you will know what to do."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.297,
+            0.537,
+            0.891,
+            0.643
+          ],
+          "content": "\\- Each year, more than 3 million people gain the skills they need to prepare for and respond to emergencies through American Red Cross training classes, including first aid, automated external defibrillator (AED), and cardio-pulmonary resuscitation (CPR) training. Visit **www.redcross.org/take-a-class** to find out about classes in your area. Download the American Red Cross First Aid App at **www.redcross.org/mobile-apps/first-aid-app**."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.296,
+            0.649,
+            0.876,
+            0.773
+          ],
+          "content": "The Community Emergency Response Team (CERT) Program expands the emergency response network by providing training in basic response skills to community members. CERT Basic Training educates people about disaster preparedness for hazards that may affect their area and trains them in basic disaster response skills, such as fire safety, light search and rescue, team organization, and disaster medical operations. Visit **www.fema.gov/community-emergency-response-teams** to find your local program."
+        },
+        {
+          "type": "aside_text",
+          "bbox": [
+            0.945,
+            0.701,
+            0.964,
+            0.926
+          ],
+          "content": "America's PrepareAthon! www.ready.gov/prepare"
+        },
+        {
+          "type": "page_number",
+          "bbox": [
+            0.949,
+            0.943,
+            0.962,
+            0.957
+          ],
+          "content": "6"
+        }
+      ]
+    },
+    {
+      "page_idx": 6,
+      "blocks": [
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.211,
+            0.041,
+            0.275,
+            0.06
+          ],
+          "level": 2,
+          "content": "STORE"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.295,
+            0.041,
+            0.906,
+            0.202
+          ],
+          "content": "**Store supplies so you can grab them quickly if you need to evacuate; know in advance what else you will need to take.** Take time now to make a list of the things you would need or want to take with you if you had to leave your home quickly. Store the basic emergency supplies in a “Go Bag” or other container and be ready to grab other essential items quickly before leaving. Remember to include specialized items for people with disabilities and others with access or functional needs, such as older adults, children, and those with Limited English Proficiency. For a full list of supplies for your emergency supply kit, visit **www.ready.gov/build-a-kit**."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.296,
+            0.212,
+            0.739,
+            0.23
+          ],
+          "content": "When making your list, consider the **Five Ps of Evacuation**:"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.358,
+            0.262,
+            0.436,
+            0.285
+          ],
+          "level": 2,
+          "content": "PEOPLE"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.31,
+            0.303,
+            0.466,
+            0.377
+          ],
+          "content": "People and, if safely possible, pets and other animals/ livestock"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.53,
+            0.263,
+            0.682,
+            0.285
+          ],
+          "level": 2,
+          "content": "PRESCRIPTIONS"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.521,
+            0.304,
+            0.681,
+            0.414
+          ],
+          "content": "Prescriptions, with dosages; medicines; medical equipment; batteries or power cords; eyeglasses; and hearing aids"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.774,
+            0.263,
+            0.852,
+            0.285
+          ],
+          "level": 2,
+          "content": "PAPERS"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.734,
+            0.302,
+            0.9,
+            0.449
+          ],
+          "content": "Papers, including important documents (hard copies and/or electronic copies saved on external hard drives or portable thumb drives)"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.365,
+            0.49,
+            0.534,
+            0.511
+          ],
+          "level": 2,
+          "content": "PERSONAL NEEDS"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.345,
+            0.528,
+            0.584,
+            0.69
+          ],
+          "content": "Personal needs—such as clothes, food, water, first aid kit, cash, phones, and chargers— and items for people with disabilities and others with access and/or functional needs, such as older adults, children, and those with Limited English Proficiency"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.676,
+            0.49,
+            0.842,
+            0.512
+          ],
+          "level": 2,
+          "content": "PRICELESS ITEMS"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.658,
+            0.53,
+            0.852,
+            0.604
+          ],
+          "content": "Priceless items, including pictures, irreplaceable mementos, and other valuables"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.296,
+            0.727,
+            0.846,
+            0.745
+          ],
+          "level": 2,
+          "content": "Store the important documents you will need to start your recovery."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.295,
+            0.745,
+            0.913,
+            0.941
+          ],
+          "content": "Review your homeowners or renters insurance policy and also prepare or update a list of your home’s contents by photographing or videotaping each room in the house. If your home or business sustains significant damage, you will need access to insurance and rental or mortgage agreements to file a claim or request assistance from government programs. During recovery, you may also need access to personal information such as medical insurance and prescriptions or warranties for durable medical equipment. The Emergency Financial First Aid Kit (EFFAK) can help you identify the records you will want to keep safe. This document is available at **www.ready.gov/financialpreparedness**. Keep papers in a fireproof, waterproof box. If records are stored electronically, keep a backup drive in your fireproof, waterproof box or store files using a secure cloud-based service."
+        },
+        {
+          "type": "aside_text",
+          "bbox": [
+            0.945,
+            0.7,
+            0.964,
+            0.928
+          ],
+          "content": "America's PrepareAthon! www.ready.gov/prepare"
+        },
+        {
+          "type": "page_number",
+          "bbox": [
+            0.949,
+            0.943,
+            0.962,
+            0.957
+          ],
+          "content": "7"
+        }
+      ]
+    },
+    {
+      "page_idx": 7,
+      "blocks": [
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.188,
+            0.041,
+            0.275,
+            0.06
+          ],
+          "level": 2,
+          "content": "PROTECT"
+        },
+        {
+          "type": "aside_text",
+          "bbox": [
+            0.092,
+            0.46,
+            0.265,
+            0.595
+          ],
+          "content": "PROTECT YOURSELF DURING A WILDFIRE"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.191,
+            0.133,
+            0.274,
+            0.151
+          ],
+          "level": 2,
+          "content": "DISCUSS"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.181,
+            0.62,
+            0.275,
+            0.639
+          ],
+          "level": 2,
+          "content": "EVACUATE"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.296,
+            0.042,
+            0.913,
+            0.113
+          ],
+          "content": "**Protect your property.** Take steps now to reduce the sources of fuel in and around your home or business and use fire-resistant construction materials when possible. The National Fire Protection Association recommends a defensible space of up to 200 feet from a structure."
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.298,
+            0.135,
+            0.818,
+            0.153
+          ],
+          "level": 2,
+          "content": "Discuss what you have done to prepare with your family, friends,"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.296,
+            0.154,
+            0.872,
+            0.225
+          ],
+          "content": "**neighbors, and colleagues.** Talking about preparedness with others will help you think through your plans, share information about alerts and warnings, and share tips for protecting property. Talking about disasters and helping others prepare makes everyone safer."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.296,
+            0.246,
+            0.897,
+            0.371
+          ],
+          "content": "**Discuss how your community can reduce risk.** Work with others in your community to improve community resilience planning. Find out if your community has a Community Wildfire Protection Plan or is a Fire Adapted Community. Work with others to discuss ways to prevent fires and support community firefighters. For more information on mitigation options for reducing your community’s risk, see Mitigation Ideas: A Resource for Reducing Risk to Natural Hazards at **www.fema.gov/media-library/assets/documents/30627?id=6938**."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.295,
+            0.462,
+            0.911,
+            0.577
+          ],
+          "content": "**If you see a fire nearby or approaching, call 911 to report the fire. Do not assume that someone else has reported it. If the danger is significant, local authorities may issue an evacuation notice to alert residents that a fire is nearby and it is important to leave the area. Evacuation orders vary by state and may range from voluntary to mandatory.**"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.298,
+            0.621,
+            0.867,
+            0.674
+          ],
+          "content": "\\- If authorities advise or order you to evacuate, do so immediately. Be sure to remember the **Five Ps of Evacuation:** People, Prescriptions, Papers, Personal Needs, and Priceless Items."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.298,
+            0.68,
+            0.911,
+            0.733
+          ],
+          "content": "\\- While your safety and your family’s safety are most important, there are things you can do before evacuating that can help firefighters. If there is time before you need to evacuate, do the following:"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.316,
+            0.744,
+            0.87,
+            0.779
+          ],
+          "content": "✓ Turn on lights outside and in every room to make the house more visible in heavy smoke."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.316,
+            0.785,
+            0.844,
+            0.82
+          ],
+          "content": "✓ Close all windows, vents, doors, and fireplace screens. This will help reduce drafts in the home and reduce radiant heat."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.317,
+            0.826,
+            0.839,
+            0.861
+          ],
+          "content": "✓ Disconnect automatic garage door openers so doors can be opened by hand if you lose power."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.316,
+            0.867,
+            0.888,
+            0.92
+          ],
+          "content": "✓ Move flammable furniture, including outdoor furniture, into the center of the home away from windows and sliding glass doors. Remove flammable curtains and window treatments."
+        },
+        {
+          "type": "aside_text",
+          "bbox": [
+            0.945,
+            0.7,
+            0.963,
+            0.927
+          ],
+          "content": "America's PrepareAthon! www.ready.gov/prepare"
+        },
+        {
+          "type": "page_number",
+          "bbox": [
+            0.949,
+            0.943,
+            0.962,
+            0.957
+          ],
+          "content": "8"
+        }
+      ]
+    },
+    {
+      "page_idx": 8,
+      "blocks": [
+        {
+          "type": "aside_text",
+          "bbox": [
+            0.148,
+            0.294,
+            0.275,
+            0.33
+          ],
+          "content": "IF TRAPPED IN\nYOUR HOME"
+        },
+        {
+          "type": "aside_text",
+          "bbox": [
+            0.149,
+            0.516,
+            0.275,
+            0.57
+          ],
+          "content": "IF TRAPPED IN\nA VEHICLE OR\nOUTDOORS"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.315,
+            0.042,
+            0.908,
+            0.095
+          ],
+          "content": "✓ Connect garden hoses. Fill garbage cans, tubs, or other large containers with water. Shut off natural gas from the source, and move propane or fuel oil supplies away from the house."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.315,
+            0.1,
+            0.779,
+            0.118
+          ],
+          "content": "✓ Follow any additional guidance provided by local authorities."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.297,
+            0.136,
+            0.542,
+            0.153
+          ],
+          "content": "\\- When driving away from a fire:"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.315,
+            0.165,
+            0.834,
+            0.2
+          ],
+          "content": "✓ Roll up windows and close air vents because smoke from a fire can irritate your eyes and respiratory system."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.315,
+            0.206,
+            0.876,
+            0.223
+          ],
+          "content": "✓ Drive slowly with your headlights on because smoke can reduce visibility."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.315,
+            0.23,
+            0.769,
+            0.246
+          ],
+          "content": "✓ Watch for other vehicles, pedestrians, and fleeing animals."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.315,
+            0.253,
+            0.687,
+            0.27
+          ],
+          "content": "✓ Avoid driving through heavy smoke, if possible."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.296,
+            0.293,
+            0.908,
+            0.329
+          ],
+          "content": "If you do not leave before the fire reaches your immediate area and you are trapped in your home, take the following actions:"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.296,
+            0.34,
+            0.732,
+            0.357
+          ],
+          "content": "\\- Call 911, provide your location, and explain your situation."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.296,
+            0.364,
+            0.842,
+            0.38
+          ],
+          "content": "\\- Turn on the lights to increase the visibility of your home in heavy smoke."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.296,
+            0.387,
+            0.904,
+            0.404
+          ],
+          "content": "\\- Keep doors, windows, vents, and fire screens closed. Keep your doors unlocked."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.296,
+            0.41,
+            0.853,
+            0.445
+          ],
+          "content": "\\- Move flammable materials (e.g., curtains, furniture) away from windows and sliding glass doors."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.297,
+            0.451,
+            0.533,
+            0.467
+          ],
+          "content": "\\- Fill sinks and tubs with water."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.297,
+            0.475,
+            0.689,
+            0.491
+          ],
+          "content": "\\- Stay inside, away from outside walls and windows."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.295,
+            0.515,
+            0.905,
+            0.692
+          ],
+          "content": "Researchers are examining guidance to provide the best advice for last resort actions if you are trapped in a vehicle or outdoors. If you are in a vehicle, base your decision to stay in the vehicle or to take cover outside on your specific circumstances, including your distance from the fire, the direction of the fire, whether there is fuel (e.g., brush and trees) near your vehicle, and the potential for rescue. Try to stay away from fuel sources; stay in a rocky area or roadway, or near a water source. Stay low to reduce the effects of heat and smoke, breathe through cloth to avoid inhaling smoke, and cover yourself with a wool blanket or coat, or even dirt. If you are trapped by the fire, immediately call 911, if possible, to provide your location and explain your situation."
+        },
+        {
+          "type": "aside_text",
+          "bbox": [
+            0.945,
+            0.701,
+            0.964,
+            0.927
+          ],
+          "content": "America's PrepareAthon! www.ready.gov/prepare"
+        },
+        {
+          "type": "page_number",
+          "bbox": [
+            0.949,
+            0.943,
+            0.962,
+            0.956
+          ],
+          "content": "9"
+        }
+      ]
+    },
+    {
+      "page_idx": 9,
+      "blocks": [
+        {
+          "type": "text",
+          "bbox": [
+            0.089,
+            0.047,
+            0.267,
+            0.198
+          ],
+          "content": "**PROTECT YOURSELF AFTER** <strong><u>A WILDFIRE</u></strong>"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.296,
+            0.109,
+            0.896,
+            0.186
+          ],
+          "content": "**Once the local fire or law enforcement authorities say that it is safe, you may return to your home. Because fire damages the stability of a structure, have a professional examine your home or office and certify that it is safe before you go in.**"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.135,
+            0.219,
+            0.275,
+            0.238
+          ],
+          "level": 2,
+          "content": "INSIDE SAFETY"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.297,
+            0.22,
+            0.886,
+            0.255
+          ],
+          "content": "\\- Use caution when entering burned areas. Hazards may still exist, including hot spots that can ignite or trees that can fall without warning."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.297,
+            0.261,
+            0.883,
+            0.295
+          ],
+          "content": "\\- Be careful: avoid walking on smoldering surfaces. After a fire, the ground may contain heat pockets that can cause severe injury or spark another fire."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.297,
+            0.302,
+            0.857,
+            0.319
+          ],
+          "content": "\\- Check the attic. If you see smoke or fire, get out of the house and call 911."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.298,
+            0.325,
+            0.878,
+            0.359
+          ],
+          "content": "\\- Wear leather gloves to protect your hands and heavy, thick-soled shoes to protect your feet."
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.119,
+            0.382,
+            0.275,
+            0.4
+          ],
+          "level": 2,
+          "content": "OUTSIDE SAFETY"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.298,
+            0.383,
+            0.905,
+            0.434
+          ],
+          "content": "\\- Look out for power poles that may be unstable due to the fire. Stay away from downed power lines and report them to 911 or the power company’s emergency number."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.298,
+            0.442,
+            0.909,
+            0.494
+          ],
+          "content": "\\- Watch for ash pits (holes created by burned tree roots that are filled with hot ash), charred trees, smoldering debris, and live embers, and mark them for safety. Warn family and neighbors to keep clear."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.297,
+            0.501,
+            0.911,
+            0.535
+          ],
+          "content": "\\- Check the roof and gutters. If possible, wet them down to completely put out any smoldering sparks or embers. If you see that fire is still present, call 911."
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.101,
+            0.559,
+            0.274,
+            0.577
+          ],
+          "level": 2,
+          "content": "COMMUNICATIONS"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.298,
+            0.559,
+            0.909,
+            0.593
+          ],
+          "content": "\\- Use local alerts, radio, and other information sources, such as FEMA or American Red Cross apps, to get information and advice as soon as it is available."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.298,
+            0.6,
+            0.872,
+            0.652
+          ],
+          "content": "\\- Use text messaging or social media to communicate with family and friends. Telephones and cellular phone systems are often overwhelmed following a disaster, so use phones only for emergency calls."
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.159,
+            0.672,
+            0.274,
+            0.708
+          ],
+          "level": 2,
+          "content": "HEALTH AND SANITATION"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.298,
+            0.675,
+            0.897,
+            0.71
+          ],
+          "content": "\\- Call 911 and seek help immediately if you or someone you’re with has been burned. Cool and cover burns to reduce the chance of further injury or infection."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.298,
+            0.717,
+            0.86,
+            0.734
+          ],
+          "content": "\\- Discard food exposed to heat, smoke, or soot. When it doubt, throw it out."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.298,
+            0.74,
+            0.874,
+            0.774
+          ],
+          "content": "\\- Do not drink, brush teeth, prepare food, or wash/bathe in water until officials indicate the water source is safe."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.297,
+            0.781,
+            0.888,
+            0.832
+          ],
+          "content": "\\- Follow the recommendations from your local health department. For example, authorities may recommend tetanus shots because bacteria may be present in contaminated soil."
+        },
+        {
+          "type": "aside_text",
+          "bbox": [
+            0.945,
+            0.701,
+            0.963,
+            0.927
+          ],
+          "content": "America's PrepareAthon! www.ready.gov/prepare"
+        },
+        {
+          "type": "page_number",
+          "bbox": [
+            0.942,
+            0.943,
+            0.962,
+            0.957
+          ],
+          "content": "10"
+        }
+      ]
+    },
+    {
+      "page_idx": 10,
+      "blocks": [
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.158,
+            0.041,
+            0.275,
+            0.077
+          ],
+          "level": 2,
+          "content": "CARE FOR LOVED ONES"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.297,
+            0.042,
+            0.906,
+            0.131
+          ],
+          "content": "\\- Look for signs of depression or anxiety related to this experience, such as feeling physically and mentally drained; having difficulty making decisions or staying focused; becoming easily frustrated on a more frequent basis; feeling tired, sad, numb, lonely, or worried; and changes in appetite or sleep patterns. Seek help from local mental health providers if you detect these signs in yourself or others."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.297,
+            0.136,
+            0.906,
+            0.171
+          ],
+          "content": "\\- If you have animals, watch them closely and keep them under your direct control. Hidden embers and hot spots could burn their paws or hooves."
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.164,
+            0.192,
+            0.275,
+            0.21
+          ],
+          "level": 2,
+          "content": "INSURANCE"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.298,
+            0.195,
+            0.904,
+            0.247
+          ],
+          "content": "\\- Photograph damage to your property and contact your insurance agent. Do what you can to prevent further damage (e.g., putting a tarp on a damaged roof) that insurance may not cover."
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.096,
+            0.33,
+            0.261,
+            0.386
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_10_image_5.jpg"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.304,
+            0.323,
+            0.603,
+            0.34
+          ],
+          "level": 2,
+          "content": "CONSTRUCTION AND MATERIALS"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.302,
+            0.343,
+            0.765,
+            0.378
+          ],
+          "content": "Whenever possible, use fire-resistant materials for construction, renovation, or repairs, and practice good maintenance."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.304,
+            0.39,
+            0.909,
+            0.424
+          ],
+          "content": "\\- Use Class A roof material, such as tile, slate, or asphalt with an underlayment, or Class B pressure-treated shakes and shingles to reduce risk."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.303,
+            0.43,
+            0.672,
+            0.447
+          ],
+          "content": "\\- Use wood treated with fire-retardant chemicals."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.304,
+            0.454,
+            0.911,
+            0.488
+          ],
+          "content": "\\- Ensure that the driveway or other access is wide enough for emergency vehicles to enter, as well as being clear of flammable vegetation."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.304,
+            0.495,
+            0.832,
+            0.529
+          ],
+          "content": "\\- Mark the entrance to your property with address signs that are clearly visible from the road."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.303,
+            0.536,
+            0.868,
+            0.571
+          ],
+          "content": "\\- Install dual-sensor smoke alarms on each level of your home, especially near bedrooms; test monthly and change the batteries at least once a year."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.304,
+            0.577,
+            0.474,
+            0.593
+          ],
+          "content": "\\- Install fire sprinklers."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.304,
+            0.6,
+            0.842,
+            0.634
+          ],
+          "content": "\\- Install spark arrestors in chimneys and stovepipes and inspect chimneys at least twice a year."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.303,
+            0.641,
+            0.871,
+            0.658
+          ],
+          "content": "\\- Enclose or box in eaves, soffits, decks, and other openings in the structure."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.304,
+            0.665,
+            0.876,
+            0.699
+          ],
+          "content": "\\- Use fine wire mesh to cover vents, crawl spaces, and the space underneath porches and decks."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.303,
+            0.705,
+            0.71,
+            0.722
+          ],
+          "content": "\\- Install multi-pane windows or tempered safety glass."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.304,
+            0.729,
+            0.828,
+            0.763
+          ],
+          "content": "\\- Use fireproof shutters to protect large windows and glass doors from radiant heat."
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.304,
+            0.785,
+            0.504,
+            0.803
+          ],
+          "level": 2,
+          "content": "LANDSCAPING ZONES"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.302,
+            0.805,
+            0.884,
+            0.912
+          ],
+          "content": "Firewise, a program from the National Fire Protection Association, defines the Home Ignition Zone as an area extending up to 200 feet from a structure. This is the area where the primary goal is limiting the level of flammable vegetation and materials surrounding the home and increasing the moisture content of the remaining vegetation. Think about creating three zones around your house or property, as described below. For more information, see **www.firewise.org/**."
+        },
+        {
+          "type": "aside_text",
+          "bbox": [
+            0.945,
+            0.701,
+            0.963,
+            0.926
+          ],
+          "content": "America's PrepareAthon! www.ready.gov/prepare"
+        },
+        {
+          "type": "page_number",
+          "bbox": [
+            0.943,
+            0.944,
+            0.96,
+            0.957
+          ],
+          "content": "11"
+        }
+      ]
+    },
+    {
+      "page_idx": 11,
+      "blocks": [
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.348,
+            0.059,
+            0.861,
+            0.148
+          ],
+          "level": 2,
+          "content": "A minimum 30-foot defensible space surrounding the house that should be well irrigated and fire resistant. Because fire travels quickly on a hill, the steeper the slope, the more open space you will need to protect your home. If you live on a hill, extend the zone on the downhill side."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.349,
+            0.167,
+            0.888,
+            0.22
+          ],
+          "content": "\\- Clear away all combustible materials—including leaves or needles and other debris—from the roof, gutters, and decks (on top and below), and around the foundation."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.349,
+            0.225,
+            0.88,
+            0.297
+          ],
+          "content": "\\- Remove vines from the exterior of the house. Move shrubs and other vegetation away from the sides of the house. Prune branches and shrubs within 15 feet of chimneys, stove pipes, or the structure. Avoid using bark and wood chip mulch next to any structure."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.349,
+            0.302,
+            0.887,
+            0.337
+          ],
+          "content": "\\- Remove tree limbs within 15 feet of the ground. Create a 15-foot space between tree crowns."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.35,
+            0.343,
+            0.896,
+            0.467
+          ],
+          "content": "\\- Replace highly flammable vegetation, such as pine, eucalyptus, juniper and fir trees with plants that do not burn as readily. Less flammable options include trees with low sap or resin content like many deciduous species, or those that have high moisture content, like succulents and some herbaceous species. For more information on “firewise” landscaping, go to **www.firewise.org/wildfire-preparedness/firewise-landscaping-and-plant-lists.aspx**."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.349,
+            0.472,
+            0.879,
+            0.508
+          ],
+          "content": "\\- Replace or prune any plants that could help fire move from the ground into the treetops."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.348,
+            0.514,
+            0.863,
+            0.531
+          ],
+          "content": "\\- Ask the power company to clear branches from or near power lines."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.349,
+            0.537,
+            0.861,
+            0.571
+          ],
+          "content": "\\- Store outdoor furniture cushions, brooms, or other flammable items when not in use."
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.272,
+            0.607,
+            0.329,
+            0.649
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_11_image_8.jpg"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.349,
+            0.62,
+            0.708,
+            0.638
+          ],
+          "level": 2,
+          "content": "From 30 to at least 100 feet around the house"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.349,
+            0.662,
+            0.825,
+            0.697
+          ],
+          "content": "\\- In this zone, reduce or replace as much of the most flammable vegetation as possible."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.349,
+            0.703,
+            0.876,
+            0.72
+          ],
+          "content": "\\- Create “fuel breaks,” such as driveways, gravel walkways, and lawns."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.349,
+            0.727,
+            0.704,
+            0.744
+          ],
+          "content": "\\- Prune tree limbs 6 to 10 feet from the ground."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.349,
+            0.75,
+            0.852,
+            0.785
+          ],
+          "content": "\\- As in Zone 1, if you live on a hill, you may need to extend this zone further than 100 feet for additional safety."
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.274,
+            0.83,
+            0.328,
+            0.868
+          ],
+          "level": 2,
+          "content": "ZONE 3"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.35,
+            0.841,
+            0.639,
+            0.859
+          ],
+          "level": 2,
+          "content": "From 100 to 200 feet from the house"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.349,
+            0.883,
+            0.85,
+            0.918
+          ],
+          "content": "\\- Keep vegetation thinned to remove underbrush and keep tall trees from creating touching canopies."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.349,
+            0.924,
+            0.784,
+            0.941
+          ],
+          "content": "\\- Stack firewood at least 100 feet away from the structure."
+        },
+        {
+          "type": "aside_text",
+          "bbox": [
+            0.945,
+            0.7,
+            0.963,
+            0.927
+          ],
+          "content": "America's PrepareAthon! www.ready.gov/prepare"
+        },
+        {
+          "type": "page_number",
+          "bbox": [
+            0.941,
+            0.943,
+            0.962,
+            0.957
+          ],
+          "content": "12"
+        }
+      ]
+    },
+    {
+      "page_idx": 12,
+      "blocks": [
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.277,
+            0.068,
+            0.324,
+            0.1
+          ],
+          "level": 2,
+          "content": "WATER NEED"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.348,
+            0.058,
+            0.835,
+            0.111
+          ],
+          "content": "\\- Identify and maintain water sources, such as hydrants, ponds, swimming pools, and wells, and ensure that they are accessible to the fire department."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.348,
+            0.116,
+            0.879,
+            0.17
+          ],
+          "content": "\\- Have a garden hose(s) that is long enough to reach any area of the house and other structures. When evacuating, leave hoses connected to a water source so that they are available for firefighters."
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.096,
+            0.295,
+            0.265,
+            0.324
+          ],
+          "level": 2,
+          "content": "RESOURCES"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.295,
+            0.285,
+            0.861,
+            0.324
+          ],
+          "level": 2,
+          "content": "If you would like more information, the following resources may be helpful."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.296,
+            0.36,
+            0.683,
+            0.378
+          ],
+          "content": "\\- Fire Adapted Community: **www.fireadapted.org**"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.296,
+            0.383,
+            0.785,
+            0.419
+          ],
+          "content": "\\- Forests and Rangelands, Community Wildfire Protection Plans: **www.forestsandrangelands.gov/communities/cwpp.shtml**"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.297,
+            0.424,
+            0.831,
+            0.478
+          ],
+          "content": "\\- Home Builders’ Guide to Construction in Wildfire Zones, Technical Fact Sheet Series (FEMA P-737, September 2008): **www.fema.gov/media-library/assets/documents/15962?id=3646**"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.296,
+            0.483,
+            0.772,
+            0.501
+          ],
+          "content": "\\- Inter-Agency Wildfire information: **http://inciweb.nwcg.gov/**"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.296,
+            0.506,
+            0.842,
+            0.542
+          ],
+          "content": "\\- International Association of Fire Chiefs (IAFC); Ready, Set, Go! Program: **www.wildlandfirersg.org**"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.296,
+            0.547,
+            0.759,
+            0.565
+          ],
+          "content": "\\- National Fire Protection Association (NFPA): **www.nfpa.org**"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.296,
+            0.57,
+            0.759,
+            0.589
+          ],
+          "content": "\\- NFPA’s Firewise Communities Program: **www.firewise.org**"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.296,
+            0.594,
+            0.676,
+            0.612
+          ],
+          "content": "\\- National Interagency Fire Center: **www.nifc.gov**"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.296,
+            0.617,
+            0.86,
+            0.635
+          ],
+          "content": "\\- National Weather Service Fire Weather: **www.srh.noaa.gov/ridge2/fire/**"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.296,
+            0.64,
+            0.582,
+            0.659
+          ],
+          "content": "\\- Ready: **www.Ready.gov/wildfires**"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.297,
+            0.664,
+            0.814,
+            0.718
+          ],
+          "content": "\\- Substance Abuse and Mental Health Services Administration (SAMHSA), Disaster-Specific Resources: Annotated Bibliography: **www.samhsa.gov/dtac/dbhis/dbhis\\_specific\\_bib.asp#disaster**"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.296,
+            0.723,
+            0.859,
+            0.741
+          ],
+          "content": "\\- U.S. Department of Agriculture, U.S. Forest Service: **www.fs.fed.us/fire/**"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.296,
+            0.746,
+            0.719,
+            0.764
+          ],
+          "content": "\\- U.S. Fire Administration (USFA): **www.usfa.fema.gov**"
+        },
+        {
+          "type": "aside_text",
+          "bbox": [
+            0.944,
+            0.7,
+            0.964,
+            0.927
+          ],
+          "content": "America's PrepareAthon! www.ready.gov/prepare"
+        },
+        {
+          "type": "page_number",
+          "bbox": [
+            0.941,
+            0.943,
+            0.962,
+            0.957
+          ],
+          "content": "13"
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "file_suffix": "pdf",
+    "producer": {
+      "name": "mineru",
+      "version": "4.4.3"
+    },
+    "document": {
+      "title": "How to Prepare for a Wildfire",
+      "authors": [
+        "FEMA"
+      ],
+      "subject": "How to Prepare for a Wildfire explains how to protect yourself and your property, and details the steps to take now so that you can act quickly when you, your home, or your business is in danger.",
+      "keywords": [
+        "FEMA, wildfire, disaster, preparedness, prepareathon, safety, protection, home, workplace"
+      ],
+      "description": "How to Prepare for a Wildfire explains how to protect yourself and your property, and details the steps to take now so that you can act quickly when you, your home, or your business is in danger.",
+      "languages": [
+        "en"
+      ],
+      "created_at": "2014-03-30T09:20:26-07:00",
+      "modified_at": "2020-07-28T15:06:14-07:00",
+      "creator_application": "Adobe InDesign CS6 (Macintosh)",
+      "producer_application": "Adobe PDF Library 10.0.1",
+      "page_count": 13,
+      "page_count_kind": "physical"
+    }
+  },
+  "extensions": {
+    "mineru": {
+      "tier": "standard",
+      "parse_mode": "txt"
+    },
+    "docvortex_layout": {
+      "version": 1,
+      "pages": [
+        {
+          "page_idx": 0,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 1,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 2,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 3,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 4,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 5,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 6,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 7,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 8,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 9,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 10,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 11,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 12,
+          "width_pt": 612,
+          "height_pt": 792
+        }
+      ]
+    }
+  },
+  "is_full_document": true
+}

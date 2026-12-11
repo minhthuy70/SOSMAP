@@ -1,0 +1,3412 @@
+{
+  "pages": [
+    {
+      "page_idx": 0,
+      "blocks": [
+        {
+          "type": "header",
+          "bbox": [
+            0.683,
+            0.045,
+            0.956,
+            0.115
+          ],
+          "content": "World Health Organization"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.089,
+            0.413,
+            0.392,
+            0.543
+          ],
+          "level": 2,
+          "content": "post-crash response"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.088,
+            0.555,
+            0.454,
+            0.632
+          ],
+          "content": "Supporting those affected by road traffic crashes"
+        }
+      ]
+    },
+    {
+      "page_idx": 1,
+      "blocks": [
+        {
+          "type": "text",
+          "bbox": [
+            0.115,
+            0.576,
+            0.248,
+            0.59
+          ],
+          "content": "WHO/NMH/NVI/16.9"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.115,
+            0.557,
+            0.523,
+            0.572
+          ],
+          "content": "Post-crash response: Supporting those affected by road traffic crashes"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.114,
+            0.595,
+            0.868,
+            0.61
+          ],
+          "content": "Suggested citation: Post-crash response: Supporting those affected by road traffic crashes. Geneva, World Health Organization, 2016."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.115,
+            0.614,
+            0.32,
+            0.629
+          ],
+          "content": "© World Health Organization 2016"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.114,
+            0.633,
+            0.857,
+            0.674
+          ],
+          "content": "All rights reserved. Publications of the World Health Organization are available on the WHO web site (www.who.int) or can be purchased from WHO Press, World Health Organization, 20 Avenue Appia, 1211 Geneva 27, Switzerland (tel.: +41 22 791 3264; fax: +41 22 791 4857). e-mail: bookorders@who.int"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.114,
+            0.678,
+            0.864,
+            0.707
+          ],
+          "content": "Requests for permission to reproduce or translate WHO publications – whether for sale or for non-commercial distribution – should be addressed to WHO Press through the WHO web site ([www.who.int/about/licensing/copyright\\_form/en/index](http://www.who.int/about/licensing/copyright_form/en/index))."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.114,
+            0.712,
+            0.866,
+            0.766
+          ],
+          "content": "The designations employed and the presentation of the material in this publication do not imply the expression of any opinion whatsoever on the part of the World Health Organization concerning the legal status of any country, territory, city or area or of its authorities, or concerning the delimitation of its frontiers or boundaries. Dotted lines on maps represent approximate border lines for which there may not yet be full agreement."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.114,
+            0.77,
+            0.858,
+            0.812
+          ],
+          "content": "The mention of specific companies or of certain manufacturers’ products does not imply that they are endorsed or recommended by the World Health Organization in preference to others of a similar nature that are not mentioned. Errors and omissions excepted, the names of proprietary products are distinguished by initial capital letters."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.114,
+            0.816,
+            0.859,
+            0.87
+          ],
+          "content": "All reasonable precautions have been taken by the World Health Organization to verify the information contained in this publication. However, the published material is being distributed without warranty of any kind, either expressed or implied. The responsibility for the interpretation and use of the material lies with the reader. In no event shall the World Health Organization be liable for damages arising from its use."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.115,
+            0.875,
+            0.296,
+            0.889
+          ],
+          "content": "Cover photo ©istockphoto.com"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.115,
+            0.894,
+            0.262,
+            0.908
+          ],
+          "content": "Design by Aleen Squires"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.115,
+            0.913,
+            0.515,
+            0.927
+          ],
+          "content": "Printed by the WHO Document Production Services, Geneva, Switzerland"
+        }
+      ]
+    },
+    {
+      "page_idx": 2,
+      "blocks": [
+        {
+          "type": "header",
+          "bbox": [
+            0.684,
+            0.034,
+            0.834,
+            0.052
+          ],
+          "content": "p ost-crash resp onse"
+        },
+        {
+          "type": "page_number",
+          "bbox": [
+            0.867,
+            0.034,
+            0.88,
+            0.05
+          ],
+          "content": "1"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.113,
+            0.145,
+            0.342,
+            0.188
+          ],
+          "level": 2,
+          "content": "Introducti on"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.112,
+            0.22,
+            0.489,
+            0.557
+          ],
+          "content": "The Decade of Action for Road Safety (2011–2020) was established by UN General Assembly Resolution 64/255 (2010) to accelerate coordinated international action aimed at reducing the number of deaths due to road traffic injuries. The 2030 Agenda for Sustainable Development has recently reiterated this priority by setting a target for 50% reduction in road traffic deaths and injuries by 2020."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.508,
+            0.221,
+            0.888,
+            0.413
+          ],
+          "content": "The Decade of Action provides a framework for key activities that governments, international agencies, civil society organizations and other stakeholders can use to guide their efforts, see http://www.who.int/roadsafety/decade\\_of[action/en/](http://www.who.int/roadsafety/decade_of_action/en/)<u>.</u> Central to the framework are five “pillars” that address a range of road safety aspects, including vehicles, roads and road users (Figure 1)."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.509,
+            0.435,
+            0.881,
+            0.476
+          ],
+          "content": "This document addresses pillar 5: the post-crash response."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.114,
+            0.602,
+            0.731,
+            0.622
+          ],
+          "content": "**Figure 1: Pillars of the Decade of Action for Road Safety (2011–2020)**"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.172,
+            0.659,
+            0.252,
+            0.68
+          ],
+          "content": "Pillar 1"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.319,
+            0.659,
+            0.402,
+            0.68
+          ],
+          "content": "Pillar 2"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.466,
+            0.659,
+            0.548,
+            0.68
+          ],
+          "content": "Pillar 3"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.155,
+            0.687,
+            0.271,
+            0.725
+          ],
+          "content": "Road Safety Management"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.759,
+            0.659,
+            0.842,
+            0.68
+          ],
+          "content": "Pillar 5"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.304,
+            0.687,
+            0.415,
+            0.726
+          ],
+          "content": "Safer roads and mobility"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.467,
+            0.688,
+            0.545,
+            0.725
+          ],
+          "content": "Safer vehicles"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.611,
+            0.659,
+            0.695,
+            0.68
+          ],
+          "content": "Pillar 4"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.603,
+            0.687,
+            0.701,
+            0.725
+          ],
+          "content": "Safer road users"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.75,
+            0.688,
+            0.849,
+            0.725
+          ],
+          "content": "Post-crash response"
+        }
+      ]
+    },
+    {
+      "page_idx": 3,
+      "blocks": [
+        {
+          "type": "page_number",
+          "bbox": [
+            0.116,
+            0.035,
+            0.128,
+            0.05
+          ],
+          "content": "2"
+        },
+        {
+          "type": "header",
+          "bbox": [
+            0.176,
+            0.034,
+            0.322,
+            0.051
+          ],
+          "content": "p ost-crash resp onse"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.114,
+            0.149,
+            0.481,
+            0.449
+          ],
+          "content": "Survivors and families affected by road traffic crashes have a range of physical, psychological and legal needs. Consequences of crashes may include physical injuries and resulting disability, psychological trauma that can impair reintegration into work and family life, and a range of economic and legal sequelae. A broad and integrated approach to support can mitigate the short and long-term effects of experiencing a crash and can help those affected return to function and independence at home and at work. An effective post-crash response requires integration of injury care, mental health services, legal support and legislation, and data on crashes and injuries."
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.117,
+            0.628,
+            0.403,
+            0.942
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_3_image_3.jpg"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.508,
+            0.162,
+            0.898,
+            0.471
+          ],
+          "content": "The World Day of Remembrance was established in remembrance of those affected by road traffic injuries, and to pay tribute to post-crash responders. The Day was formally recognized by the UN General Assembly in 2005 and offers the opportunity for recognition of the enormous scale and impact of road traffic injuries and the urgent need for intervention. The theme for 2016’s World Day of Remembrance is ‘Vital post-crash actions: Medical Care, Investigation, Justice!’. For more information, see [http://worlddayofremembrance.org/](http://worlddayofremembrance.org/) as well as the World Day of Remembrance for Road Traffic Victims: a guide for organizers, co-published by WHO, the European Federation of Road Traffic Victims (FEVR) and Road Peace, see [http://www.who.int/violence\\_injury\\_prevention/road\\_traffic/activities/remembrance\\_day\\_handbook/en/](http://www.who.int/violence_injury_prevention/road_traffic/activities/remembrance_day_handbook/en/)"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.51,
+            0.498,
+            0.896,
+            0.517
+          ],
+          "level": 2,
+          "content": "Support for crash survivors and their families"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.509,
+            0.52,
+            0.9,
+            0.69
+          ],
+          "content": "The Development Bank of Latin America, Federación Iberoamericana de Asociaciones de Víctimas contra la Violencia Vial, and the Fundación MAPFRE have created a comprehensive guide that centres on the experience of those affected by a crash, and addresses emergency assistance and data collection, as well as psychological support, and legal and financial guidance. See [http://scioteca.caf.com/handle/123456789/933](http://scioteca.caf.com/handle/123456789/933) for more information."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.426,
+            0.854,
+            0.594,
+            0.918
+          ],
+          "content": "2016 poster for The World Day of Remembrance"
+        }
+      ]
+    },
+    {
+      "page_idx": 4,
+      "blocks": [
+        {
+          "type": "image",
+          "bbox": [
+            0.001,
+            0.0,
+            0.999,
+            0.435
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_4_image_0.jpg"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.115,
+            0.473,
+            0.369,
+            0.531
+          ],
+          "level": 2,
+          "content": "The i mpact of road traffi c i njur i es"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.114,
+            0.536,
+            0.487,
+            0.761
+          ],
+          "content": "Road traffic injuries kill more than 1.25 million people every year and are the number one cause of death among 15–29 year olds. Over 50 million people are also injured in non-fatal crashes every year, causing an enormous burden of disability. Road traffic injuries disproportionately affect a young working population and the cost to individuals, families and governments is enormous. Injuries and their associated healthcare costs are a common cause of poverty and bankruptcy, and the overall cost is as high as 5% of GDP in some low- and middle-income countries (1)."
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.511,
+            0.473,
+            0.829,
+            0.531
+          ],
+          "level": 2,
+          "content": "Elements of post-crash response"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.508,
+            0.538,
+            0.888,
+            0.657
+          ],
+          "content": "Pillar 5 promotes the improvement of health care and other systems to provide the key elements of post-crash support: emergency care and rehabilitation for injury, mental health care, legal support, and data on crashes and injuries (Figure 2)."
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.141,
+            0.803,
+            0.667,
+            0.822
+          ],
+          "level": 2,
+          "content": "Financial burden of road traffic injuries in India"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.139,
+            0.828,
+            0.874,
+            0.888
+          ],
+          "content": "Those injured in road traffic injuries face out-of-pocket health expenditures more than double those of any other condition requiring hospitalization, in many cases constituting a catastrophic financial burden to those affected by crashes (2)."
+        }
+      ]
+    },
+    {
+      "page_idx": 5,
+      "blocks": [
+        {
+          "type": "page_number",
+          "bbox": [
+            0.115,
+            0.035,
+            0.128,
+            0.05
+          ],
+          "content": "4"
+        },
+        {
+          "type": "header",
+          "bbox": [
+            0.176,
+            0.034,
+            0.323,
+            0.051
+          ],
+          "content": "p ost-crash resp onse"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.114,
+            0.147,
+            0.609,
+            0.166
+          ],
+          "level": 2,
+          "content": "Figure 2. Key components of the post-crash response"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.048,
+            0.218,
+            0.15,
+            0.271
+          ],
+          "content": "**Research and information**"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.045,
+            0.347,
+            0.154,
+            0.399
+          ],
+          "content": "**Legal support and legislation**"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.195,
+            0.195,
+            0.363,
+            0.269
+          ],
+          "content": "Crash data: police, insurance, auto industry Prehospital care documentation"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.458,
+            0.229,
+            0.632,
+            0.262
+          ],
+          "content": "Care documentation, QI, surveillance"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.179,
+            0.327,
+            0.354,
+            0.408
+          ],
+          "content": "Collision investigation Duty to Assist and Good Samaritan Laws Police evidence reports"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.464,
+            0.199,
+            0.628,
+            0.218
+          ],
+          "content": "Trauma registry and QI"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.56,
+            0.326,
+            0.666,
+            0.392
+          ],
+          "content": "Facility designation, standards and regulations"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.739,
+            0.203,
+            0.904,
+            0.239
+          ],
+          "content": "Fatal injury surveillance (mortuary)"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.057,
+            0.496,
+            0.139,
+            0.532
+          ],
+          "content": "**Collision event**"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.722,
+            0.329,
+            0.904,
+            0.404
+          ],
+          "content": "Legal support for affected Legal process (inquest, criminal charges, prosecution, etc)"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.073,
+            0.624,
+            0.128,
+            0.66
+          ],
+          "content": "**Injury care**"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.232,
+            0.497,
+            0.372,
+            0.519
+          ],
+          "content": "**At the SCENE**"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.032,
+            0.18,
+            0.936,
+            0.865
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_5_image_15.jpg"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.175,
+            0.601,
+            0.338,
+            0.666
+          ],
+          "content": "First response (including system activation and universal access number)"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.218,
+            0.683,
+            0.378,
+            0.704
+          ],
+          "content": "Prehospital injury care"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.385,
+            0.639,
+            0.458,
+            0.66
+          ],
+          "content": "Transport"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.049,
+            0.747,
+            0.15,
+            0.783
+          ],
+          "content": "**Mental health care**"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.499,
+            0.598,
+            0.642,
+            0.666
+          ],
+          "content": "In-facility injury care (including triage, resuscitation and management)"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.462,
+            0.793,
+            0.63,
+            0.83
+          ],
+          "content": "Trauma counselling and support groups"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.234,
+            0.794,
+            0.328,
+            0.829
+          ],
+          "content": "Acute stress coaching"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.765,
+            0.496,
+            0.885,
+            0.52
+          ],
+          "content": "**Follow-up**"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.161,
+            0.88,
+            0.6,
+            0.898
+          ],
+          "content": "QI = Quality Improvement; PT = Physiotherapy; OT = Occupational Therapy"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.693,
+            0.597,
+            0.823,
+            0.647
+          ],
+          "content": "Rehabilitation (including OT and PT)"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.784,
+            0.665,
+            0.898,
+            0.746
+          ],
+          "content": "Management of disabilities Workplace reintegration"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.71,
+            0.806,
+            0.915,
+            0.843
+          ],
+          "content": "Treatment of PTSD and other disabling conditions"
+        }
+      ]
+    },
+    {
+      "page_idx": 6,
+      "blocks": [
+        {
+          "type": "header",
+          "bbox": [
+            0.686,
+            0.034,
+            0.833,
+            0.052
+          ],
+          "content": "p ost-crash resp onse"
+        },
+        {
+          "type": "page_number",
+          "bbox": [
+            0.868,
+            0.035,
+            0.88,
+            0.05
+          ],
+          "content": "5"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.115,
+            0.15,
+            0.475,
+            0.236
+          ],
+          "level": 2,
+          "content": "E mergency care systems to ensure ti mely care for the i njured"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.114,
+            0.243,
+            0.484,
+            0.483
+          ],
+          "content": "Emergency care for injury is at the core of the post-crash response. Effective care of the injured requires a series of time-sensitive actions, beginning with activation of the emergency care system, and continuing with care at the scene, transport, and facility-based emergency care (See Figure 3 on the WHO Emergency Care System Framework). In addition, early and long-term rehabilitation are essential to limit the physical and psychological impact of injuries, and to maximize the impact of emergency and surgical care."
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.114,
+            0.506,
+            0.461,
+            0.562
+          ],
+          "level": 2,
+          "content": "The WHO Emergency Care System Framework and Emergency Care System Assessment"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.114,
+            0.566,
+            0.49,
+            0.708
+          ],
+          "content": "The WHO framework describes the essential functions of an emergency care system and the associated assessment tool allows policy-makers to identify gaps and create context-relevant priority action plans for system development. See [http://www.who.int/emergencycare](http://www.who.int/emergencycare) for more information."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.534,
+            0.169,
+            0.871,
+            0.451
+          ],
+          "content": "The WHO Global Alliance for care of the I njured (GACI) is an international collaborative network of governmental, intergovernmental and nongovernmental organizations, including professional societies that work to improve prehospital, in-hospital and rehabilitative care for the injured. By providing technical guidance on essential trauma services to governments and policymakers, GACI aims to significantly improve care of the injured in a sustainable and affordable manner. See http://www.who.int/emergencycare/gaci/enfor more information."
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.51,
+            0.484,
+            0.823,
+            0.529
+          ],
+          "level": 2,
+          "content": "The role of bystanders in the emergency care system"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.509,
+            0.534,
+            0.866,
+            0.713
+          ],
+          "content": "Even the most sophisticated emergency care system is ineffective if bystanders fail to recognize a serious injury or do not know how to call for help. While a single universal access number that is valid country-wide and linked to centralised ambulance dispatch is optimal, simple systems requiring only mobile phones and well-designed protocols can also greatly improve care."
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.686,
+            0.752,
+            0.918,
+            0.952
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_6_image_9.jpg"
+        }
+      ]
+    },
+    {
+      "page_idx": 7,
+      "blocks": [
+        {
+          "type": "page_number",
+          "bbox": [
+            0.116,
+            0.035,
+            0.128,
+            0.05
+          ],
+          "content": "6"
+        },
+        {
+          "type": "header",
+          "bbox": [
+            0.177,
+            0.034,
+            0.322,
+            0.051
+          ],
+          "content": "p ost-crash resp onse"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.088,
+            0.11,
+            0.579,
+            0.128
+          ],
+          "level": 2,
+          "content": "Figure 3: the WHO Emergency Care System Framework"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.069,
+            0.157,
+            0.593,
+            0.252
+          ],
+          "content": "All around the world, acutely ill and injured people seek care every day. Frontline providers manage children and adults with injuries and infections, heart attacks and strokes, asthma and acute complications of pre-gnancy. An integrated approach to early recognition and management reduces the impact of all of these conditions. Emergency care could address over half of the deaths in low- and middle-income countries."
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.047,
+            0.268,
+            1.0,
+            0.942
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_7_image_4.jpg"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.278,
+            0.867,
+            0.412,
+            0.897
+          ],
+          "level": 2,
+          "content": "SCENE"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.239,
+            0.905,
+            0.445,
+            0.958
+          ],
+          "content": "**• bystander response • dispatch • provider response**"
+        },
+        {
+          "type": "footer",
+          "bbox": [
+            0.702,
+            0.94,
+            0.926,
+            0.955
+          ],
+          "content": "www.who.int/emergencycare"
+        }
+      ]
+    },
+    {
+      "page_idx": 8,
+      "blocks": [
+        {
+          "type": "image",
+          "bbox": [
+            0.001,
+            0.341,
+            0.319,
+            0.627
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [
+            {
+              "bbox": [
+                0.082,
+                0.106,
+                0.269,
+                0.134
+              ],
+              "content": "equipment, supplies, information technologies"
+            }
+          ],
+          "image_source": "images/page_8_image_0.jpg"
+        },
+        {
+          "type": "header",
+          "bbox": [
+            0.686,
+            0.034,
+            0.834,
+            0.052
+          ],
+          "content": "p ost-crash resp onse"
+        },
+        {
+          "type": "page_number",
+          "bbox": [
+            0.867,
+            0.034,
+            0.881,
+            0.051
+          ],
+          "content": "7"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.023,
+            0.158,
+            0.114,
+            0.26
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_8_image_4.jpg"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.141,
+            0.185,
+            0.239,
+            0.261
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_8_image_5.jpg"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.059,
+            0.311,
+            0.143,
+            0.332
+          ],
+          "content": "**DRIVER**"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.622,
+            0.096,
+            0.707,
+            0.159
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [
+            {
+              "bbox": [
+                0.427,
+                0.18,
+                0.521,
+                0.218
+              ],
+              "content": "Intensive Care Unit"
+            }
+          ],
+          "image_source": "images/page_8_image_7.jpg"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.424,
+            0.225,
+            0.528,
+            0.317
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [
+            {
+              "bbox": [
+                0.415,
+                0.36,
+                0.608,
+                0.385
+              ],
+              "content": "EMERGENCY UNIT"
+            },
+            {
+              "bbox": [
+                0.574,
+                0.182,
+                0.733,
+                0.203
+              ],
+              "content": "Operating Theatre"
+            }
+          ],
+          "image_source": "images/page_8_image_9.jpg"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.562,
+            0.211,
+            0.683,
+            0.321
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_8_image_12.jpg"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.777,
+            0.158,
+            0.905,
+            0.205
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_8_image_13.jpg"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.764,
+            0.284,
+            0.97,
+            0.38
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_8_image_14.jpg"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.407,
+            0.415,
+            0.505,
+            0.59
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_8_image_15.jpg"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.516,
+            0.413,
+            0.568,
+            0.46
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_8_image_16.jpg"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.519,
+            0.482,
+            0.609,
+            0.585
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_8_image_17.jpg"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.375,
+            0.621,
+            0.487,
+            0.644
+          ],
+          "level": 2,
+          "content": "provider"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.623,
+            0.481,
+            0.682,
+            0.586
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_8_image_19.jpg"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.717,
+            0.513,
+            0.816,
+            0.578
+          ],
+          "level": 2,
+          "content": "allied health worker"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.797,
+            0.422,
+            0.939,
+            0.582
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_8_image_21.jpg"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.194,
+            0.682,
+            0.312,
+            0.706
+          ],
+          "level": 2,
+          "content": "Handover"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.507,
+            0.658,
+            0.582,
+            0.729
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [
+            {
+              "bbox": [
+                0.515,
+                0.734,
+                0.573,
+                0.755
+              ],
+              "content": "Triage"
+            }
+          ],
+          "image_source": "images/page_8_image_23.jpg"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.619,
+            0.658,
+            0.696,
+            0.729
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [
+            {
+              "bbox": [
+                0.614,
+                0.735,
+                0.703,
+                0.755
+              ],
+              "content": "Screening"
+            }
+          ],
+          "image_source": "images/page_8_image_25.jpg"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.735,
+            0.659,
+            0.811,
+            0.729
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [
+            {
+              "bbox": [
+                0.719,
+                0.735,
+                0.824,
+                0.754
+              ],
+              "content": "Registration"
+            }
+          ],
+          "image_source": "images/page_8_image_27.jpg"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.834,
+            0.606,
+            0.923,
+            0.746
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_8_image_29.jpg"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.506,
+            0.796,
+            0.829,
+            0.825
+          ],
+          "content": "**Reception of Patients**"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.059,
+            0.867,
+            0.307,
+            0.898
+          ],
+          "level": 2,
+          "content": "TRANSPORT"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.089,
+            0.905,
+            0.275,
+            0.941
+          ],
+          "content": "**• patient transport • transport care**"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.55,
+            0.867,
+            0.738,
+            0.898
+          ],
+          "content": "**FACILITY**"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.571,
+            0.905,
+            0.781,
+            0.976
+          ],
+          "content": "**• RECEPTION • EMERGENCY UNIT CARE • DISPOSITION • early INPATIENT CARE**"
+        }
+      ]
+    },
+    {
+      "page_idx": 9,
+      "blocks": [
+        {
+          "type": "page_number",
+          "bbox": [
+            0.116,
+            0.035,
+            0.128,
+            0.05
+          ],
+          "content": "8"
+        },
+        {
+          "type": "header",
+          "bbox": [
+            0.176,
+            0.034,
+            0.322,
+            0.051
+          ],
+          "content": "p ost-crash resp onse"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.115,
+            0.162,
+            0.477,
+            0.18
+          ],
+          "level": 2,
+          "content": "Universal emergency care access numbers"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.114,
+            0.186,
+            0.463,
+            0.225
+          ],
+          "content": "Ideally, there should be a single nationwide or regional telephone number that is:"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.115,
+            0.233,
+            0.345,
+            0.252
+          ],
+          "content": "•\t valid throughout the country"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.115,
+            0.257,
+            0.46,
+            0.295
+          ],
+          "content": "•\t available as a free call from every telephone (landline or mobile)"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.115,
+            0.301,
+            0.473,
+            0.339
+          ],
+          "content": "•\t easy to remember and dial (limited to three or four digits)"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.115,
+            0.344,
+            0.451,
+            0.403
+          ],
+          "content": "•\t linked to a dispatch centre that can rapidly send an equipped ambulance with trained personnel"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.115,
+            0.408,
+            0.485,
+            0.427
+          ],
+          "content": "•\t able to guarantee the confidentiality of the caller"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.115,
+            0.436,
+            0.441,
+            0.475
+          ],
+          "content": "Currently, only 50-60% of countries have a national emergency telephone number (1)."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.114,
+            0.527,
+            0.479,
+            0.787
+          ],
+          "content": "Beyond recognizing injury and calling for help, bystanders may also play a key role by delivering first aid prior to the arrival of formal providers (3). Over half of European countries require first aid training for drivers before issuance of driving licenses (4), and many countries require that all drivers carry basic first aid supplies (see p. 51 [http://tinyurl.com/zlnve4c](http://tinyurl.com/zlnve4c) for a list of supplies required by European drivers). First aid programmes have proven effective, in particular when incorporated into existing training programmes for other professionals, such as police and taxi drivers."
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.536,
+            0.167,
+            0.826,
+            0.185
+          ],
+          "level": 2,
+          "content": "First Things First: Uganda"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.534,
+            0.187,
+            0.875,
+            0.429
+          ],
+          "content": "A targeted first aid training programme was delivered to police, taxi drivers and community leaders in Kampala, Uganda, where there is no formal prehospital system. The low-cost programme trained participants to deliver basic life-saving measures at the roadside, and provided each participant with a first aid kit comprised of locally-available materials. On follow up, providers had maintained their skills over time, and many injured patients had received potentially lifesaving attention (5)."
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.51,
+            0.466,
+            0.706,
+            0.486
+          ],
+          "level": 2,
+          "content": "Care at the scene"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.508,
+            0.489,
+            0.885,
+            0.729
+          ],
+          "content": "While data is limited, the proportion of patients who die before reaching hospital in low- and middle-income countries is estimated as at least twice that in high-income countries (6), suggesting that strengthening pre-hospital systems could have enormous global impact. Optimal pre-hospital care is provided by a responsive system that can rapidly dispatch equipped ambulances with trained providers--and extrication services where needed-- but where this is not available, there are many ways to improve basic care at the scene of a crash."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.508,
+            0.752,
+            0.891,
+            0.931
+          ],
+          "content": "In countries where there are areas with limited or delayed access to care, protocols for mobile phone notification of community-based lay responders have been shown effective as a bridge to formal prehospital care. In the many countries without any ambulances or certified prehospital providers, organized systems for training and dispatching trained lay providers have been shown to improve care."
+        }
+      ]
+    },
+    {
+      "page_idx": 10,
+      "blocks": [
+        {
+          "type": "header",
+          "bbox": [
+            0.686,
+            0.034,
+            0.833,
+            0.051
+          ],
+          "content": "p ost-crash resp onse"
+        },
+        {
+          "type": "page_number",
+          "bbox": [
+            0.868,
+            0.035,
+            0.88,
+            0.049
+          ],
+          "content": "9"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.141,
+            0.167,
+            0.495,
+            0.185
+          ],
+          "level": 2,
+          "content": "Training matatu drivers in Kenya"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.14,
+            0.188,
+            0.852,
+            0.247
+          ],
+          "content": "ASIRT Kenya, a road safety advocacy group, equips matatu (public mini-bus) drivers and traffic police with the knowledge and skills to attend to road crash survivors until professional medical personnel arrive on the scene. Trainees become road safety ambassadors and advocates (7)."
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.14,
+            0.285,
+            0.786,
+            0.303
+          ],
+          "level": 2,
+          "content": "Emergency First Aid Responder (EFAR) system: South Africa"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.14,
+            0.305,
+            0.851,
+            0.387
+          ],
+          "content": "The EFAR training system was developed in a township of South Africa. Targeted at community members, the training system formally equips local residents with the potentially life-saving first aid skills required to care for the injured until professional assistance is available. The EFAR system has proven effective in organizing community members to act formally as first responders (8)."
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.141,
+            0.423,
+            0.616,
+            0.441
+          ],
+          "level": 2,
+          "content": "First aid in Monte Plata, Dominican Republic"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.14,
+            0.444,
+            0.858,
+            0.524
+          ],
+          "content": "In a survey of motorcycle taxi drivers in the city of Monte Plata, Dominican Republic, two-thirds of taxi drivers reported having witnessed a traffic collision, and 41% of taxi drivers reported having transported crash survivors. Only 15.8% had ever attended a first aid course, and 84.5% expressed interest in attending one if available (9)."
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.0,
+            0.575,
+            0.594,
+            0.906
+          ],
+          "content": "",
+          "captions": [
+            {
+              "bbox": [
+                0.028,
+                0.557,
+                0.173,
+                0.572
+              ],
+              "content": "© EFAR/Simonay de Vos"
+            }
+          ],
+          "footnotes": [],
+          "image_source": "images/page_10_image_9.jpg"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.618,
+            0.723,
+            0.863,
+            0.914
+          ],
+          "content": "**Targeted at community members, the EFAR training system formally equips local residents with the potentially lifesaving first aid skills required to care for the injured until professional assistance is available.**"
+        }
+      ]
+    },
+    {
+      "page_idx": 11,
+      "blocks": [
+        {
+          "type": "page_number",
+          "bbox": [
+            0.117,
+            0.034,
+            0.137,
+            0.05
+          ],
+          "content": "1 0"
+        },
+        {
+          "type": "header",
+          "bbox": [
+            0.176,
+            0.034,
+            0.322,
+            0.051
+          ],
+          "content": "p ost-crash resp onse"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.114,
+            0.149,
+            0.396,
+            0.193
+          ],
+          "level": 2,
+          "content": "Safe and rapid transfer of the injured"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.113,
+            0.198,
+            0.488,
+            0.479
+          ],
+          "content": "Transfer of the injured, either from the scene of an injury to a facility, or between facilities, has two distinct components: transport, and care during transport. Well-equipped ambulances with trained staff are ideal: they best allow the delivery of uninterrupted, livesaving care before reaching hospital. A recent review identified eight studies on the impact of prehospital care from six low- and middleincome countries (Afghanistan, Brazil, Islamic Republic of Iran, Iraq, Mexico and Trinidad and Tobago), and combined analysis suggested that implementation of prehospital care can reduce risk of death in injured patients by 25% (10)."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.114,
+            0.506,
+            0.481,
+            0.805
+          ],
+          "content": "In countries without formal prehospital care systems, however, taxis and private vehicles are often used to transport the injured, and may be the only way to reach healthcare services (11). At present, in over 40% of the countries in the world, fewer than half of seriously injured people are transported to hospital by ambulance. In over a quarter of countries, 10% or less of the seriously injured are transported by ambulance (1). Providing basic training (on haemorrhage control and safe positioning, for example) for those who are commonly called on to transport the injured is a low-cost means of improving safety when ambulance transport is not available."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.533,
+            0.166,
+            0.914,
+            0.305
+          ],
+          "content": "Dispatching rapid emergency care for crash victims in Viet Nam A project in Hanoi dispatched emergency care providers by motorcycle to road traffic crashes. The average response time was **5.18** ± 4.5 minutes, compared to an average ambulance response time of **11.16** ± 6.2 minutes (12)."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.508,
+            0.394,
+            0.783,
+            0.522
+          ],
+          "content": "**In urban centres where there is severe congestion, like Hanoi, dispatching EMS providers by motorcycle has been shown to reduce time to emergency care.**"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.512,
+            0.543,
+            1.0,
+            0.999
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_11_image_7.jpg"
+        },
+        {
+          "type": "aside_text",
+          "bbox": [
+            0.492,
+            0.893,
+            0.508,
+            0.986
+          ],
+          "content": "© WHO/N. Nguyen"
+        }
+      ]
+    },
+    {
+      "page_idx": 12,
+      "blocks": [
+        {
+          "type": "header",
+          "bbox": [
+            0.686,
+            0.034,
+            0.833,
+            0.052
+          ],
+          "content": "p ost-crash resp onse"
+        },
+        {
+          "type": "page_number",
+          "bbox": [
+            0.868,
+            0.035,
+            0.889,
+            0.051
+          ],
+          "content": "1 1"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.114,
+            0.149,
+            0.472,
+            0.192
+          ],
+          "level": 2,
+          "content": "Matching patients to appropriate facilities"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.113,
+            0.198,
+            0.484,
+            0.7
+          ],
+          "content": "Many seriously injured people are seen in and transferred through lower-level clinics and hospitals before arriving at a facility equipped to care for them. When this happens, care is delayed and critical time is lost, resulting in worse outcomes and avoidable deaths. Ensuring that an injured person is taken as soon as possible to a hospital with the right equipment and personnel to provide the needed care is crucial. A system of centre designation can set standards for injury care and designate certain hospitals as trauma centres. Clear protocols direct prehospital providers to take seriously injured persons directly to these higher-level facilities for treatment, while those with minor injuries may be treated at closer, lower-level facilities. Matching injury severity to facilities in this way allows for more effective use of limited resources, reduces delays in life-saving treatments, and has been shown to improve patient outcomes overall (6, 13). Even in countries without formal ambulance systems, public education programmes and simple advice lines can help direct the injured to appropriate facilities."
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.508,
+            0.149,
+            0.859,
+            0.194
+          ],
+          "level": 2,
+          "content": "Hospital-based emergency care for the injured"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.508,
+            0.199,
+            0.885,
+            0.459
+          ],
+          "content": "Even short delays to critical interventions can mean lives lost. Effective emergency care at hospital requires a dedicated emergency area or unit, a core of non-rotating providers who are assigned to the unit and trained in the care of injuries, protocols and checklists to ensure a systematic approach to every injured patient, and essential equipment for diagnosis and treatment of injuries. Operative care is an essential part of emergency care for injuries, and any facility that is certified to care for the seriously injured should have 24-hour access to surgical, anaesthesia and critical care services."
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.51,
+            0.482,
+            0.849,
+            0.519
+          ],
+          "level": 2,
+          "content": "The WHO Basic Emergency Care course and Trauma Care Checklist"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.508,
+            0.524,
+            0.883,
+            0.725
+          ],
+          "content": "The WHO Basic Emergency Care (BEC) Course is an open-access resource designed for frontline prehospital and facility-based providers working in limited resource settings, including nurses, medics, clinical officers and general doctors. The course introduces a systematic approach to management of acute and life-threatening conditions, and the package includes a participant workbook and facilitator guide, as well as a full set of presentation slides."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.509,
+            0.735,
+            0.857,
+            0.875
+          ],
+          "content": "The WHO Trauma Care Checklist is a simple tool designed to improve the initial resuscitation and evaluation of injured patients, and a recent multi-country study of its implementation showed a range of improvements in the delivery of emergency care for the injured."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.509,
+            0.884,
+            0.857,
+            0.924
+          ],
+          "content": "See [http://www.who.int/emergencycare](http://www.who.int/emergencycare) for more information."
+        }
+      ]
+    },
+    {
+      "page_idx": 13,
+      "blocks": [
+        {
+          "type": "page_number",
+          "bbox": [
+            0.117,
+            0.035,
+            0.136,
+            0.05
+          ],
+          "content": "1 2"
+        },
+        {
+          "type": "header",
+          "bbox": [
+            0.177,
+            0.034,
+            0.322,
+            0.051
+          ],
+          "content": "p ost-crash resp onse"
+        },
+        {
+          "type": "header",
+          "bbox": [
+            0.562,
+            0.05,
+            0.669,
+            0.063
+          ],
+          "content": "©WHO/N Roddie"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.0,
+            0.067,
+            0.669,
+            0.425
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [
+            {
+              "bbox": [
+                0.69,
+                0.106,
+                0.886,
+                0.231
+              ],
+              "content": "Course facilitators demonstrate infant resuscitation during the Tanzania pilot of the WHO BEC course."
+            }
+          ],
+          "image_source": "images/page_13_image_3.jpg"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.114,
+            0.46,
+            0.481,
+            0.504
+          ],
+          "level": 2,
+          "content": "Special considerations for injured children"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.114,
+            0.511,
+            0.481,
+            0.77
+          ],
+          "content": "While strengthening a country’s emergency care system is the best way of improving outcomes for all road crash survivors, a range of medical, legal and developmental considerations must be taken into account when children are involved. Legal issues of guardianship may be raised and special arrangements may be required to ensure protection of legal rights and to meet the distinct psychological and developmental needs of children. Fortunately, due to their young age and extraordinary capacity for recovery, children benefit from timely and high-quality injury care more than any other group."
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.51,
+            0.474,
+            0.849,
+            0.511
+          ],
+          "level": 2,
+          "content": "Key strategies for improving the care of injured children"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.51,
+            0.515,
+            0.869,
+            0.551
+          ],
+          "content": "•\t Providing caregiver and teacher education on safe immediate stabilization of injuries;"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.51,
+            0.554,
+            0.882,
+            0.591
+          ],
+          "content": "•\t Establishing advance plans for activating formal or informal paediatric transportation systems;"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.51,
+            0.595,
+            0.867,
+            0.648
+          ],
+          "content": "Educating prehospital and facility-based providers about the distinct treatment needs of children;"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.51,
+            0.652,
+            0.871,
+            0.706
+          ],
+          "content": "Equipping emergency vehicles and healthcare facilities with child-sized medical equipment and supplies;"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.51,
+            0.71,
+            0.863,
+            0.764
+          ],
+          "content": "Making healthcare facilities as “child-friendly” as possible to minimize additional trauma for injured children;"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.51,
+            0.768,
+            0.872,
+            0.858
+          ],
+          "content": "•\t Improving access to counselling services both to mitigate the psychological impact of road traffic injury on children and their families and to address practical considerations, including legal and financial queries; and"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.511,
+            0.862,
+            0.875,
+            0.936
+          ],
+          "content": "Improving paediatric-specific rehabilitation services, especially home-based rehabilitation, and including access to community-based rehabilitation centres."
+        }
+      ]
+    },
+    {
+      "page_idx": 14,
+      "blocks": [
+        {
+          "type": "header",
+          "bbox": [
+            0.686,
+            0.034,
+            0.833,
+            0.052
+          ],
+          "content": "p ost-crash resp onse"
+        },
+        {
+          "type": "page_number",
+          "bbox": [
+            0.869,
+            0.034,
+            0.889,
+            0.05
+          ],
+          "content": "1 3"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.114,
+            0.149,
+            0.44,
+            0.215
+          ],
+          "level": 2,
+          "content": "Emergency care research and data collection to guide post-crash response"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.114,
+            0.217,
+            0.486,
+            0.617
+          ],
+          "content": "Data on injuries and injury events can be used to optimize post-crash services and inform large-scale injury prevention strategies. Trauma registries are case-based databases that include details on injury events and patterns, clinical interventions and health outcomes. Proven benefits of trauma registries in high-income countries include identification of risk factors for injury occurrence or for poor outcomes after injury, and identification of specific gaps in quality of care. Trauma registries are largely underdeveloped in low- and middle-income countries, hampering the development of context-relevant quality improvement and prevention initiatives. WHO has developed guidelines for communityand facility-based injury surveillance, as well as a standardized data set to facilitate clinical quality improvement and prevention activities (see [http://www.who.int/violence\\_injury\\_prevention/surveillance/en/](http://www.who.int/violence_injury_prevention/surveillance/en/)<u>)</u>."
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.509,
+            0.17,
+            0.834,
+            0.226
+          ],
+          "level": 2,
+          "content": "Certificate course: Road Traffic Injury Control and Prevention in Low- and Middle-Income Countries"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.509,
+            0.231,
+            0.872,
+            0.393
+          ],
+          "content": "The Johns Hopkins International Injury Research Unit, a WHO collaborating centre, offers a comprehensive certificate course on road traffic injury, including a module on setting up injury surveillance systems and trauma registries <u>(http://www.jhsph.edu/research/centers-and</u>-<u>institutes/johns-hopkins-international-injury</u>-<u>research-unit/training/</u>)."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.51,
+            0.554,
+            0.733,
+            0.641
+          ],
+          "content": "Children benefit from timely and high-quality injury care more than any other group."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.891,
+            0.662,
+            0.908,
+            0.782
+          ],
+          "content": "© WHO/Diego Rodriguez"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.117,
+            0.66,
+            0.883,
+            1.0
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_14_image_8.jpg"
+        }
+      ]
+    },
+    {
+      "page_idx": 15,
+      "blocks": [
+        {
+          "type": "page_number",
+          "bbox": [
+            0.117,
+            0.035,
+            0.137,
+            0.05
+          ],
+          "content": "1 4"
+        },
+        {
+          "type": "header",
+          "bbox": [
+            0.176,
+            0.034,
+            0.322,
+            0.051
+          ],
+          "content": "p ost-crash resp onse"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.114,
+            0.148,
+            0.486,
+            0.388
+          ],
+          "content": "Specific techniques presented in the WHO Guidelines for Trauma Quality Improvement Programmes include ‘morbidity and mortality’ case reviews, panel reviews of preventable deaths, medical record audits and targeted monitoring for complications and errors. All of the above ideally lead to identification of quality gaps and subsequent implementation of corrective strategies. Examples of corrective strategies include the implementation of management guidelines and protocols, targeted provider education, and improvement of infrastructure and communication."
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.141,
+            0.428,
+            0.374,
+            0.463
+          ],
+          "level": 2,
+          "content": "Trauma registries to improve care"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.14,
+            0.466,
+            0.475,
+            0.786
+          ],
+          "content": "In Khon Khaen, Thailand, a quality improvement programme was instituted and used a trauma registry to identify correctable problems, including insufficient resuscitation of patients in shock and prolonged time to reach emergency surgery. The hospital administration set up a trauma review committee and gave it the power to make changes. Corrective action included increasing senior staffing levels in the emergency department at peak times, and a radio system in the hospital to alert specialists when they were needed. Preventable deaths and overall trauma mortality decreased. For more information, see [http://who.int/emergencycare/trauma/success-stories/en/](http://who.int/emergencycare/trauma/success-stories/en/)"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.463,
+            0.888,
+            0.478,
+            0.977
+          ],
+          "content": "© WHO/M. Peden"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.511,
+            0.148,
+            0.758,
+            0.205
+          ],
+          "level": 2,
+          "content": "Rehab i litati on and re-i ntegrati on"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.509,
+            0.212,
+            0.871,
+            0.453
+          ],
+          "content": "Long after a crash, survivors and their families can suffer persistent physical and psychological conditions that, when not appropriately treated, restrict their ability to function normally in their work and personal lives. Adjusting to long-term physical impairment and associated disability or disfigurement can also put individuals at increased risk of developing psychological disability. Rehabilitation can help to alleviate suffering, prevent further risk of harm, and optimize functioning, allowing for restoration of independence and reintegration into society."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.508,
+            0.473,
+            0.881,
+            0.612
+          ],
+          "content": "Rehabilitation involves professionals from a wide range of medical and paramedical disciplines working together to help achieve treatment goals. Where no services are available, family members may provide basic rehabilitation care, see <u>http://www.who.int/disabilities/care/en/</u> for more information."
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.485,
+            0.677,
+            1.0,
+            0.975
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_15_image_9.jpg"
+        }
+      ]
+    },
+    {
+      "page_idx": 16,
+      "blocks": [
+        {
+          "type": "header",
+          "bbox": [
+            0.686,
+            0.034,
+            0.833,
+            0.051
+          ],
+          "content": "p ost-crash resp onse"
+        },
+        {
+          "type": "page_number",
+          "bbox": [
+            0.869,
+            0.035,
+            0.889,
+            0.05
+          ],
+          "content": "1 5"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.14,
+            0.166,
+            0.686,
+            0.185
+          ],
+          "level": 2,
+          "content": "SARAH Network of Rehabilitation Hospitals, Brazil"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.14,
+            0.188,
+            0.869,
+            0.288
+          ],
+          "content": "Run by the Associação das Pioneiras Sociasis, an independent institution created under Brazilian Federal Law, rehabilitation within the SARAH programme is not restricted to the hospital environment. Placing the focus on patient strengths, specialists work with patients and their families to customize individual rehabilitation programs with facility and home-based components. For more information, see <u>http://www.sarah.br/en-us/a-rede-SARAH/</u>"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.14,
+            0.325,
+            0.71,
+            0.344
+          ],
+          "level": 2,
+          "content": "Australia-India Trauma System Collaboration (AITSC)"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.138,
+            0.345,
+            0.871,
+            0.467
+          ],
+          "content": "As part of AITSC, a rehabilitation prescription was developed for parts of India and Australia to improve post-hospital care. An in-hospital assessment identifies the rehabilitation goals of each patient according to their functional, occupational, and family goals. The rehabilitation prescription defines the appropriate ongoing resources for each patient, and the role of family members and other caregivers, to ensure shared objectives and allow patients to achieve their optimum functional potential. For more information, see <u>http://aitsc.org/.</u>"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.114,
+            0.521,
+            0.476,
+            0.565
+          ],
+          "level": 2,
+          "content": "Facing long-term impairment and associated disability"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.114,
+            0.571,
+            0.485,
+            0.872
+          ],
+          "content": "The spectrum of physical and psychological disability affecting crash survivors is broad. While some may achieve excellent recovery and return to their original level of functioning rapidly, many survivors may require extended support to re-integrate into work and home life. Supportive services range from home modification, organization of caregivers and access to assistive products or medical supplies, to vehicle adaptation, employment counselling and emotional support. Unfortunately, despite an increasing need for multidisciplinary rehabilitation services, these services are non-existent or extremely limited in many parts of the world (14)."
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.507,
+            0.52,
+            0.819,
+            0.55
+          ],
+          "level": 2,
+          "content": "Psycholog i cal support"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.505,
+            0.556,
+            0.886,
+            0.875
+          ],
+          "content": "Road traffic crashes, along with any resulting injury or death, have a profound psychological impact on survivors. A large proportion of crash survivors experience acute and long-term psychological conditions (15), with the most common conditions being post-traumatic stress disorder (PTSD), major depressive disorder and anxiety disorders (16). Prevalence of PTSD following road traffic crashes ranges from 6% to 45% (17) and it remains one of the most common consequences of road traffic incidents (4). Additional responses include grief, panic and bereavement. Mental health support can mitigate many of these conditions and help prevent psychological distress from becoming a disability that interferes with re-integration into work and social life."
+        }
+      ]
+    },
+    {
+      "page_idx": 17,
+      "blocks": [
+        {
+          "type": "page_number",
+          "bbox": [
+            0.117,
+            0.034,
+            0.137,
+            0.05
+          ],
+          "content": "1 6"
+        },
+        {
+          "type": "aside_text",
+          "bbox": [
+            0.097,
+            0.606,
+            0.114,
+            0.713
+          ],
+          "content": "©WHO/Sergey Volkov"
+        },
+        {
+          "type": "header",
+          "bbox": [
+            0.176,
+            0.034,
+            0.322,
+            0.051
+          ],
+          "content": "p ost-crash resp onse"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.114,
+            0.148,
+            0.466,
+            0.389
+          ],
+          "content": "Personnel responding to a crash can assist in a number of ways. Not only do they provide a sense of order and security at the scene, they can also be trained to identify individuals at greatest risk for acute psychological stress and offer emotional support up to and through treatment at a facility. Beyond the immediate aftermath, the extended post-crash response should include counselling and organized support groups to help affected persons navigate a path to recovery and prevent psychological disability."
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.14,
+            0.427,
+            0.409,
+            0.481
+          ],
+          "level": 2,
+          "content": "Effects of depression on road traffic injuries survivors"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.139,
+            0.483,
+            0.476,
+            0.584
+          ],
+          "content": "Australian patients who were injured due to a road traffic crash were followed for up to one year after injury. In this group, survivors with symptoms of depression were 3.5 times less likely to return to work (18)."
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.51,
+            0.162,
+            0.665,
+            0.18
+          ],
+          "level": 2,
+          "content": "STOP Accidentes"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.508,
+            0.187,
+            0.878,
+            0.265
+          ],
+          "content": "This nongovernmental organization has designed an intervention package called “Road Violence Victims Care” to provide psychological support for survivors. Actions include:"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.51,
+            0.27,
+            0.836,
+            0.31
+          ],
+          "content": "Creation of a supporter network of social workers and psychologists;"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.51,
+            0.314,
+            0.836,
+            0.353
+          ],
+          "content": "Dedicated training for hospital workers in psychological support; and"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.51,
+            0.358,
+            0.872,
+            0.457
+          ],
+          "content": "•\t An established support protocol that includes designation of a quiet physical environment in hospitals to receive families and a written guide for survivors on psychological, social and legal matters."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.51,
+            0.461,
+            0.815,
+            0.501
+          ],
+          "content": "See [http://stopaccidentes.org/](http://stopaccidentes.org/) for more information."
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.119,
+            0.604,
+            0.881,
+            0.999
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_17_image_12.jpg"
+        }
+      ]
+    },
+    {
+      "page_idx": 18,
+      "blocks": [
+        {
+          "type": "header",
+          "bbox": [
+            0.685,
+            0.034,
+            0.833,
+            0.052
+          ],
+          "content": "p ost-crash resp onse"
+        },
+        {
+          "type": "page_number",
+          "bbox": [
+            0.868,
+            0.034,
+            0.889,
+            0.051
+          ],
+          "content": "1 7"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.115,
+            0.147,
+            0.521,
+            0.178
+          ],
+          "level": 2,
+          "content": "Legal Support and Leg i slati on"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.113,
+            0.189,
+            0.482,
+            0.33
+          ],
+          "content": "Effective post-crash response includes policy and legislation to protect the injured, their families, and bystanders who deliver first aid; to facilitate legal and financial accountability and ensure compensation; and to promote post-injury recovery and reintegration into work and home life. These may include laws that"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.504,
+            0.19,
+            0.881,
+            0.33
+          ],
+          "content": "enable access to timely care; laws that ensure adequate crash investigation; laws that mandate adequate liability insurance for drivers; legal protections to facilitate civil and criminal justice processes, including reparations, and legal protections for those with disability resulting from injury (Table 1)."
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.114,
+            0.353,
+            0.478,
+            0.372
+          ],
+          "level": 2,
+          "content": "Table 1. Summary of legislative actions"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.117,
+            0.376,
+            0.88,
+            0.713
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [
+            {
+              "bbox": [
+                0.114,
+                0.726,
+                0.872,
+                0.745
+              ],
+              "content": "Source: adapted from [http://www.who.int/violence\\_injury\\_prevention/road\\_traffic/countrywork/legislation\\_manual/en/](http://www.who.int/violence_injury_prevention/road_traffic/countrywork/legislation_manual/en/)"
+            }
+          ],
+          "image_source": "images/page_18_image_6.jpg"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.138,
+            0.784,
+            0.86,
+            0.907
+          ],
+          "content": "The Parliamentary Advisory Council for Transport Safety (PACTS) PACTS advises members of the UK Parliament on road safety issues in order to facilitate legislative action. For example, in 2015 PACTS compiled district based casualty reports for local members of parliament, via the interactive ‘Parliamentary Constituency Road Safety Dashboard’, giving them the essential support for policy action on road safety issues. See [http://www.pacts.org.uk/](http://www.pacts.org.uk/) for more information."
+        }
+      ]
+    },
+    {
+      "page_idx": 19,
+      "blocks": [
+        {
+          "type": "page_number",
+          "bbox": [
+            0.117,
+            0.035,
+            0.137,
+            0.05
+          ],
+          "content": "1 8"
+        },
+        {
+          "type": "header",
+          "bbox": [
+            0.176,
+            0.034,
+            0.322,
+            0.051
+          ],
+          "content": "p ost-crash resp onse"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.113,
+            0.149,
+            0.488,
+            0.401
+          ],
+          "content": "Specific legislation to enable emergency care includes laws that ensure access to care without regard to ability to pay; laws that protect those who offer help (Good Samaritan Laws); first aid training mandates for drivers; mandated standards for prehospital and facility-based care; and laws designating financing or health insurance mechanisms for emergency care, including requirements for third-party liability insurance for drivers. Legislation may also mandate accreditation processes that govern licensing and scope of practice for providers, and ensure that designated trauma centres meet certain standards."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.113,
+            0.423,
+            0.484,
+            0.598
+          ],
+          "content": "Thorough crash investigation is essential both to inform prevention initiatives, including those addressing vehicle and road infrastructure, and to guide processes for compensation and civil and criminal accountability where relevant. Data from crash investigations may be linked with data from community and facility-based research efforts to better inform prevention and care improvement initiatives."
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.114,
+            0.63,
+            0.348,
+            0.648
+          ],
+          "level": 2,
+          "content": "The “Brussels Declaration”"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.114,
+            0.652,
+            0.489,
+            0.69
+          ],
+          "content": "In May 2009, a unified body of 70 nongovernmental organizations recommended that governments:"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.114,
+            0.692,
+            0.485,
+            0.747
+          ],
+          "content": "Conduct thorough crash investigations in order to identify all causes and employ all available measures to prevent recurrence;"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.114,
+            0.75,
+            0.482,
+            0.822
+          ],
+          "content": "•\t Apply an effective, proportionate and deterrent legal response to road law violations with procedures and verdicts delivering justice for those affected;"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.114,
+            0.826,
+            0.484,
+            0.917
+          ],
+          "content": "Conduct national situational reviews to monitor road collision investigation capability, number of criminal prosecutions in cases of road death and injury, and standard of services for those affected by road traffic injury."
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.51,
+            0.164,
+            0.83,
+            0.183
+          ],
+          "level": 2,
+          "content": "Justice and the Post-Crash Response"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.508,
+            0.186,
+            0.88,
+            0.319
+          ],
+          "content": "The European Federation of Road Traffic Victims (FEVR) and RoadPeace have published Justice and the Post-Crash Response in the UN Decade of Action for Road Safety to raise awareness of issues of justice for those affected by road traffic crashes. This comprehensive briefing providing a review of the following areas:"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.51,
+            0.325,
+            0.694,
+            0.343
+          ],
+          "content": "Collision investigation"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.51,
+            0.348,
+            0.686,
+            0.366
+          ],
+          "content": "•\t Criminal prosecution"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.51,
+            0.369,
+            0.674,
+            0.388
+          ],
+          "content": "• Civil compensation"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.51,
+            0.392,
+            0.637,
+            0.411
+          ],
+          "content": "•\t Victims’ rights"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.509,
+            0.422,
+            0.871,
+            0.478
+          ],
+          "content": "RoadPeace has also initiated a campaign to improve the quality of crash investigation, which includes calls for:"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.51,
+            0.485,
+            0.841,
+            0.522
+          ],
+          "content": "•\t National standards and regular reviews of investigations"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.51,
+            0.527,
+            0.845,
+            0.546
+          ],
+          "content": "•\t Nationally accredited training programmes"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.51,
+            0.549,
+            0.731,
+            0.567
+          ],
+          "content": "• Better resourcing of police"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.51,
+            0.571,
+            0.836,
+            0.609
+          ],
+          "content": "•\t Transparency with regard to investigation outcomes, budgets and procedures"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.51,
+            0.612,
+            0.878,
+            0.65
+          ],
+          "content": "•\t Better procedures to keep victims informed and incorporate lessons from their experiences"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.509,
+            0.654,
+            0.862,
+            0.692
+          ],
+          "content": "See <u>http://www.roadpeace.org/resources/</u> for more information."
+        },
+        {
+          "type": "footer",
+          "bbox": [
+            0.114,
+            0.924,
+            0.482,
+            0.954
+          ],
+          "content": "Source: [http://www.who.int/roadsafety/ministerial\\_conference/ngo\\_declaration.pdf?ua=1](http://www.who.int/roadsafety/ministerial_conference/ngo_declaration.pdf?ua=1)"
+        }
+      ]
+    },
+    {
+      "page_idx": 20,
+      "blocks": [
+        {
+          "type": "header",
+          "bbox": [
+            0.686,
+            0.034,
+            0.833,
+            0.052
+          ],
+          "content": "p ost-crash resp onse"
+        },
+        {
+          "type": "page_number",
+          "bbox": [
+            0.869,
+            0.034,
+            0.889,
+            0.05
+          ],
+          "content": "1 9"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.113,
+            0.146,
+            0.487,
+            0.519
+          ],
+          "content": "Conclusion Survivors and families affected by road traffic crashes have a range of physical, psychological and legal needs. An effective post-crash response integrates injury care, mental health services, legal support, and legislation with systematic collection of data on crashes and injuries. The goal of Pillar 5 is to reduce the impact of road traffic crashes, to ensure appropriate legal process, and to facilitate recovery of those affected."
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.507,
+            0.148,
+            0.759,
+            0.171
+          ],
+          "level": 2,
+          "content": "For further information"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.506,
+            0.175,
+            0.869,
+            0.378
+          ],
+          "content": "**The United Nations Road Safety Collaboration** is chaired by the World Health Organization and was established as a follow up to UN General Assembly Resolution 58/289 to bring together international organizations, governments, non governmental organizations, foundations and private sector entities to accelerate coordinated action to address the global road safety crisis. See <u>http://www.who.int/roadsafety/</u>"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.506,
+            0.402,
+            0.883,
+            0.504
+          ],
+          "content": "**The World Health Organization** offers a range of initiatives to support assessment, training and planning relevant to the post-crash response. See [http://www.who.int/emergencycare](http://www.who.int/emergencycare)for more information."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.506,
+            0.529,
+            0.873,
+            0.671
+          ],
+          "content": "**The Global Alliance of NGOs for Road Safety** representing over 140 member NGOs active in more than 90 countries works to facilitate sharing of best practices and collective advocacy for road safety and the rights of survivors. See [http://roadsafetyngos.org/](http://roadsafetyngos.org/)for more information."
+        }
+      ]
+    },
+    {
+      "page_idx": 21,
+      "blocks": [
+        {
+          "type": "page_number",
+          "bbox": [
+            0.116,
+            0.035,
+            0.135,
+            0.05
+          ],
+          "content": "20"
+        },
+        {
+          "type": "header",
+          "bbox": [
+            0.176,
+            0.034,
+            0.322,
+            0.051
+          ],
+          "content": "p ost-crash resp onse"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.115,
+            0.149,
+            0.243,
+            0.169
+          ],
+          "level": 2,
+          "content": "References"
+        },
+        {
+          "type": "ref_text",
+          "bbox": [
+            0.115,
+            0.177,
+            0.432,
+            0.209
+          ],
+          "content": "1. Global status report on road safety 2015. Geneva, World Health Organization, 2015."
+        },
+        {
+          "type": "ref_text",
+          "bbox": [
+            0.115,
+            0.212,
+            0.482,
+            0.261
+          ],
+          "content": "2. Kumar GA, Dilip TR, Dandona L, et al. Burden of out-of-pocket expenditure for road traffic injuries in urban India. BMC Health Serv Res., 2012, 12:285."
+        },
+        {
+          "type": "ref_text",
+          "bbox": [
+            0.115,
+            0.266,
+            0.492,
+            0.331
+          ],
+          "content": "3. First there, first care. Bystander support for the injured campaign [DOT HS 809 292]. Washington, DC, US Department of Transportation, United States National Highway Traffic Safety Administration, 2003."
+        },
+        {
+          "type": "ref_text",
+          "bbox": [
+            0.115,
+            0.335,
+            0.476,
+            0.369
+          ],
+          "content": "4. Global status report on road safety. Time for action. Geneva, World Health Organization, 2009."
+        },
+        {
+          "type": "ref_text",
+          "bbox": [
+            0.115,
+            0.373,
+            0.482,
+            0.452
+          ],
+          "content": "5. Jayaraman S, Mabweijano JR, Lipnick MS, et al. First things first: effectiveness and scalability of a basic prehospital trauma care program for lay firstresponders in Kampala, Uganda. PLoS One, 2009, 4(9):e6955."
+        },
+        {
+          "type": "ref_text",
+          "bbox": [
+            0.115,
+            0.458,
+            0.467,
+            0.507
+          ],
+          "content": "6. Sasser S, Varghese M, Kellermann A, et al. Prehospital trauma care systems. Geneva, World Health Organization, 2005."
+        },
+        {
+          "type": "ref_text",
+          "bbox": [
+            0.115,
+            0.512,
+            0.461,
+            0.576
+          ],
+          "content": "7. Association for Safe International Road Travel: Matatu Safety [website] ([http://asirt.org/ASIRT-Kenya/ASIRT-Kenya-Activities/Matatu-Safety](http://asirt.org/ASIRT-Kenya/ASIRT-Kenya-Activities/Matatu-Safety),accessed 9 November 2016)."
+        },
+        {
+          "type": "ref_text",
+          "bbox": [
+            0.115,
+            0.581,
+            0.492,
+            0.662
+          ],
+          "content": "8. Sun JH, Wallis LA. The emergency first aid responder system model: using community members to assist life-threatening emergencies in violent, developing areas of need. Emergency Medicine Journal, 2012, 29(8):673–678."
+        },
+        {
+          "type": "ref_text",
+          "bbox": [
+            0.115,
+            0.667,
+            0.447,
+            0.732
+          ],
+          "content": "9. Arellano N, Mello MJ, Clark MA. The role of motorcycle taxi drivers in the pre-hospital care of road traffic injury victims in rural Dominican Republic. Inj Prev., 2010, 16(4):272–274."
+        },
+        {
+          "type": "ref_text",
+          "bbox": [
+            0.115,
+            0.737,
+            0.469,
+            0.801
+          ],
+          "content": "10. Henry JA, Reingold AL. Prehospital trauma systems reduce mortality in developing countries: A systematic review and meta-analysis. J. Trauma Acute Care Surg., 2012, 73(1):261–268."
+        },
+        {
+          "type": "ref_text",
+          "bbox": [
+            0.115,
+            0.806,
+            0.467,
+            0.871
+          ],
+          "content": "11. Nielsen K, Mock C, Joshipura M, et al. Assessment of the status of prehospital care in 13 low-and middle-income countries. Prehospital Emergency Care, 2012, 16(3):381–389."
+        },
+        {
+          "type": "ref_text",
+          "bbox": [
+            0.511,
+            0.175,
+            0.874,
+            0.255
+          ],
+          "content": "12. Strengthening community referral and emergency response to road traffic injuries in Tu Liem District [Unpublished evaluation report]. Hanoi, World Health Organization & Viet Nam Administration of Preventive Medicine, 2007."
+        },
+        {
+          "type": "ref_text",
+          "bbox": [
+            0.512,
+            0.26,
+            0.86,
+            0.324
+          ],
+          "content": "13. Cameron PA, Gabbe BJ, Cooper DJ, et al. A statewide system of trauma care in Victoria: Effect on patient survival. Medical J Aust., 2008, 189(10):546–550."
+        },
+        {
+          "type": "ref_text",
+          "bbox": [
+            0.512,
+            0.329,
+            0.889,
+            0.363
+          ],
+          "content": "14. World report on disability. Geneva, World Health Organization, 2011."
+        },
+        {
+          "type": "ref_text",
+          "bbox": [
+            0.511,
+            0.367,
+            0.849,
+            0.431
+          ],
+          "content": "15. Mayou R, Bryan B, Ehlers A. Prediction of psychological outcomes one year after a motor vehicle accident. Am J Psychiatry, 2001, 158(8):1231–1238"
+        },
+        {
+          "type": "ref_text",
+          "bbox": [
+            0.512,
+            0.437,
+            0.888,
+            0.47
+          ],
+          "content": "16. Mayou R, Bryan B. Outcome 3 years after a road traffic accident. Psychol Med., 2002, 32(4):671–675."
+        },
+        {
+          "type": "ref_text",
+          "bbox": [
+            0.511,
+            0.475,
+            0.871,
+            0.539
+          ],
+          "content": "17. Heron-Delaney M, Kenardy J, Charlton E, et al. A systematic review of predictors of posttraumatic stress disorder (PTSD) for adult road traffic crash survivors. Injury, 2013, 44(11):1413–1422."
+        },
+        {
+          "type": "ref_text",
+          "bbox": [
+            0.511,
+            0.544,
+            0.869,
+            0.623
+          ],
+          "content": "18. Thompson J, O’Donnell M, Stafford L, et al. Association between attributions of responsibility for motor vehicle crashes, depressive symptoms, and return to work. Rehabil Psychol., 2014, 59(4):376–385."
+        }
+      ]
+    },
+    {
+      "page_idx": 22,
+      "blocks": [
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.114,
+            0.149,
+            0.333,
+            0.171
+          ],
+          "level": 2,
+          "content": "Acknowledgements"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.114,
+            0.181,
+            0.856,
+            0.235
+          ],
+          "content": "The World Health Organization (WHO) acknowledges, with thanks, all those who contributed to the preparation of this information brochure. Particular thanks are due to the following people who helped to bring the document to fruition."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.114,
+            0.25,
+            0.883,
+            0.305
+          ],
+          "content": "Drs Teri Reynolds and Margie Peden from the Department for Management of Noncommunicable Diseases, Disability, Violence and Injury Prevention for editorial guidance. WHO staff and interns who provided various inputs: Isobel Drewett, Scott Fruhan, Farah Kashfipour, Evelyn Murphy, Stacy Salerno and Jared Sun."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.114,
+            0.32,
+            0.88,
+            0.391
+          ],
+          "content": "Contributions, in the form of draft sections, boxes, pictures and comments were received from the following members of the United Nations Road Safety Collaboration pillar 5 Project Group: Lotte Brondum, Adnan Hyder, Manuel Ramos, Gary Smith, Rochelle Sobel and Jeffrey Witte. Additional comments were also received from Amy Aeron-Thomas (RoadPeace) and Jeannot Mersch (FEVR)."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.114,
+            0.406,
+            0.78,
+            0.425
+          ],
+          "content": "The FIA Foundation provided financial support for the publication of this information brochure."
+        }
+      ]
+    },
+    {
+      "page_idx": 23,
+      "blocks": [
+        {
+          "type": "header",
+          "bbox": [
+            0.349,
+            0.25,
+            0.521,
+            0.413
+          ],
+          "content": ""
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.088,
+            0.537,
+            0.628,
+            0.662
+          ],
+          "content": "**For more information from who, please contact:** Department for Management of Noncommunicable Diseases, Disability, Violence and Injury Prevention 20 Avenue Appia, Geneva 27 CH1211 Switzerland"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.09,
+            0.681,
+            0.308,
+            0.724
+          ],
+          "content": "Dr Teri Reynolds Email: [**reynoldst@who.int**](mailto:reynoldst@who.int)"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.09,
+            0.745,
+            0.296,
+            0.788
+          ],
+          "content": "Dr Margie Peden Email: [**pedenm@who.int**](mailto:pedenm@who.int)"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.089,
+            0.807,
+            0.617,
+            0.873
+          ],
+          "content": "Or visit the following websites: [**http://www.who.int/roadsafety/decade\\_of\\_action/en/index.html**](http://www.who.int/roadsafety/decade_of_action/en/index.html) [**http://www.who.int/emergencycare**](http://www.who.int/emergencycare)"
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "file_suffix": "pdf",
+    "producer": {
+      "name": "mineru",
+      "version": "4.4.3"
+    },
+    "document": {
+      "created_at": "2016-11-18T13:48:54+01:00",
+      "modified_at": "2017-01-10T10:32:10+01:00",
+      "creator_application": "Adobe InDesign CS5.5 (7.5.2)",
+      "producer_application": "Adobe PDF Library 9.9",
+      "page_count": 24,
+      "page_count_kind": "physical"
+    }
+  },
+  "extensions": {
+    "mineru": {
+      "tier": "standard",
+      "parse_mode": "txt"
+    },
+    "docvortex_layout": {
+      "version": 1,
+      "pages": [
+        {
+          "page_idx": 0,
+          "width_pt": 595,
+          "height_pt": 751
+        },
+        {
+          "page_idx": 1,
+          "width_pt": 595,
+          "height_pt": 751
+        },
+        {
+          "page_idx": 2,
+          "width_pt": 595,
+          "height_pt": 751
+        },
+        {
+          "page_idx": 3,
+          "width_pt": 595,
+          "height_pt": 751
+        },
+        {
+          "page_idx": 4,
+          "width_pt": 595,
+          "height_pt": 751
+        },
+        {
+          "page_idx": 5,
+          "width_pt": 595,
+          "height_pt": 751
+        },
+        {
+          "page_idx": 6,
+          "width_pt": 595,
+          "height_pt": 751
+        },
+        {
+          "page_idx": 7,
+          "width_pt": 595,
+          "height_pt": 751
+        },
+        {
+          "page_idx": 8,
+          "width_pt": 595,
+          "height_pt": 751
+        },
+        {
+          "page_idx": 9,
+          "width_pt": 595,
+          "height_pt": 751
+        },
+        {
+          "page_idx": 10,
+          "width_pt": 595,
+          "height_pt": 751
+        },
+        {
+          "page_idx": 11,
+          "width_pt": 595,
+          "height_pt": 751
+        },
+        {
+          "page_idx": 12,
+          "width_pt": 595,
+          "height_pt": 751
+        },
+        {
+          "page_idx": 13,
+          "width_pt": 595,
+          "height_pt": 751
+        },
+        {
+          "page_idx": 14,
+          "width_pt": 595,
+          "height_pt": 751
+        },
+        {
+          "page_idx": 15,
+          "width_pt": 595,
+          "height_pt": 751
+        },
+        {
+          "page_idx": 16,
+          "width_pt": 595,
+          "height_pt": 751
+        },
+        {
+          "page_idx": 17,
+          "width_pt": 595,
+          "height_pt": 751
+        },
+        {
+          "page_idx": 18,
+          "width_pt": 595,
+          "height_pt": 751
+        },
+        {
+          "page_idx": 19,
+          "width_pt": 595,
+          "height_pt": 751
+        },
+        {
+          "page_idx": 20,
+          "width_pt": 595,
+          "height_pt": 751
+        },
+        {
+          "page_idx": 21,
+          "width_pt": 595,
+          "height_pt": 751
+        },
+        {
+          "page_idx": 22,
+          "width_pt": 595,
+          "height_pt": 751
+        },
+        {
+          "page_idx": 23,
+          "width_pt": 595,
+          "height_pt": 751
+        }
+      ]
+    }
+  },
+  "is_full_document": true
+}

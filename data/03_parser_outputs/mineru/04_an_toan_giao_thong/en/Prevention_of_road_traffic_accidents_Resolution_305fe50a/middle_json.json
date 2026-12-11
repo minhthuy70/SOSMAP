@@ -1,0 +1,270 @@
+{
+  "metadata": {
+    "file_suffix": "pdf",
+    "producer": {
+      "name": "mineru",
+      "version": "4.4.3"
+    },
+    "document": {
+      "created_at": "2013-12-20T15:22:11+08:00",
+      "modified_at": "2013-12-20T15:23:09+08:00",
+      "producer_application": "Adobe Acrobat 9.32 Paper Capture Plug-in",
+      "page_count": 2,
+      "page_count_kind": "physical"
+    }
+  },
+  "extensions": {
+    "mineru": {
+      "tier": "standard",
+      "parse_mode": "ocr"
+    },
+    "docvortex_layout": {
+      "version": 1,
+      "pages": [
+        {
+          "page_idx": 0,
+          "width_pt": 576,
+          "height_pt": 150
+        },
+        {
+          "page_idx": 1,
+          "width_pt": 581,
+          "height_pt": 384
+        }
+      ]
+    }
+  },
+  "pages": [
+    {
+      "page_idx": 0,
+      "blocks": [
+        {
+          "type": "header",
+          "index": 0,
+          "bbox": [
+            0.1,
+            0.119,
+            0.676,
+            0.219
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "WPR/RC28.R14 PREVENTION OF ROAD TRAFFIC ACCIDENTS"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.155,
+            0.288,
+            0.41,
+            0.382
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "The Regional Committee,"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.102,
+            0.436,
+            0.822,
+            0.627
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Having considered the Regional Director's report on prevention of road traffic accidents; "
+            },
+            {
+              "type": "equation_inline",
+              "content": "^{1}"
+            }
+          ]
+        },
+        {
+          "type": "footer",
+          "index": 3,
+          "bbox": [
+            0.159,
+            0.786,
+            0.578,
+            0.882
+          ],
+          "content": [
+            {
+              "type": "equation_inline",
+              "content": "^{1}"
+            },
+            {
+              "type": "text",
+              "content": " Document WPR/RC28/8, Corr.1 and Add.1."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 1,
+      "blocks": [
+        {
+          "type": "text",
+          "index": 0,
+          "bbox": [
+            0.145,
+            0.033,
+            0.849,
+            0.13
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Recognizing the increasing threat to life and health caused by road traffic accidents and the need to intensify WHO collaboration in the prevention of such accidents;"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 1,
+          "bbox": [
+            0.146,
+            0.157,
+            0.413,
+            0.189
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "1. URGES Member States:"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.196,
+            0.217,
+            0.848,
+            0.285
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "(1) to collaborate in the development of national road safety programmes;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.197,
+            0.31,
+            0.839,
+            0.408
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "(2) to develop measures for preventing traffic accidents and reducing their consequences, such as disability, loss of life expectancy and reduced productivity;"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 4,
+          "bbox": [
+            0.146,
+            0.434,
+            0.527,
+            0.468
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2. REQUESTS the Regional Director:"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.197,
+            0.495,
+            0.839,
+            0.626
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "(1) to collect and collate available information from Member States of the Region on the incidence and severity of traffic accidents, as well as on resources being utilized in national road safety programmes;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.198,
+            0.651,
+            0.777,
+            0.719
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "(2) to pursue analysis of the situation by other means considered appropriate;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.197,
+            0.744,
+            0.83,
+            0.903
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "(3) to collaborate with Member States on request in establishing projects within the framework of the WHO global programme on prevention of road traffic accidents, including the possibility of establishing a multidisciplinary pilot study in the Western Pacific Region."
+            }
+          ]
+        },
+        {
+          "type": "footer",
+          "index": 8,
+          "bbox": [
+            0.519,
+            0.928,
+            0.857,
+            0.962
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Sixth meeting, 12 September 1977"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "is_full_document": true,
+  "schema": "docvortex.middle",
+  "schema_version": "2.0"
+}

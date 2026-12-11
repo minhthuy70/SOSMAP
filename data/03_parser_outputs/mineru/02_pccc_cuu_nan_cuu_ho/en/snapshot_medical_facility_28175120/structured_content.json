@@ -1,0 +1,391 @@
+{
+  "pages": [
+    {
+      "page_idx": 0,
+      "blocks": [
+        {
+          "type": "header",
+          "bbox": [
+            0.056,
+            0.026,
+            0.308,
+            0.05
+          ],
+          "content": "NFIRS Data Snapshot"
+        },
+        {
+          "type": "header",
+          "bbox": [
+            0.058,
+            0.066,
+            0.146,
+            0.151
+          ],
+          "content": ""
+        },
+        {
+          "type": "header",
+          "bbox": [
+            0.182,
+            0.093,
+            0.895,
+            0.138
+          ],
+          "content": "Medical Facility Fires (2014-2016)"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.053,
+            0.189,
+            0.945,
+            0.225
+          ],
+          "content": "For each year from 2014 to 2016, an estimated 5,800 medical facility fires were reported to fire departments in the United States. It is estimated that these fires caused five deaths, 150 injuries and \\$56 million in property loss per year."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.074,
+            0.249,
+            0.483,
+            0.35
+          ],
+          "content": "The average number of fatalities per 1,000 medical facility fires reported to the National Fire Incident Reporting System (NFIRS) from 2014 to 2016 was 0.8. During the same time period, the number of injuries per 1,000 fires was 17.6. Additionally, the amount of dollar loss per medical facility fire was \\$13,360."
+        },
+        {
+          "type": "table",
+          "bbox": [
+            0.496,
+            0.28,
+            0.936,
+            0.399
+          ],
+          "content": "| Loss measure Average loss: | Medical facility fires |\n| --- | --- |\n| Fatalities/1,000 fires | 0.8 |\n| Injuries/1,000 fires | 17.6 |\n| Dollar loss/fire | $13,360 |\n| Source: NFIRS 5.0. |  |",
+          "captions": [
+            {
+              "bbox": [
+                0.502,
+                0.244,
+                0.832,
+                0.277
+              ],
+              "content": "Loss measures for medical facility fires (three-year average, 2014-2016)"
+            }
+          ],
+          "footnotes": [],
+          "image_source": "images/page_0_table_6.jpg"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.052,
+            0.411,
+            0.946,
+            0.547
+          ],
+          "content": "From 2014 to 2016, nearly half of all medical facility fires occurred in nursing homes and, of those, 75 percent were confined fires. Confined fires are smaller fires that rarely result in death, serious injury or large content losses. Nonconfined fires — larger and more serious fires — represented the remaining 25 percent of nursing home fires. This distribution mirrors that of medical facilities as a whole, where 73 percent of the fires were confined and 27 percent were nonconfined. Indeed, in most other facility types, the majority of fires, ranging from 56 to 88 percent, were confined fires. The notable exception to this trend was in doctors’ offices, where the majority of fires, 60 percent, were nonconfined. It is possible that more of these larger building fires occurred in doctors’ offices because there are long periods of time in the evening and early morning hours when there is no one on staff at the location."
+        },
+        {
+          "type": "chart",
+          "bbox": [
+            0.073,
+            0.576,
+            0.908,
+            0.828
+          ],
+          "content": "",
+          "captions": [
+            {
+              "bbox": [
+                0.061,
+                0.565,
+                0.481,
+                0.583
+              ],
+              "content": "Medical facility fires by type of facility (2014-2016)"
+            }
+          ],
+          "footnotes": [
+            {
+              "bbox": [
+                0.055,
+                0.839,
+                0.161,
+                0.852
+              ],
+              "content": "Source: NFIRS 5.0."
+            },
+            {
+              "bbox": [
+                0.054,
+                0.851,
+                0.393,
+                0.866
+              ],
+              "content": "Notes: Total does not add up to 100 percent due to rounding."
+            }
+          ],
+          "image_source": "images/page_0_chart_9.jpg"
+        },
+        {
+          "type": "footer",
+          "bbox": [
+            0.055,
+            0.923,
+            0.231,
+            0.973
+          ],
+          "content": "FEMA"
+        },
+        {
+          "type": "footer",
+          "bbox": [
+            0.274,
+            0.925,
+            0.519,
+            0.973
+          ],
+          "content": "U.S. Fire Administration Working for a fire-safe America"
+        },
+        {
+          "type": "footer",
+          "bbox": [
+            0.631,
+            0.915,
+            0.93,
+            0.978
+          ],
+          "content": "National Fire Data Center 16825 S. Seton Ave. Emmitsburg, MD 21727 https://www.usfa.fema.gov/data/statistics/"
+        }
+      ]
+    },
+    {
+      "page_idx": 1,
+      "blocks": [
+        {
+          "type": "text",
+          "bbox": [
+            0.054,
+            0.064,
+            0.289,
+            0.23
+          ],
+          "content": "Medical facility fires occurred most frequently during the mid-to-late morning as well as the late afternoon and early evening hours, peaking from 4 to 5 p.m. at 8 percent. These periods of high fire incidence coincide with meal preparation times in hospitals and nursing homes."
+        },
+        {
+          "type": "chart",
+          "bbox": [
+            0.303,
+            0.077,
+            0.942,
+            0.319
+          ],
+          "content": "",
+          "captions": [
+            {
+              "bbox": [
+                0.309,
+                0.065,
+                0.72,
+                0.081
+              ],
+              "content": "Medical facility fires by time of alarm (2014-2016)"
+            }
+          ],
+          "footnotes": [
+            {
+              "bbox": [
+                0.302,
+                0.319,
+                0.642,
+                0.34
+              ],
+              "content": "Source: NFIRS 5.0. Note: Total does not add up to 100 percent due to rounding."
+            }
+          ],
+          "image_source": "images/page_1_chart_2.jpg"
+        },
+        {
+          "type": "chart",
+          "bbox": [
+            0.061,
+            0.375,
+            0.436,
+            0.556
+          ],
+          "content": "",
+          "captions": [
+            {
+              "bbox": [
+                0.069,
+                0.365,
+                0.423,
+                0.381
+              ],
+              "content": "Causes of medical facility fires (2014-2016)"
+            }
+          ],
+          "footnotes": [
+            {
+              "bbox": [
+                0.063,
+                0.564,
+                0.167,
+                0.578
+              ],
+              "content": "Source: NFIRS 5.0."
+            },
+            {
+              "bbox": [
+                0.062,
+                0.577,
+                0.438,
+                0.616
+              ],
+              "content": "Note: Percentages\tare\tadjusted\tfor\tthose\tfires\twith\tunknown\tvalues of\tcause.\tEight\tpercent\tof\tmedical\tfacility\tfires\thad\tunknown values\tof\tcause."
+            }
+          ],
+          "image_source": "images/page_1_chart_5.jpg"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.45,
+            0.369,
+            0.924,
+            0.52
+          ],
+          "content": "The leading causes of all medical facility fires were: cooking (71 percent), appliances (5 percent), heating (5 percent) and electrical malfunction (5 percent). While cooking was the leading cause of medical facility fires overall, it only accounted for 6 percent of the nonconfined medical facility fires. At 21 percent, “appliances” was the leading cause category of nonconfined fires, followed by electrical malfunction (18 percent), intentional actions (9 percent), heating (7 percent), other unintentional or careless actions (7 percent), and other heat (7 percent)."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.054,
+            0.627,
+            0.943,
+            0.662
+          ],
+          "content": "Of the medical facility fires, 81 percent were limited to the object of origin. Only 5 percent extended beyond the room of origin."
+        },
+        {
+          "type": "chart",
+          "bbox": [
+            0.163,
+            0.7,
+            0.836,
+            0.932
+          ],
+          "content": "",
+          "captions": [
+            {
+              "bbox": [
+                0.063,
+                0.684,
+                0.526,
+                0.7
+              ],
+              "content": "Extent of fire spread in medical facility fires (2014-2016)"
+            }
+          ],
+          "footnotes": [],
+          "image_source": "images/page_1_chart_11.jpg"
+        },
+        {
+          "type": "footer",
+          "bbox": [
+            0.056,
+            0.943,
+            0.156,
+            0.956
+          ],
+          "content": "Source: NFIRS 5.0."
+        }
+      ]
+    },
+    {
+      "page_idx": 2,
+      "blocks": [
+        {
+          "type": "text",
+          "bbox": [
+            0.062,
+            0.065,
+            0.937,
+            0.139
+          ],
+          "content": "For more information on medical providers, including fire safety inspections and quality of care data, visit: https:// www.medicare.gov/forms-help-resources/find-compare-doctors-hospitals-other-providers. For information on fire prevention, visit https://www.usfa.fema.gov/prevention/outreach/.For additional fire statistics, visit https://www.usfa.fema.gov/data/statistics/."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.055,
+            0.152,
+            0.398,
+            0.165
+          ],
+          "content": "Sources: NFIRS 5.0 and the National Fire Protection Association."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.054,
+            0.164,
+            0.944,
+            0.269
+          ],
+          "content": "Notes:\t 1.\tMedical facilities are defined by Property Use Codes 311 to 343. Fires are defined as a subset of nonresidential building fires in NFIRS by using Incident Types 111 to 123 (excluding Incident Type 112). For Incident Types 113 to 118, the Structure Type is 1, 2 or null, and for Incident Types 111 and 120 to 123, the Structure Type is 1 or 2. Aid Types 3 (mutual aid given) and 4 (automatic aid given) were excluded to avoid counting a single incident more than once. 2.\tAverage loss for fatalities and injuries is computed per 1,000 fires. Average dollar loss is computed per fire and rounded to the nearest \\$10. The 2014 and 2015 dollar-loss values were adjusted to 2016 dollars. The average loss measures computed from the NFIRS data alone in the table differ from the average loss measures computed from national estimates. The fire death rate computed from national estimates is (1,000 x (5/5,800)) = 0.9 deaths per 1,000 medical facility fires, and the fire injury rate is (1,000 x (150/5,800)) = 25.9 injuries per 1,000 medical facility fires. 3.\tIn NFIRS, confined fires are defined by Incident Types 113 to 118."
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "file_suffix": "pdf",
+    "producer": {
+      "name": "mineru",
+      "version": "4.4.3"
+    },
+    "document": {
+      "title": "Medical Facility Fires (2014-2016)",
+      "authors": [
+        "U.S. Fire Administration/National Fire Data Center"
+      ],
+      "languages": [
+        "en-US"
+      ],
+      "created_at": "2019-03-21T14:14:52-04:00",
+      "modified_at": "2019-03-21T15:39:11-04:00",
+      "creator_application": "Adobe InDesign CC 13.1 (Windows)",
+      "producer_application": "Adobe PDF Library 15.0",
+      "page_count": 3,
+      "page_count_kind": "physical"
+    }
+  },
+  "extensions": {
+    "mineru": {
+      "tier": "standard",
+      "parse_mode": "txt"
+    },
+    "docvortex_layout": {
+      "version": 1,
+      "pages": [
+        {
+          "page_idx": 0,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 1,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 2,
+          "width_pt": 612,
+          "height_pt": 792
+        }
+      ]
+    }
+  },
+  "is_full_document": true
+}

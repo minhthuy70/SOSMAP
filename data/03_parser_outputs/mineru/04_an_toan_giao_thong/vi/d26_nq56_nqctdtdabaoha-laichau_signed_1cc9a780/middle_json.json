@@ -1,0 +1,1094 @@
+{
+  "metadata": {
+    "file_suffix": "pdf",
+    "producer": {
+      "name": "mineru",
+      "version": "4.4.3"
+    },
+    "document": {
+      "created_at": "2026-12-04T11:31:52-08:00",
+      "modified_at": "2026-12-07T09:56:50+07:00",
+      "creator_application": "HP Scan",
+      "producer_application": "HP Scan Extended Application; modified using iTextSharp™ 5.5.5 ©2000-2014 iText Group NV (AGPL-version)",
+      "page_count": 5,
+      "page_count_kind": "physical"
+    }
+  },
+  "extensions": {
+    "mineru": {
+      "tier": "standard",
+      "parse_mode": "ocr"
+    },
+    "docvortex_layout": {
+      "version": 1,
+      "pages": [
+        {
+          "page_idx": 0,
+          "width_pt": 595,
+          "height_pt": 840
+        },
+        {
+          "page_idx": 1,
+          "width_pt": 594,
+          "height_pt": 837
+        },
+        {
+          "page_idx": 2,
+          "width_pt": 595,
+          "height_pt": 840
+        },
+        {
+          "page_idx": 3,
+          "width_pt": 596,
+          "height_pt": 839
+        },
+        {
+          "page_idx": 4,
+          "width_pt": 595,
+          "height_pt": 840,
+          "image_rotations": {
+            "1": 270
+          }
+        }
+      ]
+    }
+  },
+  "pages": [
+    {
+      "page_idx": 0,
+      "blocks": [
+        {
+          "type": "header",
+          "index": 0,
+          "bbox": [
+            0.217,
+            0.062,
+            0.338,
+            0.084
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "QUỐC HỘI"
+            }
+          ]
+        },
+        {
+          "type": "header",
+          "index": 1,
+          "bbox": [
+            0.433,
+            0.061,
+            0.897,
+            0.104
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM\nĐộc lập - Tự do - Hạnh phúc"
+            }
+          ]
+        },
+        {
+          "type": "header",
+          "index": 2,
+          "bbox": [
+            0.14,
+            0.097,
+            0.414,
+            0.12
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Nghi quyết số: 56/2026/QH16"
+            }
+          ]
+        },
+        {
+          "type": "doc_title",
+          "index": 3,
+          "bbox": [
+            0.203,
+            0.137,
+            0.848,
+            0.201
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "NGHỊ QUYẾT Về chủ trương đầu tư Dự án đầu tư xây dựng đường bộ cao tốc Bảo Hà - Lai Châu, đoạn Bảo Hà - Tân Phong"
+            }
+          ],
+          "level": 1
+        },
+        {
+          "type": "paragraph_title",
+          "index": 4,
+          "bbox": [
+            0.46,
+            0.216,
+            0.592,
+            0.24
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "QUỐC HỘI"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.132,
+            0.246,
+            0.898,
+            0.287
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Căn cứ Hiến pháp nước Cộng hòa xã hội chủ nghĩa Việt Nam đã được sửa đổi, bổ sung một số điều theo Nghị quyết số 203/2025/QH15;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.132,
+            0.29,
+            0.907,
+            0.332
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Căn cứ Luật Xây dựng số 135/2025/QH15 đã được sửa đổi, bổ sung một số điều theo Luật số 24/2026/QH16;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.131,
+            0.336,
+            0.907,
+            0.378
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Căn cứ Luật Đầu tư công số 58/2024/QH15 đã được sửa đổi, bổ sung một số điều theo Luật số 90/2025/QH15 và Luật số 135/2025/QH15;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.131,
+            0.381,
+            0.907,
+            0.423
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Căn cứ Luật Đường bộ số 35/2024/QH15 đã được sửa đổi, bổ sung một số điều theo Luật số 118/2025/QH15 và Luật số 24/2026/QH16;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.131,
+            0.427,
+            0.906,
+            0.469
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Căn cứ Nghị quyết số 25/2026/QH16 ngày 24 tháng 4 năm 2026 của Quốc hội về Kế hoạch phát triển kinh tế - xã hội 5 năm 2026 - 2030;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.129,
+            0.473,
+            0.907,
+            0.592
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Sau khi xem xét Tờ trình số 984/TTr-CP ngày 06 tháng 11 năm 2026 của Chính phủ, Báo cáo thẩm tra số 1707/BC-UBKTTC16 ngày 06 tháng 11 năm 2026 của Ủy ban Kinh tế và Tài chính, Báo cáo số 1138/BC-CP ngày 20 tháng 11 năm 2026 của Chính phủ về việc tiếp thu, giải trình ý kiến của đại biểu Quốc hội về chủ trương đầu tư Dự án đầu tư xây dựng đường bộ cao tốc Bảo Hà - Lai Châu, đoạn Bảo Hà - Tân Phong và các tài liệu có liên quan;"
+            }
+          ]
+        },
+        {
+          "type": "doc_title",
+          "index": 11,
+          "bbox": [
+            0.456,
+            0.62,
+            0.624,
+            0.643
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "QUYÊT NGHỊ:"
+            }
+          ],
+          "level": 1
+        },
+        {
+          "type": "paragraph_title",
+          "index": 12,
+          "bbox": [
+            0.176,
+            0.644,
+            0.251,
+            0.666
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Điều 1"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 13,
+          "bbox": [
+            0.127,
+            0.673,
+            0.902,
+            0.716
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Quyết định chủ trương đầu tư Dự án đầu tư xây dựng đường bộ cao tốc Bảo Hà - Lai Châu, đoạn Bảo Hà - Tân Phong (sau đây gọi là Dự án)."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 14,
+          "bbox": [
+            0.175,
+            0.717,
+            0.25,
+            0.738
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Điều 2"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "paragraph_title",
+          "index": 15,
+          "bbox": [
+            0.177,
+            0.745,
+            0.299,
+            0.765
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "1. Mục tiêu:"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 16,
+          "bbox": [
+            0.125,
+            0.77,
+            0.903,
+            0.928
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Hình thành tuyến đường bộ cao tốc kết nối tỉnh Lai Châu với Thủ đô Hà Nội và các địa phương trong vùng, kết nối quốc tế nhằm đáp ứng nhu cầu vận tải; tạo động lực phát triển kinh tế - xã hội; giảm nghèo bền vững; thu hẹp khoảng cách phát triển giữa các khu vực; bảo đảm quốc phòng, an ninh; ứng phó tình huống khẩn cấp; nâng cao năng lực cạnh tranh; từng bước hoàn thiện kết cấu hạ tầng giao thông đường bộ cao tốc khu vực Trung du và miền núi phía Bắc; góp phần thực hiện thắng lợi các mục tiêu phát triển kinh tế - xã hội theo Nghị quyết Đại hội đại biểu toàn quốc lần thứ XIV và các Nghị quyết của Đảng."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 1,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.513,
+            0.038,
+            0.53,
+            0.055
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 1,
+          "bbox": [
+            0.181,
+            0.062,
+            0.665,
+            0.084
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2. Phạm vi, địa điểm, quy mô và hình thức đầu tư:"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.133,
+            0.089,
+            0.909,
+            0.15
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Đầu tư khoảng 119 km thuộc địa phận 02 tỉnh Lào Cai và Lai Châu; hình thức đầu tư công; chia thành các dự án thành phần, quy mô từng dự án thành phần được xác định tại Phụ lục kèm theo Nghị quyết này."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 3,
+          "bbox": [
+            0.182,
+            0.155,
+            0.324,
+            0.175
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "3. Công nghệ:"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.133,
+            0.18,
+            0.908,
+            0.26
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Dự án áp dụng các công nghệ tiên tiến, hiện đại, bảo đảm yêu cầu về an toàn, đồng bộ, chất lượng và hiệu quả. Khuyến khích ứng dụng công nghệ cao trong khảo sát, thiết kế, thi công, thích ứng với biến đổi khí hậu. Thực hiện quản lý khai thác bằng hệ thống giao thông thông minh."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 5,
+          "bbox": [
+            0.181,
+            0.263,
+            0.472,
+            0.285
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "4. Sơ bộ nhu cầu sử dụng đất:"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.133,
+            0.289,
+            0.908,
+            0.351
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Sơ bộ nhu cầu sử dụng đất khoảng 945,83 ha, gồm: đất trồng lúa khoảng 197,97 ha; đất rừng khoảng 120,4 ha; các loại đất khác theo quy định của pháp luật về đất đai khoảng 627,46 ha."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.132,
+            0.354,
+            0.907,
+            0.396
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Dự kiến diện tích rừng cần chuyển sang mục đích khác để thực hiện Dự án khoảng 120,4 ha."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 8,
+          "bbox": [
+            0.179,
+            0.399,
+            0.57,
+            0.422
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "5. Sơ bộ tổng mức đầu tư và nguồn vốn:"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.132,
+            0.427,
+            0.904,
+            0.468
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "a) Sơ bộ tổng mức đầu tư của Dự án là 50.990 tỷ đồng (Năm mươi nghìn, chín trăm chính mươi tỷ đồng);"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.13,
+            0.472,
+            0.907,
+            0.591
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "b) Nguồn vốn ngân sách nhà nước bố trí trong kế hoạch đầu tư công trung hạn giai đoạn 2026 - 2030 và nguồn vốn hợp pháp khác, trong đó dự kiến bố trí khoảng 33.689 tỷ đồng (Ba mươi ba nghìn, sáu trăm tám mươi chín tỷ đồng) từ nguồn vốn ngân sách trung ương và 2.004 tỷ đồng (Hai nghìn, không trăm linh bốn tỷ đồng) tương ứng khoảng 50% sơ bộ chi phí bồi thường, hỗ trợ, tái định cư trên địa phận tỉnh Lai Châu từ nguồn vốn ngân sách tỉnh Lai Châu."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.129,
+            0.594,
+            0.905,
+            0.654
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "6. Tiến độ thực hiện: chuẩn bị Dự án từ năm 2026; thực hiện Dự án từ năm 2027; phân đầu cơ bản hoàn thành Dự án năm 2030; hoàn thành và khai thác Dự án trong năm 2031."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 12,
+          "bbox": [
+            0.176,
+            0.658,
+            0.252,
+            0.679
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Điều 3"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 13,
+          "bbox": [
+            0.176,
+            0.686,
+            0.84,
+            0.709
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Dự án được áp dụng các cơ chế, chính sách đặc thù, đặc biệt sau đây:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 14,
+          "bbox": [
+            0.128,
+            0.712,
+            0.903,
+            0.772
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "1. Trong thời gian Quốc hội không hợp, Quốc hội ủy quyền cho Ủy ban Thường vụ Quốc hội xem xét, quyết định điều chỉnh chủ trương đầu tư Dự án, trừ trường hợp tăng sơ bộ tổng mức đầu tư của Dự án."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 15,
+          "bbox": [
+            0.175,
+            0.775,
+            0.618,
+            0.799
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2. Về công tác bồi thường, hỗ trợ, tái định cư:"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 16,
+          "bbox": [
+            0.126,
+            0.804,
+            0.902,
+            0.865
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "a) Cho phép triển khai xây dựng khu tái định cư cho Dự án trên cơ sở hồ sơ thiết kế sơ bộ trong Báo cáo nghiên cứu tiền khả thi được Quốc hội quyết định chủ trương đầu tư;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 17,
+          "bbox": [
+            0.126,
+            0.87,
+            0.902,
+            0.912
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "b) Giao Tập đoàn Điện lực Việt Nam làm chủ đầu tư tổ chức thực hiện tiểu dự án hoặc các tiểu dự án di đời công trình điện có điện áp từ 110 kV trở lên."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 2,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.513,
+            0.04,
+            0.529,
+            0.057
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "3"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.134,
+            0.063,
+            0.909,
+            0.163
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "3. Chính phủ quy định các trường hợp áp dụng hình thức chỉ định thầu đối với các gói thầu thuộc Dự án, bảo đảm Dự án được triển khai thuận lợi, đúng tiến độ, chất lượng, phát huy hiệu quả nguồn vốn đầu tư công, tuyệt đối không để xảy ra thất thoát, lãng phí, tham những, tiêu cực. Trình tự, thủ tục chỉ định thầu thực hiện theo quy định của pháp luật về đấu thầu."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.133,
+            0.167,
+            0.91,
+            0.246
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "4. Trường hợp việc lập, thẩm định, phê duyệt Dự án có nội dung khác với quy hoạch có liên quan thì Dự án được phê duyệt mà chưa thực hiện thủ tục điều chỉnh quy hoạch. Sau khi Dự án được phê duyệt, các quy hoạch có liên quan phải được kịp thời rà soát, điều chỉnh, cập nhật và công bố."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.132,
+            0.25,
+            0.909,
+            0.387
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "5. Cho phép Ủy ban nhân dân tỉnh Lào Cai, Ủy ban nhân dân tỉnh Lai Châu quyết định thu hồi đất, bồi thường, hỗ trợ, tái định cư khu vực bãi đồ chất thải rắn xây dựng trong Hồ sơ khảo sát Dự án và bàn giao mặt bằng cho nhà thầu để đồ chất thải rắn xây dựng của Dự án. Ủy ban nhân dân tỉnh Lào Cai, Ủy ban nhân dân tỉnh Lai Châu tổ chức quản lý bãi đồ chất thải rắn xây dựng của Dự án theo quy định của pháp luật về đất đai, pháp luật về môi trường và quy định khác của pháp luật có liên quan."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 4,
+          "bbox": [
+            0.181,
+            0.39,
+            0.257,
+            0.41
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Điều 4"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.132,
+            0.417,
+            0.906,
+            0.458
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "1. Chính phủ, Thủ tướng Chính phủ tổ chức thực hiện và chịu trách nhiệm trước Quốc hội trong việc:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.131,
+            0.463,
+            0.907,
+            0.562
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "a) Triển khai tổ chức thực hiện, quản lý và khai thác, vận hành Dự án theo đúng Nghị quyết này và quy định của pháp luật có liên quan; đơn đốc, kiểm tra cơ quan chủ quản thực hiện các dự án thành phần bảo đảm tiến độ, chất lượng, hiệu quả của Dự án; bảo đảm tính chính xác, đầy đủ của nội dung, thông tin, số liệu liên quan tới Dự án;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.131,
+            0.566,
+            0.905,
+            0.607
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "b) Tính toán phạm vi, tổng mức đầu tư các dự án thành phần; quyết định cụ thể cơ quan chủ quản các dự án thành phần;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.129,
+            0.611,
+            0.906,
+            0.71
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "c) Lãnh đạo, chỉ đạo việc triển khai thực hiện Nghị quyết này bảo đảm đúng mục tiêu, công khai, minh bạch và hiệu quả; không để trực lợi chính sách, tham những, tiêu cực, thất thoát, lăng phí trong quá trình thực hiện; hằng năm báo cáo Quốc hội tại kỳ hợp cuối năm về tình hình thực hiện Dự án; thông tin đầy đủ để Nhân dân hiểu, đồng thuận về chủ trương đầu tư và hỗ trợ triển khai thực hiện Dự án;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.129,
+            0.713,
+            0.904,
+            0.774
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "d) Quyết định sử dụng các nguồn vốn hợp pháp theo thẩm quyền để bổ trí đủ vốn phù hợp với tiến độ thực hiện, không để xảy ra tình trạng phải dùng, tạm dùng Dự án do không cân đối được vốn."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 10,
+          "bbox": [
+            0.176,
+            0.778,
+            0.589,
+            0.8
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2. Các địa phương có trách nhiệm sau đây:"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.128,
+            0.804,
+            0.902,
+            0.864
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "a) Chính quyền địa phương tỉnh Lai Châu chịu trách nhiệm bổ trí vốn ngân sách địa phương để thực hiện bồi thường, hỗ trợ, tái định cư theo điểm b khoản 5 Điều 2 của Nghị quyết này;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.127,
+            0.868,
+            0.904,
+            0.929
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "b) Ủy ban nhân dân tỉnh Lào Cai, Ủy ban nhân dân tỉnh Lai Châu rà soát, đầu tư đồng bộ các tuyến kết nối cao tốc vào các khu du lịch, dịch vụ, vùng sản xuất ở địa phương; quy hoạch các nút giao, trung tâm logistics, khu chế biến, dịch vụ, đô"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 3,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.514,
+            0.041,
+            0.531,
+            0.056
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "4"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.135,
+            0.063,
+            0.909,
+            0.124
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "thị và khu du lịch đọc tuyến cao tốc; kiểm soát chặt việc mua gom đất, xây dựng tự phát tại các khu vực quy hoạch để hướng lợi từ công tác bồi thường, hỗ trợ, tái định cư sau này; xác định các mole vật liệu, khu vực đồ thải để phục vụ Dự án."
+            }
+          ],
+          "continues_prev": true
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.135,
+            0.129,
+            0.909,
+            0.227
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "3. Trường hợp chi phí bồi thường, hỗ trợ, tái định cư trên địa bàn tỉnh Lai Châu tăng so với chi phí bồi thường, hỗ trợ, tái định cư trong sơ bộ tổng mức đầu tư của Dự án thì ngân sách trung ương bố trí cho phần vốn tăng thêm; trường hợp chi phí bồi thường, hỗ trợ, tái định cư giảm thì mức vốn ngân sách địa phương được giảm theo tỷ lệ tương ứng."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 3,
+          "bbox": [
+            0.184,
+            0.231,
+            0.258,
+            0.251
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Điều 5"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.135,
+            0.257,
+            0.907,
+            0.318
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "1. Mặt trận Tổ quốc Việt Nam trong phạm vi nhiệm vụ, quyền hạn, có trách nhiệm tuyên truyền, vận động Nhân dân đồng thuận chủ trương đầu tư Dự án, giám sát việc thực hiện Dự án theo Nghị quyết này."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.135,
+            0.322,
+            0.907,
+            0.402
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2. Ủy ban Thường vụ Quốc hội, Ủy ban Kinh tế và Tài chính, Hội đồng Dân tộc, các Ủy ban khác của Quốc hội, Đoàn đại biểu Quốc hội, đại biểu Quốc hội, trong phạm vi nhiệm vụ, quyền hạn, giám sát việc thực hiện Dự án theo Nghị quyết này."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.135,
+            0.406,
+            0.906,
+            0.449
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "3. Kiểm toán nhà nước, trong phạm vi nhiệm vụ, quyền hạn, kiểm toán việc thực hiện Dự án theo Nghị quyết này."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.135,
+            0.454,
+            0.905,
+            0.496
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Nghị quyết này được Quốc hội nước Cộng hòa xã hội chủ nghĩa Việt Nam khóa XVI, Kỳ hợp thứ 2 thông qua ngày 21 tháng 11 năm 2026."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.604,
+            0.502,
+            0.849,
+            0.524
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "CHỦ TỊCH QUỐC HỘI"
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 9,
+          "bbox": [
+            0.529,
+            0.5,
+            0.923,
+            0.645
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 9,
+              "bbox": [
+                0.529,
+                0.5,
+                0.923,
+                0.645
+              ],
+              "image_path": "images/page_3_image_9.jpg",
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.627,
+            0.624,
+            0.821,
+            0.647
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Trân Thanh Mẫn"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 4,
+      "blocks": [
+        {
+          "type": "table",
+          "index": 1,
+          "bbox": [
+            0.204,
+            0.062,
+            0.706,
+            0.937
+          ],
+          "content": [
+            {
+              "type": "table_caption",
+              "index": 0,
+              "bbox": [
+                0.088,
+                0.207,
+                0.192,
+                0.789
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Danh mục các dự án thành phần thuộc Dự án đầu tư xây dựng đường bộ cao tốc\nBảo Hà - Lai Châu, đoạn Bảo Hà - Tân Phong\n(Kèm theo Nghi quyết số 56/2026/QH16 ngày 21 tháng 11 năm 2026)"
+                }
+              ]
+            },
+            {
+              "type": "table_body",
+              "index": 1,
+              "bbox": [
+                0.204,
+                0.062,
+                0.706,
+                0.937
+              ],
+              "image_path": "images/page_4_table_1.jpg",
+              "content": "<table><tr><td rowspan=\"2\">TT</td><td rowspan=\"2\">Dự án thành phần</td><td rowspan=\"2\">Chiều dài dự kiến (km)</td><td colspan=\"2\">Quy mô đầu tư</td><td rowspan=\"2\">Sơ bộ tổng mức đầu tư (tỷ đồng)</td><td colspan=\"2\">Cơ cấu nguồn vốn (tỷ đồng)</td></tr><tr><td>Số lần xe</td><td>Cấp đường (km/h)</td><td>Ngân sách trung ương</td><td>Ngân sách địa phương</td></tr><tr><td>1</td><td>Dự án thành phần 1: Bồi thường, hỗ trợ, tái định cư đoạn qua địa phận tỉnh Lào Cai</td><td></td><td></td><td></td><td>2.366</td><td>2.366</td><td></td></tr><tr><td>2</td><td>Dự án thành phần 2: Bồi thường, hỗ trợ, tái định cư đoạn qua địa phận tỉnh Lai Châu</td><td></td><td></td><td></td><td>4.007</td><td>2.003</td><td>2.004</td></tr><tr><td>3</td><td>Dự án thành phần 3: Xây dựng đường cao tốc đoạn qua địa phận tỉnh Lào Cai (trừ hầm Khau Co)</td><td>48,5</td><td>4</td><td>80 - 100</td><td>17.836</td><td>17.836</td><td></td></tr><tr><td>4</td><td>Dự án thành phần 4: Xây dựng đường cao tốc đoạn qua địa phận tỉnh Lai Châu (bao gồm cả hầm Khau Co trên địa phận tỉnh Lào Cai)</td><td>70,5</td><td>4</td><td>80 - 100</td><td>26.781</td><td>26.781</td><td></td></tr><tr><td></td><td>Tổng cộng</td><td>119</td><td></td><td></td><td>50.990</td><td>48.986</td><td>2.004</td></tr></table>"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "is_full_document": true,
+  "schema": "docvortex.middle",
+  "schema_version": "2.0"
+}

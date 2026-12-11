@@ -1,0 +1,84 @@
+{
+  "pages": [
+    {
+      "page_idx": 0,
+      "blocks": [
+        {
+          "type": "image",
+          "bbox": [
+            0.002,
+            0.0,
+            0.996,
+            0.749
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_0_image_0.jpg"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.13,
+            0.78,
+            0.868,
+            0.829
+          ],
+          "content": "Got the message? Look again.\nLet's stop making excuses and make our roads safe."
+        },
+        {
+          "type": "footer",
+          "bbox": [
+            0.242,
+            0.928,
+            0.728,
+            0.968
+          ],
+          "content": "For more information about road safety, please visit www.wpro.who.int/violence\\_injury\\_prevention\nLike us on www.facebook.com/whowpro and follow us @WHOWPRO"
+        },
+        {
+          "type": "footer",
+          "bbox": [
+            0.783,
+            0.911,
+            0.972,
+            0.97
+          ],
+          "content": "World Health Organization\nWestern Pacific Region"
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "file_suffix": "pdf",
+    "producer": {
+      "name": "mineru",
+      "version": "4.4.3"
+    },
+    "document": {
+      "created_at": "2015-02-26T20:07:21+08:00",
+      "modified_at": "2016-09-14T14:13:11+08:00",
+      "creator_application": "Adobe Photoshop CS6 (Macintosh)",
+      "producer_application": "Adobe Photoshop for Macintosh -- Image Conversion Plug-in",
+      "page_count": 1,
+      "page_count_kind": "physical"
+    }
+  },
+  "extensions": {
+    "mineru": {
+      "tier": "standard",
+      "parse_mode": "ocr"
+    },
+    "docvortex_layout": {
+      "version": 1,
+      "pages": [
+        {
+          "page_idx": 0,
+          "width_pt": 1188,
+          "height_pt": 1685
+        }
+      ]
+    }
+  },
+  "is_full_document": true
+}

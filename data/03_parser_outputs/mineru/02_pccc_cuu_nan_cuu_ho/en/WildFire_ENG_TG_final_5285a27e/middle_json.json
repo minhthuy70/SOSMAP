@@ -1,0 +1,968 @@
+{
+  "metadata": {
+    "file_suffix": "pdf",
+    "producer": {
+      "name": "mineru",
+      "version": "4.4.3"
+    },
+    "document": {
+      "created_at": "2017-08-29T03:32:52+01:00",
+      "modified_at": "2017-08-29T03:32:52+01:00",
+      "page_count": 1,
+      "page_count_kind": "physical"
+    }
+  },
+  "extensions": {
+    "mineru": {
+      "tier": "standard",
+      "parse_mode": "txt"
+    },
+    "docvortex_layout": {
+      "version": 1,
+      "pages": [
+        {
+          "page_idx": 0,
+          "width_pt": 618,
+          "height_pt": 1014
+        }
+      ]
+    }
+  },
+  "pages": [
+    {
+      "page_idx": 0,
+      "blocks": [
+        {
+          "type": "doc_title",
+          "index": 0,
+          "bbox": [
+            0.05,
+            0.031,
+            0.603,
+            0.059
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Maging Handang RedCross"
+            }
+          ],
+          "level": 1
+        },
+        {
+          "type": "doc_title",
+          "index": 1,
+          "bbox": [
+            0.065,
+            0.064,
+            0.937,
+            0.086
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Checklist para sa Kaligtasan sa Mabilis Kumalat na Sunog"
+            }
+          ],
+          "level": 1
+        },
+        {
+          "type": "paragraph_title",
+          "index": 2,
+          "bbox": [
+            0.054,
+            0.092,
+            0.317,
+            0.104
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Parami nang paraming tao ang"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.052,
+            0.1,
+            0.393,
+            0.248
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "namamahay sa luga ng kagubatan, mga rural na lugar o malalayong lugar sa may bundok. Doon, ang mga residente ay nakakatamasa ng kagandahan ng kapaligiran ngunit humaharap sa tunay na peligro ng mabilis na kumakalat na sunog. Ang mga napakalaking sunog ay nagsisimula nang hindi napapansin. Ito ay mabilis na kumakalat, nagsisindi ng damuhan, mga puno at mga tahanan. Sa bawat mabilis na kumakalat na sunog, mahalaga ang bawat segundo!",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 4,
+          "bbox": [
+            0.415,
+            0.102,
+            0.893,
+            0.115
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Mga supply na dadalhin kapag kailangang lumisan:"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.414,
+            0.118,
+            0.934,
+            0.241
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• Tubig—isang galon bawat tao, bawat araw(3-araw na supply) • Pagkain—hindi napapanis, madaling ihandang bagay (3-araw na suppl) • Flashlight • Radyong de-baterya o pinipihit ng kamay(NOAA Weather Radio, kung posible) • Mga ekstrang baterya • Kit para sa paunang lunas • Mga gamot (pang 7-araw na supply) at medikal na kagamitan items • Tool para sa iba’t-ibang paggagamitan • Mga gamit panlinis at pampersonal na kalinisan • Mga kopya ng personal na dokumento (listahan ng gamot, mahalagang impormasyong medikal, katibayan ng address, titulo/kontrata sa bahay, mga pasaporte, mga sertipiko ng kapanganakan, mga polisa ng seguro) • Mga cell phone na may charger • Impormasyon sa pakikipag-ugnayan sa pamilya at emerhensiya • Ekstrang pera • Pang-emerhensiyang kumot • (Mga) mapa ng lugar • Iba pang mahalagang bagay na hindi mapapalitan kapag nasira"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 6,
+          "bbox": [
+            0.049,
+            0.261,
+            0.334,
+            0.287
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Ano ang aking dapat gawin upang maghanda nang maaga?"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "image",
+          "index": 7,
+          "bbox": [
+            0.074,
+            0.296,
+            0.298,
+            0.389
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 7,
+              "bbox": [
+                0.074,
+                0.296,
+                0.298,
+                0.389
+              ],
+              "image_path": "images/page_0_image_7.jpg",
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.048,
+            0.396,
+            0.337,
+            0.418
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "❐ Alamin ang peligro na mabilis na kumakalat na sunog sa inyong lugar."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.048,
+            0.422,
+            0.323,
+            0.462
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "❐ Kausapin ang mga miyembro ng inyong tahanan tungkol sa mabilis na kumakalat na sunog—paano ito maiiwasan at ano ang gagawin kung ito ay naganap."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.048,
+            0.467,
+            0.326,
+            0.487
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "❐ Maglagay ng mga numero ng emerhensiya sa bawat telepono sa inyong tahanan."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.048,
+            0.492,
+            0.33,
+            0.522
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "❐ Siguruhin na ang pasukan ng sasakyan at ang numero ng inyong bahay o address ay maayos na nakamarka."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.048,
+            0.527,
+            0.32,
+            0.567
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "❐ Tukuyin at magpanatili ng sapat na pagkukunan ng tubig sa labas ng inyong tahanan, katulad ng maliit na pond, cistern, balon o swimming pool."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 13,
+          "bbox": [
+            0.048,
+            0.571,
+            0.33,
+            0.63
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "❐ Itabi ang mga gamit sa bahay na maaaring gamitin bilang kagamitan panlaban sa sunog: kalaykay, palakol, lagare o chain saw, balde at pala. Maaring kailanganin mong labanan ang maliliit na apoy bago dumating ang mga tumutugon sa emerhensiya."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 14,
+          "bbox": [
+            0.048,
+            0.634,
+            0.335,
+            0.655
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "❐ Pumili ng mga materyales na panggawa at mga tanim na lumalaban sa apoy."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 15,
+          "bbox": [
+            0.048,
+            0.66,
+            0.316,
+            0.68
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "❐ Regular na maglinis ng mga bubong at mga alulod."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 16,
+          "bbox": [
+            0.048,
+            0.684,
+            0.335,
+            0.715
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Magplano nang maaga at manatiling ligtas kung posible sa panahong ng mabilis na kumakalat na sunog.",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 17,
+          "bbox": [
+            0.048,
+            0.72,
+            0.328,
+            0.75
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "❐ Magplano at magsanay nang dalawang daan palabas ng inyong kapitbahayan sakaling ang pangunahing ruta ay barado."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 18,
+          "bbox": [
+            0.048,
+            0.755,
+            0.298,
+            0.785
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "❐ Pumili ng lugar para pagkitaan ng mga miyembro ng pamilya sakaling hindi ka makakauwi o kailangang lumisan."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 19,
+          "bbox": [
+            0.048,
+            0.789,
+            0.335,
+            0.821
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "❐ Magtukoy ng tao na wala sa lugar na maaaring maging kaugnay kung ang lokal na mga linya ng telepono ay hindi gumagana."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 20,
+          "bbox": [
+            0.353,
+            0.262,
+            0.653,
+            0.296
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Ano ang aking dapat gawin sakaling May mga ulat ng mabilis na kumakalat na sunog sa aking lugar?"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "image",
+          "index": 21,
+          "bbox": [
+            0.38,
+            0.298,
+            0.596,
+            0.383
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 21,
+              "bbox": [
+                0.38,
+                0.298,
+                0.596,
+                0.383
+              ],
+              "image_path": "images/page_0_image_21.jpg",
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 22,
+          "bbox": [
+            0.354,
+            0.395,
+            0.547,
+            0.407
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "❐ Maging handand umalis agad."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 23,
+          "bbox": [
+            0.354,
+            0.411,
+            0.621,
+            0.441
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "❐ Makinig sa lokal na istasyon ng radyo at telebisyon para sa bagong impormasyon sa emerhensiya."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 24,
+          "bbox": [
+            0.354,
+            0.446,
+            0.631,
+            0.477
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "❐ Laging ipasok nang paatras ang inyong kotse sa garahe o iparada ito sa bukas na lugar na nakaharap sa direksiyon ng pagtakas."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 25,
+          "bbox": [
+            0.354,
+            0.481,
+            0.629,
+            0.511
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "❐ Ilagay ang mga alagang hayop sa isang kuwarto para mahanap sila kung kailangang mabilis na lumisan."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 26,
+          "bbox": [
+            0.354,
+            0.516,
+            0.631,
+            0.547
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "❐ Makipag-ayos ng pansamantalang tirahan sa bahay ng kaibigan o kamag-anak sa labas ng pinagbabantaang lugar."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 27,
+          "bbox": [
+            0.354,
+            0.55,
+            0.61,
+            0.57
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Limitahin ang pagkalantad sa usok at alikabok.",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 28,
+          "bbox": [
+            0.354,
+            0.576,
+            0.635,
+            0.606
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "❐ Makinig at manood ng mga ulat sa kalidad ng hangin at mga babala sa kalusugan tungkol sa usok."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 29,
+          "bbox": [
+            0.354,
+            0.61,
+            0.631,
+            0.65
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "❐ Panatiliing malinis ang panloob na hangin sa pamamagitan ng pagsara ng mga bintana at pintuan upang maiwasan ang pagpasok ng usok."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 30,
+          "bbox": [
+            0.354,
+            0.655,
+            0.626,
+            0.705
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "❐ Gamitin ang resiklo o paikutin na moda ng air condition sa inyong tahanan o kotse. Kung wala kang air condition at masyadong mainit na manatili sa loob nang sarado ang mga bintana, sumilong sa ibang lugar."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 31,
+          "bbox": [
+            0.354,
+            0.709,
+            0.634,
+            0.777
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "❐ Kapag mataas ang mga lebel ng usok, huwag gumamit ng anumang nasusunog o nagdadagdag sa panloob na polusyon ng hangin katulad ng mga kandila, apuyan at mga kalan. Huwag mag-vacuum dahil iniikot nito ang maliliit na bahagi na nasa loob na ng bahay mo."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 32,
+          "bbox": [
+            0.354,
+            0.781,
+            0.622,
+            0.831
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "❐ Kung may hika ka o ibang sakit sa baga, sundin ang payo ng iyong tagapag-alaga ng kalusugan at kumuha agad ng alagang medikal kung lumala ang iyong mga sintomas."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 33,
+          "bbox": [
+            0.71,
+            0.264,
+            0.883,
+            0.297
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Pag-uwi matapos ang mabilis na kumakalat na sunog …"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "image",
+          "index": 34,
+          "bbox": [
+            0.695,
+            0.298,
+            0.906,
+            0.383
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 34,
+              "bbox": [
+                0.695,
+                0.298,
+                0.906,
+                0.383
+              ],
+              "image_path": "images/page_0_image_34.jpg",
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 35,
+          "bbox": [
+            0.66,
+            0.395,
+            0.957,
+            0.416
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "❐ Huwag pumasok sa inyong bahay hangga’t hindi sinasabi ng mga opisyal na ligtas na."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 36,
+          "bbox": [
+            0.66,
+            0.421,
+            0.957,
+            0.46
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "❐ Mag-ingat sa pagpasok sa mga nasunog na lugar dahil maaaring may mga peligro pa rin, kasama ang mga nakakapasong lugar na maaaring sumiklab nang walang babala."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 37,
+          "bbox": [
+            0.66,
+            0.465,
+            0.939,
+            0.486
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "❐ Iwasan ang mga nasira o nahulog na linya ng koryente, mga poste at napatid na mga kable."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 38,
+          "bbox": [
+            0.66,
+            0.491,
+            0.952,
+            0.521
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "❐ Manmanan ang mga butas na may abo at markahan ito para sa kaligtasan—babalaan ang mga pamilya at kapitbahay na lumayo sa butas."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 39,
+          "bbox": [
+            0.66,
+            0.526,
+            0.953,
+            0.566
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "❐ Bantayan nang malapitan ang mga hayop at panatiliin silang nasa pangangasiwa mo. Ang mga nakatagong baga at nakakapasong lugar ay maaaring makasunog sa kanilang paa o hoof."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 40,
+          "bbox": [
+            0.66,
+            0.57,
+            0.956,
+            0.6
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "❐ Sundin ang pampublikong gabay sa kalusugan sa paglinish ng abo at ligtas na paggamit ng mga maskara."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 41,
+          "bbox": [
+            0.66,
+            0.605,
+            0.938,
+            0.626
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "❐ Basain ang mga sukal upang mabawasan ang paghinga ng alikabok."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 42,
+          "bbox": [
+            0.66,
+            0.63,
+            0.938,
+            0.661
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "❐ Magsuot ng balat na guwantes at sapatos na makapal ang suwelas upang protektahan ang kamay at paa."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 43,
+          "bbox": [
+            0.66,
+            0.665,
+            0.927,
+            0.696
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "❐ Ang mga produktong panlinis, pintura, nasirang lalagyabn ng langis ay kailangang itapon upang maiwasan ang peligro."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 44,
+          "bbox": [
+            0.66,
+            0.699,
+            0.93,
+            0.721
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Siguruhing ligtas ang inyong pagkain at tubig."
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 45,
+          "bbox": [
+            0.66,
+            0.725,
+            0.934,
+            0.745
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "❐ Itapon ang anumang pagkain na nalantad sa init, usok o abo."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 46,
+          "bbox": [
+            0.66,
+            0.75,
+            0.932,
+            0.799
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "❐ HUWAG gagamitin ang tubig na sa iyong palagay ay kontaminado upang ipanlinis ng pinggan, pangsepilyo, panghugas ng kamay, panggawa ng yelo o pantimpla ng gatas ng sanggol."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 47,
+          "bbox": [
+            0.063,
+            0.865,
+            0.539,
+            0.88
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Ipaalam sa Iyong Pamilya na Ikaw ay Ligtas"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 48,
+          "bbox": [
+            0.061,
+            0.881,
+            0.62,
+            0.922
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Kung ang inyong komunidad ay nakaranas ng wild fire, o anumang sakuna, magrehistro sa American Red Cross Safe and Well na Web site makukuha sa pamamagitan ng "
+            },
+            {
+              "type": "hyperlink",
+              "url": "https://disastersafe.redcross.org/",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "RedCross.org/SafeandWell",
+                  "styles": [
+                    "bold"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": " upang ipaalam sa iyong mga pamilya at mga kaibigan ang iyong kapakanan. Kung wala kang access sa Internet, tumawag sa "
+            },
+            {
+              "type": "text",
+              "content": "1-866-GET-INFO",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " upang irehistro ang iyong sarili at ang pamilya mo."
+            }
+          ]
+        },
+        {
+          "type": "footer",
+          "index": 49,
+          "bbox": [
+            0.066,
+            0.95,
+            0.125,
+            0.985
+          ],
+          "content": []
+        },
+        {
+          "type": "footer",
+          "index": 50,
+          "bbox": [
+            0.138,
+            0.952,
+            0.239,
+            0.976
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "American Red Cross"
+            }
+          ]
+        },
+        {
+          "type": "footer",
+          "index": 51,
+          "bbox": [
+            0.25,
+            0.96,
+            0.957,
+            0.973
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Para sa higit pang impormasyon sa sakuna at pagkahanda sa emerhensiya, bumisita sa "
+            },
+            {
+              "type": "hyperlink",
+              "url": "http://www.redcross.org/en/",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "RedCross.org"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": "."
+            }
+          ]
+        },
+        {
+          "type": "footer",
+          "index": 52,
+          "bbox": [
+            0.713,
+            0.976,
+            0.96,
+            0.986
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Karapatang-ari © 2009 ng American National Red Cross"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "is_full_document": true,
+  "schema": "docvortex.middle",
+  "schema_version": "2.0"
+}

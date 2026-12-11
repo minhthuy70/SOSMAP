@@ -1,0 +1,230 @@
+{
+  "pages": [
+    {
+      "page_idx": 0,
+      "blocks": [
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.05,
+            0.038,
+            0.427,
+            0.084
+          ],
+          "level": 2,
+          "content": "WHA27.59 Prevention of road traffic accidents"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.117,
+            0.139,
+            0.465,
+            0.189
+          ],
+          "content": "The Twenty-seventh World Health Assembly,"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.083,
+            0.215,
+            0.896,
+            0.313
+          ],
+          "content": "Noting with great concern the extensive and serious individual and public health problems resulting from road traffic accidents;"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.083,
+            0.322,
+            0.895,
+            0.421
+          ],
+          "content": "Recognizing that the use of alcohol and other psychoactive drugs contributes significantly to the heavy toll taken by road traffic accidents;"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.083,
+            0.429,
+            0.896,
+            0.528
+          ],
+          "content": "Believing that effective solutions require the coordinated efforts of international organizations and agencies, the Member States, regional and local authorities, and the world citizenry;"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.082,
+            0.535,
+            0.897,
+            0.682
+          ],
+          "content": "Declaring that the World Health Organization has a responsibility to provide leadership, guidance and technical assistance to Member States in the fields of improving road traffic safety in so far as human and medical factors are involved; and"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.117,
+            0.691,
+            0.366,
+            0.741
+          ],
+          "content": "Recalling resolution WHA19.36,"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.084,
+            0.768,
+            0.295,
+            0.812
+          ],
+          "content": "1. URGES Member States:"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.115,
+            0.825,
+            0.832,
+            0.876
+          ],
+          "content": "(1) to promote improved driver-licensing standards and traffic safety education programmes;"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.114,
+            0.883,
+            0.896,
+            0.981
+          ],
+          "content": "(2) to encourage the national health authorities to provide leadership in these matters in so far as human and medical factors are involved; and"
+        }
+      ]
+    },
+    {
+      "page_idx": 1,
+      "blocks": [
+        {
+          "type": "text",
+          "bbox": [
+            0.165,
+            0.049,
+            0.95,
+            0.106
+          ],
+          "content": "(3) to require the manufacturers to apply safety principles in the development of new types of vehicles;"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.131,
+            0.129,
+            0.95,
+            0.236
+          ],
+          "content": "2. RECOMMENDS that the World Health Organization should encourage and assist the development of improved programmes in the field of traffic safety; and"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.133,
+            0.26,
+            0.411,
+            0.31
+          ],
+          "content": "3. REQUESTS the Director-General:"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.164,
+            0.322,
+            0.95,
+            0.582
+          ],
+          "content": "(1) to study, in consultation with other intergovernmental and nongovernmental organizations, means: (a) of developing appropriate standards relating to the medical aspect of the licensing of drivers; (b) of developing increasingly effective educational and other programmes designed to encourage responsible use of vehicles and roads; and (c) of promoting and coordinating further research required on human and medical factors involved in traffic accidents;"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.165,
+            0.593,
+            0.949,
+            0.698
+          ],
+          "content": "(2) to convene as soon as possible a group of experts to study the influence of alcohol and psychotropic drugs and their interaction on driver skills and traffic accidents; and"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.165,
+            0.709,
+            0.949,
+            0.813
+          ],
+          "content": "(3) to report to the Executive Board and to the Twenty-ninth World Health Assembly on developments on these matters."
+        },
+        {
+          "type": "footer",
+          "bbox": [
+            0.099,
+            0.85,
+            0.289,
+            0.895
+          ],
+          "content": "Handb. Res., Vol. I, 1.11.5.3"
+        },
+        {
+          "type": "footer",
+          "bbox": [
+            0.623,
+            0.847,
+            0.948,
+            0.953
+          ],
+          "content": "Fourteenth plenary meeting, 23 May 1974 (Committee A, fifth report)"
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "file_suffix": "pdf",
+    "producer": {
+      "name": "mineru",
+      "version": "4.4.3"
+    },
+    "document": {
+      "created_at": "2013-05-23T16:13:04+02:00",
+      "modified_at": "2013-05-23T16:13:04+02:00",
+      "page_count": 2,
+      "page_count_kind": "physical"
+    }
+  },
+  "extensions": {
+    "mineru": {
+      "tier": "standard",
+      "parse_mode": "ocr"
+    },
+    "docvortex_layout": {
+      "version": 1,
+      "pages": [
+        {
+          "page_idx": 0,
+          "width_pt": 575,
+          "height_pt": 240
+        },
+        {
+          "page_idx": 1,
+          "width_pt": 573,
+          "height_pt": 230
+        }
+      ]
+    }
+  },
+  "is_full_document": true
+}

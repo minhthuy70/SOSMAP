@@ -1,0 +1,2830 @@
+{
+  "metadata": {
+    "file_suffix": "pdf",
+    "producer": {
+      "name": "mineru",
+      "version": "4.4.3"
+    },
+    "document": {
+      "title": "Data Sources and National Estimates Methodology Overview for the U.S. Fire Administration's Topical Fire Report Series (Volume 16)",
+      "authors": [
+        "U.S. Fire Adminisitration/National Fire Data Center"
+      ],
+      "languages": [
+        "en"
+      ],
+      "created_at": "2015-06-26T08:49:54-04:00",
+      "modified_at": "2015-06-26T09:07:40-04:00",
+      "creator_application": "Adobe InDesign CS6 (Windows)",
+      "producer_application": "Adobe PDF Library 10.0.1",
+      "page_count": 11,
+      "page_count_kind": "physical"
+    }
+  },
+  "extensions": {
+    "mineru": {
+      "tier": "standard",
+      "parse_mode": "txt"
+    },
+    "docvortex_layout": {
+      "version": 1,
+      "pages": [
+        {
+          "page_idx": 0,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 1,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 2,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 3,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 4,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 5,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 6,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 7,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 8,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 9,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 10,
+          "width_pt": 612,
+          "height_pt": 792
+        }
+      ]
+    }
+  },
+  "pages": [
+    {
+      "page_idx": 0,
+      "blocks": [
+        {
+          "type": "header",
+          "index": 0,
+          "bbox": [
+            0.083,
+            0.053,
+            0.649,
+            0.08
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "U.S. Fire Administration/National Fire Data Center"
+            }
+          ]
+        },
+        {
+          "type": "header",
+          "index": 1,
+          "bbox": [
+            0.082,
+            0.096,
+            0.938,
+            0.283
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Data Sources and National Estimates Methodology Overview for the U.S. Fire Administration’s Topical Fire Report Series (Volume 16)"
+            }
+          ]
+        },
+        {
+          "type": "header",
+          "index": 2,
+          "bbox": [
+            0.081,
+            0.294,
+            0.188,
+            0.322
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "July 2015"
+            }
+          ]
+        },
+        {
+          "type": "header",
+          "index": 3,
+          "bbox": [
+            0.085,
+            0.374,
+            0.175,
+            0.443
+          ],
+          "content": []
+        },
+        {
+          "type": "chart",
+          "index": 4,
+          "bbox": [
+            0.001,
+            0.495,
+            0.999,
+            1.0
+          ],
+          "content": [
+            {
+              "type": "chart_body",
+              "index": 4,
+              "bbox": [
+                0.001,
+                0.495,
+                0.999,
+                1.0
+              ],
+              "image_path": "images/page_0_chart_4.jpg",
+              "content": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 1,
+      "blocks": [
+        {
+          "type": "image",
+          "index": 0,
+          "bbox": [
+            0.352,
+            0.532,
+            0.506,
+            0.572
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 0,
+              "bbox": [
+                0.352,
+                0.532,
+                0.506,
+                0.572
+              ],
+              "image_path": "images/page_1_image_0.jpg",
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 1,
+          "bbox": [
+            0.347,
+            0.286,
+            0.682,
+            0.352
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "U.S. Fire Administration Mission Statement"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.232,
+            0.399,
+            0.798,
+            0.495
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "We provide National leadership to foster a solid foundation for our fire and emergency services stakeholders in prevention, preparedness, and response."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 3,
+          "bbox": [
+            0.251,
+            0.515,
+            0.342,
+            0.585
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 3,
+              "bbox": [
+                0.251,
+                0.515,
+                0.342,
+                0.585
+              ],
+              "image_path": "images/page_1_image_3.jpg",
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 4,
+          "bbox": [
+            0.676,
+            0.495,
+            0.765,
+            0.59
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 4,
+              "bbox": [
+                0.676,
+                0.495,
+                0.765,
+                0.59
+              ],
+              "image_path": "images/page_1_image_4.jpg",
+              "content": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 2,
+      "blocks": [
+        {
+          "type": "header",
+          "index": 0,
+          "bbox": [
+            0.085,
+            0.038,
+            0.806,
+            0.055
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Data Sources and National Estimates Methodology Overview for the U.S. Fire Administration’s Topical Fire Report Series"
+            }
+          ]
+        },
+        {
+          "type": "page_number",
+          "index": 1,
+          "bbox": [
+            0.9,
+            0.039,
+            0.944,
+            0.055
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Page 1"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 2,
+          "bbox": [
+            0.1,
+            0.076,
+            0.927,
+            0.126
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Data Sources and National Estimates Methodology Overview for the U.S. Fire Administration’s Topical Fire Report Series (Volume 16)"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "paragraph_title",
+          "index": 3,
+          "bbox": [
+            0.084,
+            0.138,
+            0.214,
+            0.159
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Background"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.082,
+            0.168,
+            0.487,
+            0.382
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "The topical reports produced as part of the U.S. Fire Administration’s (USFA’s) Topical Fire Report Series explore facets of the fire problem in the U.S. as depicted through data collected in USFA’s National Fire Incident Reporting System (NFIRS). Each topical report briefly addresses the nature of the specific fire or fire-related topic, highlights important findings from the data, and may suggest other resources to consider for further information. The national estimates presented in the topical reports are based on data from NFIRS and the National Fire Protection Association’s (NFPA’s) annual Survey of Fire Departments for U.S. Fire Experience."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.082,
+            0.389,
+            0.497,
+            0.514
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "This document addresses national estimates as well as the data sources used to derive the estimates, with an emphasis on the specific NFIRS data elements analyzed in the topical reports. “Unknown” data entries and missing data values are also discussed. Because the majority of USFA’s topical reports address fires and losses in buildings, this paper focuses on buildings."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 6,
+          "bbox": [
+            0.084,
+            0.526,
+            0.226,
+            0.545
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Data Sources"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "paragraph_title",
+          "index": 7,
+          "bbox": [
+            0.082,
+            0.555,
+            0.421,
+            0.574
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "National Fire Incident Reporting System"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.082,
+            0.583,
+            0.496,
+            0.761
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "NFIRS is the world’s largest collection of data for incidents to which fire departments respond. About 1 million fire incident records and 21 million nonfire incident records are added to the database each year. In 2013, the most recent year of data available, 20,129 fire departments reported fire incidents to NFIRS. Across participating entities, 67 percent of U.S. fire departments reported fire incidents to NFIRS in 2013."
+            },
+            {
+              "type": "text",
+              "content": "1",
+              "styles": [
+                "superscript"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " With two-thirds of all fire departments nationwide reporting fire incidents to NFIRS, the reporting departments represent a very large"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.53,
+            0.14,
+            0.945,
+            0.319
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "dataset that enables USFA to develop reasonable estimates of various aspects of the fire problem. Although some states do require their departments to participate in the state system, participation in NFIRS is voluntary. Furthermore, if a fire department is a recipient of a Fire Act Grant, participation is required."
+            },
+            {
+              "type": "text",
+              "content": "2",
+              "styles": [
+                "superscript"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " For the years 2011-2013, data were submitted by all 50 states, the District of Columbia and the Native American Tribal Authorities. It is important to note that not all fire departments within participating states report to NFIRS."
+            }
+          ],
+          "continues_prev": true
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.53,
+            0.325,
+            0.944,
+            0.45
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Because NFIRS incident reports are submitted voluntarily, the data do "
+            },
+            {
+              "type": "text",
+              "content": "not",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " represent a statistically selected sample. Additionally, the NFIRS data are not stand-alone. Therefore, USFA currently scales up raw NFIRS data or percentages to NFPA’s annual national survey estimates. This approach is discussed further in the National Estimates Overview section."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 11,
+          "bbox": [
+            0.531,
+            0.458,
+            0.898,
+            0.493
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "National Fire Protection Association Survey Estimates"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.529,
+            0.502,
+            0.944,
+            0.68
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "The NFPA’s Survey of Fire Departments for U.S. Fire Experience is based on a stratified random sample of U.S. fire departments."
+            },
+            {
+              "type": "text",
+              "content": "3",
+              "styles": [
+                "superscript"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " The sample of departments is stratified by size of community protected, and ratio estimation methodology is used to develop national level summary estimates on fire loss statistics (the total numbers of reported fires, fire deaths, fire injuries and direct dollar loss) as well as summary estimates of fires and losses by major incident types (i.e., structure, vehicle, outside and other)."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 13,
+          "bbox": [
+            0.529,
+            0.688,
+            0.938,
+            0.76
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "The 2011-2013 NFPA estimates of residential structure fires and losses used to develop USFA’s national estimates of residential building fires are presented in Table 1. From 2011 to 2013, the NFPA survey produced an annual"
+            }
+          ]
+        },
+        {
+          "type": "page_footnote",
+          "index": 14,
+          "bbox": [
+            0.082,
+            0.776,
+            0.938,
+            0.809
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "For 2013, NFPA estimated that there were 30,052 fire departments in the U.S. Source: NFPA, U.S. Fire Department Profile 2013, http:// www.nfpa.org/research/reports-and-statistics/the-fire-service/administration/us-fire-department-profile, November 2014."
+            }
+          ]
+        },
+        {
+          "type": "page_footnote",
+          "index": 15,
+          "bbox": [
+            0.081,
+            0.813,
+            0.942,
+            0.913
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "From the fiscal year 2013 Assistance to Firefighters Grant (AFG) Program Funding Opportunity Announcement — While NFIRS reporting is strongly encouraged, NFIRS reporting is not a requirement to apply for or be awarded a grant within the AFG Program. However, any fire-based organization that receives an AFG must commence reporting to NFIRS prior to the beginning of its period of performance. In order to be compliant and close out the grant, the grantee may be asked by the Federal Emergency Management Agency to provide proof of compliance in reporting to NFIRS. Any grantee that stops reporting to NFIRS during the grant’s period of performance is subject to having the award(s) modified or withdrawn. See http://www.fema.gov/media-library-data/1382974632566-bf855cd302840cefcc3c8493e9858d0c/2013+ASSISTANCE+TO+FIREFIGHTERS+GRANT+PROGRAM+-+FOA.pdf."
+            }
+          ]
+        },
+        {
+          "type": "page_footnote",
+          "index": 16,
+          "bbox": [
+            0.081,
+            0.918,
+            0.892,
+            0.951
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "For detailed information regarding NFPA’s survey methodology, see NFPA’s report “Fire Loss in the United States During 2013,” September 2014, http://www.nfpa.org/~/media/Files/Research/NFPA%20reports/Overall%20Fire%20Statistics/osfireloss.pdf."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 3,
+      "blocks": [
+        {
+          "type": "header",
+          "index": 0,
+          "bbox": [
+            0.085,
+            0.038,
+            0.806,
+            0.056
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Data Sources and National Estimates Methodology Overview for the U.S. Fire Administration’s Topical Fire Report Series"
+            }
+          ]
+        },
+        {
+          "type": "page_number",
+          "index": 1,
+          "bbox": [
+            0.899,
+            0.039,
+            0.945,
+            0.055
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Page 2"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.081,
+            0.076,
+            0.496,
+            0.147
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "average estimate of 384,700 residential structure fires resulting in 2,580 civilian fire deaths, 13,375 civilian fire injuries, and $7.1 billion in property damage each year. Of these NFPA residential structure fire and loss estimates,"
+            }
+          ],
+          "continues_prev": true
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.531,
+            0.076,
+            0.931,
+            0.131
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "70 percent of the fires, 56 percent of the deaths, 56 percent of the injuries, and 59 percent of the dollar losses were reported to NFIRS during this three-year period."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "index": 5,
+          "bbox": [
+            0.086,
+            0.179,
+            0.942,
+            0.291
+          ],
+          "content": [
+            {
+              "type": "table_caption",
+              "index": 4,
+              "bbox": [
+                0.148,
+                0.155,
+                0.878,
+                0.175
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Table 1. NFPA Estimates of Residential Structure Fires and Losses (2011-2013)"
+                }
+              ]
+            },
+            {
+              "type": "table_body",
+              "index": 5,
+              "bbox": [
+                0.086,
+                0.179,
+                0.942,
+                0.291
+              ],
+              "image_path": "images/page_3_table_5.jpg",
+              "content": "<table><tbody><tr><td>Year</td><td>Residential Structure Fires</td><td>Residential Structure Fire Deaths</td><td>Residential Structure Fire Injuries</td><td>Residential Structure Fire Dollar Loss (in millions)</td></tr><tr><td>2011</td><td>386,000</td><td>2,550</td><td>14,360</td><td>$7,054</td></tr><tr><td>2012</td><td>381,000</td><td>2,405</td><td>13,175</td><td>$7,199</td></tr><tr><td>2013</td><td>387,000</td><td>2,785</td><td>12,575</td><td>$6,969</td></tr></tbody></table>"
+            },
+            {
+              "type": "table_footnote",
+              "index": 6,
+              "bbox": [
+                0.084,
+                0.293,
+                0.336,
+                0.306
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Source: NFPA, “Fire Loss in the United States,” 2011-2013."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.081,
+            0.316,
+            0.491,
+            0.423
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "The 2011-2013 NFPA estimates of nonresidential structure fires and losses used to develop USFA’s national estimates of nonresidential building fires are presented in Table 2. From 2011 to 2013, the NFPA survey produced an annual average estimate of 99,500 nonresidential structure fires resulting in 75 civilian fire deaths,"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.529,
+            0.316,
+            0.945,
+            0.423
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "1,425 civilian fire injuries, and $2.6 billion in property damage."
+            },
+            {
+              "type": "text",
+              "content": "5",
+              "styles": [
+                "superscript"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " Of these NFPA nonresidential structure fire and loss estimates, 73 percent of the fires, 97 percent of the deaths, 48 percent of the injuries and 79 percent of the dollar losses were reported to NFIRS during this threeyear period."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "index": 10,
+          "bbox": [
+            0.086,
+            0.454,
+            0.942,
+            0.567
+          ],
+          "content": [
+            {
+              "type": "table_caption",
+              "index": 9,
+              "bbox": [
+                0.13,
+                0.43,
+                0.897,
+                0.45
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Table 2. NFPA Estimates of Nonresidential Structure Fires and Losses (2011-2013)"
+                }
+              ]
+            },
+            {
+              "type": "table_body",
+              "index": 10,
+              "bbox": [
+                0.086,
+                0.454,
+                0.942,
+                0.567
+              ],
+              "image_path": "images/page_3_table_10.jpg",
+              "content": "<table><tbody><tr><td>Year</td><td>Nonresidential Structure Fires</td><td>Nonresidential Structure Fire Deaths</td><td>Nonresidential Structure Fire Injuries</td><td>Nonresidential Structure Fire Dollar Loss (in millions)</td></tr><tr><td>2011</td><td>98,500</td><td>90</td><td>1,275</td><td>$2,639</td></tr><tr><td>2012</td><td>99,500</td><td>65</td><td>1,525</td><td>$2,577</td></tr><tr><td>2013</td><td>100,500</td><td>70</td><td>1,500</td><td>$2,557</td></tr></tbody></table>"
+            },
+            {
+              "type": "table_footnote",
+              "index": 11,
+              "bbox": [
+                0.084,
+                0.568,
+                0.336,
+                0.582
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Source: NFPA, “Fire Loss in the United States,” 2011-2013."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 12,
+          "bbox": [
+            0.083,
+            0.596,
+            0.38,
+            0.616
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "National Estimates Overview"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 13,
+          "bbox": [
+            0.082,
+            0.625,
+            0.497,
+            0.698
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "National estimates presented in USFA’s Topical Fire Report Series (Volume 16) are based on 2011-2013 NFIRS data, structure fire loss estimates from 2011-2013 NFPA’s annual surveys, and 2011-2013 USFA’s building fire loss estimates."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 14,
+          "bbox": [
+            0.082,
+            0.705,
+            0.498,
+            0.812
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Overall estimates of the fire problem come from NFPA’s annual Survey of Fire Departments for U.S. Fire Experience."
+            },
+            {
+              "type": "text",
+              "content": "6",
+              "styles": [
+                "superscript"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " As previously noted, this survey produces national-level summary estimates on fire loss statistics (the total numbers of reported fires, fire deaths, fire injuries and direct dollar loss) as well as summary estimates"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 15,
+          "bbox": [
+            0.531,
+            0.598,
+            0.944,
+            0.705
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "of fires and losses by major incident types (i.e., structure, vehicle, outside and other). The summary estimates by major incident type are further broken down to the next tier (e.g., residential structures, highway vehicles and the like). The raw NFPA survey data are not available to the public, USFA or various other national fire data analysts."
+            }
+          ],
+          "continues_prev": true
+        },
+        {
+          "type": "text",
+          "index": 16,
+          "bbox": [
+            0.531,
+            0.713,
+            0.935,
+            0.802
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "All nationally based estimates on subsets of fire data are derived by scaling up the raw NFIRS data. These estimates are based on a method of apportioning the NFPA estimates for total fires and structure, vehicle, outside and other fires."
+            },
+            {
+              "type": "text",
+              "content": "7",
+              "styles": [
+                "superscript"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " Generally, these national estimates are"
+            }
+          ]
+        },
+        {
+          "type": "page_footnote",
+          "index": 17,
+          "bbox": [
+            0.082,
+            0.826,
+            0.923,
+            0.846
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Fires are rounded to the nearest 100, deaths to the nearest five, injuries to the nearest 25, and dollar loss to the nearest $100 million."
+            }
+          ]
+        },
+        {
+          "type": "page_footnote",
+          "index": 18,
+          "bbox": [
+            0.083,
+            0.848,
+            0.923,
+            0.869
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "5 Fires are rounded to the nearest 100, deaths to the nearest five, injuries to the nearest 25, and dollar loss to the nearest $100 million."
+            }
+          ]
+        },
+        {
+          "type": "page_footnote",
+          "index": 19,
+          "bbox": [
+            0.082,
+            0.871,
+            0.892,
+            0.905
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "For detailed information regarding NFPA’s survey methodology, see NFPA’s report “Fire Loss in the United States During 2013,” September 2014, http://www.nfpa.org/~/media/Files/Research/NFPA%20reports/Overall%20Fire%20Statistics/osfireloss.pdf."
+            }
+          ]
+        },
+        {
+          "type": "page_footnote",
+          "index": 20,
+          "bbox": [
+            0.081,
+            0.908,
+            0.921,
+            0.941
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "The foundation of computing national estimates is based on “The National Estimates Approach to U.S. Fire Statistics” by Hall, J. and Harwood, B., http://www.nfpa.org/~/media/6906FADB2CE149488FB5103F4A750A05.ashx."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 4,
+      "blocks": [
+        {
+          "type": "header",
+          "index": 0,
+          "bbox": [
+            0.085,
+            0.038,
+            0.806,
+            0.055
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Data Sources and National Estimates Methodology Overview for the U.S. Fire Administration’s Topical Fire Report Series"
+            }
+          ]
+        },
+        {
+          "type": "page_number",
+          "index": 1,
+          "bbox": [
+            0.9,
+            0.039,
+            0.945,
+            0.055
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Page 3"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.082,
+            0.076,
+            0.488,
+            0.165
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "derived by computing a percentage of fires, deaths, injuries or dollar loss in a particular NFIRS category and multiplying it by the corresponding total estimate from the NFPA annual survey."
+            },
+            {
+              "type": "text",
+              "content": "8",
+              "styles": [
+                "superscript"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " This methodology is the accepted practice of national fire data analysts."
+            }
+          ],
+          "continues_prev": true
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.082,
+            0.172,
+            0.496,
+            0.381
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "One problem with this approach is that the proportions of fires and fire losses differ between the large NFIRS dataset and the NFPA survey sample."
+            },
+            {
+              "type": "text",
+              "content": "9",
+              "styles": [
+                "superscript"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " Nonetheless, to be consistent with approaches being used by other fire data analysts, the NFPA estimates of fires, deaths, injuries and dollar loss are used as a starting point. The details of the fire problem below this level are based on proportions from NFIRS. Because the proportions of fires and fire losses differ between NFIRS and the NFPA estimates, from time to time, this approach leads to inconsistencies. These inconsistencies will remain until all estimates can be derived from NFIRS data alone."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.082,
+            0.389,
+            0.497,
+            0.53
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Ideally, one would like to have all of the data come from one consistent data source — NFIRS. One of the critical pieces of data necessary to do so is missing: the overall population protected by all reporting fire departments. This “residential population protected” is not reported to NFIRS nor is the data easy to come by, especially where a county or other jurisdiction is served by several fire departments that each report their fires independently."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.082,
+            0.537,
+            0.491,
+            0.659
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Other issues — such as full reporting because of reporting deadlines, data access, budgetary considerations and the like — add a layer of complexity to using the NFIRS data to create estimates. Nonetheless, with such a large wealth of fire incident data, the USFA believes it is possible to harness the NFIRS data to produce national estimates of the U.S. fire problem."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.53,
+            0.076,
+            0.946,
+            0.234
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Through the years, a number of ad hoc studies have been undertaken to identify NFIRS nonresponse bias, none of which have identified major reporting issues. Most of the NFIRS data exhibit stability from one year to the next, without radical changes. Results based on the full dataset are generally similar to those based on part of the data, another indication of data reliability. In short, the NFIRS data is a very large and reasonably stable dataset that is used as input to develop national estimates."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 7,
+          "bbox": [
+            0.531,
+            0.241,
+            0.933,
+            0.277
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Structures Versus Buildings in the National Fire Incident Reporting System"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.531,
+            0.285,
+            0.936,
+            0.426
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "NFIRS allows for the differentiation between buildings and nonbuildings. In NFIRS, a structure is a built object and can include nonbuildings, such as platforms, tents, connective structures (e.g., bridges, fences), telephone poles and various other structures, in addition to buildings. Analyses of 2011-2013 NFIRS structure fire data show that, by and large, the majority (96 percent) of structure fires occur in buildings."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.53,
+            0.433,
+            0.946,
+            0.644
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "The distinction between buildings and nonbuildings is particularly important when determining the effectiveness of nonbehavior-based fire safety mechanisms, such as smoke alarms and residential sprinklers. These important components of early fire detection apply to buildings and not necessarily to these other types of structures. To facilitate analysis of these components and to acknowledge that prevention efforts generally are centered on buildings, USFA separates buildings from the rest of the structures. For these reasons, USFA focuses on producing building fire and loss estimates separately for residential and nonresidential buildings."
+            }
+          ]
+        },
+        {
+          "type": "page_footnote",
+          "index": 10,
+          "bbox": [
+            0.082,
+            0.675,
+            0.942,
+            0.721
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "The NFPA summary estimates are used for the overall U.S. fire losses; fire losses from structure, vehicle, outside and other fires; and as the basis for USFA’s estimates of residential and nonresidential building fires and losses. The alternative approach for these summary numbers is to use the relative percentage of fires (or other loss measures) from NFIRS and scale up (multiply by) the NFPA estimate of total fires."
+            }
+          ]
+        },
+        {
+          "type": "page_footnote",
+          "index": 11,
+          "bbox": [
+            0.081,
+            0.724,
+            0.925,
+            0.77
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "For additional information regarding the differences in proportions of fires and losses between NFIRS data and the NFPA survey, see the section titled Differences Between NFIRS Data and NFPA Survey Data in USFA’s “Data Sources and Methodology Documentation,” March 2014, http://www.usfa.fema.gov/downloads/pdf/statistics/data_sources_methodology.pdf."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 5,
+      "blocks": [
+        {
+          "type": "header",
+          "index": 0,
+          "bbox": [
+            0.085,
+            0.038,
+            0.806,
+            0.056
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Data Sources and National Estimates Methodology Overview for the U.S. Fire Administration’s Topical Fire Report Series"
+            }
+          ]
+        },
+        {
+          "type": "page_number",
+          "index": 1,
+          "bbox": [
+            0.9,
+            0.039,
+            0.945,
+            0.056
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Page 4"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 2,
+          "bbox": [
+            0.084,
+            0.076,
+            0.266,
+            0.095
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Residential Buildings"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.083,
+            0.104,
+            0.858,
+            0.121
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Table 3 shows the raw numbers of residential building fires and losses reported to NFIRS from 2011 to 2013."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "index": 5,
+          "bbox": [
+            0.086,
+            0.153,
+            0.941,
+            0.265
+          ],
+          "content": [
+            {
+              "type": "table_caption",
+              "index": 4,
+              "bbox": [
+                0.149,
+                0.129,
+                0.876,
+                0.15
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Table 3. Residential Building Fires and Losses Reported to NFIRS (2011-2013)"
+                }
+              ]
+            },
+            {
+              "type": "table_body",
+              "index": 5,
+              "bbox": [
+                0.086,
+                0.153,
+                0.941,
+                0.265
+              ],
+              "image_path": "images/page_5_table_5.jpg",
+              "content": "<table><tbody><tr><td>Year</td><td>Residential Building Fires</td><td>Residential Building Fire Deaths</td><td>Residential Building Fire Injuries</td><td>Residential Building Fire Dollar Loss (in millions)</td></tr><tr><td>2011</td><td>270,164</td><td>1,459</td><td>7,990</td><td>$3,994</td></tr><tr><td>2012</td><td>248,666</td><td>1,388</td><td>7,191</td><td>$3,833</td></tr><tr><td>2013</td><td>259,283</td><td>1,397</td><td>6,844</td><td>$4,243</td></tr></tbody></table>"
+            },
+            {
+              "type": "table_footnote",
+              "index": 6,
+              "bbox": [
+                0.085,
+                0.267,
+                0.229,
+                0.28
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Source: USFA, 2011-2013 NFIRS."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.083,
+            0.29,
+            0.486,
+            0.344
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Table 4 shows the raw numbers of residential structure fires and losses reported to NFIRS from 2011 to 2013. On average from 2011 to 2013, 97 percent of residential"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.53,
+            0.29,
+            0.935,
+            0.344
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "structure fires, 98 percent of associated deaths, 98 percent of injuries, and 97 percent of dollar losses reported to NFIRS occurred in residential buildings."
+            }
+          ],
+          "continues_prev": true
+        },
+        {
+          "type": "table",
+          "index": 10,
+          "bbox": [
+            0.086,
+            0.375,
+            0.941,
+            0.488
+          ],
+          "content": [
+            {
+              "type": "table_caption",
+              "index": 9,
+              "bbox": [
+                0.145,
+                0.351,
+                0.881,
+                0.371
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Table 4. Residential Structure Fires and Losses Reported to NFIRS (2011-2013)"
+                }
+              ]
+            },
+            {
+              "type": "table_body",
+              "index": 10,
+              "bbox": [
+                0.086,
+                0.375,
+                0.941,
+                0.488
+              ],
+              "image_path": "images/page_5_table_10.jpg",
+              "content": "<table><tbody><tr><td>Year</td><td>Residential Structure Fires</td><td>Residential Structure Fire Deaths</td><td>Residential Structure Fire Injuries</td><td>Residential Structure Fire Dollar Loss (in millions)</td></tr><tr><td>2011</td><td>286,103</td><td>1,519</td><td>8,254</td><td>$4,236</td></tr><tr><td>2012</td><td>253,333</td><td>1,400</td><td>7,259</td><td>$3,885</td></tr><tr><td>2013</td><td>263,853</td><td>1,411</td><td>6,911</td><td>$4,300</td></tr></tbody></table>"
+            },
+            {
+              "type": "table_footnote",
+              "index": 11,
+              "bbox": [
+                0.085,
+                0.49,
+                0.229,
+                0.503
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Source: USFA, 2011-2013 NFIRS."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 12,
+          "bbox": [
+            0.084,
+            0.513,
+            0.294,
+            0.531
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Nonresidential Buildings"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 13,
+          "bbox": [
+            0.083,
+            0.541,
+            0.886,
+            0.559
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Table 5 shows the raw numbers of nonresidential building fires and losses reported to NFIRS from 2011 to 2013."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "index": 15,
+          "bbox": [
+            0.086,
+            0.591,
+            0.942,
+            0.703
+          ],
+          "content": [
+            {
+              "type": "table_caption",
+              "index": 14,
+              "bbox": [
+                0.132,
+                0.566,
+                0.894,
+                0.587
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Table 5. Nonresidential Building Fires and Losses Reported to NFIRS (2011-2013)"
+                }
+              ]
+            },
+            {
+              "type": "table_body",
+              "index": 15,
+              "bbox": [
+                0.086,
+                0.591,
+                0.942,
+                0.703
+              ],
+              "image_path": "images/page_5_table_15.jpg",
+              "content": "<table><tbody><tr><td>Year</td><td>Nonresidential Building Fires</td><td>Nonresidential Building Fire Deaths</td><td>Nonresidential Building Fire Injuries</td><td>Nonresidential Building Fire Dollar Loss (in millions)</td></tr><tr><td>2011</td><td>67,885</td><td>83</td><td>702</td><td>$1,856</td></tr><tr><td>2012</td><td>64,926</td><td>53</td><td>608</td><td>$1,859</td></tr><tr><td>2013</td><td>66,592</td><td>65</td><td>576</td><td>$2,114</td></tr></tbody></table>"
+            },
+            {
+              "type": "table_footnote",
+              "index": 16,
+              "bbox": [
+                0.085,
+                0.705,
+                0.229,
+                0.718
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Source: USFA, 2011-2013 NFIRS."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 17,
+          "bbox": [
+            0.083,
+            0.728,
+            0.485,
+            0.782
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Table 6 shows the raw numbers of nonresidential structure fires and losses reported to NFIRS from 2011 to 2013. On average, about 91 percent of nonresidential"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 18,
+          "bbox": [
+            0.531,
+            0.727,
+            0.936,
+            0.782
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "structure fires, 92 percent of deaths, 92 percent of injuries, and 95 percent of dollar losses reported to NFIRS from 2011 to 2013 occurred in nonresidential buildings."
+            }
+          ],
+          "continues_prev": true
+        },
+        {
+          "type": "table",
+          "index": 20,
+          "bbox": [
+            0.086,
+            0.813,
+            0.941,
+            0.925
+          ],
+          "content": [
+            {
+              "type": "table_caption",
+              "index": 19,
+              "bbox": [
+                0.127,
+                0.789,
+                0.899,
+                0.809
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Table 6. Nonresidential Structure Fires and Losses Reported to NFIRS (2011-2013)"
+                }
+              ]
+            },
+            {
+              "type": "table_body",
+              "index": 20,
+              "bbox": [
+                0.086,
+                0.813,
+                0.941,
+                0.925
+              ],
+              "image_path": "images/page_5_table_20.jpg",
+              "content": "<table><tbody><tr><td>Year</td><td>Nonresidential Structure Fires</td><td>Nonresidential Structure Fire Deaths</td><td>Nonresidential Structure Fire Injuries</td><td>Nonresidential Structure Fire Dollar Loss (in millions)</td></tr><tr><td>2011</td><td>78,323</td><td>94</td><td>810</td><td>$2,011</td></tr><tr><td>2012</td><td>69,611</td><td>54</td><td>634</td><td>$1,939</td></tr><tr><td>2013</td><td>71,450</td><td>70</td><td>611</td><td>$2,197</td></tr></tbody></table>"
+            },
+            {
+              "type": "table_footnote",
+              "index": 21,
+              "bbox": [
+                0.085,
+                0.927,
+                0.229,
+                0.94
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Source: USFA, 2011-2013 NFIRS."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 6,
+      "blocks": [
+        {
+          "type": "header",
+          "index": 0,
+          "bbox": [
+            0.085,
+            0.038,
+            0.806,
+            0.056
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Data Sources and National Estimates Methodology Overview for the U.S. Fire Administration’s Topical Fire Report Series"
+            }
+          ]
+        },
+        {
+          "type": "page_number",
+          "index": 1,
+          "bbox": [
+            0.9,
+            0.039,
+            0.944,
+            0.055
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Page 5"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 2,
+          "bbox": [
+            0.083,
+            0.076,
+            0.486,
+            0.095
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "National Estimates of Building Fires and Losses"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.082,
+            0.104,
+            0.491,
+            0.176
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Based on the raw numbers of building fires and structure fires reported to NFIRS along with the NFPA survey estimates of structure fires, USFA developed a methodology for computing national estimates of residential"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.53,
+            0.076,
+            0.944,
+            0.183
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "and nonresidential building fires and losses."
+            },
+            {
+              "type": "text",
+              "content": "10",
+              "styles": [
+                "superscript"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " USFA uses these national building fire estimates in the Topical Fire Report Series, Fire Estimate Summary Series, and various other fire data reports."
+            },
+            {
+              "type": "text",
+              "content": "11",
+              "styles": [
+                "superscript"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " Tables 7 and 8 present USFA’s national estimates of fires and losses for residential and nonresidential buildings, respectively."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "index": 6,
+          "bbox": [
+            0.086,
+            0.214,
+            0.941,
+            0.342
+          ],
+          "content": [
+            {
+              "type": "table_caption",
+              "index": 5,
+              "bbox": [
+                0.105,
+                0.19,
+                0.921,
+                0.21
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Table 7. USFA’s National Estimates of Residential Building Fires and Losses (2011-2013)"
+                }
+              ]
+            },
+            {
+              "type": "table_body",
+              "index": 6,
+              "bbox": [
+                0.086,
+                0.214,
+                0.941,
+                0.342
+              ],
+              "image_path": "images/page_6_table_6.jpg",
+              "content": "<table><tbody><tr><td></td><td></td><td></td><td></td><td>Residential Building</td></tr><tr><td>Year</td><td>Residential Building Fires</td><td>Residential Building Fire Deaths</td><td>Residential Building Fire Injuries</td><td>Fire Dollar Loss - Adjusted to 2013 Dollars (in millions)</td></tr><tr><td>2011</td><td>364,500</td><td>2,450</td><td>13,900</td><td>$6,889</td></tr><tr><td>2012</td><td>374,000</td><td>2,385</td><td>13,050</td><td>$7,207</td></tr><tr><td>2013</td><td>380,300</td><td>2,755</td><td>12,450</td><td>$6,876</td></tr></tbody></table>"
+            },
+            {
+              "type": "table_footnote",
+              "index": 7,
+              "bbox": [
+                0.085,
+                0.344,
+                0.335,
+                0.357
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Source: USFA, Fire Estimate Summary Series (2004-2013)."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "index": 9,
+          "bbox": [
+            0.086,
+            0.39,
+            0.941,
+            0.517
+          ],
+          "content": [
+            {
+              "type": "table_caption",
+              "index": 8,
+              "bbox": [
+                0.087,
+                0.365,
+                0.939,
+                0.385
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Table 8. USFA’s National Estimates of Nonresidential Building Fires and Losses (2011-2013)"
+                }
+              ]
+            },
+            {
+              "type": "table_body",
+              "index": 9,
+              "bbox": [
+                0.086,
+                0.39,
+                0.941,
+                0.517
+              ],
+              "image_path": "images/page_6_table_9.jpg",
+              "content": "<table><tbody><tr><td></td><td></td><td></td><td></td><td>Nonresidential Building</td></tr><tr><td>Year</td><td>Nonresidential Building Fires</td><td>Nonresidential Building Fire Deaths</td><td>Nonresidential Building Fire Injuries</td><td>Fire Dollar Loss - Adjusted to 2013 Dollars (in millions)</td></tr><tr><td>2011</td><td>85,400</td><td>80</td><td>1,100</td><td>$2,523</td></tr><tr><td>2012</td><td>92,800</td><td>65</td><td>1,450</td><td>$2,508</td></tr><tr><td>2013</td><td>93,700</td><td>65</td><td>1,425</td><td>$2,461</td></tr></tbody></table>"
+            },
+            {
+              "type": "table_footnote",
+              "index": 10,
+              "bbox": [
+                0.084,
+                0.519,
+                0.335,
+                0.532
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Source: USFA, Fire Estimate Summary Series (2004-2013)."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 11,
+          "bbox": [
+            0.082,
+            0.546,
+            0.491,
+            0.605
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "National Fire Incident Reporting System Data Used in U.S. Fire Administration Analyses"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.082,
+            0.614,
+            0.489,
+            0.704
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Although NFIRS contains hundreds of data elements, only a few are used in producing USFA’s topical reports. Most of these elements are required to be completed for each fire incident type. For small, "
+            },
+            {
+              "type": "text",
+              "content": "confined",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " fires (i.e., Incident Types 113-118); outside rubbish fires with no"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 13,
+          "bbox": [
+            0.531,
+            0.549,
+            0.92,
+            0.603
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "value (i.e., Incident Types 150-155); and other unclassified fires, however, certain data elements are not required to be completed."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 14,
+          "bbox": [
+            0.531,
+            0.61,
+            0.944,
+            0.682
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "A complete list of NFIRS data elements is documented in the “NFIRS Complete Reference Guide.”"
+            },
+            {
+              "type": "text",
+              "content": "12",
+              "styles": [
+                "superscript"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " Table 9 identifies the NFIRS data elements that are used most often in fire data analyses in the topical reports produced by USFA."
+            }
+          ]
+        },
+        {
+          "type": "page_footnote",
+          "index": 15,
+          "bbox": [
+            0.082,
+            0.717,
+            0.924,
+            0.763
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "USFA’s methodology for computing national estimates of residential and nonresidential building fires and losses is detailed in USFA’s “National Estimates Methodology for Building Fires and Losses,” August 2012, http://www.usfa.fema.gov/downloads/pdf/statistics/national_estimate_methodology.pdf."
+            }
+          ]
+        },
+        {
+          "type": "page_footnote",
+          "index": 16,
+          "bbox": [
+            0.082,
+            0.767,
+            0.935,
+            0.814
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "11 USFA’s Fire Estimate Summary Series as well as 2003-2013 national estimates of residential and nonresidential building fires and losses are published at http://www.usfa.fema.gov/data/statistics/. USFA’s Topical Fire Report Series and various other fire data reports are available at http://www.usfa.fema.gov/data/statistics/reports.html."
+            }
+          ]
+        },
+        {
+          "type": "page_footnote",
+          "index": 17,
+          "bbox": [
+            0.082,
+            0.817,
+            0.884,
+            0.85
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "12 “NFIRS Complete Reference Guide,” USFA, January 2015, http://www.usfa.fema.gov/downloads/pdf/nfirs/NFIRS_Complete_Reference_Guide_2015.pdf."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 7,
+      "blocks": [
+        {
+          "type": "header",
+          "index": 0,
+          "bbox": [
+            0.085,
+            0.038,
+            0.806,
+            0.055
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Data Sources and National Estimates Methodology Overview for the U.S. Fire Administration’s Topical Fire Report Series"
+            }
+          ]
+        },
+        {
+          "type": "page_number",
+          "index": 1,
+          "bbox": [
+            0.9,
+            0.039,
+            0.945,
+            0.055
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Page 6"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "index": 3,
+          "bbox": [
+            0.085,
+            0.1,
+            0.943,
+            0.575
+          ],
+          "content": [
+            {
+              "type": "table_caption",
+              "index": 2,
+              "bbox": [
+                0.263,
+                0.076,
+                0.765,
+                0.096
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Table 9. NFIRS Data Elements Used in USFA Analyses"
+                }
+              ]
+            },
+            {
+              "type": "table_body",
+              "index": 3,
+              "bbox": [
+                0.085,
+                0.1,
+                0.943,
+                0.575
+              ],
+              "image_path": "images/page_7_table_3.jpg",
+              "content": "<table><tr><td>Data Element</td><td>Description</td><td>Required Data Element for all Fires</td></tr><tr><td>Incident Type</td><td>The actual situation found on-scene when emergency personnel arrived.</td><td>Yes</td></tr><tr><td>Property use</td><td>The actual use of the property where the incident occurred, not the overall use of mixed use properties of which the property is a part.</td><td>Yes</td></tr><tr><td>Incident date</td><td>The month, day and year of incident.</td><td>Yes</td></tr><tr><td>Alarm time</td><td>The actual month, day, year and time of day (hour, minute and seconds) when the alarm was received by the fire department.</td><td>Yes</td></tr><tr><td>Death</td><td>A civilian fire death resulting from the incident or occurring during the mitigation of the incident (includes emergency personnel who are not part of the fire department, such as police officers or utility workers).</td><td>Yes</td></tr><tr><td>Injury</td><td>A civilian fire injury resulting from the incident or occurring during the mitigation of the incident (includes emergency personnel who are not part of the fire department, such as police officers or utility workers).</td><td>Yes</td></tr><tr><td>Dollar loss</td><td>The sum of the total property and contents dollar losses.</td><td>Yes</td></tr><tr><td>Fire spread13</td><td>The extent of fire spread in terms of how far the flame damage extended.</td><td>No</td></tr><tr><td>Area of fire origin</td><td>The primary use of the area where the fire started within the property.</td><td>No</td></tr><tr><td>Heat source</td><td>The source of heat that ignited the “item first ignited” to cause the fire.</td><td>No</td></tr><tr><td>Item first ignited</td><td>The use or configuration of the item or material first ignited by the heat source.The item that had sufficient volume or heat intensity to extend to uncontrolled or self-perpetuating fire.</td><td>No</td></tr><tr><td>Factors contributing to ignition</td><td>The contributing factors that allowed the heat source and combustible material to combine to ignite the fire.</td><td>No</td></tr><tr><td>Presence of detectors</td><td>The existence of fire detection equipment within its designed range of the fire.</td><td>No</td></tr><tr><td>Presence of automatic extinguishing system (AES)</td><td>The existence of an AES within the AES&#x27;s designed range of a fire.</td><td>No</td></tr></table>"
+            },
+            {
+              "type": "table_footnote",
+              "index": 4,
+              "bbox": [
+                0.085,
+                0.578,
+                0.362,
+                0.592
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Source: “NFIRS Complete Reference Guide,” USFA, January 2015."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.082,
+            0.601,
+            0.498,
+            0.815
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "In addition to the data elements presented in Table 9, “fire cause” is a data characteristic included in almost every USFA topical report analysis; however, it is not directly collected in NFIRS. It is determined for all structure fires based on an algorithm using cause-related data elements from NFIRS, such as the heat source, item first ignited, cause of ignition, factors contributing to ignition, and equipment involved in ignition to name a few. The causes of fires are often a complex chain of events. To make it easier to grasp the “big picture,” 16 midlevel categories of fire causes, such as heating, cooking and electrical malfunction, are used by USFA to define structure fire causes."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.529,
+            0.601,
+            0.944,
+            0.761
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Structure fires are assigned to one of the 16 midlevel cause groupings using a hierarchy of definitions. A fire is included in the highest category into which it fits on the list. If it does not fit the top category, then the second one is considered, and if not that one, the third and so on. Once a match is found, the cause is assigned, and no further checking of subsequent categories is done in the matrix. If no match is found, the incident is assigned a fire cause of “unknown.”"
+            },
+            {
+              "type": "text",
+              "content": "14",
+              "styles": [
+                "superscript"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "page_footnote",
+          "index": 7,
+          "bbox": [
+            0.082,
+            0.835,
+            0.934,
+            0.91
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "13 Fire spread is not a required data element for all fires. Although not required for confined fires (i.e., Incident Types 113-118), the confined fire Incident Types were designed to reflect small, low-loss fires, typically with a fire spread that is limited to the object of fire origin. In addition, fire spread is only a required element in the fire module when the Structure Type is coded as an enclosed building or fixed portable or mobile structure. Therefore, when analyzing NFIRS building fire data only, fire spread is either required or could be inferred for confined fires, and essentially it contains no missing data values."
+            }
+          ]
+        },
+        {
+          "type": "page_footnote",
+          "index": 8,
+          "bbox": [
+            0.082,
+            0.913,
+            0.912,
+            0.96
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "14 USFA’s detailed structure fire cause methodology and definitions are available in the document “National Fire Incident Reporting System Version 5.0 Fire Data Analysis Guidelines and Issues,” July 2011, http://www.usfa.fema.gov/downloads/pdf/nfirs/nfirs_dataanalysis_guidelines_issues.pdf."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 8,
+      "blocks": [
+        {
+          "type": "header",
+          "index": 0,
+          "bbox": [
+            0.085,
+            0.038,
+            0.806,
+            0.055
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Data Sources and National Estimates Methodology Overview for the U.S. Fire Administration’s Topical Fire Report Series"
+            }
+          ]
+        },
+        {
+          "type": "page_number",
+          "index": 1,
+          "bbox": [
+            0.9,
+            0.039,
+            0.944,
+            0.055
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Page 7"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 2,
+          "bbox": [
+            0.084,
+            0.076,
+            0.442,
+            0.115
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Unknown Data Entries and Missing Values"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.082,
+            0.125,
+            0.495,
+            0.597
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "On a fraction of the incident reports or casualty reports submitted to NFIRS, the desired information for many data elements either is reported as “unknown” or is not reported at all. The total number of unknown entries or missing (i.e., blank or null) values is often larger than some of the important subcategories. For example, 46 percent of fatal fires in residential buildings reported from 2011-2013 do not have sufficient data recorded in NFIRS to determine fire cause. The lack of data, especially for these residential fatal fires, masks the true picture of the fire problem. Many prevention and public education programs use NFIRS data to target at-risk groups or to address critical problems, fire officials use the data in decision-making that affects the allocation of firefighting resources, and consumer groups and litigators use the data to assess product fire incidence. When the unknowns are large, the credibility of the data suffers. In some cases, even after the best attempts by fire investigators, the information is truly unknown. In other cases, the information reported as unknown in the initial NFIRS report is not updated after the fire investigation is completed. Fire departments need to be more aware of the effect of incomplete data reporting and the need to update the initial NFIRS report if additional information is available after investigation. Efforts have been undertaken at the national level to encourage fire departments to close the loop on fires after investigations are completed."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.082,
+            0.603,
+            0.495,
+            0.796
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "In analyses, the unknown and missing data values should not be ignored. The approach taken by USFA in presenting the data is to provide not only the “raw” percentages of each category, but also the “adjusted” percentages, computed using only those incidents for which data were provided. This calculation, in effect, distributes the fires for which the data are unknown in the same proportion as the fires for which the data are known, which may or may not be approximately right. Both the reported data and the adjusted data (if unknowns are present) are plotted on bar charts in USFA reports."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.531,
+            0.076,
+            0.945,
+            0.269
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "The following example illustrates distributing the fires for which the data are unknown using the cause of residential building fires: Cooking was determined as the fire cause for 39.7 percent of reported residential building fires from 2011 to 2013; another 17.2 percent of reported fires had cause unknown. Thus, the percent of fires that had their cause reported was 100 minus 17.2 equals 82.8 percent. With the unknown causes apportioned like the known causes, the adjusted percent of cooking fires in residential buildings can then be computed as 39.7 divided by 82.8 equals 47.9 percent."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.531,
+            0.277,
+            0.946,
+            0.451
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "It is important to note that null and blank values are considered "
+            },
+            {
+              "type": "text",
+              "content": "unreported",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " data and differ in meaning and substance from “unknown” data. In data elements where information is required, a null or blank value may invalidate the record and cause it to be excluded from analyses. In addition, many fire data elements are not required for NFIRS confined fires (i.e., Incident Types 113-118) and, thus, contain missing or null values. Therefore, USFA excludes confined fires from the analyses of these nonrequired data elements for building fires."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.531,
+            0.459,
+            0.945,
+            0.755
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "The following section focuses on data elements where information is required for nonconfined fires (i.e., Incident Types 111 and 120-123); however, the data entries for these elements may contain valid “unknown” values. Tables 10 and 11 show the percentages of unknown data values for NFIRS data elements that are required for only nonconfined residential and nonresidential building fires (i.e., the percentages do not reflect confined fires) with the exception of “fire cause.” Although USFA’s fire cause, as previously discussed, is not a collected NFIRS data element per se but rather assigned based on an algorithm using cause-related data elements from NFIRS, it is included in these tables for ease of presentation. It is important to note that percentages of unknown data values for “fire cause,” unlike the rest of the required data elements for nonconfined fires presented in the tables, reflect "
+            },
+            {
+              "type": "text",
+              "content": "both",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " confined and nonconfined fires."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 9,
+      "blocks": [
+        {
+          "type": "header",
+          "index": 0,
+          "bbox": [
+            0.085,
+            0.038,
+            0.806,
+            0.055
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Data Sources and National Estimates Methodology Overview for the U.S. Fire Administration’s Topical Fire Report Series"
+            }
+          ]
+        },
+        {
+          "type": "page_number",
+          "index": 1,
+          "bbox": [
+            0.9,
+            0.039,
+            0.945,
+            0.055
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Page 8"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "index": 3,
+          "bbox": [
+            0.086,
+            0.118,
+            0.942,
+            0.294
+          ],
+          "content": [
+            {
+              "type": "table_caption",
+              "index": 2,
+              "bbox": [
+                0.102,
+                0.076,
+                0.925,
+                0.115
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Table 10. Percent of Unknown Values by Specific Data Element for Residential Building Fires Reported to NFIRS (2011-2013)"
+                }
+              ]
+            },
+            {
+              "type": "table_body",
+              "index": 3,
+              "bbox": [
+                0.086,
+                0.118,
+                0.942,
+                0.294
+              ],
+              "image_path": "images/page_9_table_3.jpg",
+              "content": "<table><tbody><tr><td>Data Element</td><td>2011 Percent Unknown</td><td>2012 Percent Unknown</td><td>2013 Percent Unknown</td></tr><tr><td>Area of fire origin</td><td>11.8</td><td>13.6</td><td>12.7</td></tr><tr><td>Heat source</td><td>34.7</td><td>39.2</td><td>37.7</td></tr><tr><td>Item first ignited</td><td>35.2</td><td>37.8</td><td>37.1</td></tr><tr><td>Factors contributing to ignition</td><td>26.0</td><td>28.4</td><td>28.4</td></tr><tr><td>Presence of detectors</td><td>30.2</td><td>30.5</td><td>30.0</td></tr><tr><td>Presence of AES</td><td>8.5</td><td>9.0</td><td>8.4</td></tr><tr><td>Fire cause</td><td>18.4</td><td>17.0</td><td>16.1</td></tr></tbody></table>"
+            },
+            {
+              "type": "table_footnote",
+              "index": 4,
+              "bbox": [
+                0.085,
+                0.296,
+                0.152,
+                0.307
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Source: NFIRS."
+                }
+              ]
+            },
+            {
+              "type": "table_footnote",
+              "index": 5,
+              "bbox": [
+                0.085,
+                0.306,
+                0.944,
+                0.329
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Note: For 2012 to 2013, increases in the percentages of unknown values in the heat source and factors contributing to ignition fields from those of 2011 are likely the result of an NFIRS edit change (“NFIRS Version 5.0 Design Documentation,” January 2012, Relational Edit No. 181, Fire Module, Equipment Involved in Ignition, Page 111, http://www.usfa.fema.gov/downloads/pdf/nfirs/NFIRS_Spec_2012.pdf)."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "index": 7,
+          "bbox": [
+            0.086,
+            0.379,
+            0.942,
+            0.555
+          ],
+          "content": [
+            {
+              "type": "table_caption",
+              "index": 6,
+              "bbox": [
+                0.086,
+                0.338,
+                0.942,
+                0.377
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Table 11. Percent of Unknown Values by Specific Data Element for Nonresidential Building Fires Reported to NFIRS (2011-2013)"
+                }
+              ]
+            },
+            {
+              "type": "table_body",
+              "index": 7,
+              "bbox": [
+                0.086,
+                0.379,
+                0.942,
+                0.555
+              ],
+              "image_path": "images/page_9_table_7.jpg",
+              "content": "<table><tbody><tr><td>Data Element</td><td>2011 Percent Unknown</td><td>2012 Percent Unknown</td><td>2013 Percent Unknown</td></tr><tr><td>Area of fire origin</td><td>16.6</td><td>18.9</td><td>18.3</td></tr><tr><td>Heat source</td><td>40.4</td><td>45.2</td><td>43.3</td></tr><tr><td>Item first ignited</td><td>41.6</td><td>43.9</td><td>43.1</td></tr><tr><td>Factors contributing to ignition</td><td>28.0</td><td>31.2</td><td>30.8</td></tr><tr><td>Presence of detectors</td><td>20.2</td><td>20.0</td><td>19.4</td></tr><tr><td>Presence of AES</td><td>9.9</td><td>10.5</td><td>10.2</td></tr><tr><td>Fire cause</td><td>37.0</td><td>35.9</td><td>35.2</td></tr></tbody></table>"
+            },
+            {
+              "type": "table_footnote",
+              "index": 8,
+              "bbox": [
+                0.085,
+                0.557,
+                0.152,
+                0.569
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Source: NFIRS."
+                }
+              ]
+            },
+            {
+              "type": "table_footnote",
+              "index": 9,
+              "bbox": [
+                0.084,
+                0.567,
+                0.945,
+                0.591
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Note: For 2012 to 2013, increases in the percentages of unknown values in the heat source and factors contributing to ignition fields from those of 2011 are likely the result of an NFIRS edit change (“NFIRS Version 5.0 Design Documentation,” January 2012, Relational Edit No. 181, Fire Module, Equipment Involved in Ignition, Page 111, http://www.usfa.fema.gov/downloads/pdf/nfirs/NFIRS_Spec_2012.pdf)."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 10,
+          "bbox": [
+            0.084,
+            0.606,
+            0.359,
+            0.625
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Incomplete Loss Reporting"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.082,
+            0.634,
+            0.494,
+            0.844
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "As troublesome as the fact that insufficient data for the various NFIRS data elements can mask the true picture of the fire problem and impact the credibility of the data, equally challenging is the apparent nonreporting of injuries and property loss associated with many fire incidents. For example, there are many reported fires where the flame spread indicates damage but property loss is not reported. It is notoriously difficult to estimate dollar loss, but an approximation is more useful than leaving the data element blank. Analysts need to be aware that this apparent lack of loss data affects the understanding of those fires that cause substantial loss."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 12,
+          "bbox": [
+            0.083,
+            0.857,
+            0.342,
+            0.877
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Identifying Large Outliers"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 13,
+          "bbox": [
+            0.082,
+            0.885,
+            0.485,
+            0.956
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "If the incident record clearly contains outliers, it is generally recommended to exclude the record from the analysis. Before excluding such records, however, it is suggested that a quick Internet search be conducted to"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 14,
+          "bbox": [
+            0.53,
+            0.606,
+            0.944,
+            0.676
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "see if some unusual fire did occur. Additionally, if time permits, following up with the fire department that submitted the incident record may be the best method to use for data verification."
+            }
+          ],
+          "continues_prev": true
+        },
+        {
+          "type": "paragraph_title",
+          "index": 15,
+          "bbox": [
+            0.531,
+            0.69,
+            0.94,
+            0.729
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "National Fire Incident Reporting System Analytic Resources"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 16,
+          "bbox": [
+            0.53,
+            0.738,
+            0.942,
+            0.86
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Several resources are available that provide more detailed documentation on using the NFIRS system and NFIRS data. The “National Fire Incident Reporting System Complete Reference Guide” provides both instructions for reporting data to NFIRS and an understanding of the data elements collected by the system. It also serves as a reference for coding the data."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 17,
+          "bbox": [
+            0.529,
+            0.868,
+            0.944,
+            0.956
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "The document “National Fire Incident Reporting System Version 5.0 Fire Data Analysis Guidelines and Issues” discusses analytic considerations and methods of analyzing fire incident data using the NFIRS data. Topics include the NFIRS 5.0 data structure, general quality assurance"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 10,
+      "blocks": [
+        {
+          "type": "header",
+          "index": 0,
+          "bbox": [
+            0.085,
+            0.039,
+            0.806,
+            0.055
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Data Sources and National Estimates Methodology Overview for the U.S. Fire Administration’s Topical Fire Report Series"
+            }
+          ]
+        },
+        {
+          "type": "page_number",
+          "index": 1,
+          "bbox": [
+            0.9,
+            0.039,
+            0.945,
+            0.055
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Page 9"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.082,
+            0.077,
+            0.496,
+            0.251
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "issues, and definitions and parameters of common fire analyses (e.g., residential building fires or casualties), including the methodology for determining structure fire causes. The methods, techniques and considerations discussed are those used by USFA analysts, and they do not necessarily reflect methods, techniques and considerations used by fire data analysts from other agencies and organizations. NFIRS data partners may (and do) employ their own methods for analyzing the data and may make differing assumptions when encountering data issues."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.082,
+            0.258,
+            0.494,
+            0.346
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "“The National Estimates Approach to U.S. Fire Statistics” is the original methodology for creating estimates of the U.S. fire problem using the NFPA’s annual Survey of Fire Departments for U.S. Fire Experience and the NFIRS data. The authors present a detailed consensus procedure"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.53,
+            0.076,
+            0.942,
+            0.198
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "for such calculations and the supporting rationale. “National Estimates Methodology for Building Fires and Losses” is the USFA’s application of the national estimates approach to building fires and fire losses. It details USFA’s current fire data estimation methodology for all building (i.e., residential and nonresidential) fires and associated losses."
+            }
+          ],
+          "continues_prev": true
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.53,
+            0.206,
+            0.938,
+            0.33
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "USFA’s “Data Sources and Methodology Documentation” provides an in-depth discussion of the data sources and the methodologies used to incorporate these data into fire analyses. Lastly, the “Fire Data Analysis Handbook” is a resource for those unfamiliar with basic data analysis techniques and their applicability to fire data-based analyses."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 6,
+          "bbox": [
+            0.084,
+            0.359,
+            0.228,
+            0.378
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Resource List"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "ref_text",
+          "index": 7,
+          "bbox": [
+            0.086,
+            0.389,
+            0.898,
+            0.424
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "“Data Sources and Methodology Documentation,” USFA, March 2014, http://www.usfa.fema.gov/downloads/pdf/statistics/data_sources_methodology.pdf."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 8,
+          "bbox": [
+            0.086,
+            0.433,
+            0.894,
+            0.468
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "“Fire Data Analysis Handbook,” Second Edition, USFA, January 2004, http://www.usfa.fema.gov/downloads/pdf/publications/fa-266.pdf."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 9,
+          "bbox": [
+            0.086,
+            0.477,
+            0.901,
+            0.512
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Hall, J. and Harwood, B., “The National Estimates Approach to U.S. Fire Statistics,” Fire Technology, Vol. 25, No. 2 (1989), 99-113, http://www.nfpa.org/~/media/6906FADB2CE149488FB5103F4A750A05.ashx."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 10,
+          "bbox": [
+            0.086,
+            0.521,
+            0.889,
+            0.556
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "“National Estimates Methodology for Building Fires and Losses,” USFA, August 2012, http://www.usfa.fema.gov/downloads/pdf/statistics/national_estimate_methodology.pdf."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 11,
+          "bbox": [
+            0.086,
+            0.565,
+            0.935,
+            0.6
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "“National Fire Incident Reporting System Version 5.0 Fire Data Analysis Guidelines and Issues,” USFA, July 2011, http:// www.usfa.fema.gov/downloads/pdf/nfirs/nfirs_data_analysis_guidelines_issues.pdf."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 12,
+          "bbox": [
+            0.086,
+            0.609,
+            0.903,
+            0.645
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "“NFIRS Complete Reference Guide,” USFA, January 2015, http://www.usfa.fema.gov/downloads/pdf/nfirs/NFIRSComplete_Reference_Guide_2015.pdf."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "is_full_document": true,
+  "schema": "docvortex.middle",
+  "schema_version": "2.0"
+}

@@ -1,0 +1,271 @@
+{
+  "pages": [
+    {
+      "page_idx": 0,
+      "blocks": [
+        {
+          "type": "header",
+          "bbox": [
+            0.125,
+            0.046,
+            0.368,
+            0.11
+          ],
+          "content": "\\+ American Red Cross"
+        },
+        {
+          "type": "header",
+          "bbox": [
+            0.644,
+            0.028,
+            0.87,
+            0.113
+          ],
+          "content": "HOME FIRES America's Biggest Disaster Threat"
+        },
+        {
+          "type": "doc_title",
+          "bbox": [
+            0.371,
+            0.128,
+            0.628,
+            0.149
+          ],
+          "level": 1,
+          "content": "HOME HEATING FIRES"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.114,
+            0.165,
+            0.21,
+            0.183
+          ],
+          "level": 2,
+          "content": "Fast Facts"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.112,
+            0.198,
+            0.491,
+            0.231
+          ],
+          "content": "Heating fires are the second leading cause of home fires.\\*\\*"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.112,
+            0.247,
+            0.478,
+            0.297
+          ],
+          "content": "Fixed and portable space heaters, including wood stoves, are involved in 74 percent of fire-related deaths. \\*\\*"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.112,
+            0.311,
+            0.485,
+            0.377
+          ],
+          "content": "Nearly half of American families use alternative heating sources such as space heaters, fireplaces, or wood/coal stoves to stay warm.\\*"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.112,
+            0.392,
+            0.491,
+            0.473
+          ],
+          "content": "Each year over 200 people die from carbon monoxide produced by fuel burning appliances in the home including furnaces, ranges, water heaters and room heaters.\\*\\*\\*"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.508,
+            0.197,
+            0.862,
+            0.247
+          ],
+          "content": "The number of home fires the American Red Cross has responded to has risen 10% since 2000.\\*"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.508,
+            0.262,
+            0.866,
+            0.312
+          ],
+          "content": "Only 26 percent of families have actually developed and practiced a home fire escape plan.\\*"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.508,
+            0.327,
+            0.87,
+            0.378
+          ],
+          "content": "Eighty percent of Americans don’t realize that home fires are the single most common disaster across the nation."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.508,
+            0.392,
+            0.869,
+            0.441
+          ],
+          "content": "Having a working smoke alarm reduces one’s chances of dying in a fire by nearly half.\\*\\*"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.114,
+            0.504,
+            0.256,
+            0.522
+          ],
+          "level": 2,
+          "content": "Prevention Tips"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.112,
+            0.535,
+            0.844,
+            0.57
+          ],
+          "content": "9 Keep all potential sources of fuel like paper, clothing, bedding or rugs at least three feet away from space heaters, stoves, or fireplaces."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.113,
+            0.584,
+            0.881,
+            0.633
+          ],
+          "content": "9 Portable heaters and fireplaces should never be left unattended. Turn off space heaters and make sure any embers in the fireplace are extinguished before going to bed or leaving home."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.113,
+            0.647,
+            0.881,
+            0.698
+          ],
+          "content": "9 If you must use a space heater, place it on a level, hard and nonflammable surface (such as ceramic tile floor), not on rugs or carpets or near bedding or drapes. Keep children and pets away from space heaters."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.112,
+            0.711,
+            0.856,
+            0.745
+          ],
+          "content": "9 When buying a space heater, look for models that shut off automatically if the heater falls over as another safety measure."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.113,
+            0.76,
+            0.584,
+            0.778
+          ],
+          "content": "9 Never use a cooking range or oven to heat your home."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.113,
+            0.791,
+            0.882,
+            0.826
+          ],
+          "content": "9 Keep fire in your fireplace by using a glass or metal fire screen large enough to catch sparks and rolling logs."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.113,
+            0.839,
+            0.854,
+            0.874
+          ],
+          "content": "9 Have wood and coal stoves, fireplaces, chimneys, and furnaces professionally inspected and cleaned once a year."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.113,
+            0.887,
+            0.838,
+            0.905
+          ],
+          "content": "9 Visit [www.redcross.org/homefires](http://www.redcross.org/homefires) for more information on how to prevent heating fires."
+        },
+        {
+          "type": "footer",
+          "bbox": [
+            0.114,
+            0.93,
+            0.789,
+            0.96
+          ],
+          "content": "Sources: American Red Cross,\\* U.S. Fire Administration,\\*\\* and the US Consumer Product Safety Commission.\\*\\*\\*"
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "file_suffix": "pdf",
+    "producer": {
+      "name": "mineru",
+      "version": "4.4.3"
+    },
+    "document": {
+      "title": "Microsoft Word - FINAL Heating Tip Sheet 10.1.07.doc",
+      "authors": [
+        "Information Services"
+      ],
+      "languages": [
+        "EN-US"
+      ],
+      "created_at": "2007-10-03T10:30:42-04:00",
+      "modified_at": "2007-10-03T10:31:51-04:00",
+      "creator_application": "Acrobat PDFMaker 7.0.7 for Word",
+      "producer_application": "Acrobat Distiller 7.0.5 (Windows)",
+      "page_count": 1,
+      "page_count_kind": "physical"
+    }
+  },
+  "extensions": {
+    "mineru": {
+      "tier": "standard",
+      "parse_mode": "txt"
+    },
+    "docvortex_layout": {
+      "version": 1,
+      "pages": [
+        {
+          "page_idx": 0,
+          "width_pt": 612,
+          "height_pt": 792
+        }
+      ]
+    }
+  },
+  "is_full_document": true
+}

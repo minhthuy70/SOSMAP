@@ -1,0 +1,576 @@
+{
+  "metadata": {
+    "file_suffix": "pdf",
+    "producer": {
+      "name": "mineru",
+      "version": "4.4.3"
+    },
+    "document": {
+      "created_at": "2015-11-10T14:53:58+03:00",
+      "modified_at": "2015-11-10T14:55:31+03:00",
+      "producer_application": "ABBYY FineReader 12",
+      "page_count": 2,
+      "page_count_kind": "physical"
+    }
+  },
+  "extensions": {
+    "mineru": {
+      "tier": "standard",
+      "parse_mode": "ocr"
+    },
+    "docvortex_layout": {
+      "version": 1,
+      "pages": [
+        {
+          "page_idx": 0,
+          "width_pt": 596,
+          "height_pt": 649
+        },
+        {
+          "page_idx": 1,
+          "width_pt": 596,
+          "height_pt": 698
+        }
+      ]
+    }
+  },
+  "pages": [
+    {
+      "page_idx": 0,
+      "blocks": [
+        {
+          "type": "paragraph_title",
+          "index": 0,
+          "bbox": [
+            0.069,
+            0.029,
+            0.206,
+            0.049
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Injury prevention"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.068,
+            0.047,
+            0.339,
+            0.069
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Public health approaches to improved road safety"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.066,
+            0.082,
+            0.461,
+            0.13
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Australia. Local Public Health Units can play a role in applying the strategies of the “new public health” to help improve road safety in their areas."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.066,
+            0.129,
+            0.461,
+            0.207
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "In New South Wales (NSW), motor vehicle fatalities are the single most common cause of death in males and females until the middle decades of life, while serious injury reduction has rightly been identified as a public health priority at both national and state levels."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.067,
+            0.206,
+            0.463,
+            0.269
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Attempts at road injury reduction have tended to follow traditional approaches including engineering solutions (better roads, safer cars) and enforcement (speed limits, compulsory seat belt wearing and random breath testing)."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.067,
+            0.268,
+            0.463,
+            0.393
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "These approaches have undoubtedly been successful. Total road deaths in NSW have fallen from a peak of 1 400 in the late 1970s to fewer than 800 in 1991, at a time when the number of registered vehicles and total kilometres travelled have been steadily rising. However, the potential for improvement using traditional approaches may now be decreasing, and new strategies will be required if the gains are to be maintained."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 6,
+          "bbox": [
+            0.069,
+            0.422,
+            0.247,
+            0.442
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Road Safety 2000 and Beyond"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.067,
+            0.445,
+            0.463,
+            0.557
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "The approaches proposed in the Ottawa Charter-on Health Promotion "
+            },
+            {
+              "type": "equation_inline",
+              "content": "^{1}"
+            },
+            {
+              "type": "text",
+              "content": " are well accepted in public health circles. The Road Safety Bureau of the NSW Roads and Traffic Authority (RTA) has been influenced by such approaches. In its recently published Road Safety 2000 — the Strategic Plan for Road Safety in NSW 1990s and Beyond, it proposes 4 key strategies:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.068,
+            0.558,
+            0.428,
+            0.577
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "● involving the whole community in road safety;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.069,
+            0.593,
+            0.463,
+            0.626
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- making road safety a major priority in all transport and land use decisions;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.069,
+            0.628,
+            0.464,
+            0.691
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- continuing to educate all road users, and to improve roads and traffic systems, vehicle safety systems, emergency response times and the treatment of casualties; and"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.069,
+            0.694,
+            0.463,
+            0.728
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- coordinating the efforts of organizations working in public health, transport and related fields."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.068,
+            0.744,
+            0.465,
+            0.887
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "To give a local focus to these initiatives, the RTA has sponsored a number of community-based road safety support groups around NSW. The Illawarra Road Safety Group (IRSG) is one of these. It was established 2 years ago and comprises representatives of the RTA, Police Department, Department of School Education, Catholic Education Office, University of Wollongong, Consumers Transport Council, Healthy Cities Illawarra, the Illawarra Public Health Unit, and other institutions."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 13,
+          "bbox": [
+            0.478,
+            0.028,
+            0.704,
+            0.049
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Prévention des traumatismes"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 14,
+          "bbox": [
+            0.477,
+            0.048,
+            0.859,
+            0.069
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Amélioration de la sécurité routière par des mesures de santé publique"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 15,
+          "bbox": [
+            0.476,
+            0.082,
+            0.923,
+            0.13
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Australie. Les services locaux de santé publique peuvent jouer un rôle dans l'application des stratégies de la «nouvelle santé publique» en vue d'améliorer la sécurité routière dans leurs régions respectives."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 16,
+          "bbox": [
+            0.476,
+            0.129,
+            0.924,
+            0.207
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "En Nouvelle-Galles du Sud, les accidents mortels impliquant un véhicule à moteur sont la cause la plus courante de décès chez les hommes et les femmes jusqu'à l'âge mûr; on considère à juste titre que la réduction des traumatismes graves est une priorité de santé publique tant au niveau national qu'à celui des Etats."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 17,
+          "bbox": [
+            0.476,
+            0.206,
+            0.924,
+            0.284
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Les efforts pour réduire les accidents de la route ont généralement tendance à s'appuyer sur les méthodes classiques, avec notamment des solutions en rapport avec l'équipement (routes meilleures, voitures plus sûres) et des mesures coercitives telles que limitation de vitesse, port obligatoire de la ceinture de sécurité, et alcotest."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 18,
+          "bbox": [
+            0.476,
+            0.282,
+            0.925,
+            0.41
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Ces méthodes sont incontestablement efficaces. Le nombre total de décès par accidents de la route en Nouvelle-Galles du Sud est passé du chiffre record de 1 400 vers la fin des années 70 à moins de 800 en 1991, alors que le nombre de véhicules immatriculés et que le total des kilomètres parcourus augmentent régulièrement. Toutefois, les possibilités d'amélioration par les méthodes classiques risquent de s'amenuiser, et il va falloir trouver de nouvelles stratégies si l'on veut préserver l'acquis."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 19,
+          "bbox": [
+            0.479,
+            0.422,
+            0.657,
+            0.442
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Road Safety 2000 and Beyond"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 20,
+          "bbox": [
+            0.476,
+            0.445,
+            0.925,
+            0.542
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Les méthodes proposées par la Charte d'Ottawa sur la Promotion de la Santé "
+            },
+            {
+              "type": "equation_inline",
+              "content": "^{1}"
+            },
+            {
+              "type": "text",
+              "content": " sont bien acceptées dans les milieux de la santé publique. Le Road Safety Bureau of the NSW Roads and Traffic Authority (RTA) s'en est inspiré. Dans son Road Safety 2000 — the Strategic Plan for Road Safety in NSW 1990s and Beyond récemment publié, il propose 4 stratégies de base:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 21,
+          "bbox": [
+            0.479,
+            0.558,
+            0.924,
+            0.592
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- faire participer la communauté tout entière à la sécurité routière;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 22,
+          "bbox": [
+            0.479,
+            0.593,
+            0.925,
+            0.627
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- faire de la sécurité routière une priorité majeure dans les décisions concernant les transports et l'aménagement du territoire;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 23,
+          "bbox": [
+            0.479,
+            0.629,
+            0.925,
+            0.693
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- poursuivre les efforts entrepris pour l'éducation de l'ensemble des usagers de la route, ainsi que pour l'amélioration des routes, de la signalisation, de la sécurité des véhicules, des délais d'intervention d'urgence et de la prise en charge des victimes;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 24,
+          "bbox": [
+            0.479,
+            0.695,
+            0.925,
+            0.743
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- coordonner les efforts des organismes travaillant dans le domaine de la santé publique, des transports et secteurs connexes."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 25,
+          "bbox": [
+            0.478,
+            0.745,
+            0.926,
+            0.887
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Pour concrétiser ces initiatives au niveau local, le RTA a parrainé un certain nombre de groupes communautaires pour la sécurité routière en Nouvelle-Galles du Sud, notamment l'Illawarra Road Safety Group (IRSG). Ce groupe a été créé il y a 2 ans et compte des représentants du RTA, de la Police, du ministère de l'éducation nationale, du Catholic Education Office, de l'université de Wollongong, du Consumers Transport Council, du Healthy Cities Illawarra, du service de santé publique du district d'Illawarra, et d'autres institutions."
+            }
+          ]
+        },
+        {
+          "type": "page_footnote",
+          "index": 26,
+          "bbox": [
+            0.069,
+            0.894,
+            0.463,
+            0.923
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "' World Health Organization, Health and Welfare Canada and Canadian Public Health Association, 1986"
+            }
+          ]
+        },
+        {
+          "type": "page_footnote",
+          "index": 27,
+          "bbox": [
+            0.479,
+            0.894,
+            0.925,
+            0.924
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "¹ Organisation mondiale de la Santé, Santé et Bien-être Canada et Association canadienne de santé publique, 1986."
+            }
+          ]
+        },
+        {
+          "type": "page_number",
+          "index": 28,
+          "bbox": [
+            0.464,
+            0.939,
+            0.482,
+            0.953
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "60"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 1,
+      "blocks": [
+        {
+          "type": "header",
+          "index": 0,
+          "bbox": [
+            0.167,
+            0.046,
+            0.776,
+            0.061
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "WEEKLY EPIDEMIOLOGICAL RECORD, No. 9, 26 FEBRUARY 1993. • RELEVE EPIDEMIOLOGIQUE HERDOMADAIRE, N° 9, 26 FÉVRIER 1993"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "index": 1,
+          "bbox": [
+            0.057,
+            0.068,
+            0.923,
+            0.992
+          ],
+          "content": [
+            {
+              "type": "table_body",
+              "index": 1,
+              "bbox": [
+                0.057,
+                0.068,
+                0.923,
+                0.992
+              ],
+              "image_path": "images/page_1_table_1.jpg",
+              "content": "<table><tr><td>The benefits of such intersectoral work have been demonstrated in a recent successful campaign involving the media and local schools, focusing on high non-seat belt wearing rates among primary school children. Following this essentially “top down” approach, there was an improvement in rear seat belt wearing among the target group from less than 35% to more than 90%.However, in order to involve the whole community in road safety issues, and to determine their perceived priorities, a more “bottom up” approach was necessary and the group organized a one-day hotline: Road Safety — Have Your Say.The media carried stories, news items and a limited amount of paid advertising supporting the initiative. Five incoming telephone lines were staffed by members of the participating organizations and more than 280 calls were taken, covering-400 individual road safety issues. The offer of one year&#x27;s free vehicle registration from the RTA for the best road safety idea may have acted as an incentive to this high participation rate.More than two-thirds of the calls related to specific local hazards and black spots, while the remainder concentrated on more general ideas for improving road safety.The IRSG decided to award 2 prizes — one for the best general idea (portable “rumble strips” to give motorists physical warning of temporary hazards such as road crashes, or road works) and one for a specific local problem (a solution to a particularly hazardous merge on a fog-prone section of road).From the phone-in, several concerns such as the proper use of roundabouts, and pedestrian safety, were identified as future areas for collaborative action.ConclusionsFor many health issues, responsibility is shared between a number of other organizations, while identification, participation and support by the local community are essential if longer-term results are sought. Community consultation and needs analysis are recognized in the health promotion literature as an essential component of enlisting this support. Taking a joint role in the recent road safety phone-in is believed to have had a range of advantages for the Illawarra Public Health Unit:it has raised the profile of the Unit and promoted links with the media;it has strengthened working relationships with other governmental and nongovernmental organizations; andthe community response has identified a number of areas where future collaborative work is likely to bring results in terms of improved road safety.Such an approach is commended to other Public Health Units as a way of putting into practice the concepts of the Ottawa Charter and of ensuring the broad-based support essential to improved road safety.(Based on: New South Wales Public Health Bulletin, Volume 3, No. 11, November 1992; New South Wales Health Department.)</td><td>L&#x27;intérêt de ce travail intersectoriel a été mis en évidence par le succès d&#x27;une campagne récente impliquant les médias et les établissements scolaires locaux, qui visait à attirer l&#x27;attention sur le pourcentage élevé d&#x27;écoliers du primaire qui ne portent pas la ceinture de sécurité. A la suite de cette campagne, essentiellement dirigée du sommet vers la base, le pourcentage des personnes du groupe cible portant la ceinture de sécurité arrière s&#x27;est amélioré, passant de 35% à plus de 90%.Toutefois, afin de s&#x27;attirer le concours de la communauté tout entière en matière de sécurité routière et de déterminer ce qu&#x27;elle perçoit comme des priorités, il a fallu donner davantage la parole à la base et le groupe a organisé une opération «ligne ouverte» d&#x27;une journée, avec pour thème: Road Safety — Have Your Say (Sécurité routière — exprimez-vous).Les médias ont rapporté des faits divers, diffusé des histoires et un certain nombre de spots publicitaires payants pour financer l&#x27;initiative. Cinq lignes téléphoniques avaient été mobilisées pour receivevoir les appels que prenaient des membres des organisations participantes; il y a eu plus de 280 appels; environ 400 questions de sécurité routière ont été abordées. Le RTA a offert une année de gratuité de la vignette à la personne proposant la meilleure idée de sécurité routière, ce qui explique peut-être ce taux élevé de participation.Plus des deux tiers des appels concernaient certains points noirs de la circulation et dangers locaux; pour le reste, il s&#x27;agissait d&#x27;idées plus générales pour l&#x27;amélioration de la sécurité routière.L&#x27;IRSG a décidé d&#x27;accorder 2 prix — l&#x27;un pour récompenser la meilleure idée générale (système de rainurage portatif pour matérialiser un danger temporaire — accidents de la route, ou travaux) et l&#x27;autre pour récompenser la solution à un problème local spécifique, à savoir un rétrécissement de la chaussée — route à 2 ou 3 voies, passant à une voie — particulièrement dangereux sur une portion de route où les brouillards sont fréquents.Cette opération «ligne ouverte» a permis de soulever plusieurs points, tels que l&#x27;utilisation correcte des sens giratoires et la sécurité des piétons, qui donneront lieu à une action concertée.ConclusionsPlusieurs organismes ont chacun leur part de compétence dans les questions intéressant la santé; mais il est essentiel, pour obtenir des résultats durables, que la communauté reconnaisse elle-même les problèmes, qu&#x27;elle participe et qu&#x27;elle apporte son concours.Dans la littérature sur la promotion de la santé, il est reconnu que la consultation de la communauté et l&#x27;analyse de ses besoins sont déterminants pour s&#x27;assurer son soutien. La récente opération «ligne ouverte» en faveur de la sécurité routière semble avoir eu plusieurs retombées positives pour le service de santé publique du district d&#x27;Illawarra:elle a amélioré l&#x27;image de marque du service et renforcé ses liens avec les médias;elle a consolidé les relations de travail avec les autres organismes publics et les milieux associatifs;la réaction de la communauté a permis d&#x27;identifier un certain nombre de domaines pouvant donner lieu à une action concertée qui améliorera probablement la sécurité routière.Ce genre de formule est conseillé aux autres services de santé publique comme moyen de mettre en pratique les idées de la Charte d&#x27;Ottawa et de s&#x27;assurer un large concours, condition essentielle pour améliorer la sécurité routière.(D&#x27;après: New South Wales Public Health Bulletin, Volume 3, No. 11, novembre 1992; New South Wales Health Department.)</td></tr></table>"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "is_full_document": true,
+  "schema": "docvortex.middle",
+  "schema_version": "2.0"
+}

@@ -1,0 +1,4370 @@
+{
+  "metadata": {
+    "file_suffix": "pdf",
+    "producer": {
+      "name": "mineru",
+      "version": "4.4.3"
+    },
+    "document": {
+      "title": "National Estimates Methodology for Building Fires and Losses",
+      "authors": [
+        "U.S. Fire Administration"
+      ],
+      "languages": [
+        "en"
+      ],
+      "created_at": "2012-09-26T11:20:51-04:00",
+      "modified_at": "2012-09-27T10:43:46-04:00",
+      "page_count": 18,
+      "page_count_kind": "physical"
+    }
+  },
+  "extensions": {
+    "mineru": {
+      "tier": "standard",
+      "parse_mode": "txt"
+    },
+    "docvortex_layout": {
+      "version": 1,
+      "pages": [
+        {
+          "page_idx": 0,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 1,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 2,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 3,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 4,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 5,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 6,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 7,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 8,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 9,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 10,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 11,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 12,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 13,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 14,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 15,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 16,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 17,
+          "width_pt": 612,
+          "height_pt": 792
+        }
+      ]
+    }
+  },
+  "pages": [
+    {
+      "page_idx": 0,
+      "blocks": [
+        {
+          "type": "header",
+          "index": 0,
+          "bbox": [
+            0.083,
+            0.041,
+            0.703,
+            0.07
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "U.S. Fire Administration/National Fire Data Center"
+            }
+          ]
+        },
+        {
+          "type": "header",
+          "index": 1,
+          "bbox": [
+            0.083,
+            0.092,
+            0.883,
+            0.264
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "National Estimates Methodology for Building Fires and Losses"
+            }
+          ]
+        },
+        {
+          "type": "header",
+          "index": 2,
+          "bbox": [
+            0.082,
+            0.286,
+            0.211,
+            0.313
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "August 2012"
+            }
+          ]
+        },
+        {
+          "type": "header",
+          "index": 3,
+          "bbox": [
+            0.085,
+            0.374,
+            0.175,
+            0.443
+          ],
+          "content": []
+        },
+        {
+          "type": "chart",
+          "index": 4,
+          "bbox": [
+            0.001,
+            0.495,
+            0.999,
+            1.0
+          ],
+          "content": [
+            {
+              "type": "chart_body",
+              "index": 4,
+              "bbox": [
+                0.001,
+                0.495,
+                0.999,
+                1.0
+              ],
+              "image_path": "images/page_0_chart_4.jpg",
+              "content": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 1,
+      "blocks": [
+        {
+          "type": "header",
+          "index": 0,
+          "bbox": [
+            0.365,
+            0.064,
+            0.604,
+            0.085
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "This page was intentionally left blank."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 2,
+      "blocks": [
+        {
+          "type": "image",
+          "index": 0,
+          "bbox": [
+            0.352,
+            0.532,
+            0.506,
+            0.572
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 0,
+              "bbox": [
+                0.352,
+                0.532,
+                0.506,
+                0.572
+              ],
+              "image_path": "images/page_2_image_0.jpg",
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 1,
+          "bbox": [
+            0.347,
+            0.286,
+            0.682,
+            0.352
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "U.S. Fire Administration Mission Statement"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.232,
+            0.399,
+            0.798,
+            0.495
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "We provide National leadership to foster a solid foundation for our fire and emergency services stakeholders in prevention, preparedness, and response."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 3,
+          "bbox": [
+            0.251,
+            0.515,
+            0.342,
+            0.585
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 3,
+              "bbox": [
+                0.251,
+                0.515,
+                0.342,
+                0.585
+              ],
+              "image_path": "images/page_2_image_3.jpg",
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 4,
+          "bbox": [
+            0.676,
+            0.495,
+            0.765,
+            0.59
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 4,
+              "bbox": [
+                0.676,
+                0.495,
+                0.765,
+                0.59
+              ],
+              "image_path": "images/page_2_image_4.jpg",
+              "content": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 3,
+      "blocks": [
+        {
+          "type": "header",
+          "index": 0,
+          "bbox": [
+            0.365,
+            0.064,
+            0.604,
+            0.085
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "This page was intentionally left blank."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 4,
+      "blocks": [
+        {
+          "type": "paragraph_title",
+          "index": 0,
+          "bbox": [
+            0.083,
+            0.066,
+            0.318,
+            0.091
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Table of Contents"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "index",
+          "index": 1,
+          "bbox": [
+            0.084,
+            0.081,
+            0.946,
+            0.48
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Table of Contents"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Introduction ............1"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "National Estimates Overview ............1"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Structures Versus Buildings ............2"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "National Building Fire and Loss Estimates ............2"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Residential Buildings ............4"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "National Residential Building Fire and Loss Estimates ............4"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "National Residential Building Fire and Loss Estimates by Major Property Use ............5"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "National Residential Building Fire and Loss Estimates by Fire Cause ............6"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "National Estimates of Major Residential Building Property Use Categories by Cause ............7"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Nonresidential Buildings ............7"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "National Nonresidential Building Fire and Loss Estimates ............7"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "National Nonresidential Building Fire and Loss Estimates by Major Property Use ............9"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "National Nonresidential Building Fire and Loss Estimates by Fire Cause ............10"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "National Estimates of Major Nonresidential Building Property Use Categories by Cause ............11"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Attachment: Consumer Price Index (CPI) Conversion Table............12"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 5,
+      "blocks": [
+        {
+          "type": "text",
+          "index": 0,
+          "bbox": [
+            0.365,
+            0.064,
+            0.604,
+            0.085
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "This page was intentionally left blank."
+            }
+          ]
+        },
+        {
+          "type": "footer",
+          "index": 1,
+          "bbox": [
+            0.35,
+            0.94,
+            0.916,
+            0.959
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "U.S. Fire Administration National Estimates Methodology for Building Fires and Losses"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 6,
+      "blocks": [
+        {
+          "type": "paragraph_title",
+          "index": 0,
+          "bbox": [
+            0.084,
+            0.065,
+            0.25,
+            0.088
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Introduction"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.082,
+            0.1,
+            0.938,
+            0.155
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "This documentation details the U.S. Fire Administration’s (USFA’s) current fire data estimation methodology for all building (i.e., residential and nonresidential) fires and associated losses. The documentation consists of three sections:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.082,
+            0.166,
+            0.944,
+            0.239
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "An overview of national estimates that defines what national estimates are; describes the overall approach and methodology used to derive them; and summarizes the basic issues with this current, accepted approach. This national estimates methodology serves as the basis for the computation of USFA’s building fire estimates."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.082,
+            0.25,
+            0.917,
+            0.305
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "A discussion of what is meant by “buildings” versus “structures” and the implications these classifications have on deriving estimates of the fire problem that are meaningful to the public and prevention efforts."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.082,
+            0.316,
+            0.944,
+            0.391
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "A step-by-step methodology which describes how USFA computes national estimates of building fires and associated losses using data from USFA’s National Fire Incident Reporting System (NFIRS) and estimates from the National Fire Protection Association’s (NFPA’s) annual Survey of Fire Departments for U.S. Fire Experience. Formulas for each type of estimate, 32 in all, are given."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.082,
+            0.4,
+            0.934,
+            0.456
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "The methodology outlined is a critical component of the USFA’s analysis of the United States fire problem. USFA uses the national building fire estimates in the Fire Estimate Summary Series, Topical Fire Report Series, and various other fire data reports."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 6,
+          "bbox": [
+            0.083,
+            0.468,
+            0.461,
+            0.491
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "National Estimates Overview"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.081,
+            0.503,
+            0.945,
+            0.706
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "National estimates are estimates of the numbers of fire losses (fires, deaths, injuries, dollar loss) associated with a subset of the fire data. High level summary national estimates of the numbers for fires, deaths, injuries, and dollar loss are based on NFPA’s annual Survey of Fire Departments for U.S. Fire Experience. With the exception of the NFPA estimates for total fires, structure (i.e., residential and nonresidential) fires, vehicle, outside, and other fires, all other estimates are scaled-up national estimates or percentages, not just the raw totals from NFIRS. Because the NFIRS 5.0 data are not based on a statistically selected sample and do not represent a “complete” census of fire incidents, the raw NFIRS data must be scaled up to national estimates. These estimates are based on a method of apportioning the NFPA estimates for total fires, structure, vehicle, outside, and other fires."
+            },
+            {
+              "type": "text",
+              "content": "1",
+              "styles": [
+                "superscript"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " Generally speaking, the national estimates are derived by computing a percentage of fires, deaths, injuries, or dollar loss in a particular NFIRS category and multiplying it by the corresponding total estimate from the NFPA annual survey."
+            },
+            {
+              "type": "text",
+              "content": "2",
+              "styles": [
+                "superscript"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " This methodology is the accepted practice of national fire data analysts."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.081,
+            0.715,
+            0.948,
+            0.825
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Ideally, one would like to have all of the data come from one consistent data source. Because the “residential population protected” is not reported to NFIRS by many fire departments and the reliability of that data element is suspect in many other cases, especially where a county or other jurisdiction is served by several fire departments that each report their population protected independently, this data element is not used. Instead, extrapolations of the NFIRS sample to national estimates are made using the NFPA survey for the gross totals of fires, deaths, injuries, and dollar loss."
+            }
+          ]
+        },
+        {
+          "type": "page_footnote",
+          "index": 9,
+          "bbox": [
+            0.082,
+            0.848,
+            0.928,
+            0.879
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "1 National estimates are based on “The National Estimates Approach to U.S. Fire Statistics” by Hall and Harwood: http://www.nfpa.org/assets/files/PDF/Research/Nationalestimates.pdf."
+            }
+          ]
+        },
+        {
+          "type": "page_footnote",
+          "index": 10,
+          "bbox": [
+            0.081,
+            0.881,
+            0.916,
+            0.926
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2 The NFPA summary estimates are used for the overall U.S. fire losses; fire losses from structure, vehicle, outside, and other fires; and as the basis for USFA’s estimates of residential and nonresidential building fires. The alternative approach for these summary numbers is to use the relative percentage of fires (or other loss measures) from NFIRS and scale up (multiply by) the NFPA estimate of total fires."
+            }
+          ]
+        },
+        {
+          "type": "page_number",
+          "index": 11,
+          "bbox": [
+            0.932,
+            0.943,
+            0.942,
+            0.955
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 7,
+      "blocks": [
+        {
+          "type": "text",
+          "index": 0,
+          "bbox": [
+            0.052,
+            0.065,
+            0.912,
+            0.176
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "One problem with this approach is that the proportions of fires and fire losses differ between the large NFIRS sample and the NFPA survey sample."
+            },
+            {
+              "type": "text",
+              "content": "3",
+              "styles": [
+                "superscript"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " Nonetheless, to be consistent with approaches being used by other fire data analysts, the NFPA estimates of fires, deaths, injuries, and dollar loss are used as a starting point. The details of the fire problem below this level are based on proportions from NFIRS. Because the proportions of fires and fire losses differ between NFIRS and the NFPA estimates, from time to time, this approach leads to minor inconsistencies. These inconsistencies will remain until all estimates can be derived from NFIRS data alone."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 1,
+          "bbox": [
+            0.052,
+            0.187,
+            0.418,
+            0.211
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Structures Versus Buildings"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.052,
+            0.222,
+            0.902,
+            0.297
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "NFIRS 5.0 allows for the differentiation between buildings and nonbuildings. In NFIRS, a structure is a built object and can include platforms, tents, connective structures (e.g., bridges, fences), telephone poles, and various other structures in addition to buildings. Analyses of NFIRS structure fires show that, by and large, the majority (93 percent) of structure fires occurs in buildings."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.052,
+            0.306,
+            0.899,
+            0.417
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "The distinction between buildings and nonbuildings is particularly important when determining the effectiveness of nonbehavior-based fire safety mechanisms such as smoke alarms and residential sprinklers. These important components of early fire detection apply to buildings and not necessarily to these other types of structures. To facilitate analysis of these components and to acknowledge that prevention efforts generally are centered on buildings, USFA separates buildings from the rest of the structures. For these reasons, USFA focuses on producing building fire and loss estimates."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 4,
+          "bbox": [
+            0.054,
+            0.428,
+            0.6,
+            0.452
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "National Building Fire and Loss Estimates"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.052,
+            0.463,
+            0.899,
+            0.519
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "The following methodology describes how USFA computes national estimates of building fires and associated losses using data from the NFIRS and estimates from the NFPA’s annual Survey of Fire Departments for U.S. Fire Experience."
+            },
+            {
+              "type": "text",
+              "content": "4",
+              "styles": [
+                "superscript"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.054,
+            0.529,
+            0.749,
+            0.549
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "To compute the annual national estimate of building fires,"
+            },
+            {
+              "type": "text",
+              "content": "5",
+              "styles": [
+                "superscript"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " the following formula is used:"
+            }
+          ]
+        },
+        {
+          "type": "equation",
+          "index": 7,
+          "bbox": [
+            0.112,
+            0.558,
+            0.67,
+            0.653
+          ],
+          "image_path": "images/page_7_equation_7.jpg",
+          "content": "\\begin{array}{c} \\text {Formula 1} \\\\ \\hline \\text {National Estimate of Building Fires =} \\\\ \\frac {\\text {NFIRS raw count of building fires}}{\\text {NFIRS raw count of structure fires}} * \\text {NFPA estimate of structure fires} \\end{array}"
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.052,
+            0.666,
+            0.909,
+            0.723
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Formula 1 is modified to compute national estimates of building fire deaths and fire injuries. For example, to compute the national estimate of building fire deaths, replace the term “fires” with “fire deaths” in formula 1. To compute the annual national estimate of building fire deaths and injuries,"
+            },
+            {
+              "type": "text",
+              "content": "6",
+              "styles": [
+                "superscript"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " the following formulas are used:"
+            }
+          ]
+        },
+        {
+          "type": "page_footnote",
+          "index": 9,
+          "bbox": [
+            0.053,
+            0.767,
+            0.911,
+            0.811
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "3 These differences are discussed in Appendix A of USFA’s report: “Fire in the United States (2003–2007) 15th Edition”—http://www.usfa.fema.gov/downloads/pdf/statistics/fa_325.pdf. Better estimates of fire loss measures from NFIRS will not be available until a more robust method of estimation is developed."
+            }
+          ]
+        },
+        {
+          "type": "page_footnote",
+          "index": 10,
+          "bbox": [
+            0.052,
+            0.815,
+            0.889,
+            0.844
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "4 NFPA’s annual survey estimates of the fire problem are available at: http://www.nfpa.org/categoryList.asp?categoryID=951&URL=Research/Fire%20statistics."
+            }
+          ]
+        },
+        {
+          "type": "page_footnote",
+          "index": 11,
+          "bbox": [
+            0.052,
+            0.847,
+            0.907,
+            0.892
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "5 For definitions of NFIRS building fires and NFIRS structure fires, please see the USFA’s National Fire Incident Reporting System Version 5.0 Fire Data Analysis Guidelines and Issues documentation: http://www.usfa.fema.gov/downloads/pdf/publications/nfirs_data_analysis_guidelines_issues.pdf."
+            }
+          ]
+        },
+        {
+          "type": "page_footnote",
+          "index": 12,
+          "bbox": [
+            0.052,
+            0.895,
+            0.895,
+            0.926
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "6 For definitions of NFIRS fire deaths and injuries, please see the USFA’s National Fire Incident Reporting System Version 5.0 Fire Data Analysis Guidelines and Issues documentation: http://www.usfa.fema.gov/downloads/pdf/publications/nfirs_data_analysis_guidelines_issues.pdf."
+            }
+          ]
+        },
+        {
+          "type": "page_number",
+          "index": 13,
+          "bbox": [
+            0.056,
+            0.942,
+            0.069,
+            0.956
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2"
+            }
+          ]
+        },
+        {
+          "type": "footer",
+          "index": 14,
+          "bbox": [
+            0.35,
+            0.941,
+            0.915,
+            0.958
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "U.S. Fire Administration National Estimates Methodology for Building Fires and Losses"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 8,
+      "blocks": [
+        {
+          "type": "paragraph_title",
+          "index": 0,
+          "bbox": [
+            0.46,
+            0.069,
+            0.569,
+            0.089
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Formula 2"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.142,
+            0.101,
+            0.449,
+            0.12
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "National Estimate of Building Fire Deaths =",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.268,
+            0.13,
+            0.757,
+            0.166
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "NFIRS raw count of building fire deaths",
+              "styles": [
+                "underline"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " * NFPA estimate of structure fire deaths NFIRS raw count of structure fire deaths"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 3,
+          "bbox": [
+            0.461,
+            0.19,
+            0.568,
+            0.21
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Formula 3"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.143,
+            0.223,
+            0.454,
+            0.243
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "National Estimate of Building Fire Injuries =",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.268,
+            0.251,
+            0.759,
+            0.289
+          ],
+          "content": [
+            {
+              "type": "equation_inline",
+              "content": "\\frac{\\text{NFIRS raw count of building fire injuries}}{\\text{NFIRS raw count of structure fire injuries}} * \\text{NFPA estimate of structure fire injuries}"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.085,
+            0.302,
+            0.759,
+            0.322
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "The following formula illustrates the computation of building fire dollar-loss estimates:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.461,
+            0.331,
+            0.568,
+            0.35
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Formula 4",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.142,
+            0.362,
+            0.478,
+            0.383
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "National Estimate of Building Fire Dollar Loss =",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.204,
+            0.391,
+            0.818,
+            0.428
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "NFIRS raw summation of building fire $ loss",
+              "styles": [
+                "underline"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " * NFPA estimate of structure fire $ loss * CPI conversion NFIRS raw summation of structure fire $ loss"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.082,
+            0.442,
+            0.942,
+            0.535
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "For USFA’s estimates of building fire dollar loss, USFA adjusts prior year dollar loss for inflation to the current year dollar loss using the Consumer Price Index (CPI) conversion."
+            },
+            {
+              "type": "text",
+              "content": "7",
+              "styles": [
+                "superscript"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " The Bureau of Labor Statistics (BLS) defines the CPI as a measure of the average change over time in the prices paid by urban consumers for a market basket of consumer goods and services."
+            },
+            {
+              "type": "text",
+              "content": "8",
+              "styles": [
+                "superscript"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " The CPI conversion value for the current year data is equal to 1.0. The Attachment at the end of this document includes the CPI conversion table for 1990–2010."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.082,
+            0.544,
+            0.94,
+            0.62
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "For presentation of results, USFA rounds estimates of building fires to the nearest 100 fires. National estimates of fire deaths are rounded to the nearest 5 deaths and fire injuries are rounded to the nearest 25 injuries. National estimates of building fire dollar loss are rounded to the nearest 100,000 dollars. For subsequent calculations using national estimates of building fires, USFA uses unrounded estimates."
+            }
+          ]
+        },
+        {
+          "type": "page_footnote",
+          "index": 12,
+          "bbox": [
+            0.081,
+            0.875,
+            0.938,
+            0.906
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "7 Total fire dollar loss is defined in the USFA’s National Fire Incident Reporting System Version 5.0 Fire Data Analysis Guidelines and Issues documentation: http://www.usfa.fema.gov/downloads/pdf/publications/nfirs_data_analysis_guidelines_issues.pdf."
+            }
+          ]
+        },
+        {
+          "type": "page_footnote",
+          "index": 13,
+          "bbox": [
+            0.082,
+            0.909,
+            0.627,
+            0.926
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "8 U.S. Department of Labor, Bureau of Labor Statistics: http://www.bls.gov/cpi/home.htm."
+            }
+          ]
+        },
+        {
+          "type": "page_number",
+          "index": 14,
+          "bbox": [
+            0.931,
+            0.942,
+            0.944,
+            0.956
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "3"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 9,
+      "blocks": [
+        {
+          "type": "paragraph_title",
+          "index": 0,
+          "bbox": [
+            0.054,
+            0.065,
+            0.274,
+            0.086
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Residential Buildings"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "paragraph_title",
+          "index": 1,
+          "bbox": [
+            0.053,
+            0.11,
+            0.562,
+            0.13
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "National Residential Building Fire and Loss Estimates"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.052,
+            0.135,
+            0.906,
+            0.21
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "The following methodology describes how USFA computes national estimates of residential building fires using data from NFIRS and estimates from the NFPA’s annual survey. In this section, formulas 1–4 are modified to compute national estimates of residential building fires and accompanying losses by adding the term “residential” to each component of the formulas."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.054,
+            0.219,
+            0.834,
+            0.239
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "To compute the annual national estimate of residential building fires,"
+            },
+            {
+              "type": "text",
+              "content": "9",
+              "styles": [
+                "superscript"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " the following formula is used:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.431,
+            0.247,
+            0.539,
+            0.267
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Formula 5",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.113,
+            0.28,
+            0.454,
+            0.3
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "National Estimate of Residential Building Fires =",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.211,
+            0.308,
+            0.754,
+            0.345
+          ],
+          "content": [
+            {
+              "type": "equation_inline",
+              "content": "\\frac{\\text{NFIRS raw count of residential building fires}}{\\text{NFIRS raw count of residential structure fires}} * \\text{NFPA estimate of residential structure fires}"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.054,
+            0.359,
+            0.902,
+            0.395
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "To compute the annual national estimate of residential building fire deaths and injuries, the following formulas are used:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.432,
+            0.406,
+            0.539,
+            0.425
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Formula 6",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.112,
+            0.437,
+            0.497,
+            0.458
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "National Estimate of Residential Building Fire Deaths =",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.175,
+            0.465,
+            0.793,
+            0.503
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "NFIRS raw count of residential building fire deaths",
+              "styles": [
+                "underline"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " * NFPA estimate of residential structure fire deaths NFIRS raw count of residential structure fire deaths"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.432,
+            0.527,
+            0.539,
+            0.547
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Formula 7",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.113,
+            0.56,
+            0.502,
+            0.58
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "National Estimate of Residential Building Fire Injuries =",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 13,
+          "bbox": [
+            0.173,
+            0.587,
+            0.794,
+            0.625
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "NFIRS raw count of residential building fire injuries",
+              "styles": [
+                "underline"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " * NFPA estimate of residential structure fire injuries NFIRS raw count of residential structure fire injuries"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 14,
+          "bbox": [
+            0.055,
+            0.638,
+            0.814,
+            0.658
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "The following formula illustrates the computation of residential building fire dollar-loss estimates:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 15,
+          "bbox": [
+            0.431,
+            0.667,
+            0.539,
+            0.687
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Formula 8",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 16,
+          "bbox": [
+            0.113,
+            0.7,
+            0.526,
+            0.719
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "National Estimate of Residential Building Fire Dollar Loss =",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 17,
+          "bbox": [
+            0.113,
+            0.727,
+            0.856,
+            0.765
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "NFIRS raw summation of residential building fire $ loss",
+              "styles": [
+                "underline"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " * NFPA estimate of residential structure fire $ loss * CPI conversion NFIRS raw summation of residential structure fire $ loss"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 18,
+          "bbox": [
+            0.053,
+            0.779,
+            0.909,
+            0.835
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "USFA rounds estimates of residential building fires to the nearest 100 fires. For residential buildings, national estimates of fire deaths are rounded to the nearest 5 deaths, fire injuries are rounded to the nearest 25 injuries, and fire dollar loss is rounded to the nearest 100,000 dollars."
+            }
+          ]
+        },
+        {
+          "type": "page_footnote",
+          "index": 19,
+          "bbox": [
+            0.052,
+            0.881,
+            0.908,
+            0.926
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "9 For definitions of NFIRS residential building fires and NFIRS residential structure fires, please see the USFA’s National Fire Incident Reporting System Version 5.0 Fire Data Analysis Guidelines and Issues documentation: http://www.usfa.fema.gov/downloads/pdf/publications/nfirs_dataanalysis_guidelines_issues.pdf."
+            }
+          ]
+        },
+        {
+          "type": "page_number",
+          "index": 20,
+          "bbox": [
+            0.056,
+            0.942,
+            0.07,
+            0.955
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "4"
+            }
+          ]
+        },
+        {
+          "type": "footer",
+          "index": 21,
+          "bbox": [
+            0.35,
+            0.94,
+            0.915,
+            0.958
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "U.S. Fire Administration National Estimates Methodology for Building Fires and Losses"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 10,
+      "blocks": [
+        {
+          "type": "paragraph_title",
+          "index": 0,
+          "bbox": [
+            0.083,
+            0.064,
+            0.807,
+            0.085
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "National Residential Building Fire and Loss Estimates by Major Property Use"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.082,
+            0.09,
+            0.942,
+            0.146
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Residential building fire and loss estimates for one- and two-family residences, multifamily residences, and other residences are computed based on the overall residential building fire and loss estimates computed in the previous section."
+            },
+            {
+              "type": "text",
+              "content": "10",
+              "styles": [
+                "superscript"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.084,
+            0.156,
+            0.937,
+            0.175
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "To compute the annual national estimate of one- and two-family building fires, the following formula is used:"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "index": 3,
+          "bbox": [
+            0.084,
+            0.179,
+            0.942,
+            0.819
+          ],
+          "content": [
+            {
+              "type": "table_body",
+              "index": 3,
+              "bbox": [
+                0.084,
+                0.179,
+                0.942,
+                0.819
+              ],
+              "image_path": "images/page_10_table_3.jpg",
+              "content": "<table><tr><td>Formula 9</td></tr><tr><td>National Estimate of One- and Two-Family Residential Building Fires =NFIRS raw count of one- and two-family residential building fires* National estimate of residential building fires</td></tr><tr><td>Note: For consistency, USFA uses the unrounded national estimate of residential building fires in the above formula. This is true for all of the remaining formulas used to compute residential estimates.To compute the annual national estimate of one- and two-family building fire deaths, the following formula is used:</td></tr><tr><td>Formula 10</td></tr><tr><td>National Estimate of One- and Two-Family Residential Building Fire Deaths =NFIRS raw count of one- and two-family residential building fire deaths* National estimate of residential building fire deaths</td></tr><tr><td>Formula 10 can be modified to compute the national estimate of one- and two-family building fire injuries by substituting the term “fire injuries” for “fire deaths” as follows:</td></tr><tr><td>Formula 11</td></tr><tr><td>National Estimate of One- and Two-Family Residential Building Fire Injuries =NFIRS raw count of one- and two-family residential building fire injuries* National estimate of residential building fire injuries</td></tr><tr><td>The following formula illustrates the computation of national one- and two-family building fire dollar-loss estimates:</td></tr><tr><td>Formula 12</td></tr><tr><td>National Estimate of One- and Two-Family Residential Building Fire Dollar Loss =NFIRS raw summation of one-and two-family residential building fire $ loss* National estimate of residential building fire $ loss</td></tr><tr><td>Note: Formula 12 does not require the CPI adjustment since it was already applied in computing the national estimate of residential building fire dollar loss.</td></tr></table>"
+            }
+          ]
+        },
+        {
+          "type": "page_footnote",
+          "index": 4,
+          "bbox": [
+            0.082,
+            0.881,
+            0.933,
+            0.925
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "10 One- and two-family, multifamily, and other residential building fires are defined in the USFA’s National Fire Incident Reporting System Version 5.0 Fire Data Analysis Guidelines and Issues documentation: http://www.usfa.fema.gov/downloads/pdf/publications/nfirs_data_analysis_guidelines_issues.pdf."
+            }
+          ]
+        },
+        {
+          "type": "page_number",
+          "index": 5,
+          "bbox": [
+            0.931,
+            0.942,
+            0.944,
+            0.956
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 11,
+      "blocks": [
+        {
+          "type": "text",
+          "index": 0,
+          "bbox": [
+            0.052,
+            0.065,
+            0.91,
+            0.153
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Formulas 9–12 can also be used to compute the national estimates of multifamily residential building and other residential building fires, deaths, injuries, and dollar loss by substituting the appropriate property use designation for “one- and two-family residential buildings” in the numerator of each formula. USFA rounds estimates of one- and two-family, multifamily, and other residential building fires to the nearest 100 fires. Estimates of deaths are rounded to the nearest 5, injuries to the nearest 25, and dollar loss to the nearest 100,000 dollars."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 1,
+          "bbox": [
+            0.054,
+            0.175,
+            0.691,
+            0.196
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "National Residential Building Fire and Loss Estimates by Fire Cause"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.053,
+            0.2,
+            0.906,
+            0.27
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "As part of USFA’s Fire Estimate Summary Series, estimates of fire causes are computed for residential buildings. USFA’s structure fire cause methodology is used to determine the cause of residential building fires and losses. A detailed description of the structure fire cause methodology can be found at: "
+            },
+            {
+              "type": "hyperlink",
+              "url": "http://www.usfa.fema.gov/fireservice/nfirs/tools/fire_cause_category_matrix.shtm",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "http://www.usfa.fema.gov/fireservice/nfirs/tools/fire_cause_category_matrix.shtm"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": "."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.053,
+            0.28,
+            0.897,
+            0.333
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Based on the structure fire cause methodology, fires are assigned to 1 of 16 mid-level, mutually exclusive categories of fire causes such as heating, cooking, smoking, and playing with a heat source, to name a few. Additionally, there is an unknown cause category for fires whose causes were not reported to NFIRS."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.052,
+            0.342,
+            0.909,
+            0.413
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "In making national estimates, fires with unknown causes should not be ignored. The approach taken by USFA is to compute “adjusted” percentages using only those incidents for which causal data were provided. This calculation, in effect, distributes the fires for which the cause data are unknown in the same proportion as the fires for which the causes are known, which may or may not be approximately right."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.054,
+            0.421,
+            0.882,
+            0.457
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "The following general formula can be used to compute the annual national estimate of residential building fires with a specific fire cause:"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 6,
+          "bbox": [
+            0.424,
+            0.467,
+            0.545,
+            0.486
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Formula 13"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.114,
+            0.499,
+            0.592,
+            0.518
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "National Estimate of Residential Building Fires with Specified Cause =",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.149,
+            0.527,
+            0.818,
+            0.564
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "NFIRS raw count of residential building fires with specified cause",
+              "styles": [
+                "underline"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " * National estimate of residential building fires NFIRS raw count of residential building fires with known cause"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.054,
+            0.577,
+            0.88,
+            0.63
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Formula 13 can be modified to compute the national estimates of residential building fires for each of the cause categories. For example, to determine the national estimate of residential building cooking fires, the formula is modified as shown:"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 10,
+          "bbox": [
+            0.425,
+            0.64,
+            0.546,
+            0.659
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Formula 14"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.113,
+            0.672,
+            0.513,
+            0.691
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "National Estimate of Residential Building Cooking Fires =",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.165,
+            0.7,
+            0.819,
+            0.724
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "NFIRS raw count of residential building cooking fires * National estimate of residential building fires"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 13,
+          "bbox": [
+            0.157,
+            0.719,
+            0.536,
+            0.736
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "NFIRS raw count of residential building fires with known cause"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 14,
+          "bbox": [
+            0.054,
+            0.75,
+            0.913,
+            0.805
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Formula 13 can also be modified to compute national estimates of residential building fire deaths, injuries, and related dollar loss by various fire causes. For example, to determine the national estimate of residential smoking fire deaths, the following formula can be used:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 15,
+          "bbox": [
+            0.425,
+            0.814,
+            0.546,
+            0.833
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Formula 15",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 16,
+          "bbox": [
+            0.113,
+            0.846,
+            0.559,
+            0.865
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "National Estimate of Residential Building Smoking Fire Deaths =",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 17,
+          "bbox": [
+            0.117,
+            0.874,
+            0.849,
+            0.911
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "NFIRS raw count of residential building smoking fire deaths * National estimate of residential building fire deaths NFIRS raw count of residential building fire deaths with known cause"
+            }
+          ]
+        },
+        {
+          "type": "page_number",
+          "index": 18,
+          "bbox": [
+            0.056,
+            0.943,
+            0.069,
+            0.955
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "6"
+            }
+          ]
+        },
+        {
+          "type": "footer",
+          "index": 19,
+          "bbox": [
+            0.351,
+            0.941,
+            0.915,
+            0.958
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "U.S. Fire Administration National Estimates Methodology for Building Fires and Losses"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 12,
+      "blocks": [
+        {
+          "type": "text",
+          "index": 0,
+          "bbox": [
+            0.084,
+            0.064,
+            0.941,
+            0.084
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "To determine the national estimate of residential building heating fire injuries, the following formula can be used:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.454,
+            0.094,
+            0.575,
+            0.113
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Formula 16",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.143,
+            0.125,
+            0.589,
+            0.145
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "National Estimate of Residential Building Heating Fire Injuries =",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.146,
+            0.154,
+            0.879,
+            0.19
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "NFIRS raw count of residential building heating fire injuries * National estimate of residential building fire injuries NFIRS raw count of residential building fire injuries with known cause"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.085,
+            0.204,
+            0.941,
+            0.224
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "The following formula illustrates the computation of national residential building intentional fire dollar-loss estimates:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.455,
+            0.233,
+            0.573,
+            0.252
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Formula 17",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.142,
+            0.265,
+            0.633,
+            0.284
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "National Estimate of Residential Building Intentional Fire Dollar Loss =",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.138,
+            0.293,
+            0.889,
+            0.33
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "NFIRS raw summation of residential building intentional fire $ loss National estimate of residential building fire $ loss * NFIRS raw summation of residential building fire $ loss with known cause"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.084,
+            0.345,
+            0.931,
+            0.382
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Note:",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " Formula 17 does not require the CPI adjustment since it was already applied in computing the national estimate of residential building fire dollar loss."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.083,
+            0.392,
+            0.942,
+            0.43
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "National estimates of residential building fires with a specific cause are rounded to the nearest 100 fires, deaths to the nearest 5, injuries to the nearest 25, and dollar loss to the nearest 100,000 dollars."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 10,
+          "bbox": [
+            0.084,
+            0.453,
+            0.865,
+            0.474
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "National Estimates of Major Residential Building Property Use Categories by Cause"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.082,
+            0.479,
+            0.942,
+            0.535
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Formulas 13–17 can also be customized to compute national estimates of the major residential property use categories for fires, deaths, injuries, and dollar loss by cause. For example, to compute the national estimate of intentional fires in multifamily buildings, use the following formula:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.454,
+            0.544,
+            0.575,
+            0.562
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Formula 18",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 13,
+          "bbox": [
+            0.142,
+            0.575,
+            0.568,
+            0.595
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "National Estimate of Multifamily Building Intentional Fires =",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 14,
+          "bbox": [
+            0.185,
+            0.603,
+            0.844,
+            0.64
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "NFIRS raw count of multifamily building intentional fires * National estimate of multifamily building fires NFIRS raw count of multifamily building fires with known cause"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 15,
+          "bbox": [
+            0.082,
+            0.655,
+            0.942,
+            0.766
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "For national estimates of the major residential property use categories by cause, fires are rounded to the nearest 100 fires, deaths and injuries to the nearest 5, and dollar loss to the nearest 100,000 dollars. National injury estimates computed at this level are rounded to the nearest 5 injuries so that when summing over the cause categories, estimates will be closer to the total rounded estimate for a particular property use category. It is important to note that when computing dollar loss for prior year data, USFA adjusts prior year dollar loss for inflation to the current year dollar loss using the CPI conversion."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 16,
+          "bbox": [
+            0.084,
+            0.789,
+            0.336,
+            0.81
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Nonresidential Buildings"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "paragraph_title",
+          "index": 17,
+          "bbox": [
+            0.083,
+            0.833,
+            0.627,
+            0.854
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "National Nonresidential Building Fire and Loss Estimates"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 18,
+          "bbox": [
+            0.082,
+            0.858,
+            0.93,
+            0.933
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "The following methodology describes how USFA computes national estimates of nonresidential building fires using data from NFIRS and estimates from the NFPA’s annual survey. In this section, formulas 1–4 are modified to compute national estimates of nonresidential building fires and accompanying losses by adding the term “nonresidential” to each component of the formulas."
+            }
+          ]
+        },
+        {
+          "type": "page_number",
+          "index": 19,
+          "bbox": [
+            0.931,
+            0.942,
+            0.944,
+            0.956
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "7"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 13,
+      "blocks": [
+        {
+          "type": "text",
+          "index": 0,
+          "bbox": [
+            0.054,
+            0.064,
+            0.868,
+            0.085
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "To compute the annual national estimate of nonresidential building fires,"
+            },
+            {
+              "type": "text",
+              "content": "11",
+              "styles": [
+                "superscript"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " the following formula is used:"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 1,
+          "bbox": [
+            0.424,
+            0.093,
+            0.545,
+            0.113
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Formula 19"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.113,
+            0.125,
+            0.477,
+            0.145
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "National Estimate of Nonresidential Building Fires =",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.054,
+            0.204,
+            0.874,
+            0.241
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "To compute the annual national estimate of nonresidential building fire deaths and injuries, the following formulas are used:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.425,
+            0.25,
+            0.546,
+            0.271
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Formula 20",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.112,
+            0.282,
+            0.521,
+            0.303
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "National Estimate of Nonresidential Building Fire Deaths =",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.151,
+            0.311,
+            0.82,
+            0.349
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "NFIRS raw count of nonresidential building fire deaths",
+              "styles": [
+                "underline"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " * NFPA estimate of nonresidential structure fire deaths NFIRS raw count of nonresidential structure fire deaths"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.425,
+            0.373,
+            0.546,
+            0.393
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Formula 21",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "footer",
+          "index": 8,
+          "bbox": [
+            0.35,
+            0.94,
+            0.915,
+            0.959
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "U.S. Fire Administration National Estimates Methodology for Building Fires and Losses"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.112,
+            0.404,
+            0.526,
+            0.425
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "National Estimate of Nonresidential Building Fire Injuries =",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.151,
+            0.433,
+            0.816,
+            0.471
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "NFIRS raw count of nonresidential building fire injuries",
+              "styles": [
+                "underline"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " * NFPA estimate of nonresidential structure fire injuries NFIRS raw count of nonresidential structure fire injuries"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.055,
+            0.483,
+            0.844,
+            0.505
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "The following formula illustrates the computation of nonresidential building fire-dollar loss estimates."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.425,
+            0.513,
+            0.546,
+            0.533
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Formula 22",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 13,
+          "bbox": [
+            0.112,
+            0.545,
+            0.549,
+            0.565
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "National Estimate of Nonresidential Building Fire Dollar Loss =",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 14,
+          "bbox": [
+            0.089,
+            0.573,
+            0.878,
+            0.612
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "NFIRS raw summation of nonresidential building fire $ loss * NFPA estimate of nonresidential structure fire $ loss * CPI conversion NFIRS raw summation of nonresidential structure fire $ loss"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 15,
+          "bbox": [
+            0.054,
+            0.627,
+            0.902,
+            0.684
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "For USFA’s estimates of nonresidential building fire dollar loss, USFA adjusts prior year dollar loss for inflation to the current year dollar loss using the CPI conversion. The CPI conversion value for the current year data is equal to 1.0."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 16,
+          "bbox": [
+            0.053,
+            0.693,
+            0.906,
+            0.75
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "USFA rounds national estimates of nonresidential building fires to the nearest 100 fires. National estimates of nonresidential building fire deaths are rounded to the nearest 5 deaths, fire injuries are rounded to the nearest 25 injuries, and dollar loss is rounded to the nearest 100,000 dollars."
+            }
+          ]
+        },
+        {
+          "type": "page_footnote",
+          "index": 17,
+          "bbox": [
+            0.052,
+            0.881,
+            0.911,
+            0.926
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "11 For definitions of NFIRS nonresidential building fires and NFIRS nonresidential structure fires, please see the USFA’s National Fire Incident Reporting System Version 5.0 Fire Data Analysis Guidelines and Issues documentation: http://www.usfa.fema.gov/downloads/pdf/publications/nfirs_data_analysis_guidelines_issues.pdf."
+            }
+          ]
+        },
+        {
+          "type": "page_number",
+          "index": 18,
+          "bbox": [
+            0.056,
+            0.942,
+            0.07,
+            0.956
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "8"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 14,
+      "blocks": [
+        {
+          "type": "paragraph_title",
+          "index": 0,
+          "bbox": [
+            0.082,
+            0.065,
+            0.844,
+            0.086
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "National Nonresidential Building Fire and Loss Estimates by Major Property Use"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.082,
+            0.09,
+            0.941,
+            0.165
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Nonresidential building fire and loss estimates for various property use categories such as assembly, educational, medical facilities, etc., are computed based on the overall nonresidential building fire and loss estimates computed in the previous section."
+            },
+            {
+              "type": "text",
+              "content": "12",
+              "styles": [
+                "superscript"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " For example, the formula for the annual national estimate of assembly building fires is:"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 2,
+          "bbox": [
+            0.454,
+            0.174,
+            0.575,
+            0.192
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Formula 23"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.142,
+            0.205,
+            0.473,
+            0.225
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "National Estimate of Assembly Building Fires =",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.219,
+            0.234,
+            0.808,
+            0.272
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "NFIRS raw count of assembly building fires National estimate of nonresidential building fires* NFIRS raw count of nonresidential building fires"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.083,
+            0.288,
+            0.898,
+            0.325
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Note:",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " For consistency, USFA uses the unrounded national estimate of nonresidential building fires in the above formula. This is true for all remaining formulas in the document as well."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.084,
+            0.335,
+            0.894,
+            0.355
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "To compute the annual national estimate of assembly building fire deaths, the following formula is used:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.454,
+            0.365,
+            0.574,
+            0.384
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Formula 24",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.142,
+            0.396,
+            0.516,
+            0.416
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "National Estimate of Assembly Building Fire Deaths =",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.194,
+            0.425,
+            0.499,
+            0.443
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "NFIRS raw count of assembly building fire deaths"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.183,
+            0.445,
+            0.511,
+            0.462
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "NFIRS raw count of nonresidential building fire deaths"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.513,
+            0.434,
+            0.846,
+            0.453
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "National estimate of nonresidential building fire deaths *"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.084,
+            0.478,
+            0.941,
+            0.516
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Formula 24 can be modified to compute the national estimate of assembly building fire injuries by substituting the term “fire injuries” for “fire deaths” as follows:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 13,
+          "bbox": [
+            0.455,
+            0.526,
+            0.574,
+            0.545
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Formula 25",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 14,
+          "bbox": [
+            0.142,
+            0.557,
+            0.521,
+            0.577
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "National Estimate of Assembly Building Fire Injuries =",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 15,
+          "bbox": [
+            0.179,
+            0.586,
+            0.846,
+            0.625
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "NFIRS raw count of assembly building fire injuries * National estimate of nonresidential building fire injuries NFIRS raw count of nonresidential building fire injuries"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 16,
+          "bbox": [
+            0.085,
+            0.64,
+            0.867,
+            0.66
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "To compute the national estimate of assembly building fire-dollar loss, the following formula is used:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 17,
+          "bbox": [
+            0.455,
+            0.67,
+            0.574,
+            0.688
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Formula 26",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 18,
+          "bbox": [
+            0.143,
+            0.701,
+            0.545,
+            0.72
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "National Estimate of Assembly Building Fire Dollar Loss =",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 19,
+          "bbox": [
+            0.171,
+            0.729,
+            0.855,
+            0.769
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "NFIRS raw summation of assembly building fire $ loss * National estimate of nonresidential building fire $ loss NFIRS raw summation of nonresidential building fire $ loss"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 20,
+          "bbox": [
+            0.083,
+            0.783,
+            0.932,
+            0.821
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Note:",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " Formula 26 does not require the CPI adjustment since it was already applied in computing the national estimate of nonresidential building fire dollar loss."
+            }
+          ]
+        },
+        {
+          "type": "page_number",
+          "index": 21,
+          "bbox": [
+            0.931,
+            0.942,
+            0.944,
+            0.955
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "9"
+            }
+          ]
+        },
+        {
+          "type": "page_footnote",
+          "index": 22,
+          "bbox": [
+            0.081,
+            0.895,
+            0.939,
+            0.926
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "12 Nonresidential building property use categories are defined in the USFA’s National Fire Incident Reporting System Version 5.0 Fire Data Analysis Guidelines and Issues documentation: http://www.usfa.fema.gov/downloads/pdf/publications/nfirs_data_analysis_guidelines_issues.pdf."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 15,
+      "blocks": [
+        {
+          "type": "text",
+          "index": 0,
+          "bbox": [
+            0.052,
+            0.065,
+            0.904,
+            0.157
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Formulas 23–26 can also be used to compute the national estimates of nonresidential building fires, deaths, injuries, and dollar loss for the other property use categories by substituting the appropriate property use designation for “assembly building” in the numerator of each formula. USFA rounds estimates of nonresidential building fires by property use categories to the nearest 100 fires. Estimates of deaths are rounded to the nearest 5, injuries to the nearest 25, and dollar loss to the nearest 100,000 dollars."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.053,
+            0.167,
+            0.871,
+            0.204
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Note:",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " Estimates of fire deaths with < 3 deaths indicate insufficient data are available to compute national level estimates."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 2,
+          "bbox": [
+            0.054,
+            0.228,
+            0.726,
+            0.248
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "National Nonresidential Building Fire and Loss Estimates by Fire Cause"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.053,
+            0.253,
+            0.897,
+            0.328
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "As part of USFA’s Fire Estimate Summary Series, estimates of fire causes are also computed for nonresidential buildings. USFA’s structure fire cause methodology is used to determine the cause of nonresidential building fires and losses. As previously noted, the detailed description of the structure fire cause methodology can be found at: "
+            },
+            {
+              "type": "hyperlink",
+              "url": "http://www.usfa.fema.gov/fireservice/nfirs/tools/fire_cause_category_matrix.shtm",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "http://www.usfa.fema.gov/fireservice/nfirs/tools/fire_cause_category_matrix.shtm"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": "."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.054,
+            0.337,
+            0.911,
+            0.375
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "The following general formula can be used to compute the annual national estimate of nonresidential building fires with a specific fire cause:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.425,
+            0.384,
+            0.544,
+            0.403
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Formula 27",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.114,
+            0.416,
+            0.616,
+            0.435
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "National Estimate of Nonresidential Building Fires with Specified Cause =",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.126,
+            0.445,
+            0.839,
+            0.483
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "NFIRS raw count of nonresidential building fires with specified cause * National estimate of nonresidential building fires NFIRS raw count of nonresidential building fires with known cause"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.054,
+            0.499,
+            0.91,
+            0.554
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Formula 27 can be modified to compute the national estimates of residential building fires for each of the cause categories. For example, to determine the national estimate of nonresidential building cooking fires, the formula is modified as shown:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.425,
+            0.564,
+            0.545,
+            0.582
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Formula 28",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.114,
+            0.596,
+            0.537,
+            0.615
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "National Estimate of Nonresidential Building Cooking Fires =",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.163,
+            0.624,
+            0.505,
+            0.642
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "NFIRS raw count of nonresidential building cooking fires"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.134,
+            0.644,
+            0.534,
+            0.661
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "NFIRS raw count of nonresidential building fires with known cause"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 13,
+          "bbox": [
+            0.539,
+            0.634,
+            0.833,
+            0.651
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "* National estimate of nonresidential building fires"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 14,
+          "bbox": [
+            0.054,
+            0.678,
+            0.91,
+            0.734
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Formula 27 can also be modified to compute national estimates of nonresidential building fire deaths, injuries, and related dollar loss by various fire causes. For example, to determine the national estimate of nonresidential smoking fire deaths, the following formula can be used:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 15,
+          "bbox": [
+            0.425,
+            0.743,
+            0.545,
+            0.762
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Formula 29",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 16,
+          "bbox": [
+            0.113,
+            0.775,
+            0.582,
+            0.794
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "National Estimate of Nonresidential Building Smoking Fire Deaths =",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 17,
+          "bbox": [
+            0.097,
+            0.803,
+            0.87,
+            0.842
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "NFIRS raw count of nonresidential building smoking fire deaths * National estimate of nonresidential building fire deaths NFIRS raw count of nonresidential building fire deaths with known cause"
+            }
+          ]
+        },
+        {
+          "type": "page_number",
+          "index": 18,
+          "bbox": [
+            0.057,
+            0.942,
+            0.078,
+            0.956
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "10"
+            }
+          ]
+        },
+        {
+          "type": "footer",
+          "index": 19,
+          "bbox": [
+            0.351,
+            0.941,
+            0.915,
+            0.958
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "U.S. Fire Administration National Estimates Methodology for Building Fires and Losses"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 16,
+      "blocks": [
+        {
+          "type": "text",
+          "index": 0,
+          "bbox": [
+            0.083,
+            0.065,
+            0.929,
+            0.099
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "To determine the national estimate of nonresidential building heating fire injuries, the following formula can be used:"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 1,
+          "bbox": [
+            0.455,
+            0.11,
+            0.574,
+            0.13
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Formula 30"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.143,
+            0.142,
+            0.612,
+            0.162
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "National Estimate of Nonresidential Building Heating Fire Injuries =",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.125,
+            0.17,
+            0.901,
+            0.21
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "NFIRS raw count of nonresidential building heating fire injuries * National estimate of nonresidential building fire injuries NFIRS raw count of nonresidential building fire injuries with known cause"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.084,
+            0.223,
+            0.921,
+            0.26
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "The following formula illustrates the computation of national nonresidential building intentional fire dollarloss estimates:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.455,
+            0.27,
+            0.575,
+            0.29
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Formula 31",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.143,
+            0.302,
+            0.656,
+            0.321
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "National Estimate of Nonresidential Building Intentional Fire Dollar Loss =",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.132,
+            0.33,
+            0.896,
+            0.37
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "NFIRS raw summation of nonresidential building intentional fire $ loss * National estimate of nonresidential building fire $ loss NFIRS raw summation of nonresidential building fire $ loss with known cause"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.084,
+            0.384,
+            0.931,
+            0.42
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Note:",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " Formula 31 does not require the CPI adjustment since it was already applied in computing the national estimate of nonresidential building fire dollar loss."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.083,
+            0.429,
+            0.918,
+            0.466
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "National estimates of nonresidential building fires with a specific cause are rounded to the nearest 100 fires, deaths to the nearest 5, injuries to the nearest 25, and dollar loss to the nearest 100,000 dollars."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.082,
+            0.475,
+            0.935,
+            0.529
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Note:",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " In USFA’s Fire Estimate Summary Series, deaths and injuries by individual causes are not produced, as small numbers of nonresidential building casualties are reported to NFIRS and a large number of the fires that caused these casualties have insufficient information to determine fire cause."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.084,
+            0.552,
+            0.901,
+            0.573
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "National Estimates of Major Nonresidential Building Property Use Categories by Cause",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.083,
+            0.576,
+            0.942,
+            0.63
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Formulas 27–31 can also be customized to compute national estimates of the major residential property use categories for fires, deaths, injuries, and dollar loss by cause. For example, to compute the national estimate of intentional fires in assembly buildings, use the following formula:"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 13,
+          "bbox": [
+            0.455,
+            0.639,
+            0.575,
+            0.657
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Formula 32"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 14,
+          "bbox": [
+            0.142,
+            0.67,
+            0.55,
+            0.69
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "National Estimate of Assembly Building Intentional Fires =",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 15,
+          "bbox": [
+            0.212,
+            0.698,
+            0.544,
+            0.717
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "NFIRS raw count of assembly building intentional fires"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 16,
+          "bbox": [
+            0.191,
+            0.719,
+            0.565,
+            0.737
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "NFIRS raw count of assembly building fires with known cause"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 17,
+          "bbox": [
+            0.569,
+            0.709,
+            0.836,
+            0.728
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "* National estimate of assembly building fires"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 18,
+          "bbox": [
+            0.082,
+            0.752,
+            0.928,
+            0.824
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "For national estimates of the major nonresidential property use categories by cause, fires are rounded to the nearest 100 fires, deaths and injuries to the nearest 5, and dollar loss to the nearest 100,000 dollars. National injury estimates computed at this level are rounded to the nearest 5 injuries so that when summing over the cause categories, estimates will be closer to the total rounded estimate for a particular property use category."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 19,
+          "bbox": [
+            0.082,
+            0.831,
+            0.94,
+            0.92
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Note:",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " In USFA’s Fire Estimate Summary Series, deaths and injuries by individual causes are not produced as small numbers of nonresidential building casualties are reported to NFIRS and a large number of the fires that caused these casualties have insufficient information to determine fire cause. Additionally, it is important to note that when computing dollar loss for prior year data, USFA adjusts prior year dollar loss for inflation to the current year dollar loss using the CPI conversion."
+            }
+          ]
+        },
+        {
+          "type": "page_number",
+          "index": 20,
+          "bbox": [
+            0.924,
+            0.942,
+            0.943,
+            0.956
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "11"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 17,
+      "blocks": [
+        {
+          "type": "table",
+          "index": 1,
+          "bbox": [
+            0.056,
+            0.101,
+            0.913,
+            0.49
+          ],
+          "content": [
+            {
+              "type": "table_caption",
+              "index": 0,
+              "bbox": [
+                0.055,
+                0.065,
+                0.803,
+                0.089
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Attachment: Consumer Price Index (CPI) Conversion Table"
+                }
+              ]
+            },
+            {
+              "type": "table_body",
+              "index": 1,
+              "bbox": [
+                0.056,
+                0.101,
+                0.913,
+                0.49
+              ],
+              "image_path": "images/page_17_table_1.jpg",
+              "content": "<table><tbody><tr><td><b>Year</b><br>1990</td><td>change</td><td><b>index</b><br>130.7</td><td><b>convert 01</b><br>1.3550</td><td><b>convert 02</b><br>1.3764</td><td><b>convert 03</b><br>1.4078</td><td><b>convert 04</b><br>1.4453</td><td><b>convert 05</b><br>1.4943</td><td><b>convert 06</b><br>1.5425</td><td><b>convert 07</b><br>1.5864</td><td><b>convert 08</b><br>1.6473</td><td><b>convert 09</b><br>1.6414</td><td><b>convert 10</b><br>1.6684</td></tr><tr><td>1991 1992 1993</td><td></td><td>136.2 140.3 144.5</td><td>1.3003 1.2623 1.2256</td><td>1.3209 1.2823 1.2450</td><td>1.3510 1.3115 1.2734</td><td>1.3869 1.3464 1.3073</td><td>1.4339 1.3920 1.3516</td><td>1.4802 1.4369 1.3952</td><td>1.5223 1.4778 1.4349</td><td>1.5808 1.5346 1.4900</td><td>1.5752 1.5291 1.4847</td><td>1.6010 1.5542 1.5090</td></tr><tr><td>1994</td><td>2.6%</td><td>148.2</td><td>1.1950</td><td>1.2139</td><td>1.2416</td><td>1.2746</td><td>1.3178</td><td>1.3603</td><td>1.3991</td><td>1.4528</td><td>1.4476</td><td>1.4714</td></tr><tr><td>1995</td><td>2.8%</td><td>152.4</td><td>1.1621</td><td>1.1804</td><td>1.2073</td><td>1.2395</td><td>1.2815</td><td>1.3228</td><td>1.3605</td><td>1.4127</td><td>1.4077</td><td>1.4308</td></tr><tr><td>1996</td><td>3.0%</td><td>156.9</td><td>1.1287</td><td>1.1466</td><td>1.1727</td><td>1.2040</td><td>1.2447</td><td>1.2849</td><td>1.3215</td><td>1.3722</td><td>1.3673</td><td>1.3898</td></tr><tr><td>1997</td><td>2.3%</td><td>160.5</td><td>1.1034</td><td>1.1209</td><td>1.1464</td><td>1.1769</td><td>1.2168</td><td>1.2561</td><td>1.2919</td><td>1.3415</td><td>1.3367</td><td>1.3586</td></tr><tr><td>1998</td><td>1.6%</td><td>163.0</td><td>1.0865</td><td>1.1037</td><td>1.1288</td><td>1.1589</td><td>1.1982</td><td>1.2368</td><td>1.2720</td><td>1.3209</td><td>1.3162</td><td>1.3378</td></tr><tr><td>1999</td><td>2.2%</td><td>166.6</td><td>1.0630</td><td>1.0798</td><td>1.1044</td><td>1.1339</td><td>1.1723</td><td>1.2101</td><td>1.2445</td><td>1.2923</td><td>1.2877</td><td>1.3089</td></tr><tr><td>2000</td><td>3.4%</td><td>172.2</td><td>1.0285</td><td>1.0447</td><td>1.0685</td><td>1.0970</td><td>1.1341</td><td>1.1707</td><td>1.2041</td><td>1.2503</td><td>1.2459</td><td>1.2663</td></tr><tr><td>2001</td><td>2.8%</td><td>177.1</td><td>1.0000</td><td>1.0158</td><td>1.0390</td><td>1.0666</td><td>1.1028</td><td>1.1383</td><td>1.1708</td><td>1.2157</td><td>1.2114</td><td>1.2313</td></tr><tr><td>2002</td><td>1.6%</td><td>179.9</td><td>0.9844</td><td>1.0000</td><td>1.0228</td><td>1.0500</td><td>1.0856</td><td>1.1206</td><td>1.1525</td><td>1.1968</td><td>1.1925</td><td>1.2121</td></tr><tr><td>2003</td><td>2.3%</td><td>184.0</td><td>0.9625</td><td>0.9777</td><td>1.0000</td><td>1.0266</td><td>1.0614</td><td>1.0957</td><td>1.1269</td><td>1.1701</td><td>1.1660</td><td>1.1851</td></tr><tr><td>2004</td><td>2.7%</td><td>188.9</td><td>0.9375</td><td>0.9524</td><td>0.9741</td><td>1.0000</td><td>1.0339</td><td>1.0672</td><td>1.0976</td><td>1.1398</td><td>1.1357</td><td>1.1543</td></tr><tr><td>2005</td><td>3.4%</td><td>195.3</td><td>0.9068</td><td>0.9211</td><td>0.9421</td><td>0.9672</td><td>1.0000</td><td>1.0323</td><td>1.0617</td><td>1.1024</td><td>1.0985</td><td>1.1165</td></tr><tr><td>2006</td><td>3.2%</td><td>201.6</td><td>0.8785</td><td>0.8924</td><td>0.9127</td><td>0.9370</td><td>0.9688</td><td>1.0000</td><td>1.0285</td><td>1.0680</td><td>1.0642</td><td>1.0816</td></tr><tr><td>2007</td><td>2.8%</td><td>207.342</td><td>0.8541</td><td>0.8676</td><td>0.8874</td><td>0.9111</td><td>0.9419</td><td>0.9723</td><td>1.0000</td><td>1.0384</td><td>1.0347</td><td>1.0517</td></tr><tr><td>2008</td><td>3.8%</td><td>215.303</td><td>0.8226</td><td>0.8356</td><td>0.8546</td><td>0.8774</td><td>0.9071</td><td>0.9364</td><td>0.9630</td><td>1.0000</td><td>0.9964</td><td>1.0128</td></tr><tr><td>2009</td><td>-0.4%</td><td>214.537</td><td>0.8255</td><td>0.8385</td><td>0.8577</td><td>0.8805</td><td>0.9103</td><td>0.9397</td><td>0.9665</td><td>1.0036</td><td>1.0000</td><td>1.0164</td></tr><tr><td>2010</td><td>1.6%</td><td>218.056</td><td>0.8122</td><td>0.8250</td><td>0.8438</td><td>0.8663</td><td>0.8956</td><td>0.9245</td><td>0.9509</td><td>0.9874</td><td>0.9839</td><td>1.0000</td></tr></tbody></table>"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.055,
+            0.502,
+            0.907,
+            0.536
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Source: http://www.bls.gov/cpi/cpi1998d.htm “How to Use the Consumer Price Index for Escalation.” Escalation agreements using the CPI usually involve changing the base payment by the percent change in the level of the CPI between the reference period and a subsequent time period. This is calculated by first determining the index point change between the two periods and then the percent change. The following example illustrates the computation of percent change:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.129,
+            0.534,
+            0.306,
+            0.545
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "CPI for current period 136"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.129,
+            0.543,
+            0.312,
+            0.555
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Less CPI for previous period 129.9"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.128,
+            0.554,
+            0.301,
+            0.565
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Equals index point change 6.1"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.128,
+            0.564,
+            0.313,
+            0.575
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Divided by previous period CPI 129.9"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.129,
+            0.574,
+            0.312,
+            0.584
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Equals 0.047"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.128,
+            0.584,
+            0.339,
+            0.595
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Result multiplied by 100 0.047 x 100"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.129,
+            0.595,
+            0.301,
+            0.605
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Equals percent change 4.7"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.128,
+            0.603,
+            0.504,
+            0.616
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Source: ftp://ftp.bls.gov/pub/special.requests/cpi/cpiai.txt"
+            }
+          ]
+        },
+        {
+          "type": "page_number",
+          "index": 11,
+          "bbox": [
+            0.057,
+            0.942,
+            0.077,
+            0.956
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "12"
+            }
+          ]
+        },
+        {
+          "type": "footer",
+          "index": 12,
+          "bbox": [
+            0.351,
+            0.941,
+            0.915,
+            0.958
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "U.S. Fire Administration National Estimates Methodology for Building Fires and Losses"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "is_full_document": true,
+  "schema": "docvortex.middle",
+  "schema_version": "2.0"
+}

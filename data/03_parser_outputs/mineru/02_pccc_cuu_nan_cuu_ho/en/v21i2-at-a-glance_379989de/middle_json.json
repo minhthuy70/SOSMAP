@@ -1,0 +1,666 @@
+{
+  "metadata": {
+    "file_suffix": "pdf",
+    "producer": {
+      "name": "mineru",
+      "version": "4.4.3"
+    },
+    "document": {
+      "title": "Residential Building Fires (2017-2019) at a Glance",
+      "authors": [
+        "U.S. Fire Administration/National Fire Data Center"
+      ],
+      "languages": [
+        "en-US"
+      ],
+      "created_at": "2021-04-29T14:58:51-04:00",
+      "modified_at": "2021-04-29T15:20:02-04:00",
+      "creator_application": "Adobe InDesign 16.1 (Windows)",
+      "producer_application": "Adobe PDF Library 15.0",
+      "page_count": 1,
+      "page_count_kind": "physical"
+    }
+  },
+  "extensions": {
+    "mineru": {
+      "tier": "standard",
+      "parse_mode": "txt"
+    },
+    "docvortex_layout": {
+      "version": 1,
+      "pages": [
+        {
+          "page_idx": 0,
+          "width_pt": 612,
+          "height_pt": 792
+        }
+      ]
+    }
+  },
+  "pages": [
+    {
+      "page_idx": 0,
+      "blocks": [
+        {
+          "type": "header",
+          "index": 0,
+          "bbox": [
+            0.069,
+            0.026,
+            0.371,
+            0.051
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Topical Fire Report Series"
+            }
+          ]
+        },
+        {
+          "type": "header",
+          "index": 1,
+          "bbox": [
+            0.676,
+            0.038,
+            0.924,
+            0.056
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "May 2021 | Volume 21, Issue 2"
+            }
+          ]
+        },
+        {
+          "type": "header",
+          "index": 2,
+          "bbox": [
+            0.069,
+            0.06,
+            0.254,
+            0.085
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "At a Glance"
+            }
+          ]
+        },
+        {
+          "type": "doc_title",
+          "index": 3,
+          "bbox": [
+            0.072,
+            0.12,
+            0.918,
+            0.166
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Residential Building Fires (2017-2019)"
+            }
+          ],
+          "level": 1
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.09,
+            0.257,
+            0.269,
+            0.325
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "From 2017 to 2019, an estimated "
+            },
+            {
+              "type": "text",
+              "content": "368,500",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.113,
+            0.329,
+            0.246,
+            0.367
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "residential building fires",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.093,
+            0.37,
+            0.266,
+            0.421
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "were reported to U.S. fire departments each year."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 7,
+          "bbox": [
+            0.304,
+            0.255,
+            0.582,
+            0.275
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "These fires caused an estimated:"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "image",
+          "index": 8,
+          "bbox": [
+            0.308,
+            0.28,
+            0.476,
+            0.406
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 8,
+              "bbox": [
+                0.308,
+                0.28,
+                0.476,
+                0.406
+              ],
+              "image_path": "images/page_0_image_8.jpg",
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.312,
+            0.339,
+            0.472,
+            0.404
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2,770 deaths",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 10,
+          "bbox": [
+            0.516,
+            0.307,
+            0.693,
+            0.36
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "11,650"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.565,
+            0.39,
+            0.647,
+            0.412
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "injuries",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 12,
+          "bbox": [
+            0.728,
+            0.267,
+            0.911,
+            0.38
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 12,
+              "bbox": [
+                0.728,
+                0.267,
+                0.911,
+                0.38
+              ],
+              "image_path": "images/page_0_image_12.jpg",
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 13,
+          "bbox": [
+            0.738,
+            0.39,
+            0.901,
+            0.413
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "in property loss"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "image",
+          "index": 14,
+          "bbox": [
+            0.156,
+            0.435,
+            0.272,
+            0.502
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 14,
+              "bbox": [
+                0.156,
+                0.435,
+                0.272,
+                0.502
+              ],
+              "image_path": "images/page_0_image_14.jpg",
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 15,
+          "bbox": [
+            0.089,
+            0.515,
+            0.341,
+            0.6
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "At 51%, cooking was the leading cause of residential building fires. Nearly all (93%) residential building cooking fires were small, confined fires."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 16,
+          "bbox": [
+            0.159,
+            0.62,
+            0.278,
+            0.71
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 16,
+              "bbox": [
+                0.159,
+                0.62,
+                0.278,
+                0.71
+              ],
+              "image_path": "images/page_0_image_16.jpg",
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 17,
+          "bbox": [
+            0.097,
+            0.718,
+            0.341,
+            0.786
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Nonconf ined residential building fires mos t of ten started in cooking areas and kitchens (21%)."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 18,
+          "bbox": [
+            0.459,
+            0.435,
+            0.539,
+            0.502
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 18,
+              "bbox": [
+                0.459,
+                0.435,
+                0.539,
+                0.502
+              ],
+              "image_path": "images/page_0_image_18.jpg",
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 19,
+          "bbox": [
+            0.374,
+            0.516,
+            0.624,
+            0.569
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Residential building fire incidence was higher in the cooler months, peaking in January at 10%."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 20,
+          "bbox": [
+            0.432,
+            0.621,
+            0.566,
+            0.715
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 20,
+              "bbox": [
+                0.432,
+                0.621,
+                0.566,
+                0.715
+              ],
+              "image_path": "images/page_0_image_20.jpg",
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 21,
+          "bbox": [
+            0.374,
+            0.726,
+            0.624,
+            0.779
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "In 50% of nonconfined residential building fires, the fire extended beyond the room of origin."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 22,
+          "bbox": [
+            0.735,
+            0.435,
+            0.832,
+            0.509
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 22,
+              "bbox": [
+                0.735,
+                0.435,
+                0.832,
+                0.509
+              ],
+              "image_path": "images/page_0_image_22.jpg",
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 23,
+          "bbox": [
+            0.658,
+            0.516,
+            0.91,
+            0.602
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Residential building fires occurred most frequently in the early evening, peaking during the dinner hours from 5 to 8 p.m., when cooking fire incidence is high."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 24,
+          "bbox": [
+            0.658,
+            0.632,
+            0.91,
+            0.701
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "The leading reported factor contributing to ignition category in nonconfined residential building fires was"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 25,
+          "bbox": [
+            0.665,
+            0.71,
+            0.902,
+            0.773
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "misuse of material or product",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " (37%)."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 26,
+          "bbox": [
+            0.074,
+            0.797,
+            0.924,
+            0.841
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "These topical reports are designed to explore facets of the U.S. fire problem as depicted through data collected in the U.S. Fire Administration’s National Fire Incident Reporting System. Each topical report briefly addresses the nature of the specific fire or fire-related topic, highlights important findings from the data, and may suggest other resources to consider for further information."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 27,
+          "bbox": [
+            0.068,
+            0.855,
+            0.405,
+            0.875
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "To read the full report, visit "
+            },
+            {
+              "type": "text",
+              "content": "u",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "hyperlink",
+              "url": "http://www.usfa.fema.gov",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "sfa.fema.gov",
+                  "styles": [
+                    "bold"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": ".",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "footer",
+          "index": 28,
+          "bbox": [
+            0.054,
+            0.923,
+            0.231,
+            0.973
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "FEMA"
+            }
+          ]
+        },
+        {
+          "type": "footer",
+          "index": 29,
+          "bbox": [
+            0.274,
+            0.925,
+            0.519,
+            0.973
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "U.S. Fire Administration Working for a fire-safe America"
+            }
+          ]
+        },
+        {
+          "type": "footer",
+          "index": 30,
+          "bbox": [
+            0.631,
+            0.915,
+            0.828,
+            0.978
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "National Fire Data Center 16825 S. Seton Ave. Emmitsburg, MD 21727 "
+            },
+            {
+              "type": "hyperlink",
+              "url": "http://www.usfa.fema.gov",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "usfa.fema.gov"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "is_full_document": true,
+  "schema": "docvortex.middle",
+  "schema_version": "2.0"
+}

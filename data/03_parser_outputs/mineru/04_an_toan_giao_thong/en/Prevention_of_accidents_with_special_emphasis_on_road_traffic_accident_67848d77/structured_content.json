@@ -1,0 +1,172 @@
+{
+  "pages": [
+    {
+      "page_idx": 0,
+      "blocks": [
+        {
+          "type": "header",
+          "bbox": [
+            0.114,
+            0.059,
+            0.329,
+            0.095
+          ],
+          "content": "WORLD HEALTH\nORGANIZATION"
+        },
+        {
+          "type": "header",
+          "bbox": [
+            0.444,
+            0.039,
+            0.535,
+            0.102
+          ],
+          "content": ""
+        },
+        {
+          "type": "header",
+          "bbox": [
+            0.634,
+            0.061,
+            0.884,
+            0.096
+          ],
+          "content": "ORGANISATION MONDIALE\nDE LA SANTÉ"
+        },
+        {
+          "type": "doc_title",
+          "bbox": [
+            0.313,
+            0.124,
+            0.694,
+            0.16
+          ],
+          "level": 1,
+          "content": "REGIONAL OFFICE FOR THE WESTERN PACIFIC BUREAU RÉGIONAL DU PACIFIQUE OCCIDENTAL"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.158,
+            0.196,
+            0.348,
+            0.214
+          ],
+          "content": "REGIONAL COMMITTEE"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.158,
+            0.226,
+            0.377,
+            0.274
+          ],
+          "content": "Twenty-eighth session\nTokyo\n6-12 September 1977"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.668,
+            0.195,
+            0.836,
+            0.229
+          ],
+          "content": "WPR/RC28/8 Add.1\n30 August 1977"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.668,
+            0.255,
+            0.846,
+            0.273
+          ],
+          "content": "ORIGINAL: ENGLISH"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.157,
+            0.285,
+            0.428,
+            0.303
+          ],
+          "content": "Provisional agenda item 15"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.266,
+            0.328,
+            0.746,
+            0.363
+          ],
+          "level": 2,
+          "content": "PREVENTION OF ACCIDENTS: WITH SPECIAL EMPHASIS ON ROAD TRAFFIC ACCIDENTS"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.155,
+            0.388,
+            0.847,
+            0.466
+          ],
+          "content": "The statement contained in the first paragraph of document WPR/RC28/8 with regard to the death rate from road traffic accidents in parts of the Western Pacific Region is based on information taken from the 1976 edition of the World Health Statistics Annual in which the latest data recorded are for 1973. $^{1}$"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.156,
+            0.476,
+            0.855,
+            0.555
+          ],
+          "content": "Information received after document WPR/RC28/8 was issued on 7 July 1977 confirms that there has been a considerable decrease in the death rate from road traffic accidents in some countries or areas of the Region since 1973. In Japan, for example, the death rate had fallen to 11.5 per 100 000 population by 1976."
+        },
+        {
+          "type": "page_footnote",
+          "bbox": [
+            0.157,
+            0.887,
+            0.786,
+            0.924
+          ],
+          "content": "$^{1}$ World Health Statistics Annual, 1973-1976, Vol. I, Vital Statistics and Causes of Death, Geneva, 1976."
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "file_suffix": "pdf",
+    "producer": {
+      "name": "mineru",
+      "version": "4.4.3"
+    },
+    "document": {
+      "created_at": "2011-03-18T11:35:35+08:00",
+      "modified_at": "2011-03-22T11:50:12+08:00",
+      "producer_application": "Adobe Acrobat 9.32 Paper Capture Plug-in",
+      "page_count": 1,
+      "page_count_kind": "physical"
+    }
+  },
+  "extensions": {
+    "mineru": {
+      "tier": "standard",
+      "parse_mode": "ocr"
+    },
+    "docvortex_layout": {
+      "version": 1,
+      "pages": [
+        {
+          "page_idx": 0,
+          "width_pt": 602,
+          "height_pt": 818
+        }
+      ]
+    }
+  },
+  "is_full_document": true
+}

@@ -1,0 +1,4090 @@
+{
+  "metadata": {
+    "file_suffix": "pdf",
+    "producer": {
+      "name": "mineru",
+      "version": "4.4.3"
+    },
+    "document": {
+      "title": "Topical Fire Report Series: Clothes Dryer Fires in Residential Buildings (2008-2010)",
+      "authors": [
+        "U.S. Fire Administration"
+      ],
+      "languages": [
+        "en"
+      ],
+      "created_at": "2012-07-25T11:43:36-04:00",
+      "modified_at": "2012-08-07T17:37:32-04:00",
+      "page_count": 11,
+      "page_count_kind": "physical"
+    }
+  },
+  "extensions": {
+    "mineru": {
+      "tier": "standard",
+      "parse_mode": "txt"
+    },
+    "docvortex_layout": {
+      "version": 1,
+      "pages": [
+        {
+          "page_idx": 0,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 1,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 2,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 3,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 4,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 5,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 6,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 7,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 8,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 9,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 10,
+          "width_pt": 612,
+          "height_pt": 792
+        }
+      ]
+    }
+  },
+  "pages": [
+    {
+      "page_idx": 0,
+      "blocks": [
+        {
+          "type": "header",
+          "index": 0,
+          "bbox": [
+            0.054,
+            0.029,
+            0.403,
+            0.051
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Topical Fire reporT SerieS"
+            }
+          ]
+        },
+        {
+          "type": "header",
+          "index": 1,
+          "bbox": [
+            0.712,
+            0.031,
+            0.944,
+            0.049
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Volume 13, Issue 7 / August 2012"
+            }
+          ]
+        },
+        {
+          "type": "doc_title",
+          "index": 2,
+          "bbox": [
+            0.108,
+            0.065,
+            0.885,
+            0.155
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Clothes Dryer Fires in Residential Buildings (2008–2010)"
+            }
+          ],
+          "level": 1
+        },
+        {
+          "type": "paragraph_title",
+          "index": 3,
+          "bbox": [
+            0.311,
+            0.186,
+            0.403,
+            0.205
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Findings"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.066,
+            0.185,
+            0.295,
+            0.374
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "These topical reports are designed to explore facets of the U.S. fire problem as depicted through data collected in the U.S. Fire Administration’s (USFA’s) National Fire Incident Reporting System (NFIRS). Each topical report briefly addresses the nature of the specific fire or fire-related topic, highlights important findings from the data, and may suggest other resources to consider for further information. Also included are recent examples of fire incidents that demonstrate some of the issues addressed in the report or that put the report topic in context."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.309,
+            0.211,
+            0.917,
+            0.252
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "An estimated 2,900 clothes dryer fires in residential buildings are reported to U.S. fire departments each year and cause an estimated 5 deaths, 100 injuries, and $35 million in property loss."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.309,
+            0.255,
+            0.926,
+            0.283
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Clothes dryer fire incidence in residential buildings was higher in the fall and winter months, peaking in January at 11 percent."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.309,
+            0.285,
+            0.905,
+            0.313
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "■ Failure to clean (34 percent) was the leading factor contributing to the ignition of clothes dryer fires in residential buildings."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.31,
+            0.315,
+            0.917,
+            0.344
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Dust, fiber, and lint (28 percent) and clothing not on a person (27 percent) were, by far, the leading items first ignited in clothes dryer fires in residential buildings."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.31,
+            0.345,
+            0.928,
+            0.373
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Fifty-four percent of clothes dryer fires in residential buildings were confined to the object of origin."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.053,
+            0.397,
+            0.488,
+            0.603
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "7 or many households and other establishments, the clothes dryer is an indispensable convenience and necessity. However, damaging fires can occur if clothes dryers are not properly installed and maintained. Eightyfour percent of clothes dryer fires that occurred in buildings took place in residential buildings."
+            },
+            {
+              "type": "text",
+              "content": "1",
+              "styles": [
+                "superscript"
+              ]
+            },
+            {
+              "type": "text",
+              "content": ", 2 Because the residential building portion of these fires predominates, the primary focus of this analysis addresses the characteristics of clothes dryer fires in residential buildings reported to the National Fire Incident Reporting System (NFIRS). The focus is on fires reported from 2008 to 2010, the most recent data available at the time of this analysis."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.052,
+            0.61,
+            0.487,
+            0.698
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "From 2008 to 2010, fire departments responded to an estimated 2,900 clothes dryer fires in residential buildings each year across the Nation."
+            },
+            {
+              "type": "text",
+              "content": "3",
+              "styles": [
+                "superscript"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " These fires resulted in an annual average loss of 5 deaths, 100 injuries, and $35 million in property loss."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.052,
+            0.705,
+            0.484,
+            0.809
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "For the purpose of this report, the term “clothes dryer fires” is synonymous with “clothes dryer fires in residential buildings.” “Clothes dryer fires” is used throughout the body of this report; the findings, tables, charts, headings, and footnotes reflect the full category, “clothes dryer fires in residential buildings.”"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 13,
+          "bbox": [
+            0.054,
+            0.821,
+            0.488,
+            0.842
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "The Hows and Whys of a Clothes Dryer Fire"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 14,
+          "bbox": [
+            0.053,
+            0.85,
+            0.48,
+            0.885
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "A clothes dryer works by forcing hot air through a turning drum. Wet clothes placed in the drum are then dried by"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 15,
+          "bbox": [
+            0.508,
+            0.398,
+            0.939,
+            0.575
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "moving hot air. It is possible for a full load of wet clothes to contain as much as one and a half gallons of water. Lint, consisting mostly of small fibers from the clothes and debris in or on the clothes, is created from the clothes as the clothes tumble in the drum. While much of the lint is trapped by the dryer’s filter, lint is also carried through the vent system along with moist air."
+            },
+            {
+              "type": "text",
+              "content": "4",
+              "styles": [
+                "superscript"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " Lint is a highly combustible material that can accumulate both in the dryer and in the dryer vent. Accumulated lint leads to reduced airflow and can pose a potential fire hazard."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 16,
+          "bbox": [
+            0.508,
+            0.583,
+            0.944,
+            0.673
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "In addition to the accumulation of lint, blockage in dryer exhaust vents also can occur from the nests of small birds or other animals or from damages to the venting system itself. A compromised vent will not exhaust properly to the outside. As a result, overheating may occur and a fire may ensue."
+            },
+            {
+              "type": "text",
+              "content": "6",
+              "styles": [
+                "superscript"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 17,
+          "bbox": [
+            0.509,
+            0.685,
+            0.667,
+            0.705
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Loss Measures"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 18,
+          "bbox": [
+            0.508,
+            0.714,
+            0.946,
+            0.875
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Table 1 presents losses, averaged over the 3-year period from 2008 to 2010, of reported clothes dryer fires in residential buildings."
+            },
+            {
+              "type": "text",
+              "content": "7",
+              "styles": [
+                "superscript"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " The average number of injuries per 1,000 clothes dryer fires was slightly higher than the same loss measure for all other residential building fires. The average number of fatalities per 1,000 clothes dryer fires and average dollar loss per clothes dryer fire, however, were notably less than the same loss measures for all other residential building fires."
+            }
+          ]
+        },
+        {
+          "type": "footer",
+          "index": 19,
+          "bbox": [
+            0.044,
+            0.916,
+            0.225,
+            0.966
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "FEMA"
+            }
+          ]
+        },
+        {
+          "type": "footer",
+          "index": 20,
+          "bbox": [
+            0.309,
+            0.912,
+            0.765,
+            0.967
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "U.S. Department of Homeland Security • U.S. Fire Administration National Fire Data Center • Emmitsburg, Maryland 21727 www.usfa.fema.gov/statistics/"
+            }
+          ]
+        },
+        {
+          "type": "footer",
+          "index": 21,
+          "bbox": [
+            0.901,
+            0.92,
+            0.945,
+            0.969
+          ],
+          "content": []
+        }
+      ]
+    },
+    {
+      "page_idx": 1,
+      "blocks": [
+        {
+          "type": "header",
+          "index": 0,
+          "bbox": [
+            0.055,
+            0.025,
+            0.638,
+            0.043
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "TFRS Volume 13, Issue 7/Clothes Dryer Fires in Residential Buildings (2008-2010)"
+            }
+          ]
+        },
+        {
+          "type": "page_number",
+          "index": 1,
+          "bbox": [
+            0.892,
+            0.026,
+            0.943,
+            0.044
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Page 2"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "index": 3,
+          "bbox": [
+            0.056,
+            0.109,
+            0.94,
+            0.218
+          ],
+          "content": [
+            {
+              "type": "table_caption",
+              "index": 2,
+              "bbox": [
+                0.164,
+                0.065,
+                0.835,
+                0.105
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Table 1. Loss Measures for Clothes Dryer Fires in Residential Buildings (3-year average, 2008–2010)"
+                }
+              ]
+            },
+            {
+              "type": "table_body",
+              "index": 3,
+              "bbox": [
+                0.056,
+                0.109,
+                0.94,
+                0.218
+              ],
+              "image_path": "images/page_1_table_3.jpg",
+              "content": "<table><tbody><tr><td rowspan=\"2\">Measure Average Loss:</td><td rowspan=\"2\">Clothes Dryer Fires in Residential Buildings</td><td rowspan=\"2\">Residential Building Fires (Excluding Clothes Dryer Fires)</td></tr><tr></tr><tr><td>Fatalities/1,000 fires</td><td>1.8</td><td>5.5</td></tr><tr><td>Injuries/1,000 fires</td><td>30.5</td><td>28.8</td></tr><tr><td>Dollar loss/fire</td><td>$9,610</td><td>$15,940</td></tr></tbody></table>"
+            },
+            {
+              "type": "table_footnote",
+              "index": 4,
+              "bbox": [
+                0.055,
+                0.218,
+                0.141,
+                0.23
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Source: NFIRS 5.0."
+                }
+              ]
+            },
+            {
+              "type": "table_footnote",
+              "index": 5,
+              "bbox": [
+                0.054,
+                0.228,
+                0.868,
+                0.252
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Notes: 1) Average loss for fatalities and injuries is computed per 1,000 fires; average dollar loss is computed per fire and is rounded to the nearest $10. 2) When calculating the average dollar loss per fire for 2008–2010, the 2008 and 2009 dollar-loss values were adjusted to their equivalent 2010 dollar-loss values to account for inflation."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 6,
+          "bbox": [
+            0.054,
+            0.266,
+            0.468,
+            0.305
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Where Clothes Dryer Fires in Residential Buildings Occur"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.053,
+            0.315,
+            0.482,
+            0.369
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "One- and two-family residences accounted for 77 percent of clothes dryer fires as shown in Table 2. Only 17 percent of clothes dryer fires occurred in multifamily dwellings,"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.507,
+            0.267,
+            0.944,
+            0.356
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "and even fewer occurred in hotels and motels (3 percent). The remaining 3 percent of clothes dryer fires occurred in other residential buildings including boarding and rooming homes, sororities and fraternities, dormitories, barracks, and other residences."
+            },
+            {
+              "type": "text",
+              "content": "8",
+              "styles": [
+                "superscript"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "index": 10,
+          "bbox": [
+            0.056,
+            0.401,
+            0.94,
+            0.526
+          ],
+          "content": [
+            {
+              "type": "table_caption",
+              "index": 9,
+              "bbox": [
+                0.108,
+                0.375,
+                0.888,
+                0.396
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Table 2. Clothes Dryer Fires in Residential Buildings by Property Use (2008–2010)"
+                }
+              ]
+            },
+            {
+              "type": "table_body",
+              "index": 10,
+              "bbox": [
+                0.056,
+                0.401,
+                0.94,
+                0.526
+              ],
+              "image_path": "images/page_1_table_10.jpg",
+              "content": "<table><tbody><tr><td>Property Use</td><td>Clothes Dryer Fires in Residential Buildings (Percent)</td></tr><tr><td>One- or two-family dwellings</td><td>77.1</td></tr><tr><td>Multifamily dwellings</td><td>17.4</td></tr><tr><td>Hotels and motels</td><td>3.0</td></tr><tr><td>Other residential buildings</td><td>2.5</td></tr><tr><td>Total</td><td>100.0</td></tr></tbody></table>"
+            },
+            {
+              "type": "table_footnote",
+              "index": 11,
+              "bbox": [
+                0.055,
+                0.526,
+                0.142,
+                0.54
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Source: NFIRS 5.0."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.053,
+            0.55,
+            0.484,
+            0.604
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "In addition, as expected, clothes dryer fires most often started in laundry areas (83 percent) as shown in Table 3. The next leading areas of origin for clothes dryer fires were"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 13,
+          "bbox": [
+            0.508,
+            0.549,
+            0.941,
+            0.604
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "substructure areas such as crawl spaces and garages (each at 3 percent), kitchens (2 percent), and other service or equipment areas (1 percent)."
+            }
+          ],
+          "continues_prev": true
+        },
+        {
+          "type": "table",
+          "index": 15,
+          "bbox": [
+            0.056,
+            0.655,
+            0.94,
+            0.78
+          ],
+          "content": [
+            {
+              "type": "table_caption",
+              "index": 14,
+              "bbox": [
+                0.062,
+                0.61,
+                0.936,
+                0.65
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Table 3. Leading Specific Areas of Fire Origin in Clothes Dryer Fires in Residential Buildings (2008–2010)"
+                }
+              ]
+            },
+            {
+              "type": "table_body",
+              "index": 15,
+              "bbox": [
+                0.056,
+                0.655,
+                0.94,
+                0.78
+              ],
+              "image_path": "images/page_1_table_15.jpg",
+              "content": "<table><tbody><tr><td>Areas of Fire Origin</td><td>Percent (Unknowns Apportioned)</td></tr><tr><td>Laundry area</td><td>82.6</td></tr><tr><td>Substructure area or space</td><td>2.6</td></tr><tr><td>Garage, carport</td><td>2.5</td></tr><tr><td>Cooking area, kitchen</td><td>2.0</td></tr><tr><td>Other service or equipment areas</td><td>1.4</td></tr></tbody></table>"
+            },
+            {
+              "type": "table_footnote",
+              "index": 16,
+              "bbox": [
+                0.055,
+                0.78,
+                0.142,
+                0.794
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Source: NFIRS 5.0."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 17,
+          "bbox": [
+            0.054,
+            0.808,
+            0.46,
+            0.848
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "When Clothes Dryer Fires in Residential Buildings Occur"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 18,
+          "bbox": [
+            0.053,
+            0.856,
+            0.477,
+            0.911
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "As shown in Figure 1, clothes dryer fires increased in frequency beginning in the early morning and occurred fairly regularly between the hours of 8 a.m. and midnight,"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 19,
+          "bbox": [
+            0.508,
+            0.81,
+            0.935,
+            0.882
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "with a slight peak between 1 and 2 p.m. (7 percent)."
+            },
+            {
+              "type": "text",
+              "content": "9",
+              "styles": [
+                "superscript"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " Clothes dryer fires then declined reaching the lowest point between 3 and 6 a.m., when most people are expected to be sleeping."
+            }
+          ],
+          "continues_prev": true
+        }
+      ]
+    },
+    {
+      "page_idx": 2,
+      "blocks": [
+        {
+          "type": "header",
+          "index": 0,
+          "bbox": [
+            0.055,
+            0.025,
+            0.638,
+            0.043
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "TFRS Volume 13, Issue 7/Clothes Dryer Fires in Residential Buildings (2008-2010)"
+            }
+          ]
+        },
+        {
+          "type": "page_number",
+          "index": 1,
+          "bbox": [
+            0.892,
+            0.026,
+            0.944,
+            0.043
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Page 3"
+            }
+          ]
+        },
+        {
+          "type": "chart",
+          "index": 3,
+          "bbox": [
+            0.099,
+            0.091,
+            0.896,
+            0.465
+          ],
+          "content": [
+            {
+              "type": "chart_caption",
+              "index": 2,
+              "bbox": [
+                0.095,
+                0.065,
+                0.9,
+                0.086
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Figure 1. Clothes Dryer Fires in Residential Buildings by Time of Alarm (2008–2010)"
+                }
+              ]
+            },
+            {
+              "type": "chart_body",
+              "index": 3,
+              "bbox": [
+                0.099,
+                0.091,
+                0.896,
+                0.465
+              ],
+              "image_path": "images/page_2_chart_3.jpg",
+              "content": ""
+            },
+            {
+              "type": "chart_footnote",
+              "index": 4,
+              "bbox": [
+                0.098,
+                0.468,
+                0.365,
+                0.492
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Source: NFIRS 5.0. Note: Total does not add up to 100 percent due to rounding."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.053,
+            0.501,
+            0.483,
+            0.573
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Figure 2 illustrates that clothes dryer fire incidence was higher in the fall and winter months, peaking at 11 percent in January. The increase in fires in the cooler months may be explained by the quantity and type of clothes worn in"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.508,
+            0.501,
+            0.937,
+            0.555
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "these months. In addition, people are less likely to dry clothes outdoors during the cooler months than during the warmer months."
+            }
+          ]
+        },
+        {
+          "type": "chart",
+          "index": 8,
+          "bbox": [
+            0.101,
+            0.605,
+            0.894,
+            0.913
+          ],
+          "content": [
+            {
+              "type": "chart_caption",
+              "index": 7,
+              "bbox": [
+                0.133,
+                0.58,
+                0.862,
+                0.601
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Figure 2. Clothes Dryer Fires in Residential Buildings by Month (2008–2010)"
+                }
+              ]
+            },
+            {
+              "type": "chart_body",
+              "index": 8,
+              "bbox": [
+                0.101,
+                0.605,
+                0.894,
+                0.913
+              ],
+              "image_path": "images/page_2_chart_8.jpg",
+              "content": ""
+            },
+            {
+              "type": "chart_footnote",
+              "index": 9,
+              "bbox": [
+                0.099,
+                0.918,
+                0.364,
+                0.942
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Source: NFIRS 5.0. Note: Total does not add up to 100 percent due to rounding."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 3,
+      "blocks": [
+        {
+          "type": "header",
+          "index": 0,
+          "bbox": [
+            0.054,
+            0.025,
+            0.639,
+            0.044
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "TFRS Volume 13, Issue 7/Clothes Dryer Fires in Residential Buildings (2008-2010)"
+            }
+          ]
+        },
+        {
+          "type": "page_number",
+          "index": 1,
+          "bbox": [
+            0.892,
+            0.026,
+            0.944,
+            0.044
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Page 4"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 2,
+          "bbox": [
+            0.053,
+            0.065,
+            0.482,
+            0.105
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Factors Contributing to Ignition in Clothes Dryer Fires in Residential Buildings"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.052,
+            0.113,
+            0.488,
+            0.275
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Table 4 shows the categories of factors contributing to ignition in clothes dryer fires. The leading category was “operational deficiency” (47 percent). The leading specific factor contributing to ignition, which is part of the operational deficiency category, was failure to clean. This is not surprising as proper clothes dryer maintenance to avoid a fire hazard involves removing the lint from the traps, vents, and surrounding areas of the dryer. Failure to clean accounted for 72 percent of the operational deficiency contributing"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.508,
+            0.064,
+            0.908,
+            0.101
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "factors category. It also accounted for 34 percent of "
+            },
+            {
+              "type": "text",
+              "content": "all",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " clothes dryer fires in residential buildings."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.508,
+            0.109,
+            0.939,
+            0.285
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "The second leading factors contributing to ignition category was “mechanical failure, malfunction” at 29 percent. “Electrical failure, malfunction” was the third leading category at 16 percent. Reduced airflow resulting from lint buildup in the screen or other areas around the dryer can cause a clothes dryer to not operate efficiently and possibly overheat. Problems can also occur if improper items, such as foam-backed rugs or athletic shoes, are placed in dryers, or plastic or vinyl exhaust materials are used to vent the appliances."
+            },
+            {
+              "type": "text",
+              "content": "10",
+              "styles": [
+                "superscript"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "index": 7,
+          "bbox": [
+            0.055,
+            0.34,
+            0.94,
+            0.513
+          ],
+          "content": [
+            {
+              "type": "table_caption",
+              "index": 6,
+              "bbox": [
+                0.083,
+                0.293,
+                0.915,
+                0.334
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Table 4. Factors Contributing to Ignition in Clothes Dryer Fires in Residential Buildings by Major Category (Where Factors Contributing to Ignition are Specified, 2008–2010)"
+                }
+              ]
+            },
+            {
+              "type": "table_body",
+              "index": 7,
+              "bbox": [
+                0.055,
+                0.34,
+                0.94,
+                0.513
+              ],
+              "image_path": "images/page_3_table_7.jpg",
+              "content": "<table><tbody><tr><td>Factors Contributing to Ignition Category</td><td>Percent of Clothes Dryer Fires in Residential Buildings (Unknowns Apportioned)</td></tr><tr><td>Operational deficiency</td><td>46.6</td></tr><tr><td>Mechanical failure, malfunction</td><td>28.6</td></tr><tr><td>Electrical failure, malfunction</td><td>15.6</td></tr><tr><td>Misuse of material or product</td><td>9.5</td></tr><tr><td>Design, manufacture, installation deficiency</td><td>4.0</td></tr><tr><td>Other factors contributing to ignition</td><td>3.3</td></tr><tr><td>Natural condition</td><td>0.6</td></tr><tr><td>Fire spread or control</td><td>0.2</td></tr></tbody></table>"
+            },
+            {
+              "type": "table_footnote",
+              "index": 8,
+              "bbox": [
+                0.056,
+                0.514,
+                0.14,
+                0.526
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Source: NFIRS 5.0."
+                }
+              ]
+            },
+            {
+              "type": "table_footnote",
+              "index": 9,
+              "bbox": [
+                0.054,
+                0.523,
+                0.495,
+                0.536
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Notes: 1) Includes only incidents where factors that contributed to the ignition of the fire were specified."
+                }
+              ]
+            },
+            {
+              "type": "table_footnote",
+              "index": 10,
+              "bbox": [
+                0.088,
+                0.535,
+                0.539,
+                0.547
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "2) Multiple factors contributing to fire ignition may be noted for each incident; total will exceed 100 percent."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 11,
+          "bbox": [
+            0.054,
+            0.561,
+            0.485,
+            0.601
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "What Ignites First in Clothes Dryer Fires in Residential Buildings"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.053,
+            0.61,
+            0.455,
+            0.647
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Not unexpectedly, dust, fiber, and lint (28 percent) and clothing not on a person (27 percent) were, by far, the"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 13,
+          "bbox": [
+            0.507,
+            0.563,
+            0.941,
+            0.653
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "leading items first ignited as shown in Table 5. Other leading items first ignited included other soft goods, wearing apparel or clothing (9 percent), appliance housing or casing (8 percent), linen other than bedding (6 percent), and electrical wire, cable insulation (also 6 percent)."
+            }
+          ],
+          "continues_prev": true
+        },
+        {
+          "type": "table",
+          "index": 15,
+          "bbox": [
+            0.056,
+            0.703,
+            0.94,
+            0.847
+          ],
+          "content": [
+            {
+              "type": "table_caption",
+              "index": 14,
+              "bbox": [
+                0.068,
+                0.659,
+                0.93,
+                0.7
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Table 5. Leading Specific Items First Ignited in Clothes Dryer Fires in Residential Buildings (2008–2010)"
+                }
+              ]
+            },
+            {
+              "type": "table_body",
+              "index": 15,
+              "bbox": [
+                0.056,
+                0.703,
+                0.94,
+                0.847
+              ],
+              "image_path": "images/page_3_table_15.jpg",
+              "content": "<table><tbody><tr><td>Item First Ignited</td><td>Percent (Unknowns Apportioned)</td></tr><tr><td>Dust, fiber, lint</td><td>27.6</td></tr><tr><td>Clothing not on a person</td><td>27.2</td></tr><tr><td>Other soft goods, wearing apparel or clothing</td><td>8.8</td></tr><tr><td>Appliance housing or casing</td><td>7.5</td></tr><tr><td>Linen other than bedding</td><td>6.0</td></tr><tr><td>Electrical wire, cable insulation</td><td>5.7</td></tr></tbody></table>"
+            },
+            {
+              "type": "table_footnote",
+              "index": 16,
+              "bbox": [
+                0.055,
+                0.846,
+                0.142,
+                0.86
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Source: NFIRS 5.0."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 4,
+      "blocks": [
+        {
+          "type": "header",
+          "index": 0,
+          "bbox": [
+            0.054,
+            0.025,
+            0.639,
+            0.043
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "TFRS Volume 13, Issue 7/Clothes Dryer Fires in Residential Buildings (2008-2010)"
+            }
+          ]
+        },
+        {
+          "type": "page_number",
+          "index": 1,
+          "bbox": [
+            0.892,
+            0.026,
+            0.944,
+            0.043
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Page 5"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 2,
+          "bbox": [
+            0.052,
+            0.065,
+            0.422,
+            0.105
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Fire Spread in Clothes Dryer Fires in Residential Buildings"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.052,
+            0.113,
+            0.464,
+            0.167
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Fifty-four percent of clothes dryer fires were confined to the object of origin (Table 6).11 An additional 32 percent were confined to the room of origin. The remaining 14"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.506,
+            0.065,
+            0.934,
+            0.17
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "percent extended beyond the room of origin. The average dollar loss per clothes dryer fire confined to the object of origin was less than $2,000. The average loss per all other clothes dryer fires was notably greater, and for those that extended beyond the floor of origin, the average loss was over $40,000."
+            }
+          ],
+          "continues_prev": true
+        },
+        {
+          "type": "table",
+          "index": 6,
+          "bbox": [
+            0.056,
+            0.22,
+            0.94,
+            0.315
+          ],
+          "content": [
+            {
+              "type": "table_caption",
+              "index": 5,
+              "bbox": [
+                0.109,
+                0.178,
+                0.889,
+                0.218
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Table 6. Dollar Loss Per Clothes Dryer Fire in Residential Buildings by Fire Spread (3-year average, 2008–2010)"
+                }
+              ]
+            },
+            {
+              "type": "table_body",
+              "index": 6,
+              "bbox": [
+                0.056,
+                0.22,
+                0.94,
+                0.315
+              ],
+              "image_path": "images/page_4_table_6.jpg",
+              "content": "<table><tbody><tr><td rowspan=\"2\">Measure Average Loss:</td><td rowspan=\"2\">Confined to object of origin</td><td rowspan=\"2\">Confined to room of origin</td><td rowspan=\"2\">Confined to floor of origin</td><td rowspan=\"2\">Confined to building of origin</td><td rowspan=\"2\">Beyond building of origin</td></tr><tr></tr><tr><td>Percent of fires</td><td>53.5</td><td>32.1</td><td>5.1</td><td>8.7</td><td>0.5</td></tr><tr><td>Dollar loss per fire</td><td>$1,790</td><td>$6,790</td><td>$37,170</td><td>$49,500</td><td>$46,090</td></tr></tbody></table>"
+            },
+            {
+              "type": "table_footnote",
+              "index": 7,
+              "bbox": [
+                0.055,
+                0.315,
+                0.14,
+                0.327
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Source: NFIRS 5.0."
+                }
+              ]
+            },
+            {
+              "type": "table_footnote",
+              "index": 8,
+              "bbox": [
+                0.054,
+                0.325,
+                0.398,
+                0.338
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Notes: 1) Total percent of fires does not add up to 100 percent due to rounding."
+                }
+              ]
+            },
+            {
+              "type": "table_footnote",
+              "index": 9,
+              "bbox": [
+                0.088,
+                0.335,
+                0.408,
+                0.347
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "2) Average dollar loss is computed per fire and rounded to the nearest $10."
+                }
+              ]
+            },
+            {
+              "type": "table_footnote",
+              "index": 10,
+              "bbox": [
+                0.087,
+                0.345,
+                0.868,
+                0.359
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "3) When calculating the average dollar loss per fire for 2008–2010, the 2008 and 2009 dollar-loss values were adjusted to their equivalent 2010 dollar-loss values to account for inflation."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 11,
+          "bbox": [
+            0.053,
+            0.373,
+            0.47,
+            0.413
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Suppression/Alerting Systems in Clothes Dryer Fires in Residential Buildings"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.052,
+            0.422,
+            0.486,
+            0.529
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Over the past 30 years, technologies to detect and extinguish fires have been a major contributor in the drop in fire fatalities and injuries. Smoke alarms are now present in the majority of residential buildings. In addition, the use of residential sprinklers is widely supported by the fire service and is gaining support within residential communities."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 13,
+          "bbox": [
+            0.052,
+            0.536,
+            0.478,
+            0.609
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Note that the data presented in Tables 7 to 9 are the raw counts from the NFIRS data set and are not scaled to national estimates of smoke alarms and sprinklers in residential fires. In addition, NFIRS does not allow for the"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 14,
+          "bbox": [
+            0.508,
+            0.375,
+            0.931,
+            0.429
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "determination of the type of smoke alarm (i.e., photoelectric or ionization) or the location of the smoke alarm with respect to the area of fire origin."
+            }
+          ],
+          "continues_prev": true
+        },
+        {
+          "type": "paragraph_title",
+          "index": 15,
+          "bbox": [
+            0.509,
+            0.437,
+            0.638,
+            0.455
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Smoke Alarms"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 16,
+          "bbox": [
+            0.507,
+            0.465,
+            0.938,
+            0.624
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Smoke alarms were present in 62 percent of clothes dryer fires (Table 7). In 16 percent of clothes dryer fires, there were no smoke alarms present. In another 20 percent of these fires, firefighters were unable to determine if a smoke alarm was present. Additionally, smoke alarm presence status was not reported in 2 percent of incidents. Thus, smoke alarms were potentially missing in between 16 and 38 percent of these fires with the ability to spread and possibly result in fatalities."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "index": 18,
+          "bbox": [
+            0.055,
+            0.674,
+            0.941,
+            0.787
+          ],
+          "content": [
+            {
+              "type": "table_caption",
+              "index": 17,
+              "bbox": [
+                0.111,
+                0.631,
+                0.888,
+                0.671
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Table 7. Presence of Smoke Alarms in Clothes Dryer Fires in Residential Buildings (2008–2010)"
+                }
+              ]
+            },
+            {
+              "type": "table_body",
+              "index": 18,
+              "bbox": [
+                0.055,
+                0.674,
+                0.941,
+                0.787
+              ],
+              "image_path": "images/page_4_table_18.jpg",
+              "content": "<table><tbody><tr><td>Presence of Smoke Alarms</td><td>Percent</td></tr><tr><td>Present</td><td>62.3</td></tr><tr><td>None present</td><td>15.7</td></tr><tr><td>Undetermined</td><td>20.2</td></tr><tr><td>Null/blank</td><td>1.8</td></tr><tr><td>Total</td><td>100.0</td></tr></tbody></table>"
+            },
+            {
+              "type": "table_footnote",
+              "index": 19,
+              "bbox": [
+                0.055,
+                0.786,
+                0.142,
+                0.799
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Source: NFIRS 5.0."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 20,
+          "bbox": [
+            0.052,
+            0.809,
+            0.48,
+            0.882
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Only one percent of all clothes dryer fires occurred in residential buildings that are "
+            },
+            {
+              "type": "text",
+              "content": "not",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " currently or routinely occupied. These occupancies—buildings under construction, undergoing major renovation, vacant, and the like—are"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 21,
+          "bbox": [
+            0.506,
+            0.809,
+            0.945,
+            0.882
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "more unlikely to have alerting and suppression systems that are in place and, if in place, that operate."
+            },
+            {
+              "type": "text",
+              "content": "13",
+              "styles": [
+                "superscript"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " As a result, the detailed smoke alarm analyses in the next section focus only on clothes dryer fires in occupied residential buildings."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 5,
+      "blocks": [
+        {
+          "type": "text",
+          "index": 0,
+          "bbox": [
+            0.056,
+            0.93,
+            0.141,
+            0.943
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Source: NFIRS 5.0."
+            }
+          ]
+        },
+        {
+          "type": "header",
+          "index": 1,
+          "bbox": [
+            0.054,
+            0.025,
+            0.638,
+            0.043
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "TFRS Volume 13, Issue 7/Clothes Dryer Fires in Residential Buildings (2008-2010)"
+            }
+          ]
+        },
+        {
+          "type": "page_number",
+          "index": 2,
+          "bbox": [
+            0.892,
+            0.026,
+            0.944,
+            0.043
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Page 6"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 3,
+          "bbox": [
+            0.053,
+            0.065,
+            0.468,
+            0.1
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Smoke Alarms in Clothes Dryer Fires in Occupied Residential Buildings"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.052,
+            0.109,
+            0.486,
+            0.216
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Smoke alarms were reported as present in 64 percent of clothes dryer fires in occupied residential buildings (Table 8). In 16 percent of clothes dryer fires in occupied residential buildings, there were no smoke alarms present. In another 21 percent of these fires, firefighters were unable to determine if a smoke alarm was present."
+            },
+            {
+              "type": "text",
+              "content": "14",
+              "styles": [
+                "superscript"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.052,
+            0.224,
+            0.464,
+            0.278
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "When smoke alarms were present (64 percent) and the alarm operational status is considered, the percentage of smoke alarms reported as present consisted of:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.054,
+            0.286,
+            0.435,
+            0.304
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "•\t smoke alarms present and operated—42 percent;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.509,
+            0.065,
+            0.938,
+            0.101
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "present but did not operate—16 percent (alarm did not operate, 8 percent; fire too small, 8 percent); and"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.509,
+            0.109,
+            0.915,
+            0.127
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "•\t present, but operational status unknown—6 percent."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.507,
+            0.135,
+            0.939,
+            0.278
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "When the subset of incidents where smoke alarms were reported as present are analyzed separately and as a whole, smoke alarms were reported to have operated in 66 percent of the incidents. Smoke alarms failed to operate in 12 percent of the incidents. In another 13 percent of the subset where smoke alarms were reported as present, the fire was too small to activate the alarm. The operational status of the alarm was undetermined in 9 percent of the incidents."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "index": 11,
+          "bbox": [
+            0.055,
+            0.357,
+            0.944,
+            0.58
+          ],
+          "content": [
+            {
+              "type": "table_caption",
+              "index": 10,
+              "bbox": [
+                0.061,
+                0.311,
+                0.936,
+                0.351
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Table 8. NFIRS Smoke Alarm Data for Clothes Dryer Fires in Occupied Residential Buildings (2008–2010)"
+                }
+              ]
+            },
+            {
+              "type": "table_body",
+              "index": 11,
+              "bbox": [
+                0.055,
+                0.357,
+                0.944,
+                0.58
+              ],
+              "image_path": "images/page_5_table_11.jpg",
+              "content": "<table><tr><td>Presence of Smoke Alarms</td><td>Smoke Alarm Operational Status</td><td>Smoke Alarm Effectiveness</td><td>Count</td><td>Percent</td></tr><tr><td rowspan=\"8\">Present</td><td>Fire too small to activate smoke alarm</td><td></td><td>484</td><td>8.2</td></tr><tr><td rowspan=\"5\">Smoke alarm operated</td><td>Smoke alarm alerted occupants, occupants responded</td><td>2,036</td><td>34.5</td></tr><tr><td>Smoke alarm alerted occupants, occupants failed to respond</td><td>76</td><td>1.3</td></tr><tr><td>No occupants</td><td>135</td><td>2.3</td></tr><tr><td>Smoke alarm failed to alert occupants</td><td>69</td><td>1.2</td></tr><tr><td>Undetermined</td><td>151</td><td>2.6</td></tr><tr><td>Smoke alarm failed to operate</td><td></td><td>451</td><td>7.6</td></tr><tr><td>Undetermined</td><td></td><td>352</td><td>6.0</td></tr><tr><td>None present</td><td></td><td></td><td>939</td><td>15.9</td></tr><tr><td>Undetermined</td><td></td><td></td><td>1,214</td><td>20.6</td></tr><tr><td colspan=\"3\">Total Incidents</td><td>5,907</td><td>100.0</td></tr></table>"
+            },
+            {
+              "type": "table_footnote",
+              "index": 12,
+              "bbox": [
+                0.055,
+                0.582,
+                0.141,
+                0.595
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Source: NFIRS 5.0."
+                }
+              ]
+            },
+            {
+              "type": "table_footnote",
+              "index": 13,
+              "bbox": [
+                0.055,
+                0.591,
+                0.944,
+                0.615
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Notes 1) The data presented in this table are raw data counts from the NFIRS data set. They do not represent national estimates of smoke alarms in clothes dryer fires in residential buildings. They are presented for informational purposes."
+                }
+              ]
+            },
+            {
+              "type": "table_footnote",
+              "index": 14,
+              "bbox": [
+                0.088,
+                0.613,
+                0.318,
+                0.625
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "2) Total does not add to 100 percent due to rounding."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 15,
+          "bbox": [
+            0.054,
+            0.635,
+            0.441,
+            0.671
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Automatic Extinguishment Systems in Clothes Dryer Fires in Residential Buildings"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 16,
+          "bbox": [
+            0.053,
+            0.68,
+            0.462,
+            0.752
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "The analyses presented here do not differentiate between occupied and unoccupied housing, as extremely few reported fires in unoccupied housing have Automatic Extinguishing Systems (AESs) present (occupied housing"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 17,
+          "bbox": [
+            0.507,
+            0.637,
+            0.943,
+            0.746
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "accounted for 99 percent of reported clothes dryer fires with AESs). Full or partial AESs were present in only 5 percent of clothes dryer fires (Table 9).15 While the use of residential sprinklers is widely supported by the fire service and is gaining support within residential communities, the lack of AESs is not unexpected as they are not yet widely installed."
+            }
+          ],
+          "continues_prev": true
+        },
+        {
+          "type": "table",
+          "index": 19,
+          "bbox": [
+            0.055,
+            0.8,
+            0.941,
+            0.929
+          ],
+          "content": [
+            {
+              "type": "table_caption",
+              "index": 18,
+              "bbox": [
+                0.094,
+                0.758,
+                0.906,
+                0.798
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Table 9. NFIRS Automatic Extinguishing System (AES) Data for Clothes Dryer Fires in Residential Buildings (2008–2010)"
+                }
+              ]
+            },
+            {
+              "type": "table_body",
+              "index": 19,
+              "bbox": [
+                0.055,
+                0.8,
+                0.941,
+                0.929
+              ],
+              "image_path": "images/page_5_table_19.jpg",
+              "content": "<table><tbody><tr><td>AES Presence</td><td>Count</td><td>Percent</td></tr><tr><td>AES present</td><td>307</td><td>5.0</td></tr><tr><td>Partial system present</td><td>8</td><td>0.1</td></tr><tr><td>AES not present</td><td>5,467</td><td>89.6</td></tr><tr><td>Unknown</td><td>209</td><td>3.4</td></tr><tr><td>Null/Blank</td><td>110</td><td>1.8</td></tr><tr><td>Total Incidents</td><td>6,101</td><td>100.0</td></tr></tbody></table>"
+            },
+            {
+              "type": "table_footnote",
+              "index": 20,
+              "bbox": [
+                0.055,
+                0.939,
+                0.942,
+                0.963
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Notes: 1) The data presented in this table are raw data counts from the NFIRS data set. They do not represent national estimates of AESs in clothes dryer fires in residential buildings. They are presented for informational purposes."
+                }
+              ]
+            },
+            {
+              "type": "table_footnote",
+              "index": 21,
+              "bbox": [
+                0.088,
+                0.961,
+                0.317,
+                0.974
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "2) Total does not add to 100 percent due to rounding."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 6,
+      "blocks": [
+        {
+          "type": "header",
+          "index": 0,
+          "bbox": [
+            0.054,
+            0.026,
+            0.639,
+            0.043
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "TFRS Volume 13, Issue 7/Clothes Dryer Fires in Residential Buildings (2008-2010)"
+            }
+          ]
+        },
+        {
+          "type": "page_number",
+          "index": 1,
+          "bbox": [
+            0.892,
+            0.026,
+            0.943,
+            0.043
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Page 7"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 2,
+          "bbox": [
+            0.054,
+            0.065,
+            0.158,
+            0.085
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Examples"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.052,
+            0.095,
+            0.458,
+            0.13
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "The following are recent examples of clothes dryer fires reported by the media:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.054,
+            0.139,
+            0.485,
+            0.281
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "March 2012: A family was displaced after a clothes dryer fire quickly spread and destroyed their two-story Colonial home in Readington, NJ. The blaze, which started on the second floor and rapidly spread to the rest of the house, kept crews from the local fire companies and a tanker task force on the scene for more than two and a half hours. No one was injured, and neighboring homes were not damaged."
+            },
+            {
+              "type": "text",
+              "content": "16",
+              "styles": [
+                "superscript"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.054,
+            0.289,
+            0.479,
+            0.449
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "March 2012: A load of clothes in a dryer ignited a fire that displaced residents from their home in Chapel Hill, NC. The Chapel Hill Fire Department was dispatched to the 63-year-old home and quickly discovered that a dryer in the unfinished basement was the source of smoke reported by the residents. Firefighters extinguished a load of clothes in the dryer that had caught fire and then removed the dryer from the home. No injuries were reported."
+            },
+            {
+              "type": "text",
+              "content": "17",
+              "styles": [
+                "superscript"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.054,
+            0.457,
+            0.485,
+            0.67
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "February 2012: Investigators believe a clothes dryer sparked a fire in a Cornelius, OR home causing approximately $75,000 in damage. The homeowner had put clothes in the dryer and was playing with her son in another room when she heard two loud noises from the laundry room. After discovering smoke coming from the dryer, the woman ran upstairs to get her sleeping daughter, grabbed her son, and got out of the house. She then called 9-1-1. No injuries were reported, but the fire caused “serious smoke damage” throughout the house and “significant damage” in the laundry room and nearby bathroom and playroom."
+            },
+            {
+              "type": "text",
+              "content": "18",
+              "styles": [
+                "superscript"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 7,
+          "bbox": [
+            0.054,
+            0.683,
+            0.368,
+            0.703
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Clothes Dryer Venting Systems"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.052,
+            0.712,
+            0.485,
+            0.784
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "In order to prevent possible fire hazards, building codes"
+            },
+            {
+              "type": "text",
+              "content": "19",
+              "styles": [
+                "superscript"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " require that clothes dryers be exhausted directly to the outdoors. Venting a dryer into attics, soffits, ridge vents, or crawl spaces is expressly prohibited."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.052,
+            0.791,
+            0.473,
+            0.863
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "The codes require that dryer vents be made of metal with smooth interior finishes, sections of vent duct be securely supported and firmly sealed together, and the total length of the vent duct not exceed 35 feet (shorter if there are"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.508,
+            0.065,
+            0.936,
+            0.154
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "turns or bends). Flexible transition ducts used to connect the dryer to the exhaust duct system are required to be not longer than eight feet, not concealed within construction, and "
+            },
+            {
+              "type": "text",
+              "content": "listed",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " and "
+            },
+            {
+              "type": "text",
+              "content": "labeled",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " in accordance with Underwriters Laboratories (UL) 2158A."
+            },
+            {
+              "type": "text",
+              "content": "20",
+              "styles": [
+                "superscript"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.508,
+            0.162,
+            0.935,
+            0.34
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "New construction trends often situate washers and dryers in nontraditional areas of the house, such as upstairs bedrooms, hallways, bathrooms, kitchens, and closets. These new sites may require longer dryer vent ducts in order to reach an outside wall. If a dryer vent is too long or has many bends and turns, moisture in the warm air passing through it condenses on the vent surfaces, attracting lint. Eventually, the lint accumulates and creates resistance."
+            },
+            {
+              "type": "text",
+              "content": "21",
+              "styles": [
+                "superscript"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " Thus, it is crucial for homeowners to regularly inspect and clean out the dryer vent."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.508,
+            0.348,
+            0.94,
+            0.579
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "All manufacturers now state in their manuals "
+            },
+            {
+              "type": "text",
+              "content": "not",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " to use plastic, flexible dryer ducts between the vent and the clothes dryer. Many homes, however, continue to use plastic, flexible ducts."
+            },
+            {
+              "type": "text",
+              "content": "22",
+              "styles": [
+                "superscript"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " The plastic itself can provide additional fuel for a fire. Even flexible foil vents are not a good choice for venting clothes dryers. Flexible vents can twist, allowing lint to build up and catch on fire if it comes in contact with a sufficient amount of heat. If a fire starts beneath the dryer when the motor overheats, then the drafts from the dryer can pull the fire up into the duct, allowing a house fire to develop."
+            },
+            {
+              "type": "text",
+              "content": "23",
+              "styles": [
+                "superscript"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " Only flexible transition ducts that are "
+            },
+            {
+              "type": "text",
+              "content": "listed",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " by UL or another approved product safety testing agency should be used."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 13,
+          "bbox": [
+            0.508,
+            0.586,
+            0.935,
+            0.711
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Serious hazards occur when dryer vents do not exhaust directly to the outside. Faulty installations can vent dryer exhaust into the attic, crawl space, chimney, or interior walls, which can cause indoor air deterioration and mold buildup."
+            },
+            {
+              "type": "text",
+              "content": "24",
+              "styles": [
+                "superscript"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " Small birds and animals that nest in dryer vents or other debris can obstruct air flow and prevent proper venting to the outside."
+            },
+            {
+              "type": "text",
+              "content": "25",
+              "styles": [
+                "superscript"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 14,
+          "bbox": [
+            0.508,
+            0.719,
+            0.933,
+            0.844
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "By observing a few simple indications of poor system performance, it can be determined whether the dryer components need to be examined for any blockage or excessive heat. If heavy clothes such as blue jeans or towels are taking a long time to dry, or clothes feel hotter than usual at the end of the cycle, a clogged dryer vent exhaust is likely the problem."
+            },
+            {
+              "type": "text",
+              "content": "26",
+              "styles": [
+                "superscript"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 7,
+      "blocks": [
+        {
+          "type": "header",
+          "index": 0,
+          "bbox": [
+            0.055,
+            0.026,
+            0.638,
+            0.043
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "TFRS Volume 13, Issue 7/Clothes Dryer Fires in Residential Buildings (2008-2010)"
+            }
+          ]
+        },
+        {
+          "type": "page_number",
+          "index": 1,
+          "bbox": [
+            0.892,
+            0.026,
+            0.943,
+            0.043
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Page 8"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 2,
+          "bbox": [
+            0.054,
+            0.065,
+            0.488,
+            0.085
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Proper Dryer Installation and Maintenance"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.053,
+            0.095,
+            0.488,
+            0.182
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "The installation and maintenance of clothes dryers are an important part of making sure that a clothes dryer performs as designed and does not become a fire hazard. Several recommendations for clothes dryer safety include the following:"
+            },
+            {
+              "type": "text",
+              "content": "27",
+              "styles": [
+                "superscript"
+              ]
+            },
+            {
+              "type": "text",
+              "content": ", 28, 29, 30, 31, 32"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 4,
+          "bbox": [
+            0.055,
+            0.192,
+            0.208,
+            0.21
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Clothes Dryer Dos"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.054,
+            0.22,
+            0.483,
+            0.238
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "•\t Have your clothes dryer installed by qualified personnel."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.054,
+            0.246,
+            0.486,
+            0.335
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Clean the lint filter before and after each cycle. Do not forget to clean the back of the dryer where lint can build up. In addition, clean the lint filter with a nylon brush at least every 6 months or more frequently if it becomes clogged."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.054,
+            0.344,
+            0.482,
+            0.379
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "•\t Inspect the venting system behind the dryer to ensure it is not damaged, crushed, or restricted."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.054,
+            0.387,
+            0.486,
+            0.458
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Outside wall dampers should have a covering that will keep out rain, snow, and dirt. Do not, however, use wire screen or cloth as these can collect lint and clog areas of the dryer vent."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.054,
+            0.467,
+            0.465,
+            0.503
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Make sure the outdoor vent covering opens when the dryer is operating."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.053,
+            0.511,
+            0.474,
+            0.582
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "The interior of the dryer and venting system should be serviced and cleaned periodically by qualified service personnel, especially if it is taking longer than normal for clothes to dry."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.054,
+            0.59,
+            0.462,
+            0.626
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Replace coiled-wire foil or plastic venting with rigid, non-ribbed metal duct."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.054,
+            0.635,
+            0.472,
+            0.687
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "•\t Have gas-powered dryers inspected by a professional annually to ensure that the gas line and connection are intact and free of leaks."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 13,
+          "bbox": [
+            0.054,
+            0.697,
+            0.472,
+            0.732
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Check periodically to make sure nests of small animals and insects are not blocking the outside vent."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 14,
+          "bbox": [
+            0.054,
+            0.741,
+            0.481,
+            0.777
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Make sure the correct electrical plug and outlet are used and that the dryer is connected properly."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 15,
+          "bbox": [
+            0.054,
+            0.785,
+            0.466,
+            0.821
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "•\t Read manufacturers’ instructions and warnings in use and care manuals that accompany new dryers."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 16,
+          "bbox": [
+            0.054,
+            0.829,
+            0.484,
+            0.864
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "•\t Keep the area around the clothes dryer free of items that can burn."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 17,
+          "bbox": [
+            0.054,
+            0.874,
+            0.462,
+            0.91
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "•\t If you will be away from home for an extended time, unplug or disconnect the dryer."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 18,
+          "bbox": [
+            0.511,
+            0.065,
+            0.686,
+            0.083
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Clothes Dryer Don’ts"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 19,
+          "bbox": [
+            0.51,
+            0.093,
+            0.916,
+            0.129
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Do not operate a clothes dryer without a lint filter or with a lint filter that is loose, damaged, or clogged."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 20,
+          "bbox": [
+            0.51,
+            0.137,
+            0.936,
+            0.173
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Do not dry anything containing foam, rubber, or plastic (i.e., bathroom rugs)."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 21,
+          "bbox": [
+            0.51,
+            0.181,
+            0.929,
+            0.216
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "•\t Do not dry any item for which manufacturers’ instructions state “dry away from heat.”"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 22,
+          "bbox": [
+            0.51,
+            0.225,
+            0.928,
+            0.26
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "•\t Do not dry glass fiber materials (unless manufacturer’s instructions allow)."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 23,
+          "bbox": [
+            0.51,
+            0.27,
+            0.944,
+            0.34
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Do not dry materials that have come into contact with anything flammable (e.g., alcohol, cooking oils, gasoline, etc.). These should be dried outdoors or in a well-ventilated room, away from heat."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 24,
+          "bbox": [
+            0.51,
+            0.349,
+            0.931,
+            0.385
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "•\t Do not leave a clothes dryer running if you leave home or when you go to bed."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 25,
+          "bbox": [
+            0.509,
+            0.397,
+            0.895,
+            0.437
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "NFIRS Data Specifications for Clothes Dryer Fires in Residential Buildings"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 26,
+          "bbox": [
+            0.508,
+            0.446,
+            0.929,
+            0.5
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Data for this report were extracted from the NFIRS annual Public Data Release (PDR) files for 2008, 2009, and 2010. Only Version 5.0 data were extracted."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 27,
+          "bbox": [
+            0.508,
+            0.508,
+            0.921,
+            0.544
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Clothes dryer fires in residential buildings are defined by the following criteria:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 28,
+          "bbox": [
+            0.51,
+            0.553,
+            0.912,
+            0.605
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Aid Types 3 (mutual aid given) and 4 (automatic aid given) are excluded to avoid double counting of incidents."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 29,
+          "bbox": [
+            0.51,
+            0.614,
+            0.936,
+            0.633
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Incident Types 111–123 (excluding Incident Type 112):"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "index": 30,
+          "bbox": [
+            0.536,
+            0.639,
+            0.942,
+            0.858
+          ],
+          "content": [
+            {
+              "type": "table_body",
+              "index": 30,
+              "bbox": [
+                0.536,
+                0.639,
+                0.942,
+                0.858
+              ],
+              "image_path": "images/page_7_table_30.jpg",
+              "content": "<table><tbody><tr><td>Incident Type</td><td>Description</td></tr><tr><td>111</td><td>Building fire</td></tr><tr><td>113</td><td>Cooking fire, confined to container</td></tr><tr><td>114</td><td>Chimney or flue fire, confined to chimney or flue</td></tr><tr><td>115</td><td>Incinerator overload or malfunction, fire confined</td></tr><tr><td>116</td><td>Fuel burner/boiler malfunction, fire confined</td></tr><tr><td>117</td><td>Commercial compactor fire, confined to rubbish</td></tr><tr><td>118</td><td>Trash or rubbish fire, contained</td></tr><tr><td>120</td><td>Fire in mobile property used as a fixed structure, other</td></tr><tr><td>121</td><td>Fire in mobile home used as fixed residence</td></tr><tr><td>122</td><td>Fire in motor home, camper, recreational vehicle</td></tr><tr><td>123</td><td>Fire in portable building, fixed location</td></tr></tbody></table>"
+            },
+            {
+              "type": "table_footnote",
+              "index": 31,
+              "bbox": [
+                0.536,
+                0.86,
+                0.944,
+                0.903
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Notes: 1) Incident Types 113–118 (confined fires) do not specify if the structure is a building. 2) The analyses in this report include all clothes dryer fires and do not distinguish between confined and nonconfined fires. (See the note on “Special Considerations” at the end of this section.)"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 8,
+      "blocks": [
+        {
+          "type": "header",
+          "index": 0,
+          "bbox": [
+            0.055,
+            0.026,
+            0.638,
+            0.043
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "TFRS Volume 13, Issue 7/Clothes Dryer Fires in Residential Buildings (2008-2010)"
+            }
+          ]
+        },
+        {
+          "type": "page_number",
+          "index": 1,
+          "bbox": [
+            0.892,
+            0.026,
+            0.943,
+            0.043
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Page 9"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "index": 3,
+          "bbox": [
+            0.081,
+            0.107,
+            0.486,
+            0.293
+          ],
+          "content": [
+            {
+              "type": "table_caption",
+              "index": 2,
+              "bbox": [
+                0.054,
+                0.065,
+                0.476,
+                0.1
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Property use 400–464 is included to specify residential buildings:"
+                }
+              ]
+            },
+            {
+              "type": "table_body",
+              "index": 3,
+              "bbox": [
+                0.081,
+                0.107,
+                0.486,
+                0.293
+              ],
+              "image_path": "images/page_8_table_3.jpg",
+              "content": "<table><tbody><tr><td>Property Use</td><td>Description</td></tr><tr><td>400</td><td>Residential, other</td></tr><tr><td>419</td><td>One- or two-family dwelling</td></tr><tr><td>429</td><td>Multifamily dwelling</td></tr><tr><td>439</td><td>Boarding/Rooming house, residential hotels</td></tr><tr><td>449</td><td>Hotel/Motel, commercial</td></tr><tr><td>459</td><td>Residential board and care</td></tr><tr><td>460</td><td>Dormitory-type residence, other</td></tr><tr><td>462</td><td>Sorority house, fraternity house</td></tr><tr><td>464</td><td>Barracks, dormitory</td></tr></tbody></table>"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.055,
+            0.308,
+            0.191,
+            0.325
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "•\t Structure Type:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.078,
+            0.334,
+            0.314,
+            0.351
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "– For Incident Types 113–118:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.102,
+            0.353,
+            0.295,
+            0.369
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "▪ 1—Enclosed building;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.103,
+            0.37,
+            0.441,
+            0.386
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "▪ 2—Fixed portable or mobile structure; and"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.103,
+            0.388,
+            0.421,
+            0.405
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "▪ Structure Type not specified (null entry)."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.078,
+            0.414,
+            0.377,
+            0.43
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "– For Incident Types 111 and 120–123:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.102,
+            0.432,
+            0.321,
+            0.448
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "1—Enclosed building and"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.103,
+            0.45,
+            0.409,
+            0.466
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "▪ 2—Fixed portable or mobile structure."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.055,
+            0.475,
+            0.358,
+            0.494
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "•\t Equipment Involved in Ignition 811:"
+            },
+            {
+              "type": "text",
+              "content": "33",
+              "styles": [
+                "superscript"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "index": 13,
+          "bbox": [
+            0.082,
+            0.5,
+            0.485,
+            0.568
+          ],
+          "content": [
+            {
+              "type": "table_body",
+              "index": 13,
+              "bbox": [
+                0.082,
+                0.5,
+                0.485,
+                0.568
+              ],
+              "image_path": "images/page_8_table_13.jpg",
+              "content": "<table><tr><td>EquipmentInvolved inIgnition</td><td>Description</td></tr><tr><td>811</td><td>Clothes Dryer</td></tr></table>"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 14,
+          "bbox": [
+            0.055,
+            0.582,
+            0.251,
+            0.6
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Special Considerations"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 15,
+          "bbox": [
+            0.053,
+            0.609,
+            0.483,
+            0.717
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Building fires are divided into two classes of severity in NFIRS: “Confined fires,” which are those fires confined to certain types of equipment or objects, and “nonconfined fires,” which are not. Confined building fires are small fire incidents that are limited in extent, staying within "
+            },
+            {
+              "type": "text",
+              "content": "specific",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " noncombustible containers such as cooking pots, fireplaces,"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 16,
+          "bbox": [
+            0.508,
+            0.065,
+            0.943,
+            0.455
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "or incinerators. In NFIRS, confined fires are defined by Incident Type codes 113 to 118. Confined fires rarely result in serious injury or large content losses and are expected to have no significant accompanying property losses due to flame damage."
+            },
+            {
+              "type": "text",
+              "content": "34",
+              "styles": [
+                "superscript"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " From 2008 to 2010, nonconfined fires accounted for 98 percent of clothes dryer fires, while confined fires accounted for the remaining 2 percent. It is believed, however, that the confined fires were miscoded in NFIRS since a clothes dryer is not one of the "
+            },
+            {
+              "type": "text",
+              "content": "specific",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " noncombustible containers listed under the NFIRS confined fire incident type codes. In addition, the areas of origin for the confined fires were locations where a clothes dryer fire would most typically start, such as laundry areas, laundry chutes, and ducts. Finally, the items first ignited were items most typically involved in clothes dryer fires, such as clothing not on a person, dust, fiber, lint, and linen. Instead of these fires being coded as confined in NFIRS, it is believed that they should have been coded as nonconfined fires with a fire spread that was limited to the object of origin (clothes dryer). As a result, the analyses in this report include all clothes dryer fires in residential buildings and do not distinguish between confined and nonconfined fires."
+            }
+          ],
+          "continues_prev": true
+        },
+        {
+          "type": "text",
+          "index": 17,
+          "bbox": [
+            0.508,
+            0.463,
+            0.941,
+            0.676
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "The analyses contained in this report reflect the current methodologies used by the U. S. Fire Administration (USFA). The USFA is committed to providing the best and most current information on the United States fire problem and continually examines its data and methodology to fulfill this goal. Because of this commitment, data collection strategies and methodological changes are possible and do occur. As a result, analyses and estimates of the fire problem may change slightly over time. Previous analyses and estimates on specific issues (or similar issues) may have used different methodologies or data definitions and may not be directly comparable to the current ones."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 18,
+          "bbox": [
+            0.511,
+            0.683,
+            0.944,
+            0.72
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "To request additional information or to comment on this report, visit http://apps.usfa.fema.gov/feedback/",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 19,
+          "bbox": [
+            0.054,
+            0.732,
+            0.126,
+            0.751
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Notes:"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 20,
+          "bbox": [
+            0.052,
+            0.761,
+            0.944,
+            0.921
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "1 In NFIRS, Version 5.0, a structure is a constructed item of which a building is one type. In previous versions of NFIRS, the term “residential structure” commonly referred to buildings where people live. To coincide with this concept, the definition of a residential structure fire for NFIRS 5.0 has, therefore, changed to include only those fires where the NFIRS 5.0 Structure Type is 1 or 2 (enclosed building and fixed portable or mobile structure) with a residential property use. Such fires are referred to as “residential buildings” to distinguish these buildings from other structures on residential properties that may include fences, sheds, and other uninhabitable structures. In addition, confined fire incidents that have a residential property use, but do not have a structure type specified are presumed to be buildings. Nonconfined fire incidents that have a residential property use without a structure type specified are considered to be invalid incidents (structure type is a required field) and are not included."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 9,
+      "blocks": [
+        {
+          "type": "header",
+          "index": 0,
+          "bbox": [
+            0.054,
+            0.026,
+            0.638,
+            0.043
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "TFRS Volume 13, Issue 7/Clothes Dryer Fires in Residential Buildings (2008-2010)"
+            }
+          ]
+        },
+        {
+          "type": "page_number",
+          "index": 1,
+          "bbox": [
+            0.884,
+            0.026,
+            0.944,
+            0.043
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Page 10"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.052,
+            0.065,
+            0.943,
+            0.173
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2 The term “residential buildings” includes what are commonly referred to as “homes,” whether they are one- or two-family dwellings or multifamily buildings. It also includes manufactured housing, hotels and motels, residential hotels, dormitories, assisted living facilities, and halfway houses—residences for formerly institutionalized individuals (patients with mental disabilities, drug addicts, or those formerly incarcerated) that are designed to facilitate their readjustment to private life. The term “residential buildings” does not include institutions such as prisons, nursing homes, juvenile care facilities, or hospitals, even though people may reside in these facilities for short or long periods of time."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.052,
+            0.18,
+            0.935,
+            0.251
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "3 National estimates are based on 2008–2010 native Version 5.0 data from NFIRS, residential structure fire-loss estimates from the National Fire Protection Association’s (NFPA’s) annual surveys of fire loss, and the U.S. Fire Administration’s (USFA’s) residential building fire-loss estimates. Fires are rounded to the nearest 100, deaths to the nearest 5, injuries to the nearest 25, and loss to the nearest million dollars."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.052,
+            0.259,
+            0.939,
+            0.277
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "4 Al’s Home Improvement Center, “Venting Clothes Dryers,” http://www.alsnetbiz.com/homeimprovement/dryervent.html."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.053,
+            0.285,
+            0.926,
+            0.304
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "5 The Laundry Alternative, “Clothes Dryer Fire Prevention,” http://www.laundry-alternative.com/clothes_dryer_fire.htm."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.054,
+            0.312,
+            0.906,
+            0.331
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "6 Colonial Plumbing & Heating, “Dryer Fire Fact Sheet,” http://www.colonialplumbing.com/webapp/GetPage?pid=113."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.053,
+            0.339,
+            0.926,
+            0.411
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "7 The average fire death and fire injury loss rates computed from the national estimates do not agree with average fire death and fire injury loss rates computed from NFIRS data alone. For example, the fire death rate computed from national estimates is "
+            },
+            {
+              "type": "equation_inline",
+              "content": "(1,000^{*}(5 / 2,900)) = 1.7"
+            },
+            {
+              "type": "text",
+              "content": " deaths per 1,000 clothes dryer fires in residential buildings, and the fire injury rate is (1,000*(100/2,900)) = 34.5 injuries per 1,000 clothes dryer fires in residential buildings."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.052,
+            0.418,
+            0.927,
+            0.506
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "8 “One- and two-family residential buildings” include detached dwellings, manufactured homes, mobile homes not in transit, and duplexes. “Multifamily residential buildings” include apartments, townhouses, rowhouses, condominiums, and other tenement properties. “Hotels/Motels” include those for commercial use. “Other residential buildings” include boarding/rooming houses, residential board and care facilities, dormitory-type residences, sorority/fraternity houses, and barracks."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.052,
+            0.515,
+            0.941,
+            0.552
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "9 For the purposes of this report, the time of the fire alarm is used as an approximation for the general time the fire started. However, in NFIRS, it is the time the fire was reported to the fire department."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.052,
+            0.559,
+            0.896,
+            0.596
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "10 Underwriters Laboratories, “Product Safety Tips: Clothes Dryers,” http://www.ul.com/global/eng/pages/offerings/perspectives/consumer/productsafety/dryers/."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.052,
+            0.603,
+            0.941,
+            0.675
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "11 Included in these fires were those coded as “confined fires” in NFIRS. Confined building fires are small fire incidents that are limited in scope, confined to noncombustible containers, rarely result in serious injury or large content losses, and are expected to have no significant accompanying property losses due to flame damage. In NFIRS, confined fires are defined by Incident Type codes 113–118."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.052,
+            0.683,
+            0.921,
+            0.737
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "12 All incidents where smoke alarm presence was not reported were confined fires (Incident Type codes 113–118). NFIRS allows abbreviated reporting for confined fires, and many reporting details of these fires including smoke alarm presence are not required, nor are they reported."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 13,
+          "bbox": [
+            0.053,
+            0.745,
+            0.931,
+            0.781
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "13 “Residential Building Fires (2008–2010),” USFA, April 2012, Volume 13, Issue 2, http://www.usfa.fema.gov/downloads/pdf/statistics/v13i2.pdf."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 14,
+          "bbox": [
+            0.054,
+            0.79,
+            0.442,
+            0.808
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "14 Total does not add to 100 percent due to rounding."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 15,
+          "bbox": [
+            0.053,
+            0.816,
+            0.929,
+            0.87
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "15 All incidents where AES presence was not reported were confined fires (Incident Type codes 113–118). NFIRS allows abbreviated reporting for confined fires, and many reporting details of these fires including AES presence are not required, nor are they reported."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 16,
+          "bbox": [
+            0.053,
+            0.877,
+            0.925,
+            0.931
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "16 Cristina Rojas, “Readington Family Displaced Monday After Dryer Fire Damages Home,” www.nj.com, March 27, 2012, http://www.nj.com/hunterdon-county-democrat/index.ssf/2012/03/readington_family_displaced_mo.html (accessed April 2, 2012)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 10,
+      "blocks": [
+        {
+          "type": "header",
+          "index": 0,
+          "bbox": [
+            0.054,
+            0.026,
+            0.639,
+            0.043
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "TFRS Volume 13, Issue 7/Clothes Dryer Fires in Residential Buildings (2008-2010)"
+            }
+          ]
+        },
+        {
+          "type": "page_number",
+          "index": 1,
+          "bbox": [
+            0.885,
+            0.026,
+            0.942,
+            0.043
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Page 11"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.053,
+            0.065,
+            0.894,
+            0.1
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "17 “Chapel Hill Firefighters Put Out Dryer Fire,” www.newsobserver.com, March 6, 2012, http://www.newsobserver.com/2012/03/06/1909480/chapel-hill-firefighters-put-out.html (accessed April 2, 2012)."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.054,
+            0.109,
+            0.929,
+            0.145
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "18 Kate Mather, “Fire Investigators Blame Dryer for Blaze in Cornelius Home,” www.oregonlive.com, February 27, 2012, http://www.oregonlive.com/forest-grove/index.ssf/2012/02/fire_investigators_blame_dryer.html (accessed April 2, 2012)."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.054,
+            0.153,
+            0.877,
+            0.171
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "19 2012 International Residential Code®, Section M1502, International Code Council, Washington, DC 20001, 2012."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.055,
+            0.179,
+            0.28,
+            0.197
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "20 International Code Council."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.054,
+            0.205,
+            0.908,
+            0.241
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "21 Don Vandervort’s Home Tips, “Clothes Dryer Venting (Ductwork) Problems,” http://www.hometips.com/repair-fix/dryer-vent.html."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.054,
+            0.25,
+            0.311,
+            0.267
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "22 Al’s Home Improvement Center."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.054,
+            0.277,
+            0.295,
+            0.295
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "23 Colonial Plumbing & Heating."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.054,
+            0.303,
+            0.775,
+            0.32
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "24 Builder’s Best, “Do I Have to Vent My Dryer to the Outside?” http://buildersbest.com/indoor.htm."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.055,
+            0.33,
+            0.294,
+            0.348
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "25 Colonial Plumbing & Heating."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.055,
+            0.356,
+            0.115,
+            0.372
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "26 Ibid."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.054,
+            0.382,
+            0.545,
+            0.4
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "27 Underwriters Laboratories, “Product Safety Tips: Clothes Dryers.”"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 13,
+          "bbox": [
+            0.054,
+            0.409,
+            0.819,
+            0.444
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "28 Association of Home Appliance Manufacturers, “Clothes Dryer Fact Sheet,” http://www.aham.org/ht/a/GetDocumentAction/i/859."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 14,
+          "bbox": [
+            0.054,
+            0.453,
+            0.916,
+            0.49
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "29 CPSC Safety Alert: Overheated Clothes Dryers Can Cause Fires, U.S. Consumer Product Safety Commission, http://www.cpsc.gov/cpscpub/pubs/5022.pdf."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 15,
+          "bbox": [
+            0.054,
+            0.497,
+            0.827,
+            0.516
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "30 USFA, “Focus on Fire Safety: Appliance Fires,” http://www.usfa.fema.gov/citizens/focus/appliances.shtm."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 16,
+          "bbox": [
+            0.054,
+            0.524,
+            0.311,
+            0.541
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "31 Al’s Home Improvement Center."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 17,
+          "bbox": [
+            0.055,
+            0.551,
+            0.295,
+            0.569
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "32 Colonial Plumbing & Heating."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 18,
+          "bbox": [
+            0.054,
+            0.577,
+            0.939,
+            0.63
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "33 NFIRS has two equipment involved in ignition codes that are applicable to dryers: code 811 (clothes dryer) and 814 (washer/dryer combination in one frame). This analysis is based on equipment that is exclusively clothes dryers, equipment code 811."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 19,
+          "bbox": [
+            0.052,
+            0.639,
+            0.932,
+            0.729
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "34 NFIRS distinguishes between “content” and “property” loss. Content loss includes loss to the contents of a structure due to damage by fire, smoke, water, and overhaul. Property loss includes losses to the structure itself or to the property itself. Total loss is the sum of the content loss and the property loss. For confined fires, the expectation is that the fire did not spread beyond the container (or rubbish for Incident Type 118), and hence, there was no property damage (damage to the structure itself) from the flames. There could be, however, property damage as a result of smoke, water, and overhaul."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "is_full_document": true,
+  "schema": "docvortex.middle",
+  "schema_version": "2.0"
+}

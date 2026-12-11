@@ -1,0 +1,3613 @@
+{
+  "metadata": {
+    "file_suffix": "pdf",
+    "producer": {
+      "name": "mineru",
+      "version": "4.4.3"
+    },
+    "document": {
+      "languages": [
+        "ar-SA"
+      ],
+      "created_at": "2024-04-09T12:28:30+02:00",
+      "modified_at": "2024-04-09T12:28:31+02:00",
+      "creator_application": "Adobe InDesign 19.2 (Macintosh)",
+      "producer_application": "Adobe PDF Library 17.0",
+      "page_count": 10,
+      "page_count_kind": "physical"
+    }
+  },
+  "extensions": {
+    "mineru": {
+      "tier": "standard",
+      "parse_mode": "txt"
+    },
+    "docvortex_layout": {
+      "version": 1,
+      "pages": [
+        {
+          "page_idx": 0,
+          "width_pt": 595,
+          "height_pt": 842
+        },
+        {
+          "page_idx": 1,
+          "width_pt": 595,
+          "height_pt": 842
+        },
+        {
+          "page_idx": 2,
+          "width_pt": 595,
+          "height_pt": 842
+        },
+        {
+          "page_idx": 3,
+          "width_pt": 595,
+          "height_pt": 842
+        },
+        {
+          "page_idx": 4,
+          "width_pt": 595,
+          "height_pt": 842
+        },
+        {
+          "page_idx": 5,
+          "width_pt": 595,
+          "height_pt": 842
+        },
+        {
+          "page_idx": 6,
+          "width_pt": 595,
+          "height_pt": 842
+        },
+        {
+          "page_idx": 7,
+          "width_pt": 595,
+          "height_pt": 842
+        },
+        {
+          "page_idx": 8,
+          "width_pt": 595,
+          "height_pt": 842
+        },
+        {
+          "page_idx": 9,
+          "width_pt": 595,
+          "height_pt": 842
+        }
+      ]
+    }
+  },
+  "pages": [
+    {
+      "page_idx": 0,
+      "blocks": [
+        {
+          "type": "text",
+          "index": 0,
+          "bbox": [
+            0.066,
+            0.508,
+            0.669,
+            0.522
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Keywords: road safety, road traffic injury, road traffic accident, police, road crashes, Eastern Mediterranean"
+            }
+          ]
+        },
+        {
+          "type": "header",
+          "index": 1,
+          "bbox": [
+            0.068,
+            0.038,
+            0.136,
+            0.053
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Review"
+            }
+          ]
+        },
+        {
+          "type": "header",
+          "index": 2,
+          "bbox": [
+            0.706,
+            0.039,
+            0.907,
+            0.054
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "EMHJ – Vol. 30 No. 3 – 2024"
+            }
+          ]
+        },
+        {
+          "type": "doc_title",
+          "index": 3,
+          "bbox": [
+            0.066,
+            0.074,
+            0.784,
+            0.119
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "A scoping review of road traffic data systems in the Eastern Mediterranean Region"
+            }
+          ],
+          "level": 1
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.066,
+            0.129,
+            0.784,
+            0.143
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Prasanthi Puvanachandra"
+            },
+            {
+              "type": "text",
+              "content": "1,2",
+              "styles": [
+                "superscript"
+              ]
+            },
+            {
+              "type": "text",
+              "content": ", Anthony Laverty"
+            },
+            {
+              "type": "text",
+              "content": "3",
+              "styles": [
+                "superscript"
+              ]
+            },
+            {
+              "type": "text",
+              "content": ", Maria Ghaly"
+            },
+            {
+              "type": "text",
+              "content": "1",
+              "styles": [
+                "superscript"
+              ]
+            },
+            {
+              "type": "text",
+              "content": ", Hala Sakr"
+            },
+            {
+              "type": "text",
+              "content": "4",
+              "styles": [
+                "superscript"
+              ]
+            },
+            {
+              "type": "text",
+              "content": ", Rania Abdelhamid"
+            },
+            {
+              "type": "text",
+              "content": "4",
+              "styles": [
+                "superscript"
+              ]
+            },
+            {
+              "type": "text",
+              "content": ", Kacem Iaych"
+            },
+            {
+              "type": "text",
+              "content": "5",
+              "styles": [
+                "superscript"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " and Margaret Peden"
+            },
+            {
+              "type": "text",
+              "content": "1,2",
+              "styles": [
+                "superscript"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.065,
+            0.154,
+            0.909,
+            0.203
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "1",
+              "styles": [
+                "superscript"
+              ]
+            },
+            {
+              "type": "text",
+              "content": "The George Institute UK, Imperial College London, School of Public Health, London, UK. "
+            },
+            {
+              "type": "text",
+              "content": "2",
+              "styles": [
+                "superscript"
+              ]
+            },
+            {
+              "type": "text",
+              "content": "School of Population Health, University of New South Wales, Sydney, Australia. "
+            },
+            {
+              "type": "text",
+              "content": "3",
+              "styles": [
+                "superscript"
+              ]
+            },
+            {
+              "type": "text",
+              "content": "Public Health Policy Evaluation Unit, School of Public Health, Imperial College London, London, UK. "
+            },
+            {
+              "type": "text",
+              "content": "4",
+              "styles": [
+                "superscript"
+              ]
+            },
+            {
+              "type": "text",
+              "content": "WHO Regional Office for the Eastern Mediterranean, Cairo, Egypt. "
+            },
+            {
+              "type": "text",
+              "content": "5",
+              "styles": [
+                "superscript"
+              ]
+            },
+            {
+              "type": "text",
+              "content": "World Health Organization, Geneva, Switzerland. (Correspondence to Margaret Peden: "
+            },
+            {
+              "type": "hyperlink",
+              "url": "mailto:mpeden@georgeinstitute.org.uk",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "mpeden@georgeinstitute. org.uk"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": ")"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 6,
+          "bbox": [
+            0.068,
+            0.231,
+            0.158,
+            0.247
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Abstract"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.065,
+            0.25,
+            0.909,
+            0.281
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Background:",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " Road traffic injury is a major global health risk, however, under-reporting of road traffic crashes data and the use of different reporting systems have made it difficult to compare data across countries."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.065,
+            0.282,
+            0.909,
+            0.313
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Aim:",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " To examine published and grey literature for better understanding of available health and non-health road traffic data systems in the Eastern Mediterranean Region (EMR) countries."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.065,
+            0.314,
+            0.909,
+            0.373
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Methods:",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " We conducted a systematic search of databases to identify studies reporting road traffic data systems in the EMR countries between 2011 and January 2022. We also searched grey literature on the websites of government, WHO, World Bank, UNICEF, regional economic commissions and other relevant institutions. We assembled the data in Microsoft Excel and presented the counts of data sources, data types and data quality."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.065,
+            0.375,
+            0.909,
+            0.463
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Results:",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " We included 84 of 2238 studies accessed in this review. One-third of the publications was from the Islamic Republic of Iran while 10% was from Pakistan. Police databases were the primary sources of data in most of the studies (79%) while hospital and death registration systems together accounted for one-quarter of the databases. The most common indicators reported in the publications were deaths (61%), crashes (48%) and injuries (35%). Only 40% of the studies disaggregated their analyses by gender and 44% by age. No papers identified permanently linked data sources, although more than a quarter of the papers reviewed used some form of modelling or data mining."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.065,
+            0.463,
+            0.909,
+            0.508
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Conclusion:",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " This scoping review highlights an over-reliance on police data, poor quality traffic data systems, and multiple stakeholders collecting similar data, leading to redundancy. EMR countries need to establish robust road safety data systems to provide data for relevant policies and interventions."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.066,
+            0.522,
+            0.908,
+            0.55
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Citation: Puvanachandra P, Laverty A, Ghaly M, Sakr H, Saad R, Iaych K, Peden M. A scoping review of road traffic data systems in the Eastern Mediterranean Region. East Mediterr Health J. 2024;30(3):238–247. https://doi.org/10.26719/emhj.24.012."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 13,
+          "bbox": [
+            0.067,
+            0.55,
+            0.28,
+            0.563
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Received: 12/06/23; Accepted: 30/11/23"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 14,
+          "bbox": [
+            0.065,
+            0.564,
+            0.908,
+            0.59
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Copyright: © Authors 2024; Licensee: World Health Organization. EMHJ is an open access journal. All papers published in EMHJ are available under the Creative Commons Attribution Non-Commercial ShareAlike 3.0 IGO licence (CC BY-NC-SA 3.0 IGO; https://creativecommons.org/licenses/by-nc-sa/3.0/igo)."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 15,
+          "bbox": [
+            0.067,
+            0.618,
+            0.201,
+            0.635
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Introduction"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 16,
+          "bbox": [
+            0.065,
+            0.64,
+            0.469,
+            0.858
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "More than 1.3 million people lose their lives to road traffic crashes every year and millions more are injured, some with lifelong consequences (1). Mortality rates due to road traffic crashes in the Eastern Mediterranean Region (EMR) are comparable to the global average (17.8 per 100 000 population) (2). These estimates are approximate because under-reporting of official data has been identified as a significant problem across the region (1,3,4). This makes it difficult to estimate the actual number of deaths, non-fatal injuries and disabilities and makes comparison between countries almost impossible. This challenge was highlighted in a WHO/EMRO Regional Committee road safety progress report (5) calling on all countries in the region to work towards improved road safety data systems."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 17,
+          "bbox": [
+            0.065,
+            0.86,
+            0.469,
+            0.934
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "At the commencement of the 2nd Decade of Action for Road Safety (2021–2030) (6) we reviewed published and grey literature to understand what health and non-health road traffic data systems were available in EMR countries. Data from the review was to provide useful baseline for"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 18,
+          "bbox": [
+            0.505,
+            0.617,
+            0.909,
+            0.736
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "the region and identify countries where WHO could offer technical support for the improvement or linkage of databases for more robust data that would allow an assessment of the outcome of road safety interventions during the decade. We chose the scoping review because it would allow us to understand the issue, convey the scope of evidence and its summary, which may not be possible with systematic review (7)."
+            }
+          ],
+          "continues_prev": true
+        },
+        {
+          "type": "paragraph_title",
+          "index": 19,
+          "bbox": [
+            0.507,
+            0.752,
+            0.603,
+            0.769
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Methods"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "paragraph_title",
+          "index": 20,
+          "bbox": [
+            0.507,
+            0.777,
+            0.68,
+            0.794
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Review of literature"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 21,
+          "bbox": [
+            0.505,
+            0.798,
+            0.909,
+            0.887
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "The scoping review included empirical studies from EMR countries published in peer-reviewed journals, and grey literature, in Arabic, English and French. We used the Joanna Briggs Institute methodological guidelines (8) to conduct the review and the 20-item PRISMA-ScR for reporting (9)."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 22,
+          "bbox": [
+            0.505,
+            0.888,
+            0.909,
+            0.935
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Table 1 presents the inclusion and exclusion criteria. We explored studies from 2011 until January 2022 focusing on road safety, specifically data systems, databases,"
+            }
+          ]
+        },
+        {
+          "type": "page_number",
+          "index": 23,
+          "bbox": [
+            0.068,
+            0.958,
+            0.098,
+            0.972
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "238"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 1,
+      "blocks": [
+        {
+          "type": "header",
+          "index": 0,
+          "bbox": [
+            0.091,
+            0.038,
+            0.16,
+            0.054
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Review"
+            }
+          ]
+        },
+        {
+          "type": "header",
+          "index": 1,
+          "bbox": [
+            0.73,
+            0.039,
+            0.931,
+            0.055
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "EMHJ – Vol. 30 No. 3 – 2024"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.088,
+            0.074,
+            0.492,
+            0.148
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "linkages, modelling, and underreporting conducted in an EMR country. We excluded studies on non-EMR countries and those which did not focus primarily on road safety (e.g. overall injuries). We searched several databases including:"
+            }
+          ],
+          "continues_prev": true
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.09,
+            0.151,
+            0.492,
+            0.195
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Health databases: PubMed, Medline, Scopus, EM-BASE, SafetyLit, Cochrane Database of SRs, Google Scholar;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.09,
+            0.2,
+            0.354,
+            0.215
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• Transport databases: TRIS, TRID;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.09,
+            0.219,
+            0.491,
+            0.25
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "French database: Catalogue et Index des Sites Médicaux de langue Française (CiSMeF);"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.09,
+            0.253,
+            0.492,
+            0.298
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Doctoral theses: Ethos (UK thesis database), DART (Europe E-theses Portal), ProQuest (international thesis database);"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.09,
+            0.301,
+            0.492,
+            0.346
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Arabic databases: Index Medicus Eastern Mediterranean Region (IMEMR) as well as a search in Arabic in Google Scholar."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 8,
+          "bbox": [
+            0.09,
+            0.353,
+            0.228,
+            0.37
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Search strategy"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.089,
+            0.373,
+            0.493,
+            0.519
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "We tailored our search strategy to each database using the MeSH terms and keywords. The searches included article titles and abstracts and searches in Arabic and French used translated keywords. We conducted specific manual searches for countries and data systems that were poorly represented in the automated searches. We also manually searched grey literature on the websites of WHO, World Bank, UNICEF, regional economic commissions, governments as well as multiple electronic resources at the British Library."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.089,
+            0.52,
+            0.492,
+            0.593
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "We got information on other relevant literature from selected experts and practitioners in the region including WHO staff, national data coordinators, and members of expert and academic networks and professional associations."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.089,
+            0.595,
+            0.492,
+            0.64
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Two independent reviewers screened the search results using Rayyan software and disagreements were resolved by consensus (10)."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 12,
+          "bbox": [
+            0.091,
+            0.647,
+            0.214,
+            0.664
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Data analysis"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 13,
+          "bbox": [
+            0.088,
+            0.667,
+            0.493,
+            0.799
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "We used the criteria proposed in the WHO data systems manual (11) as the basis for our data analysis framework. This includes the source of the data (police, health, etc), the type of data collected (indicators) and whether these were disaggregated by age and sex, and the quality of the data (under-reporting, etc). We noted the type of analysis used (modelling, descriptive, GIS, etc). We collated the data in Microsoft Excel and presented them in tables and charts."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 14,
+          "bbox": [
+            0.09,
+            0.815,
+            0.172,
+            0.833
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Results"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "paragraph_title",
+          "index": 15,
+          "bbox": [
+            0.089,
+            0.84,
+            0.259,
+            0.857
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Selection of sources"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 16,
+          "bbox": [
+            0.088,
+            0.861,
+            0.493,
+            0.935
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "After removing the duplicates, we identified 2238 references (Figure 1) and after title and abstract screening we excluded 2040 of them. We screened the full text of 198 references and selected 84 for the final review. We excluded articles that did not focus on road traffic data"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 17,
+          "bbox": [
+            0.528,
+            0.075,
+            0.933,
+            0.149
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "systems, were on specified health outcomes (injury or death), did not use national data (e.g. used modelled WHO or IHME data exclusively), were pilot projects that were discontinued, were outside the geographic area, and/or included descriptive or burden information only."
+            }
+          ],
+          "continues_prev": true
+        },
+        {
+          "type": "paragraph_title",
+          "index": 18,
+          "bbox": [
+            0.53,
+            0.156,
+            0.648,
+            0.171
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Data sources"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 19,
+          "bbox": [
+            0.528,
+            0.174,
+            0.933,
+            0.234
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "More than one-third of the publications were from Islamic Republic of Iran and 10% were from Pakistan. Despite additional manual search, no publications were found for Kuwait, Somalia, Sudan, and Syria."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 20,
+          "bbox": [
+            0.528,
+            0.236,
+            0.933,
+            0.352
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Majority of the papers (79%, 66/84) used a police database as the primary source of information (Table 2); all countries included in the review had at least one publication that used police data. Hospital and death registration systems together accounted for another one-quarter of the databases. We found a variety of other sources, including trauma registries, prehospital records, household surveys, and media records."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 21,
+          "bbox": [
+            0.528,
+            0.353,
+            0.933,
+            0.441
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Health data—prehospital (or ambulance), hospital admission, trauma registry, surveillance, autopsy, and death registration data (or combinations thereof)—were used regularly in publications from Bahrain, Egypt, Islamic Republic of Iran, Iraq, Morocco, Pakistan, Saudi Arabia, and United Arab Emirates."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 22,
+          "bbox": [
+            0.528,
+            0.442,
+            0.934,
+            0.617
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Some publications (n=17, 20%) from countries such as Islamic Republic of Iran, Pakistan, Egypt, and Saudi Arabia used multiple sources for the same publication. For example, a study by Bhatti et al from Pakistan examined the differences in reporting across police, hospital and pre-hospital sources and reported significant underreporting of injuries and deaths in the police database (12). A study by Mohammadi et al from Islamic Republic of Iran compared and evaluated data elements pertaining to road traffic indicent reporting across the police, hospital and media sources to develop a minimum dataset for an information management system (13)."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 23,
+          "bbox": [
+            0.53,
+            0.622,
+            0.671,
+            0.639
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Data indicators"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 24,
+          "bbox": [
+            0.528,
+            0.643,
+            0.933,
+            0.802
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "The most common indicators reported in reviewed publications were fatalities (n=51, 61%), crashes (n=40, 48%) and injuries (n=29, 35%) (Table 3). A few papers also included road user groups (n=6, 7%), nature of injuries (n=4, 5%), injury severity (n=6, 7%), and costs (n=3, 4%). One or 2 papers used vehicle, infrastructure or GPS indicators. A few papers used multiple indicators to compare data sources. For example, a study from Saudi Arabia used police data and hospital death registration data to ascertain trends in mortality rates and to assess consistency of reporting (14)."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 25,
+          "bbox": [
+            0.529,
+            0.803,
+            0.932,
+            0.835
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Only 40% (34/84) of the studies disaggregated their analysis by gender and 44% (40/84) by age."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 26,
+          "bbox": [
+            0.53,
+            0.841,
+            0.667,
+            0.858
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Quality of data"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 27,
+          "bbox": [
+            0.528,
+            0.861,
+            0.933,
+            0.935
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Although many papers reported “poor quality or missing data” or “under-reporting” only one paper from Pakistan fully quantified the quality issue (15). The Pakistani study matched data from 5 public sector hospitals with official police data from the same catchment area and showed"
+            }
+          ]
+        },
+        {
+          "type": "page_number",
+          "index": 28,
+          "bbox": [
+            0.901,
+            0.959,
+            0.931,
+            0.973
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "239"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 2,
+      "blocks": [
+        {
+          "type": "header",
+          "index": 0,
+          "bbox": [
+            0.068,
+            0.038,
+            0.136,
+            0.054
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Review"
+            }
+          ]
+        },
+        {
+          "type": "header",
+          "index": 1,
+          "bbox": [
+            0.707,
+            0.039,
+            0.907,
+            0.055
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "EMHJ – Vol. 30 No. 3 – 2024"
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 2,
+          "bbox": [
+            0.183,
+            0.079,
+            0.785,
+            0.519
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 2,
+              "bbox": [
+                0.183,
+                0.079,
+                0.785,
+                0.519
+              ],
+              "image_path": "images/page_2_image_2.jpg",
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.065,
+            0.548,
+            0.469,
+            0.655
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "that more than 90% of hospital data did not match those in the police database (15). This study highlighted several challenges including a lack of awareness, firstly, on the part of the victims who did not report collisions if they thought such collisions were not serious enough and, secondly, on the part of police authorities who were more focused on the crime than on their reporting obligations."
+            }
+          ],
+          "continues_prev": true
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.065,
+            0.655,
+            0.469,
+            0.748
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Few papers included actual definitions for road traffic deaths, although these data are available from the 2018 regional status report (16) and show that there is wide discrepancy, ranging from “on the scene” to “unlimited” periods with 12 countries applying the 30-day definition. Three used “unlimited” definition in hospital records and"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.505,
+            0.548,
+            0.907,
+            0.579
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2 reported only those deaths that happened at the scene of the crash."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.505,
+            0.581,
+            0.91,
+            0.748
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "One regional study assessed crash data systems in 14 Arab countries in a survey that identified any fundamental dysfunctions in data management and collection (17). It applied novel data mining techniques to 3 characteristics – crashes, vehicles and road users – to better understand crash circumstances and crash severity. A shortlist of 25 variables across the 3 characteristics and an electronic investigation form were proposed towards achieving an Arab road safety observatory under the auspices of UN-ESCWA. The UN Road Safety Fund is funding a project in Tunisia, Lebanon and Qatar to establish common and"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "index": 7,
+          "bbox": [
+            0.068,
+            0.775,
+            0.905,
+            0.93
+          ],
+          "content": [
+            {
+              "type": "table_body",
+              "index": 7,
+              "bbox": [
+                0.068,
+                0.775,
+                0.905,
+                0.93
+              ],
+              "image_path": "images/page_2_table_7.jpg",
+              "content": "<table><tr><td colspan=\"2\">Table 1 Inclusion and exclusion criteria</td></tr><tr><td>Inclusion criteria</td><td>Exclusion criteria</td></tr><tr><td>Year 2011+Primary research topic = traffic accident/collisionData systems, databases, linkages, modelling, underreportingInclude trauma if related to road safety and data systemsStudy population = any age/gender/vulnerable groupsPrimary outcomes-Fatalities-Non-fatal injuries</td><td>Pre-2011No EMR countries (despite names popping up in abstracts)Other languages we could not readNot related to road traffic data systemsThose where the primary topic was not related to road safety as determined by the search terms e.g. childhood unintentional injuries, overall injuriesSpecific injuries (focus, e.g. faciomaxillary, spinal, war injuries, etc)Post-traumatic stress disorder</td></tr></table>"
+            }
+          ]
+        },
+        {
+          "type": "page_number",
+          "index": 8,
+          "bbox": [
+            0.068,
+            0.959,
+            0.1,
+            0.972
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "240"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 3,
+      "blocks": [
+        {
+          "type": "header",
+          "index": 0,
+          "bbox": [
+            0.092,
+            0.038,
+            0.16,
+            0.053
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Review"
+            }
+          ]
+        },
+        {
+          "type": "header",
+          "index": 1,
+          "bbox": [
+            0.731,
+            0.039,
+            0.931,
+            0.054
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "EMHJ – Vol. 30 No. 3 – 2024"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "index": 3,
+          "bbox": [
+            0.093,
+            0.091,
+            0.927,
+            0.565
+          ],
+          "content": [
+            {
+              "type": "table_caption",
+              "index": 2,
+              "bbox": [
+                0.093,
+                0.078,
+                0.482,
+                0.092
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Table 2 Data sources used in published literature by country"
+                }
+              ]
+            },
+            {
+              "type": "table_body",
+              "index": 3,
+              "bbox": [
+                0.093,
+                0.091,
+                0.927,
+                0.565
+              ],
+              "image_path": "images/page_3_table_3.jpg",
+              "content": "<table><tr><td>Country</td><td>Hospital</td><td>Pre-hospital Data</td><td>Police</td><td>Death registration System</td><td>Cost data</td><td>Autopsy records</td><td>Insurance</td><td>Household survey</td><td>Surveillance</td><td>Trauma registry</td><td>Media</td></tr><tr><td>Afghanistan</td><td>0</td><td>0</td><td>2</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td>Bahrain</td><td>1</td><td>0</td><td>2</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td>Djibouti</td><td>0</td><td>0</td><td>1</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td>Egypt</td><td>3</td><td>1</td><td>5</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td>Islamic Republic of Iran</td><td>7</td><td>2</td><td>24</td><td>8</td><td>1</td><td>3</td><td>1</td><td>1</td><td>0</td><td>3</td><td>1</td></tr><tr><td>Iraq</td><td>0</td><td>0</td><td>4</td><td>1</td><td>0</td><td>1</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td>Jordan</td><td>0</td><td>0</td><td>3</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>1</td><td>0</td><td>0</td></tr><tr><td>Kuwait</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td></tr><tr><td>Lebanon</td><td>0</td><td>0</td><td>3</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td>Libya</td><td>0</td><td>0</td><td>1</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td>Morocco</td><td>2</td><td>0</td><td>5</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td>Oman</td><td>0</td><td>0</td><td>1</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td>Pakistan</td><td>3</td><td>1</td><td>4</td><td>0</td><td>0</td><td>1</td><td>0</td><td>0</td><td>2</td><td>0</td><td>0</td></tr><tr><td>Palestine/West Bank/Gaza</td><td>0</td><td>0</td><td>3</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td>Qatar</td><td>0</td><td>0</td><td>2</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td>Saudi Arabia</td><td>2</td><td>0</td><td>2</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td>Somalia</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td></tr><tr><td>Sudan</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td></tr><tr><td>Syria Arab Republic</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td></tr><tr><td>Tunisia</td><td>0</td><td>0</td><td>1</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td>United Arab Emirates</td><td>1</td><td>0</td><td>2</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>1</td><td>0</td></tr><tr><td>Yemen</td><td>0</td><td>0</td><td>1</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td>Total (n)</td><td>19</td><td>4</td><td>66</td><td>9</td><td>1</td><td>5</td><td>1</td><td>1</td><td>3</td><td>4</td><td>1</td></tr><tr><td>Total (%)</td><td>23</td><td>5</td><td>79</td><td>11</td><td>1</td><td>6</td><td>1</td><td>1</td><td>4</td><td>5</td><td>1</td></tr></table>"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.089,
+            0.595,
+            0.492,
+            0.655
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "standardized processes, methods and tools for efficient recording, processing and analysis of disaggregated data on road crash fatalities and injuries in the Arab region (18)."
+            }
+          ],
+          "continues_prev": true
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.089,
+            0.656,
+            0.493,
+            0.847
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Three papers identified regional specificities. One student thesis from Saudi Arabia showed the importance of connecting road safety data to development strategies, particularly the relationship between pedestrian casualties and pilgrimages to Mecca (19). The second paper, from Iraq, showed the linkages between increases in reported road traffic deaths and conflict situations (20) suggesting that the absence of security and safety precautions on the roads led to increases in collisions but that data collection was still possible even in these difficult circumstances. Another paper from Lebanon (21) connected institutional issues, including data collection and analysis, with road security."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 6,
+          "bbox": [
+            0.091,
+            0.853,
+            0.232,
+            0.871
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Type of analysis"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.089,
+            0.874,
+            0.493,
+            0.935
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Most studies (63%, 53/84) used simple descriptive statistics to analyse their data (Figure 2). Majority of the studies were retrospective except for one case-control study which was conducted in Islamic Republic of"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.529,
+            0.595,
+            0.932,
+            0.657
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Iran and used sophisticated analysis methods such as partial least squares discriminant analysis (PLS-DA) and a variable importance in the projection (VIP) index to predict fatal outcomes in pedestrian collisions (22)."
+            }
+          ],
+          "continues_prev": true
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.529,
+            0.658,
+            0.933,
+            0.826
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "A further 11% (9/84) of the studies used multiple years of data to develop trend analyses. For example, a 6-year retrospective analysis of deaths registered in the forensic medicine database in Kermanshah Province, Islamic Republic of Iran, found that although there was a reduction in the rate per 100 000 population there was a clustering of collisions at certain locations, particularly around rush hours, suggesting the need for better enforcement and improved infrastructure (23). The other 2 time-trend studies were conducted in Pakistan (24,25) and used hospital-based data."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.529,
+            0.827,
+            0.933,
+            0.936
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Just over one-quarter of the publications (27%, 23/84) used some type of modelling or machine learning techniques to estimate or adjust data. For example, studies from Egypt and Islamic Republic of Iran used data mining and modelling techniques to mitigate the limitations of various databases within the countries, considering mislabelling, miscounting and other missing"
+            }
+          ]
+        },
+        {
+          "type": "page_number",
+          "index": 11,
+          "bbox": [
+            0.903,
+            0.96,
+            0.931,
+            0.973
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "241"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 4,
+      "blocks": [
+        {
+          "type": "header",
+          "index": 0,
+          "bbox": [
+            0.068,
+            0.038,
+            0.136,
+            0.054
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Review"
+            }
+          ]
+        },
+        {
+          "type": "header",
+          "index": 1,
+          "bbox": [
+            0.707,
+            0.039,
+            0.907,
+            0.055
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "EMHJ – Vol. 30 No. 3 – 2024"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "index": 3,
+          "bbox": [
+            0.07,
+            0.089,
+            0.904,
+            0.52
+          ],
+          "content": [
+            {
+              "type": "table_caption",
+              "index": 2,
+              "bbox": [
+                0.068,
+                0.078,
+                0.498,
+                0.093
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Table 3 Road safety indicators analysed in publications by country"
+                }
+              ]
+            },
+            {
+              "type": "table_body",
+              "index": 3,
+              "bbox": [
+                0.07,
+                0.089,
+                0.904,
+                0.52
+              ],
+              "image_path": "images/page_4_table_3.jpg",
+              "content": "<table><tr><td>Country</td><td>Crashes</td><td>Injuries</td><td>Fatalities</td><td>Costs</td><td>Road users</td><td>Injury severity</td><td>Nature of Injury</td></tr><tr><td>Afghanistan</td><td>0</td><td>0</td><td>1</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td>Bahrain</td><td>2</td><td>0</td><td>1</td><td>0</td><td>1</td><td>1</td><td>0</td></tr><tr><td>Djibouti</td><td>1</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td>Egypt</td><td>4</td><td>1</td><td>2</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td>Islamic Republic of Iran</td><td>12</td><td>12</td><td>24</td><td>2</td><td>2</td><td>2</td><td>1</td></tr><tr><td>Iraq</td><td>3</td><td>1</td><td>3</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td>Jordan</td><td>3</td><td>0</td><td>0</td><td>1</td><td>0</td><td>0</td><td>0</td></tr><tr><td>Kuwait</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td></tr><tr><td>Lebanon</td><td>2</td><td>0</td><td>2</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td>Libya</td><td>0</td><td>0</td><td>1</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td>Morocco</td><td>5</td><td>4</td><td>4</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td>Oman</td><td>1</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td>Pakistan</td><td>2</td><td>4</td><td>5</td><td>0</td><td>2</td><td>0</td><td>2</td></tr><tr><td>Palestine</td><td>1</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td>Qatar</td><td>2</td><td>1</td><td>1</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td>Saudi Arabia</td><td>1</td><td>3</td><td>3</td><td>0</td><td>0</td><td>1</td><td>0</td></tr><tr><td>Somalia</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td></tr><tr><td>Sudan</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td></tr><tr><td>Syria Arab Republic</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td></tr><tr><td>Tunisia</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td>United Arab Emirates</td><td>1</td><td>3</td><td>3</td><td>0</td><td>1</td><td>2</td><td>1</td></tr><tr><td>Yemen</td><td>0</td><td>0</td><td>1</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td>Total (n)</td><td>40</td><td>29</td><td>51</td><td>3</td><td>6</td><td>6</td><td>4</td></tr><tr><td>Total (%)</td><td>48</td><td>35</td><td>61</td><td>4</td><td>7</td><td>7</td><td>5</td></tr></table>"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.065,
+            0.55,
+            0.467,
+            0.582
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "variables to build more accurate road safety profiles (26,27)."
+            }
+          ],
+          "continues_prev": true
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.065,
+            0.585,
+            0.469,
+            0.683
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Nine percent of the papers (9/84) assessed blackspots or collision sites using GIS techniques. A doctoral thesis conducted at the University of Bahrain developed a GIS database from coordinates derived from data collected by the General Traffic Department and analysed these data using mapping techniques and spatial analysis to"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.505,
+            0.55,
+            0.91,
+            0.683
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "better understand the distribution of collisions against the backdrop of urban settlements, road networks and blackspots (28). A second study conducted in Ilam Province, Islamic Republic of Iran identified collision hotspots in unexpected areas with high rainfall and mountainous roads, coupled with inappropriate post-crash response (29). These 2 studies highlight the useful role of GIS analysis in identifying causal factors related to infrastructure and geography."
+            }
+          ],
+          "continues_prev": true
+        },
+        {
+          "type": "chart",
+          "index": 8,
+          "bbox": [
+            0.268,
+            0.726,
+            0.693,
+            0.93
+          ],
+          "content": [
+            {
+              "type": "chart_caption",
+              "index": 7,
+              "bbox": [
+                0.067,
+                0.711,
+                0.494,
+                0.727
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Figure 2 Methods used to analyse data included in studies (n = 84)"
+                }
+              ]
+            },
+            {
+              "type": "chart_body",
+              "index": 8,
+              "bbox": [
+                0.268,
+                0.726,
+                0.693,
+                0.93
+              ],
+              "image_path": "images/page_4_chart_8.jpg",
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "page_number",
+          "index": 9,
+          "bbox": [
+            0.068,
+            0.959,
+            0.099,
+            0.973
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "242"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 5,
+      "blocks": [
+        {
+          "type": "header",
+          "index": 0,
+          "bbox": [
+            0.092,
+            0.038,
+            0.161,
+            0.054
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Review"
+            }
+          ]
+        },
+        {
+          "type": "header",
+          "index": 1,
+          "bbox": [
+            0.73,
+            0.039,
+            0.932,
+            0.055
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "EMHJ – Vol. 30 No. 3 – 2024"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.088,
+            0.074,
+            0.493,
+            0.386
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Data sources were infrequently linked. Only 4 of the studies used capture-recapture techniques. Three of these studies were conducted in Islamic Republic of Iran – one which used death registration and the forensic medicine database to estimate the true magnitude of road traffic deaths in one Iranian province (30,31) and another one that used the technique to estimate the economic burden of fatal injuries at the national level (32). The former study showed a discrepancy of 121 deaths between the 2 fatal databases and recommended that the registries should be integrated to provide more realistic estimates. The latter compared 3 data sources – the 2 death registries and police records – showing that combination of the 3 sources provided a good estimate of fatal injuries in the country. The Pakistan study used the technique to estimate the true magnitude of fatalities by matching police and health data (33). It found that the police database underestimated the fatalities by 55% and the health database by 20% and recommended the combination of sources to obtain more reliable estimates on which to base a response."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.088,
+            0.387,
+            0.493,
+            0.656
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Only 2 studies and one discussion paper used qualitative methods to supplement quantitative methodologies. One study in Islamic Republic of Iran used focus group discussions to investigate the challenges and opportunities to improve the trauma registry in Kashan (34). It showed how important data flow is in obtaining good quality data – an aspect that is oftentimes overlooked in busy accident and emergency departments where personnel are primarily focused on clinical care. The second qualitative study in Islamic Republic of Iran used semi-structured interviews with key government stakeholders to understand key obstacles due to the multiple databases in the country (35). It found multiple registry systems and many duplicated variables but also missing critical indicators such as alcohol and substance abuse, child restraint and helmet usage. It called for an integrated and comprehensive surveillance system, which is now being done in the country."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 4,
+          "bbox": [
+            0.09,
+            0.671,
+            0.206,
+            0.688
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Discussion"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.088,
+            0.693,
+            0.493,
+            0.799
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "This scoping review of road safety data systems in EMR found at least one published article on road traffic data systems from 18 of the 22 countries in the region in the last decade. Papers from Islamic Republic of Iran and Pakistan were overwhelmingly more than other countries; they accounted for more than half of the papers."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.088,
+            0.799,
+            0.493,
+            0.935
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Our review highlights that majority of the studies used police data as their sole source. A recent systematic review found only 4 papers that quantified the exact extent of underreporting by these data sources and this may be an issue for studies relying only on a single data source (36). This under-reporting can be especially problematic among vulnerable road users, therefore, the use of multiple data sources is generally recommended. The reasons for this concentration of studies among only"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.529,
+            0.074,
+            0.932,
+            0.105
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "these countries is unclear, and a better understanding of this issue would be useful."
+            }
+          ],
+          "continues_prev": true
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.528,
+            0.107,
+            0.933,
+            0.281
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "No papers from this study identified permanently linked data sources. Although this is recommended by WHO headquarters and WHO/EMRO (1,16), experiences in countries such as Australia highlight difficulties in permanent data linkage (37). Data linkage has been successfully used in some low-resourced settings like Ethiopia (38), Malawi (39), Zambia (40), the Philippines (41), and Uganda (42) to understand where under-reporting was most common (e.g. among vulnerable road users, females, younger age groups, etc.). Some countries such as Tunisia are beginning to consider and plan for data linkage as they improve their data systems (43)."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.528,
+            0.282,
+            0.934,
+            0.442
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "The quality of data was not well documented in any of the publications, however, general statements such as “poor quality data” were mentioned without supporting evidence. Most of the papers relied on death data and disaggregation of these data by road user type, however, nature and severity of injuries, age and sex were infrequently reported. More studies using hospital databases and definitive injury severity measurements such as the injury severity score would be useful in assessing outcomes and potential reductions in unnecessary deaths in the post-crash phase."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.528,
+            0.443,
+            0.934,
+            0.646
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Another way to overcome the shortcomings of individual databases is the use of more innovative methods of data collection or intelligent crash reporting systems (44). It was thus encouraging to note that more than a quarter of the papers included in this scoping review used some type of modelling such as time-series, PLS-DA, artificial neural network (ANN) or data mining. This could be extended in the future to include big data, crowd-sourced data (already being used in Africa) (45) or other more cutting-edge digital technologies (46). It was encouraging to note the development of some observatories, including an Arabic Road Safety Observatory (47) and the Asia Pacific Road Safety Observatory (APRSO)."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.528,
+            0.647,
+            0.933,
+            0.766
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "The overwhelming majority of papers analysed reported quantitative indicators. Only 2 papers used qualitative methodologies to assess the quality of the data systems. Qualitative methods can encourage practitioners and policymakers to “think outside the box” particularly if it uses methodologies that incorporate “citizen science”, which could provide innovative answers and improve ownership of solutions (48)."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 12,
+          "bbox": [
+            0.53,
+            0.781,
+            0.71,
+            0.799
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Study limitations"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 13,
+          "bbox": [
+            0.528,
+            0.802,
+            0.934,
+            0.936
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "One of the limitations of this review is that only one of the investigators could read Arabic and thus 2 of the included studies could not be fully assessed. We did not search in local languages such as Farsi and, therefore, additional papers may have been missed. Further reviews could be conducted in local languages such as Farsi or Persian to mitigate any potential biases especially in Islamic Republic of Iran where we found a considerable number of papers. Synthesising studies that are not in English"
+            }
+          ]
+        },
+        {
+          "type": "page_number",
+          "index": 14,
+          "bbox": [
+            0.901,
+            0.96,
+            0.931,
+            0.973
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "243"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 6,
+      "blocks": [
+        {
+          "type": "header",
+          "index": 0,
+          "bbox": [
+            0.068,
+            0.038,
+            0.136,
+            0.054
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Review"
+            }
+          ]
+        },
+        {
+          "type": "header",
+          "index": 1,
+          "bbox": [
+            0.707,
+            0.039,
+            0.907,
+            0.055
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "EMHJ – Vol. 30 No. 3 – 2024"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.065,
+            0.074,
+            0.469,
+            0.224
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "language is important to overcome biases inherent in relying on single languages and can help harness crucial geographically diverse evidence (49). Additionally, a considerable number of the studies was from Islamic Republic of Iran and Pakistan, indicating that public health research in the EMR remains considerably lower than the global average (50). We have no reason to believe that this is due to issues with our search strategy, but reviews in local languages could contribute to our understanding of the reasons."
+            }
+          ],
+          "continues_prev": true
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.065,
+            0.225,
+            0.469,
+            0.375
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "We limited this review to assessing road safety databases only, however, we noted some databases for “all injuries” which could have been included if we expanded our MESH terms to all types of injuries, but analyses of these would not have been feasible. We did not assess the quality of the papers that we reviewed, future studies that include such assessment may yield new insights. Finally, the studies we reviewed used data from a range of timeframes, it is possible that national road safety efforts have evolved since the end of these studies."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 4,
+          "bbox": [
+            0.066,
+            0.391,
+            0.362,
+            0.41
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Implications and conclusions"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.065,
+            0.413,
+            0.469,
+            0.534
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Countries need robust road safety data systems to inform policies and interventions on injuries due to collisions. This rapid scoping review revealed several important conclusions: (a) an over-reliance on police data only, despite acknowledging that these data are often underreported; (b) poor quality data, lacking in granularity on which to base specific and focused interventions; (c) multiple stakeholders or agencies collecting similar data;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.505,
+            0.075,
+            0.908,
+            0.105
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "and (d) the need for training in data system management and reporting."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.505,
+            0.106,
+            0.91,
+            0.495
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "To enhance the usefulness of this research, we recommend that the research community and policymakers undertake country by country assessments of current government-based data systems much like the study conducted in India by Barffour et al (51) or Puvanachandra in Egypt (52) to assess the completeness, etc. of data. WHO has a series of tools that can assist countries with their assessments, including the series of global status reports (1) and regional summaries (16), and tools to improve the quality of CRVS data in the countries. The Save LIVES road safety technical package (53) contains a step-by-step country assessment tool including a questionnaire to evaluate the current data collection system. Questions include what data is available, what data systems exist, and what is the quality of the data? While this would be resource-intensive, it would generate useful information that could provide better information on the strengths and weaknesses of the data sources currently being used at a country level. Countries should consider the inclusion of additional indicators beyond just deaths and injuries so that the full spectrum of outcomes (injuries, disabilities, economic consequences, etc) can be assessed. Finally, we encourage researchers and countries to conduct in-depth surveys and focus group discussions to provide valuable insights into database issues, which can be readily and easily rectified to provide more robust information."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.507,
+            0.497,
+            0.628,
+            0.513
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Funding:",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " None."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.507,
+            0.516,
+            0.78,
+            0.533
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Competing interests:",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " None declared."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 10,
+          "bbox": [
+            0.065,
+            0.56,
+            0.903,
+            0.598
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Étude exploratoire des systèmes de données relatifs à la circulation routière dans la Région de la Méditerranée orientale"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "paragraph_title",
+          "index": 11,
+          "bbox": [
+            0.067,
+            0.602,
+            0.154,
+            0.619
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Résumé"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.065,
+            0.621,
+            0.909,
+            0.667
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Contexte :",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " Les traumatismes dus aux accidents de la circulation représentent un risque majeur pour la santé mondiale. Cependant, la sous-notification des données en la matière et l'utilisation de systèmes de notification différents ont rendu difficile la comparaison des résultats entre les pays."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 13,
+          "bbox": [
+            0.065,
+            0.667,
+            0.909,
+            0.712
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Objectif :",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " Passer en revue la littérature publiée et la littérature grise afin de mieux comprendre les systèmes de données sanitaires et non sanitaires disponibles concernant la circulation routière dans les pays de la Région de la Méditerranée orientale."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 14,
+          "bbox": [
+            0.064,
+            0.714,
+            0.909,
+            0.802
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Méthodes :",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " Nous avons mené une recherche systématique dans les bases de données afin d'identifier les études mentionnant les systèmes de données relatifs à ce domaine dans ces pays de début 2011 à janvier 2022. Nous avons également consulté la littérature grise disponible sur les sites Web des gouvernements, de l'OMS, de la Banque mondiale, de l'UNICEF, des commissions économiques régionales et d'autres institutions concernées. Nous avons réuni ces données dans Microsoft Excel et présenté le décompte des sources de données, leurs différents types ainsi que leur qualité."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 15,
+          "bbox": [
+            0.065,
+            0.802,
+            0.91,
+            0.92
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Résultats :",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " Nous avons inclus 84 des 2238 études consultées dans la présente analyse. Un tiers des publications provenaient de la République islamique d'Iran et 10 % étaient issues du Pakistan. Les bases de données de la police constituaient les principales sources dans la plupart des études (79 %), tandis que les systèmes d'enregistrement des hospitalisations et des décès représentaient à eux deux un quart des bases de données. Les indicateurs les plus courants mentionnés dans les publications étaient les décès (61 %), les accidents (48 %) et les traumatismes (35 %). Dans seulement 40 % des études, les analyses ont été ventilées par sexe et dans 44 % par âge. Aucun article n'a identifié de sources de données ayant une liaison permanente, même si plus d'un quart des études examinées avaient recours à une forme de modélisation ou d'extraction de données."
+            }
+          ]
+        },
+        {
+          "type": "page_number",
+          "index": 16,
+          "bbox": [
+            0.068,
+            0.959,
+            0.1,
+            0.973
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "244"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 7,
+      "blocks": [
+        {
+          "type": "header",
+          "index": 0,
+          "bbox": [
+            0.092,
+            0.038,
+            0.16,
+            0.053
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Review"
+            }
+          ]
+        },
+        {
+          "type": "header",
+          "index": 1,
+          "bbox": [
+            0.73,
+            0.039,
+            0.931,
+            0.054
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "EMHJ – Vol. 30 No. 3 – 2024"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.088,
+            0.074,
+            0.934,
+            0.149
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Conclusion :",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " La présente étude exploratoire met en évidence une dépendance excessive à l'égard des données provenant de sources policières, une mauvaise qualité des systèmes de données relatifs à la circulation routière, et une multitude de parties prenantes qui recueillent des données similaires, entraînant des redondances. Les pays de la Région de la Méditerranée orientale doivent mettre en place des systèmes de données solides sur la sécurité routière afin de fournir des données permettant d'élaborer des politiques et des interventions pertinentes."
+            }
+          ]
+        },
+        {
+          "type": "doc_title",
+          "index": 3,
+          "bbox": [
+            0.346,
+            0.174,
+            0.933,
+            0.222
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "ُ استعراض استكشايف لنظم بيانات حركة املرور عىل الطرق يف إقليم رشق املتوسط ص. بوفانشاندرا، أ. أ. الفريت، م. غايل، هـ. صقر، ر. سعد، ك. إياش، م. بيدين"
+            }
+          ],
+          "level": 1
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.863,
+            0.229,
+            0.933,
+            0.246
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "اخلالصة"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.091,
+            0.253,
+            0.934,
+            0.292
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "عد اإلصابات النامجة عن حوادث املرور عىل الطرق من املخاطر الصحية الرئيسية عىل الصعيد العاملي، غري أن نقص اإلبالغ عن بيانات ُّ"
+            },
+            {
+              "type": "text",
+              "content": "اخللفية:",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " ُت ُ حوادث املرور عىل الطرق واستخدام نظم خمتلفة لإلبالغ أسفرا عن صعوبة مقارنة البيانات بني البلدان."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.091,
+            0.296,
+            0.934,
+            0.334
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "اهلدف:",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " ُ هدفت هذه الدراسة إىل دراسة املنشورات الرسمية وغري الرسمية من أجل التوصل إىل فهم أفضل لنُظم البيانات الصحية وغري الصحية املتاحة عن حركة املرور عىل الطرق يف بلدان إقليم رشق املتوسط."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.091,
+            0.338,
+            0.934,
+            0.413
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "ًّ ُ ا يف قواعد البيانات لتحديد الدراسات التي أبلغت عن نُظم بيانات حركة املرور عىل الطرق يف بلدان إقليم "
+            },
+            {
+              "type": "text",
+              "content": "طرق البحث:",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " ً أجرينا بحثا منهجي رشق املتوسط بني عام 2011 ويناير/ كانون الثاين 2022 ً . وبحثنا أيضا يف املنشورات غري الرسمية املتوفرة عىل املواقع اإللكرتونية للحكومات ومنظمة الصحة العاملية والبنك الدويل واليونيسف واللجان االقتصادية اإلقليمية، وغريها من املؤسسات ذات الصلة. ومجعنا البيانات يف ملف مايكروسوفت إكسل، وعرضنا إحصاءات مصادر وأنواع ا وجودة البيانات."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.089,
+            0.417,
+            0.933,
+            0.525
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "النتائج:",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " أدرجنا 84 دراسة من أصل 2238 َّ دراسة اطلعنا عليها يف نطاق هذا االستعراض. وكان ثلث املنشورات من مجهورية إيران اإلسالمية، يف حني كان %10 منها من باكستان. وكانت قواعد بيانات الرشطة هي املصادر الرئيسية للبيانات يف معظم الدراسات )،%79 84-66(، يف حني َغ عنها يف املنشورات هي الوفيات ُبلَّ شك ُ لت ن ُ ظم التسجيل يف املستشفيات ون ً ظم تسجيل الوفيات معا ربع قواعد البيانات. وكانت أبرز املؤرشات امل)%61(، والتصادمات )،%48 84-40(، واإلصابات )،%35 84-29 ُ (. وصِّنفت التحليالت فيام نسبته %40 وحسب )84-34( من الدراسات حسب نوع اجلنس ويف %44 )84-40 ُ ( حسب الع ُّ مر. ومل حتدد أي َ دراسات مصادر ً بيانات مرتابطة ترابط ً ا ثابتا، عىل الرغم من أن أكثر من ربع الدراسات املقطعية استخدمت شكًلًا من أشكال النمذجة أو استخراج البيانات."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.089,
+            0.531,
+            0.933,
+            0.585
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "االستنتاجات:",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " يربز هذا االستعراض االستكشايف االعتامد املفرط عىل بيانات الرشطة، وسوء جودة نظم بيانات حركة املرور، وتعدد أصحاب ُ ملصلحة الذين جيمعون بيانات مماثلة، وهو ما يؤدي إىل التكرار. ويتعني عىل بلدان إقليم رشق املتوسط أن تنشئ نُظًمًا قوية لبيانات السالمة عىل لطرق لتوفري البيانات الالزمة للسياسات والتدخالت ذات الصلة."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 10,
+          "bbox": [
+            0.091,
+            0.611,
+            0.207,
+            0.629
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "References"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "ref_text",
+          "index": 11,
+          "bbox": [
+            0.091,
+            0.633,
+            0.91,
+            0.661
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "1. World Health Organization. Global status report on road safety 2018. Geneva: World Health Organization, 2018. "
+            },
+            {
+              "type": "hyperlink",
+              "url": "https://www.who.int/publications/i/item/9789241565684",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "https://www.who.int/publications/i/item/9789241565684"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": "."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 12,
+          "bbox": [
+            0.091,
+            0.664,
+            0.927,
+            0.691
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2. World Health Organization. Global Health Estimates: Life expectancy and leading causes of death and disability. Geneva: World Health Organization, 2020. "
+            },
+            {
+              "type": "hyperlink",
+              "url": "https://www.who.int/data/gho/data/themes/mortality-and-global-health-estimates",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "https://www.who.int/data/gho/data/themes/mortality-and-global-health-estimates"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": "."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 13,
+          "bbox": [
+            0.091,
+            0.695,
+            0.926,
+            0.747
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "3. World Health Organization. Road safety in the Eastern Mediterranean Region: facts from the global status report on road safety 2018. Cairo: World Health Organization Regional Office for the Eastern Mediterranean, 2020. "
+            },
+            {
+              "type": "hyperlink",
+              "url": "https://www.emro.who.int/fr/violence-injuries-disabilities/violence-events/road-safety-in-the-region-facts-from-the-global-status-report-on-road-safety-2018.html#:~:text=The overall road traffic death,Asia (20.7 per 100 000",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "https://www.emro.who.int/fr/violence-injuries-disabilities/violence-events/road-safety-in-the-region-facts-from-the-global-status-report-on-road-safety-2018.html#:~:text=The%20overall%20road%20traffic%20death,Asia%20(20.7%20per%20100%20000"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": "."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 14,
+          "bbox": [
+            0.091,
+            0.751,
+            0.92,
+            0.804
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "4. European Union-funded EuroMed Transport Support Project (EuroMed TSP) and the World Health Organisation. Understanding and bridging the differences between country-reported and WHO-estimated road traffic fatality data. Geneva: WHO & EuroMed Transport Support Project, 2019. "
+            },
+            {
+              "type": "hyperlink",
+              "url": "https://www.ssatp.org/sites/ssatp/files/publication/who-euromed_understanding_differences_between_country-reported_and_who-estimated_road.pdf",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "https://www.ssatp.org/sites/ssatp/files/publication/who-euromed_understanding_differences_between_country-reported_and_who-estimated_road.pdf"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": "."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 15,
+          "bbox": [
+            0.091,
+            0.807,
+            0.912,
+            0.847
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "World Health Organization. Progress report on road safety. Cairo: World Health Organization Regional Office for the Eastern Mediterranean. "
+            },
+            {
+              "type": "hyperlink",
+              "url": "https://apps.who.int/iris/bitstream/handle/10665/123283/RC_Techn_paper_2013_inf_doc_7_14992_EN.pdf?sequence=1",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "https://apps.who.int/iris/bitstream/handle/10665/123283/RC_Techn_paper_2013_inf_doc_7_14992_EN.pdf?se-quence=1"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 16,
+          "bbox": [
+            0.091,
+            0.851,
+            0.924,
+            0.878
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "6. World Health Organization. Global Plan: Decade of Action for Road Safety 2021-2030. Geneva: World Health Organization, 2021. "
+            },
+            {
+              "type": "hyperlink",
+              "url": "https://www.who.int/publications/m/item/global-plan-for-the-decade-of-action-for-road-safety-2021-2030",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "https://www.who.int/publications/m/item/global-plan-for-the-decade-of-action-for-road-safety-2021-2030"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": "."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 17,
+          "bbox": [
+            0.091,
+            0.882,
+            0.903,
+            0.908
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "7. Levac D, Colquhoun H, O'Brien KK. Scoping studies: advancing the methodology. Implement Sci. 2010;5:69. doi: 10.1186/1748-5908-5-69."
+            }
+          ]
+        },
+        {
+          "type": "page_number",
+          "index": 18,
+          "bbox": [
+            0.901,
+            0.96,
+            0.931,
+            0.973
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "245"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 8,
+      "blocks": [
+        {
+          "type": "header",
+          "index": 0,
+          "bbox": [
+            0.068,
+            0.038,
+            0.136,
+            0.053
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Review"
+            }
+          ]
+        },
+        {
+          "type": "header",
+          "index": 1,
+          "bbox": [
+            0.706,
+            0.04,
+            0.907,
+            0.054
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "EMHJ – Vol. 30 No. 3 – 2024"
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 2,
+          "bbox": [
+            0.068,
+            0.075,
+            0.906,
+            0.103
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "8. Peters MDJ, Marnie C, Tricco AC, Pollock D, Munn Z, Alexander L, McInerney P, Godfrey CM, Khalil H. Updated methodological guidance for the conduct of scoping reviews. JBI Evid Synth. 2020 Oct;18(10):2119-2126. doi: 10.11124/JBIES-20-00167."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 3,
+          "bbox": [
+            0.068,
+            0.106,
+            0.881,
+            0.133
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "9. Tricco AC, Lillie E, Zarin W, O'Brien KK, Colquhoun H, Levac D, et al. PRISMA Extension for Scoping Reviews (PRISMA-ScR): Checklist and Explanation. Ann Intern Med. 2018;169(7):467-473. doi: 10.7326/M18-0850."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 4,
+          "bbox": [
+            0.068,
+            0.137,
+            0.866,
+            0.163
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "10. Ouzzani M, Hammady H, Fedorowicz Z, et al. Rayyan—a web and mobile app for systematic reviews. Syst Rev 2016;(5):210. https://doi.org/10.1186/s13643-016-0384-4."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 5,
+          "bbox": [
+            0.068,
+            0.168,
+            0.89,
+            0.195
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "11. World Health Organization. Data systems: a road safety manual for decision-makers and practitioners. Geneva: World Health Organization, 2010. "
+            },
+            {
+              "type": "hyperlink",
+              "url": "https://iris.who.int/handle/10665/44256?&locale-attribute=ar",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "https://iris.who.int/handle/10665/44256?&locale-attribute=ar"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": "."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 6,
+          "bbox": [
+            0.068,
+            0.198,
+            0.901,
+            0.225
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "12. Bhatti JA, Razzak JA, Lagarde E, Salmi LR. Differences in police, ambulance, and emergency department reporting of traffic injuries on Karachi-Hala road, Pakistan. BMC Res Notes 2011;4:75. doi: 10.1186/1756-0500-4-75."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 7,
+          "bbox": [
+            0.068,
+            0.229,
+            0.892,
+            0.256
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "13. Mohammadi A, Ahmadi M, Gharagozlu A. Developing a Minimum Data Set for an Information Management System to Study Traffic Accidents in Iran. Iran Red Crescent Med J. 2016;18(3):e23677. doi: 10.5812/ircmj.23677."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 8,
+          "bbox": [
+            0.068,
+            0.26,
+            0.884,
+            0.286
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "14. Barrimah I, Midhet F, Sharaf F. Epidemiology of road traffic injuries in qassim region, saudi arabia: consistency of police and health data. Int J Health Sci (Qassim). 2012;6(1):31-41. doi: 10.12816/0005971."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 9,
+          "bbox": [
+            0.068,
+            0.29,
+            0.888,
+            0.329
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "15. Younis MW, Batool Z, Bukhari M, ur Rehman Z, Shahzad S, ur Rehman A, et al. Pattern of underreporting of Road Traffic Injuries (RTIs): An investigation of missing burden of RTIs in Pakistan. J Trans Health 2019;14:100575. https://doi.org/10.1016/j.jth.2019.100575."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 10,
+          "bbox": [
+            0.068,
+            0.334,
+            0.9,
+            0.386
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "16. World Health Organization. Road safety in the Eastern Mediterranean Region: Facts from the Global status report on road safety 2018. Cairo: World Health Organization Regional Office for the Eastern Mediterranean, 2020. "
+            },
+            {
+              "type": "hyperlink",
+              "url": "https://www.emro.who.int/fr/violence-injuries-disabilities/violence-events/road-safety-in-the-region-facts-from-the-global-status-report-on-road-safety-2018.html#:~:text=The overall road traffic death,Asia (20.7 per 100 000",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "https://www.emro.who.int/fr/violence-injuries-disabilities/violence-events/road-safety-in-the-region-facts-from-the-global-status-report-on-road-safety-2018.html#:~:text=The%20overall%20road%20traffic%20death,Asia%20(20.7%20per%20100%20000"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": "."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 11,
+          "bbox": [
+            0.068,
+            0.39,
+            0.886,
+            0.417
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "17. Abounoas Z, Raphael W, Badr Y, Faddoul R, Guillaume A: Crash data reporting systems in fourteen Arab countries: challenges and improvement. Archives of Transport 2020; 56(4): 73-88. https://doi.org/10.5604/01.3001.0014.5628."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 12,
+          "bbox": [
+            0.068,
+            0.421,
+            0.856,
+            0.46
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "18. United Nations Road Safety Fund. Strengthening evidence-based interventions for road safety in the Arab region. New York: United Nations Road Safety Fund. https://roadsafetyfund.un.org/projects/strengthening-evidence-based-interven-tions-road-safety-arab-region."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 13,
+          "bbox": [
+            0.068,
+            0.464,
+            0.9,
+            0.492
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "19. Alahmadi RN. Modelling the relationship between pilgrims’ pedestrian casualties and land use type: a case study of Al Madinah Al Monawarah. (Thesis). Edinburgh Napier University. "
+            },
+            {
+              "type": "hyperlink",
+              "url": "http://researchrepository.napier.ac.uk/id/eprint/8797",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "http://researchrepository.napier.ac.uk/id/eprint/8797"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": "."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 14,
+          "bbox": [
+            0.068,
+            0.495,
+            0.895,
+            0.522
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "20. Joni HH, Mohammed AA, Shakir AA. Classification of traffic accidents datasets between 2003-2017 in Iraq. Data Brief. 2019 Nov 28;28:104902. doi: 10.1016/j.dib.2019.104902."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 15,
+          "bbox": [
+            0.068,
+            0.526,
+            0.903,
+            0.553
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "21. Kobeissy F, Carnis L. The excuse is worse than the fault: It's time now to improve road safety in Lebanon. Case Studies on Transport Policy 2021;9(2):500-510. https://doi.org/10.1016/j.cstp.2021.02.006."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 16,
+          "bbox": [
+            0.068,
+            0.557,
+            0.904,
+            0.584
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "22. Jamali-Dolatabad M, Sadeghi-Bazargani H, Sarbakhsh P. Predictors of fatal outcomes in pedestrian accidents in Tabriz Metropolis of Iran: Application of PLS-DA method. Traffic Inj Prev. 2019;20(8):873-879. doi: 10.1080/15389588.2019.1666373."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 17,
+          "bbox": [
+            0.068,
+            0.587,
+            0.856,
+            0.626
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "23. Zangeneh A, Najafi F, Karimi S, Saeidi S, Izadi N. Spatial-temporal cluster analysis of mortality from road traffic injuries using geographic information systems in West of Iran during 2009-2014. J Forensic Leg Med. 2018;55:15-22. doi: 10.1016/j. jflm.2018.02.009."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 18,
+          "bbox": [
+            0.068,
+            0.631,
+            0.892,
+            0.658
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "24. Mirza FH, Hassan Q, Jajja N. An autopsy-based study of death due to road traffic accidents in metropolis of Karachi. J Pak Med Assoc. 2013;63(2):156-160. PMID: 23894886."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 19,
+          "bbox": [
+            0.068,
+            0.661,
+            0.887,
+            0.689
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "25. Shamim S, Razzak JA, Jooma R, Khan U. Initial results of Pakistan's first road traffic injury surveillance project. Int J Inj Contr Saf Promot. 2011;18(3):213-217. doi: 10.1080/17457300.2011.555559."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 20,
+          "bbox": [
+            0.068,
+            0.692,
+            0.883,
+            0.72
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "26. Yahaya M, Fan W, Fu C, Li X, Su Y, Jiang X. A machine-learning method for improving crash injury severity analysis: a case study of work zone crashes in Cairo, Egypt. Int J Inj Contr Saf Promot. 2020;27(3):266-275. doi: 10.1080/17457300.2020.1746814."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 21,
+          "bbox": [
+            0.068,
+            0.723,
+            0.883,
+            0.75
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "27. Alikhani M, Nedaie A, Ahmadvand A. Presentation of clustering-classification heuristic method for improvement accuracy in classification of severity of road accidents in Iran. Safety Science 2013:60:142-150. https://doi.org/10.1016/j.ssci.2013.06.008."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 22,
+          "bbox": [
+            0.068,
+            0.754,
+            0.877,
+            0.781
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "28. Mustapha B, Hashim A. Traffic accidents in Bahrain: A statistical and spatial GIS-based analysis. J King Saud Univer: Arch & Plann. 2011;23:1-18. "
+            },
+            {
+              "type": "hyperlink",
+              "url": "https://cap.ksu.edu.sa/sites/cap.ksu.edu.sa/files/imce_images/jap_ksu_jan2011_e1.pdf",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "https://cap.ksu.edu.sa/sites/cap.ksu.edu.sa/files/imce_images/jap_ksu_jan2011_e1.pdf"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": "."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 23,
+          "bbox": [
+            0.068,
+            0.784,
+            0.888,
+            0.823
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "29. Aghajani MA, Dezfoulian RS, Arjroody AR, Rezaei M. Applying GIS to Identify the Spatial and Temporal Patterns of Road Accidents Using Spatial Statistics (case study: Ilam Province, Iran). Trans Res Procedia 2017;25:2126-2138. https://doi.org/10.1016/j.trpro.2017.05.409."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 24,
+          "bbox": [
+            0.068,
+            0.828,
+            0.901,
+            0.867
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "30. Khorasani Zavareh D, Mohammadi R, Laflamme L, Naghavi M, Zarei A, Haglund BJ. Estimating road traffic mortality more accurately: use of the capture-recapture method in the West Azarbaijan province of Iran. Int J Inj Contr Saf Promot. 2008;15(1):9-17. doi: 10.1080/17457300701794105."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 25,
+          "bbox": [
+            0.068,
+            0.871,
+            0.872,
+            0.898
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "31. Entezami N, Hashemi-Nazar S, Soori H, Khosravi A, Heidarian Miri H. Application of capture-recapture method to estimate traffic accident mortality rate. Trauma Monthly 2018;23(3). doi: 10.5812/traumamon.57926"
+            }
+          ]
+        },
+        {
+          "type": "page_number",
+          "index": 26,
+          "bbox": [
+            0.068,
+            0.959,
+            0.099,
+            0.971
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "246"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 9,
+      "blocks": [
+        {
+          "type": "header",
+          "index": 0,
+          "bbox": [
+            0.092,
+            0.038,
+            0.16,
+            0.053
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Review"
+            }
+          ]
+        },
+        {
+          "type": "header",
+          "index": 1,
+          "bbox": [
+            0.73,
+            0.04,
+            0.931,
+            0.054
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "EMHJ – Vol. 30 No. 3 – 2024"
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 2,
+          "bbox": [
+            0.091,
+            0.075,
+            0.912,
+            0.115
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "32. Ghodsi Z, Saadat S, Barzegar A, Alaeddini F, Rahimi-Movaghar V, Zafarghandi M, Sheikhazadi A, AkbariSari A, Salamati P. The completeness of the registration system and the economic burden of fatal injuries in Iran. Ulus Travma Acil Cerrahi Derg. 2020;26(5):671-677. English. doi: 10.14744/tjtes.2019.34903."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 3,
+          "bbox": [
+            0.091,
+            0.119,
+            0.914,
+            0.145
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "33. Lateef MU. Estimation of fatalities due to road traffic crashes in Karachi, Pakistan, using capture-recapture method. Asia Pac J Public Health. 2010;22(3):332-341. doi: 10.1177/1010539509356808."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 4,
+          "bbox": [
+            0.091,
+            0.15,
+            0.917,
+            0.189
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "34. Meidani Z, Mahdian M, Ayan A, Mohammadzade M, Nickfarjam A, Moosavi GA. Registry Data Coordinator (RDC): a Proper Accessible Strategy for Improving Road Traffic Injury (RTI) Hospital Based Trauma Registry Systems in Developing Countries and Low Income Countries. Acta Inform Med. 2018;26(1):35-41. doi: 10.5455/aim.2018.26.35-41."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 5,
+          "bbox": [
+            0.092,
+            0.193,
+            0.922,
+            0.246
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "35. Sadeghi-Bazargani H, Sharifian S, Khorasani-Zavareh D, Zakeri R, Sadigh M, Golestani M, Amiri M, Masoudifar R, Rahmani F, Mikaeeli N, Namvaran J, Pour-Ebrahim K, Rezaei M, Arabzadeh B, Samadirad B, Seyffarshad A, Mirza-Mohammadi-Teimorloue F, Kazemnezhad S, Marin S, Sheikhi S, Mohammadi R. Road safety data collection systems in Iran: A comparison based on relevant organizations. Chin J Traumatol. 2020;23(5):265-270. doi: 10.1016/j.cjtee.2020.06.004."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 6,
+          "bbox": [
+            0.092,
+            0.249,
+            0.921,
+            0.276
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "36. Heydari S, Hickford A, McIlroy R, Turner J, Bachani AM. Road Safety in Low-Income Countries: State of Knowledge and Future Directions. Sustainability. 2019;11(22):6249. https://doi.org/10.3390/su11226249."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 7,
+          "bbox": [
+            0.092,
+            0.28,
+            0.92,
+            0.307
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "37. Watson A, Watson B, Vallmuur K. Estimating under-reporting of road crash injuries to police using multiple linked data collections. Accid Anal Prev. 2015;83:18-25. doi: 10.1016/j.aap.2015.06.011."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 8,
+          "bbox": [
+            0.092,
+            0.311,
+            0.915,
+            0.338
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "38. Abegaz T, Berhane Y, Worku A, Assrat A, Assefa A. Road traffic deaths and injuries are under-reported in Ethiopia: a capture-recapture method. PLoS One. 2014;9(7):e103001. doi: 10.1371/journal.pone.0103001."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 9,
+          "bbox": [
+            0.092,
+            0.342,
+            0.924,
+            0.381
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "39. Samuel JC, Sankhulani E, Qureshi JS, Baloyi P, Thupi C, Lee CN, Miller WC, Cairns BA, Charles AG. Under-reporting of road traffic mortality in developing countries: application of a capture-recapture statistical model to refine mortality estimates. PLoS One. 2012;7(2):e31091. doi: 10.1371/journal.pone.0031091."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 10,
+          "bbox": [
+            0.092,
+            0.385,
+            0.909,
+            0.412
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "40. Mwale M, Mwangilwa K, Kakoma E, Iaych K. Estimation of the completeness of road traffic mortality data in Zambia using a three source capture recapture method. Accid Anal Prev. 2023;186:107048. doi: 10.1016/j.aap.2023.107048."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 11,
+          "bbox": [
+            0.092,
+            0.416,
+            0.923,
+            0.442
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "41. Rivera AS, Lam HY. Applying the capture-recapture method to estimate road traffic deaths and injuries in three non-contiguous cities in the Philippines. Int J Inj Contr Saf Promot. 2019;26(1):16-20. doi: 10.1080/17457300.2018.1473447."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 12,
+          "bbox": [
+            0.092,
+            0.446,
+            0.851,
+            0.486
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "42. Magoola J, Kobusingye O, Bachani AM, Tumwesigye NM, Kimuli D, Paichadze N. Estimating road traffic injuries in Jinja district, Uganda, using the capture-recapture method. Int J Inj Contr Saf Promot. 2018;25(4):341-346. doi: 10.1080/17457300.2018.1431934."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 13,
+          "bbox": [
+            0.092,
+            0.49,
+            0.871,
+            0.517
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "43. Saidi W, et al. 559 Road traffic fatalities in Tunisia: a multisector sources data linkage. Injury Prevention 2022;28(Suppl 2):A86-A86. DOI:10.1136/injuryprev-2022-safety2022.255."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 14,
+          "bbox": [
+            0.092,
+            0.521,
+            0.909,
+            0.548
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "44. Imprialou M, Quddus M. Crash data quality for road safety research: Current state and future directions. Accident Analysis & Prevention 2019:130:84-90. https://doi.org/10.1016/j.aap.2017.02.022."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 15,
+          "bbox": [
+            0.092,
+            0.551,
+            0.9,
+            0.591
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "45. Usami DS, Persia L, Meta E, Fava A, Azarko A, Saporito MR, et al. Improving road safety knowledge in Africa through crowdsourcing: the African Road Safety Observatory. Transportation Research Procedia 2020:45:418-425. https://doi.org/10.1016/j.trpro.2020.03.034."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 16,
+          "bbox": [
+            0.092,
+            0.595,
+            0.929,
+            0.622
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "46. Torbaghan ME, Sasidharan M, Reardon L, Muchanga-Hvelplund LCW. Understanding the potential of emerging digital technologies for improving road safety. Accident Analysis & Prevention 2022:166. https://doi.org/10.1016/j.aap.2021.106543."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 17,
+          "bbox": [
+            0.091,
+            0.625,
+            0.911,
+            0.652
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "47. Abounoas Z, Raphael W, Badr Y, Faddoul R, Guillaume A: Crash data reporting systems in fourteen Arab countries: challenges and improvement. Archives of Transport 2020;56(4):73-88. https://doi.org/10.5604/01.3001.0014.5628."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 18,
+          "bbox": [
+            0.092,
+            0.656,
+            0.924,
+            0.683
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "48. Holmes BD, Haglund K, Beyer KMM, Cassidy LD. Qualitative methods of road traffic crash research in low- and middle-income countries: a review. Int J Inj Contr Saf Promot. 2019;26(2):194-199. doi: 10.1080/17457300.2018.1535512."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 19,
+          "bbox": [
+            0.092,
+            0.687,
+            0.909,
+            0.714
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "49. Amano T, Berdejo-Espinola V, Christie AP, Willott K, Akasaka M, Báldi A, et al. Tapping into non-English-language science for the conservation of global biodiversity. PLoS Biol. 2021;19(10):e3001296. doi: 10.1371/journal.pbio.3001296."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 20,
+          "bbox": [
+            0.092,
+            0.718,
+            0.904,
+            0.745
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "50. AlHamawi R, Saad RK, Abdul Rahim HF, Mir Islam Saeed K, Husseini A, Khader Y, Al Nsour M. Supporting Public Health Research Capacity, Quality, and Productivity in a Diverse Region. Interact J Med Res. 2023;12:e39154. doi: 10.2196/39154."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 21,
+          "bbox": [
+            0.092,
+            0.749,
+            0.923,
+            0.788
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "51. Barffour M, Gupta S, Gururaj G, Hyder AA. Evidence-based road safety practice in India: assessment of the adequacy of publicly available data in meeting requirements for comprehensive road safety data systems. Traffic Inj Prev. 2012;13 Suppl 1:17-23. doi: 10.1080/15389588.2011.636780."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 22,
+          "bbox": [
+            0.092,
+            0.792,
+            0.923,
+            0.82
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "52. Puvanachandra P, Hoe C, El-Sayed HF, Saad R, Al-Gasseer N, Bakr M, Hyder AA. Road traffic injuries and data systems in Egypt: addressing the challenges. Traffic Inj Prev. 2012;13 Suppl 1:44-56. doi: 10.1080/15389588.2011.639417."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 23,
+          "bbox": [
+            0.091,
+            0.823,
+            0.898,
+            0.849
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "53. World Health Organization. Save LIVES: A road safety technical package. Geneva: World Health Organization, 2017. "
+            },
+            {
+              "type": "hyperlink",
+              "url": "https://www.who.int/publications/i/item/save-lives-a-road-safety-technical-package",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "https:// www.who.int/publications/i/item/save-lives-a-road-safety-technical-package"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": "."
+            }
+          ]
+        },
+        {
+          "type": "page_number",
+          "index": 24,
+          "bbox": [
+            0.901,
+            0.96,
+            0.931,
+            0.972
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "247"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "is_full_document": true,
+  "schema": "docvortex.middle",
+  "schema_version": "2.0"
+}

@@ -1,0 +1,585 @@
+{
+  "metadata": {
+    "file_suffix": "pdf",
+    "producer": {
+      "name": "mineru",
+      "version": "4.4.3"
+    },
+    "document": {
+      "languages": [
+        "EN-US"
+      ],
+      "created_at": "2017-08-29T03:36:28+01:00",
+      "modified_at": "2017-08-29T03:36:28+01:00",
+      "page_count": 1,
+      "page_count_kind": "physical"
+    }
+  },
+  "extensions": {
+    "mineru": {
+      "tier": "standard",
+      "parse_mode": "txt"
+    },
+    "docvortex_layout": {
+      "version": 1,
+      "pages": [
+        {
+          "page_idx": 0,
+          "width_pt": 612,
+          "height_pt": 792
+        }
+      ]
+    }
+  },
+  "pages": [
+    {
+      "page_idx": 0,
+      "blocks": [
+        {
+          "type": "header",
+          "index": 0,
+          "bbox": [
+            0.104,
+            0.048,
+            0.348,
+            0.112
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "+ American Red Cross"
+            }
+          ]
+        },
+        {
+          "type": "header",
+          "index": 1,
+          "bbox": [
+            0.682,
+            0.03,
+            0.909,
+            0.115
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "HOME FIRES America's Biggest Disaster Threat"
+            }
+          ]
+        },
+        {
+          "type": "doc_title",
+          "index": 2,
+          "bbox": [
+            0.269,
+            0.134,
+            0.729,
+            0.155
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "FREQUENTLY ASKED QUESTIONS (FAQ)"
+            }
+          ],
+          "level": 1
+        },
+        {
+          "type": "paragraph_title",
+          "index": 3,
+          "bbox": [
+            0.066,
+            0.17,
+            0.448,
+            0.186
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Are home fires a big problem in the United States?"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.065,
+            0.188,
+            0.481,
+            0.246
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Sadly, yes. Last year, the Red Cross responded to more than 74,000 disasters, 93 percent of them were fire-related. This is a devastating fact since many home fires can be prevented."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 5,
+          "bbox": [
+            0.066,
+            0.257,
+            0.274,
+            0.273
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Are home fires increasing?"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.065,
+            0.275,
+            0.488,
+            0.362
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Unfortunately, yes. The National Fire Protection Association (NFPA) reports that residential fires across the country have increased 8 percent since 2000, and the average cost of damages from a home fire during 2006 was more than $17,000. The Red Cross response to home fires has increased as well, rising 10 percent since 2000."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 7,
+          "bbox": [
+            0.066,
+            0.372,
+            0.291,
+            0.388
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "When do home fires happen?"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.065,
+            0.39,
+            0.478,
+            0.462
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Home fires can happen at any time, but they generally increase during the fall and winter, with December and January being the peak months. Home fires are also more common on Saturday and Sunday, and tend to peak between 6:00 and 7:00 PM."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 9,
+          "bbox": [
+            0.066,
+            0.473,
+            0.382,
+            0.488
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Where are home fires most likely to start?"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.065,
+            0.491,
+            0.489,
+            0.55
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Home fires are more likely to start in the kitchen than any other room in the home. The second leading cause of home fires are heating sources like wood stoves, and fireplaces. Fires caused by smoking are the leading cause of deaths."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 11,
+          "bbox": [
+            0.066,
+            0.56,
+            0.314,
+            0.575
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Who are affected by home fires?"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.065,
+            0.578,
+            0.476,
+            0.623
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Home fires don’t discriminate and can affect any home at any time. However, children under five and adults over 65 face the highest risk of dying in a home fire."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 13,
+          "bbox": [
+            0.066,
+            0.633,
+            0.399,
+            0.649
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "How can I prepare for a potential home fire?"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 14,
+          "bbox": [
+            0.065,
+            0.652,
+            0.49,
+            0.724
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Smoke alarms are a critical step in being prepared for a home fire. Smoke alarms should be installed outside each sleeping area and on each level of your home. If you and your family sleep with the doors closed, install smoke alarms inside sleeping areas, too."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 15,
+          "bbox": [
+            0.065,
+            0.734,
+            0.461,
+            0.75
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "My home has a smoke alarm, is that all I need to do?"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 16,
+          "bbox": [
+            0.065,
+            0.753,
+            0.489,
+            0.866
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "No, to function properly, smoke alarms must be maintained. In 2005, the NFPA reported that 74 percent of home fire deaths resulted from fires in homes with no smoke alarms or no working smoke alarms. Once a month you should use the test button to check each smoke alarm. And at least once a year, all smoke alarm batteries should be replaced. In addition, smoke alarms can become less sensitive over time and should be replaced at least every 10 years."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 17,
+          "bbox": [
+            0.065,
+            0.876,
+            0.438,
+            0.906
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "If I have a fire extinguisher in my home, do I need training to use it?"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 18,
+          "bbox": [
+            0.065,
+            0.908,
+            0.491,
+            0.939
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Yes. Fire extinguishers are a great tool, but like any tool you need to learn how to use them properly and safely. Using a"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 19,
+          "bbox": [
+            0.505,
+            0.17,
+            0.929,
+            0.242
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "fire extinguisher on even small fires takes practice and quick thinking so there is not a delay in calling 9-1-1. The Red Cross suggests learning how to properly use fire extinguishers by contacting your local fire department to get training."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 20,
+          "bbox": [
+            0.506,
+            0.253,
+            0.765,
+            0.269
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Why do I need a fire escape plan?"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 21,
+          "bbox": [
+            0.506,
+            0.271,
+            0.929,
+            0.343
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Fires can ignite very quickly and without warning, leaving you and your loved ones with little or no time to escape. By creating and practicing an escape plan, family members can save valuable time in the event of a fire by knowing exactly how to act."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 22,
+          "bbox": [
+            0.507,
+            0.354,
+            0.782,
+            0.37
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "How can I create a fire escape plan?"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 23,
+          "bbox": [
+            0.506,
+            0.372,
+            0.932,
+            0.486
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Begin by determining at least two ways to escape from every room of your home. For floors above ground level, escape ladders should be stored near the window. Also, make sure to select a central location at a safe distance from your home where family members can meet after escaping. After creating and discussing your plan with all members of your household, the Red Cross recommends that you practice your plan at least twice a year."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 24,
+          "bbox": [
+            0.507,
+            0.496,
+            0.891,
+            0.526
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "If a fire happens, can I go back into my home if I’ve forgotten something?"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 25,
+          "bbox": [
+            0.506,
+            0.528,
+            0.919,
+            0.559
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Once you are out of a burning home, stay out! Call the fire department from a neighbor’s home or cell phone."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 26,
+          "bbox": [
+            0.507,
+            0.57,
+            0.856,
+            0.585
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "What if my escape route is covered in smoke?"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 27,
+          "bbox": [
+            0.506,
+            0.588,
+            0.926,
+            0.742
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "If you see smoke or fire in your first escape route, use your second way out. If you must exit through smoke, crawl low under the smoke. If you are escaping through a closed door, feel the door before opening it. If it is warm, use your second way out. If smoke, heat, or flames block your exit routes, stay in the room with the door closed. Place a rolled towel underneath the door. Open the window- but do not break it. Signal for help waving a brightly colored cloth or shining a flashlight at the window. If there is a phone in the room, call the fire department and tell them your exact location."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 28,
+          "bbox": [
+            0.507,
+            0.753,
+            0.793,
+            0.769
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "How can I help victims of home fires?"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 29,
+          "bbox": [
+            0.506,
+            0.771,
+            0.926,
+            0.885
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "The number of families that the American Red Cross supports in the aftermath of home fires has increased 10 percent since 2000. Your local Red Cross chapter depends on the generous support of community members like you to help our neighbors affected by home fires. You can help victims of home fires by ensuring your local Red Cross is ready to respond. Contact your local chapter to make a financial contribution today."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 30,
+          "bbox": [
+            0.506,
+            0.895,
+            0.862,
+            0.911
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "How can I learn more about fire preparedness?"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 31,
+          "bbox": [
+            0.506,
+            0.913,
+            0.922,
+            0.944
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Visit "
+            },
+            {
+              "type": "hyperlink",
+              "url": "http://www.redcross.org/homefires",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "www.redcross.org/homefires"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": " or contact your local Red Cross chapter."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "is_full_document": true,
+  "schema": "docvortex.middle",
+  "schema_version": "2.0"
+}

@@ -1,0 +1,1356 @@
+{
+  "pages": [
+    {
+      "page_idx": 0,
+      "blocks": [
+        {
+          "type": "header",
+          "bbox": [
+            0.149,
+            0.123,
+            0.386,
+            0.144
+          ],
+          "content": "Số: /2026/TT-BYT"
+        },
+        {
+          "type": "header",
+          "bbox": [
+            0.22,
+            0.064,
+            0.896,
+            0.109
+          ],
+          "content": "BỘ Y TẾ CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.472,
+            0.124,
+            0.825,
+            0.146
+          ],
+          "content": "Hà Nội, ngày tháng năm 2026"
+        },
+        {
+          "type": "doc_title",
+          "bbox": [
+            0.163,
+            0.178,
+            0.881,
+            0.242
+          ],
+          "level": 1,
+          "content": "THÔNG TƯ Quy định về chế độ báo cáo và mẫu biểu báo cáo về an toàn thực phẩm thuộc phạm vi quản lý của ngành y tế"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.137,
+            0.279,
+            0.907,
+            0.32
+          ],
+          "content": "Căn cứ Luật An toàn thực phẩm số 55/2010/QH12 được sửa đổi, bổ sung bởi Luật số 28/2018/QH14 và Luật số 84/2025/QH15;"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.137,
+            0.321,
+            0.907,
+            0.362
+          ],
+          "content": "Căn cứ Nghị định số 09/2019/NĐ-CP của Chính phủ quy định về chế độ báo cáo của cơ quan hành chính nhà nước;"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.137,
+            0.363,
+            0.906,
+            0.404
+          ],
+          "content": "Căn cứ Nghị định số 313/2026/NĐ-CP của Chính phủ quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ Y tế;"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.174,
+            0.405,
+            0.696,
+            0.426
+          ],
+          "content": "Theo đề nghị của Cục trưởng Cục An toàn thực phẩm;"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.137,
+            0.427,
+            0.909,
+            0.469
+          ],
+          "content": "Bộ trưởng Bộ Y tế ban hành Thông tư quy định về chế độ báo cáo và mẫu biểu báo cáo về an toàn thực phẩm thuộc phạm vi quản lý của ngành y tế."
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.186,
+            0.479,
+            0.465,
+            0.501
+          ],
+          "level": 2,
+          "content": "Điều 1. Phạm vi điều chỉnh"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.136,
+            0.506,
+            0.908,
+            0.566
+          ],
+          "content": "1. Thông tư này quy định chế độ báo cáo và mẫu biểu báo cáo về an toàn thực phẩm thuộc phạm vi quản lý của ngành y tế nhằm phục vụ yêu cầu quản lý nhà nước về an toàn thực phẩm."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.183,
+            0.57,
+            0.893,
+            0.593
+          ],
+          "content": "2. Nội dung báo cáo thuộc phạm vi điều chỉnh của Thông tư này bao gồm:"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.184,
+            0.597,
+            0.637,
+            0.619
+          ],
+          "content": "a) Bộ máy, tổ chức quản lý an toàn thực phẩm;"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.184,
+            0.622,
+            0.663,
+            0.645
+          ],
+          "content": "b) Quản lý cơ sở sản xuất, kinh doanh thực phẩm;"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.137,
+            0.649,
+            0.907,
+            0.709
+          ],
+          "content": "c) Quản lý sản phẩm thực phẩm, phụ gia thực phẩm, chất hỗ trợ chế biến thực phẩm, dụng cụ chứa đựng thực phẩm, vật liệu bao gói tiếp xúc trực tiếp với thực phẩm;"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.184,
+            0.714,
+            0.475,
+            0.736
+          ],
+          "content": "d) Kiểm tra và xử lý vi phạm;"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.184,
+            0.74,
+            0.908,
+            0.762
+          ],
+          "content": "đ) Hoạt động lấy mẫu kiểm nghiệm an toàn thực phẩm phục vụ quản lý nhà nước;"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.184,
+            0.766,
+            0.601,
+            0.788
+          ],
+          "content": "e) Điều tra và xử lý vụ ngộ độc thực phẩm;"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.184,
+            0.792,
+            0.655,
+            0.815
+          ],
+          "content": "g) Thông tin, truyền thông về an toàn thực phẩm."
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.186,
+            0.819,
+            0.446,
+            0.84
+          ],
+          "level": 2,
+          "content": "Điều 2. Nội dung báo cáo"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.136,
+            0.844,
+            0.91,
+            0.906
+          ],
+          "content": "Nội dung báo cáo thực hiện theo mẫu biểu báo cáo về an toàn thực phẩm thuộc phạm vi quản lý của ngành y tế quy định tại Phụ lục I và Phụ lục II ban hành kèm theo Thông tư này."
+        }
+      ]
+    },
+    {
+      "page_idx": 1,
+      "blocks": [
+        {
+          "type": "page_number",
+          "bbox": [
+            0.515,
+            0.035,
+            0.532,
+            0.051
+          ],
+          "content": "2"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.185,
+            0.069,
+            0.736,
+            0.09
+          ],
+          "level": 2,
+          "content": "Điều 3. Đơn vị thực hiện báo cáo, đơn vị nhận báo cáo"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.137,
+            0.094,
+            0.908,
+            0.154
+          ],
+          "content": "1. Ủy ban nhân dân cấp xã có trách nhiệm thực hiện báo cáo gửi cơ quan chuyên môn về an toàn thực phẩm trong phạm vi quản lý của ngành Y tế thuộc Ủy ban nhân dân cấp tỉnh (Sở Y tế hoặc Sở An toàn thực phẩm)."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.136,
+            0.158,
+            0.909,
+            0.217
+          ],
+          "content": "2. Cơ quan chuyên môn về an toàn thực phẩm trong phạm vi quản lý của ngành Y tế thuộc Ủy ban nhân dân cấp tỉnh (Sở Y tế hoặc Sở An toàn thực phẩm) có trách nhiệm báo cáo gửi Cục An toàn thực phẩm, Bộ Y tế."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.137,
+            0.221,
+            0.908,
+            0.281
+          ],
+          "content": "3. Cục An toàn thực phẩm có trách nhiệm tiếp nhận, tổng hợp báo cáo của các tỉnh, thành phố, phục vụ công tác chỉ đạo, điều hành và quản lý nhà nước về an toàn thực phẩm theo chức năng, nhiệm vụ được giao."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.137,
+            0.284,
+            0.908,
+            0.324
+          ],
+          "content": "4. Đơn vị thực hiện báo cáo được ủy quyền bằng văn bản cho đơn vị trực thuộc thực hiện việc tổng hợp và gửi báo cáo."
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.186,
+            0.328,
+            0.484,
+            0.348
+          ],
+          "level": 2,
+          "content": "Điều 4. Phương thức báo cáo"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.137,
+            0.353,
+            0.909,
+            0.431
+          ],
+          "content": "1. Đơn vị thực hiện báo cáo phải gửi báo cáo trên hệ thống thông tin báo cáo chuyên ngành an toàn thực phẩm của ngành Y tế (sau đây gọi tắt là hệ thống báo cáo) do Cục An toàn thực phẩm quản lý, được xác thực bằng tài khoản cấp cho đại diện đơn vị báo cáo và nhận báo cáo."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.136,
+            0.436,
+            0.909,
+            0.496
+          ],
+          "content": "2. Trường hợp chưa thể thực hiện báo cáo qua hệ thống báo cáo do sự cố kỹ thuật hoặc do điều kiện bất khả kháng, căn cứ điều kiện thực tế, đơn vị thực hiện báo cáo lựa chọn một trong các phương thức sau đây:"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.137,
+            0.499,
+            0.908,
+            0.559
+          ],
+          "content": "a) Gửi qua hệ thống thư điện tử: Báo cáo bằng văn bản điện tử dưới dạng tệp tin điện tử (bằng cả hai định dạng .doc và .pdf), được xác thực bằng chữ ký số của thủ trưởng đơn vị thực hiện báo cáo;"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.137,
+            0.562,
+            0.908,
+            0.622
+          ],
+          "content": "b) Gửi qua dịch vụ bưu chính, Fax, gửi trực tiếp: Báo cáo bằng văn bản giấy có chữ ký của thủ trưởng và đóng dấu của đơn vị báo cáo, gửi đến đơn vị nhận báo cáo theo đường bưu điện, Fax hoặc gửi trực tiếp."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.137,
+            0.626,
+            0.909,
+            0.685
+          ],
+          "content": "3. Khi hệ thống báo cáo hoạt động bình thường trở lại, đơn vị thực hiện báo cáo có trách nhiệm cập nhật đầy đủ thông tin vào hệ thống báo cáo trong thời hạn 10 ngày làm việc."
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.186,
+            0.689,
+            0.45,
+            0.709
+          ],
+          "level": 2,
+          "content": "Điều 5. Loại hình báo cáo"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.187,
+            0.714,
+            0.372,
+            0.735
+          ],
+          "content": "1. Báo cáo định kỳ"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.185,
+            0.738,
+            0.698,
+            0.759
+          ],
+          "content": "a) Thời điểm chốt số liệu báo cáo và thời hạn báo cáo"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.136,
+            0.764,
+            0.909,
+            0.843
+          ],
+          "content": "\\- Báo cáo định kỳ 06 tháng đầu năm: Tính từ ngày 15 tháng 12 năm trước kỳ báo cáo đến ngày 14 tháng 6 của kỳ báo cáo. Ủy ban nhân dân cấp xã gửi báo cáo trước ngày 18 tháng 6 của kỳ báo cáo. Sở Y tế hoặc Sở An toàn thực phẩm gửi báo cáo trước ngày 25 tháng 6 của kỳ báo cáo."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.136,
+            0.847,
+            0.91,
+            0.926
+          ],
+          "content": "\\- Báo cáo định kỳ 12 tháng: Tính từ ngày 15 tháng 12 năm trước kỳ báo cáo đến ngày 14 tháng 12 của kỳ báo cáo. Ủy ban nhân dân cấp xã gửi báo cáo trước ngày 18 tháng 12 của kỳ báo cáo. Sở Y tế hoặc Sở An toàn thực phẩm gửi báo cáo trước ngày 25 tháng 12 của kỳ báo cáo."
+        }
+      ]
+    },
+    {
+      "page_idx": 2,
+      "blocks": [
+        {
+          "type": "page_number",
+          "bbox": [
+            0.516,
+            0.035,
+            0.532,
+            0.052
+          ],
+          "content": "3"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.137,
+            0.069,
+            0.909,
+            0.129
+          ],
+          "content": "b) Trường hợp thời hạn báo cáo quy định tại điểm a khoản này trùng vào ngày nghỉ hàng tuần hoặc ngày nghỉ lễ, Tết theo quy định thì thời hạn nhận báo cáo định kỳ được tính vào ngày làm việc tiếp theo sau ngày nghỉ."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.185,
+            0.13,
+            0.397,
+            0.15
+          ],
+          "content": "2. Báo cáo chuyên đề"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.185,
+            0.152,
+            0.548,
+            0.174
+          ],
+          "content": "a) Chế độ báo cáo chuyên đề bao gồm:"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.186,
+            0.175,
+            0.666,
+            0.196
+          ],
+          "content": "\\- Báo cáo Tháng hành động vì an toàn thực phẩm;"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.186,
+            0.198,
+            0.682,
+            0.218
+          ],
+          "content": "\\- Báo cáo dịp Tết Nguyên đán và mùa Lễ hội Xuân;"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.185,
+            0.22,
+            0.906,
+            0.242
+          ],
+          "content": "\\- Báo cáo các nội dung chuyên đề khác theo yêu cầu của cơ quan có thẩm quyền."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.185,
+            0.243,
+            0.522,
+            0.264
+          ],
+          "content": "b) Thời hạn gửi báo cáo chuyên đề"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.137,
+            0.266,
+            0.909,
+            0.345
+          ],
+          "content": "\\- Báo cáo Tháng hành động vì an toàn thực phẩm: Tính từ ngày 15 tháng 4 đến ngày 15 tháng 5 của kỳ báo cáo. Ủy ban nhân dân cấp xã xã gửi báo cáo trước ngày 18 tháng 5 của kỳ báo cáo. Sở Y tế hoặc Sở An toàn thực phẩm gửi báo cáo trước ngày 25 tháng 5 của kỳ báo cáo."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.137,
+            0.345,
+            0.908,
+            0.406
+          ],
+          "content": "\\- Báo cáo dịp Tết Nguyên đán và mùa Lễ hội Xuân: Ủy ban nhân dân cấp xã gửi báo cáo trước ngày 18 tháng 3 của kỳ báo cáo. Sở Y tế hoặc Sở An toàn thực phẩm gửi báo cáo trước ngày 25 tháng 3 của kỳ báo cáo."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.184,
+            0.406,
+            0.906,
+            0.428
+          ],
+          "content": "\\- Báo cáo chuyên đề khác theo hướng dẫn và yêu cầu của cơ quan có thẩm quyền."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.137,
+            0.43,
+            0.909,
+            0.49
+          ],
+          "content": "c) Trường hợp thời hạn báo cáo quy định tại điểm a và điểm b khoản này trùng vào ngày nghỉ hàng tuần hoặc ngày nghỉ lễ, Tết theo quy định thì thời hạn nhận báo cáo chuyên đề được tính vào ngày làm việc tiếp theo sau ngày nghỉ."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.186,
+            0.491,
+            0.377,
+            0.51
+          ],
+          "content": "3. Báo cáo đột xuất"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.185,
+            0.513,
+            0.511,
+            0.534
+          ],
+          "content": "a) Báo cáo vụ ngộ độc thực phẩm"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.185,
+            0.535,
+            0.885,
+            0.557
+          ],
+          "content": "\\- Thời điểm lấy số liệu: Số liệu cập nhật đến thời điểm thực hiện báo cáo;"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.137,
+            0.558,
+            0.909,
+            0.675
+          ],
+          "content": "\\- Thời hạn báo cáo: Chậm nhất là 12 giờ kể từ thời điểm tiếp nhận thông tin về vụ nghi ngờ ngộ độc thực phẩm qua bất kỳ phương thức nào, Ủy ban nhân dân cấp xã có trách nhiệm báo cáo vụ việc đến Sở Y tế hoặc Sở An toàn thực phẩm. Trong thời hạn 12 giờ kể từ khi nhận được báo cáo của Ủy ban nhân dân cấp xã, Sở Y tế hoặc Sở An toàn thực phẩm phải báo cáo về Cục An toàn thực phẩm (Bộ Y tế)."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.184,
+            0.676,
+            0.594,
+            0.698
+          ],
+          "content": "b) Báo cáo kết thúc vụ ngộ độc thực phẩm"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.186,
+            0.699,
+            0.884,
+            0.72
+          ],
+          "content": "\\- Thời điểm lấy số liệu: Số liệu cập nhật đến thời điểm thực hiện báo cáo."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.136,
+            0.722,
+            0.908,
+            0.801
+          ],
+          "content": "\\- Thời hạn báo cáo: Sau khi có kết luận kết quả điều tra vụ ngộ độc thực phẩm; hoặc muộn nhất 60 ngày kể từ thời điểm thực hiện báo cáo ban đầu vụ ngộ độc thực phẩm. Tùy vào điều kiện nào đến trước thì thực hiện theo quy định thời hạn của điều kiện đó."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.136,
+            0.802,
+            0.91,
+            0.92
+          ],
+          "content": "c) Báo cáo đột xuất về an toàn thực phẩm không thuộc quy định tại điểm a và điểm b khoản này được thực hiện theo yêu cầu bằng văn bản của cơ quan quản lý nhà nước có thẩm quyền. Tên báo cáo, bố cục, nội dung, phương thức gửi, nhận báo cáo, thời điểm lấy số liệu, thời hạn báo cáo, đơn vị gửi, đơn vị nhận báo cáo và các nội dung khác có liên quan được thực hiện theo văn bản yêu cầu của cơ quan yêu cầu báo cáo đột xuất."
+        }
+      ]
+    },
+    {
+      "page_idx": 3,
+      "blocks": [
+        {
+          "type": "page_number",
+          "bbox": [
+            0.515,
+            0.035,
+            0.532,
+            0.051
+          ],
+          "content": "4"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.185,
+            0.068,
+            0.66,
+            0.091
+          ],
+          "level": 2,
+          "content": "Điều 6. Chỉnh lý, bổ sung số liệu trong báo cáo"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.136,
+            0.097,
+            0.909,
+            0.2
+          ],
+          "content": "Khi phát hiện số liệu báo cáo đã gửi còn thiếu hoặc chưa bảo đảm tính chính xác, hợp lý, đơn vị báo cáo có trách nhiệm thông báo cho đơn vị nhận báo cáo kèm theo lý do và nội dung thay đổi, đồng thời thực hiện chỉnh lý, bổ sung theo phương thức quy định tại Điều 4 Thông tư này trong thời hạn tối đa 30 ngày kể từ ngày thông báo cho đơn vị nhận báo cáo."
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.185,
+            0.205,
+            0.582,
+            0.226
+          ],
+          "level": 2,
+          "content": "Điều 7. Trách nhiệm tổ chức thực hiện"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.187,
+            0.233,
+            0.444,
+            0.253
+          ],
+          "level": 2,
+          "content": "1. Cục An toàn thực phẩm"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.137,
+            0.259,
+            0.907,
+            0.322
+          ],
+          "content": "a) Tiếp nhận báo cáo của các đơn vị và tổng hợp số liệu để thực hiện phân tích số liệu phục vụ công tác chỉ đạo, điều hành và quản lý nhà nước về an toàn thực phẩm theo chức năng, nhiệm vụ được giao;"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.137,
+            0.327,
+            0.908,
+            0.37
+          ],
+          "content": "b) Hướng dẫn, giám sát, hỗ trợ và đánh giá công tác thực hiện Thông tư này của các địa phương;"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.137,
+            0.375,
+            0.908,
+            0.418
+          ],
+          "content": "c) Phối hợp với Vụ Kế hoạch-Tài chính xây dựng và tính toán chỉ số an toàn thực phẩm quốc gia trên cơ sở tổng hợp số liệu báo cáo;"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.137,
+            0.422,
+            0.909,
+            0.483
+          ],
+          "content": "d) Phối hợp với Trung tâm Thông tin y tế Quốc gia và các đơn vị liên quan xây dựng hệ thống thông tin báo cáo chuyên ngành an toàn thực phẩm của ngành Y tế."
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.184,
+            0.49,
+            0.547,
+            0.512
+          ],
+          "level": 2,
+          "content": "2. Trung tâm Thông tin y tế Quốc gia"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.136,
+            0.517,
+            0.909,
+            0.6
+          ],
+          "content": "Chủ trì, phối hợp với Cục An toàn thực phẩm bảo đảm hạ tầng, kỹ thuật công nghệ thông tin để hệ thống thông tin báo cáo chuyên ngành an toàn thực phẩm của ngành Y tế vận hành thông suốt; bảo đảm quy định pháp luật về dữ liệu, an ninh mạng, bảo vệ dữ liệu cá nhân và bảo vệ bí mật nhà nước."
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.185,
+            0.606,
+            0.695,
+            0.626
+          ],
+          "level": 2,
+          "content": "3. Các đơn vị thực hiện báo cáo, đơn vị nhận báo cáo"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.137,
+            0.633,
+            0.909,
+            0.695
+          ],
+          "content": "a) Các đơn vị báo cáo chấp hành đúng các quy định về báo cáo tại Thông tư này, gửi đầy đủ, đúng hạn các báo cáo; chịu trách nhiệm về tính đầy đủ, kịp thời, chính xác của số liệu báo cáo theo quy định tại Thông tư này;"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.136,
+            0.701,
+            0.911,
+            0.803
+          ],
+          "content": "b) Các đơn vị nhận báo cáo tiếp nhận, quản lý, lưu trữ, khai thác và sử dụng thông tin, số liệu từ báo cáo đúng mục đích, phục vụ hiệu quả công tác chỉ đạo, điều hành, quản lý nhà nước hoặc chuyên môn theo thẩm quyền; bảo đảm an toàn, bảo mật dữ liệu, thông tin báo cáo theo đúng quy định của pháp luật về dữ liệu, an ninh mạng, bảo vệ dữ liệu cá nhân và bảo vệ bí mật nhà nước."
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.185,
+            0.808,
+            0.448,
+            0.83
+          ],
+          "level": 2,
+          "content": "Điều 8. Hiệu lực thi hành"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.186,
+            0.836,
+            0.852,
+            0.858
+          ],
+          "content": "1. Thông tư này có hiệu lực thi hành từ ngày tháng năm 2027."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.136,
+            0.863,
+            0.91,
+            0.926
+          ],
+          "content": "2. Quyết định số 3081/QĐ-BYT ngày 15 tháng 7 năm 2020 của Bộ trưởng Bộ Y tế quy định chế độ báo cáo và mẫu biểu báo cáo về an toàn thực phẩm thuộc phạm vi quản lý của ngành Y tế hết hiệu lực kể từ ngày Thông tư này có hiệu lực."
+        }
+      ]
+    },
+    {
+      "page_idx": 4,
+      "blocks": [
+        {
+          "type": "page_number",
+          "bbox": [
+            0.516,
+            0.035,
+            0.531,
+            0.051
+          ],
+          "content": "5"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.19,
+            0.067,
+            0.514,
+            0.09
+          ],
+          "level": 2,
+          "content": "Điều 9. Điều khoản chuyển tiếp"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.136,
+            0.095,
+            0.909,
+            0.174
+          ],
+          "content": "1. Đối với các kỳ báo cáo trước ngày Thông tư này có hiệu lực, các đơn vị tiếp tục thực hiện theo quy định tại Quyết định số 3081/QĐ-BYT ngày 15 tháng 07 năm 2020 của Bộ trưởng Bộ Y tế quy định về chế độ báo cáo và mẫu biểu báo cáo về an toàn thực phẩm thuộc phạm vi quản lý của ngành Y tế."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.136,
+            0.178,
+            0.908,
+            0.219
+          ],
+          "content": "2. Trường hợp hệ thống báo cáo chưa đi vào vận hành, các đơn vị báo cáo thực hiện báo cáo theo phương thức quy định tại khoản 2 Điều 4 Thông tư này."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.147,
+            0.26,
+            0.243,
+            0.276
+          ],
+          "content": "**Nơi nhận:**"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.146,
+            0.276,
+            0.414,
+            0.293
+          ],
+          "content": "\\- Ban Bí thư Trung ương Đảng;"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.675,
+            0.261,
+            0.872,
+            0.282
+          ],
+          "content": "**KT. BỘ TRƯỞNG**"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.147,
+            0.293,
+            0.511,
+            0.31
+          ],
+          "content": "\\- Thủ tướng, các Phó Thủ tướng Chính phủ;"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.687,
+            0.281,
+            0.86,
+            0.301
+          ],
+          "content": "**THỨ TRƯỞNG**"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.148,
+            0.31,
+            0.385,
+            0.326
+          ],
+          "content": "\\- Các bộ, cơ quan ngang bộ;"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.147,
+            0.324,
+            0.58,
+            0.342
+          ],
+          "content": "\\- HĐND, UBND các tỉnh, thành phố trực thuộc TW;"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.148,
+            0.342,
+            0.54,
+            0.359
+          ],
+          "content": "\\- Văn phòng Trung ương và các Ban của Đảng;"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.148,
+            0.359,
+            0.368,
+            0.375
+          ],
+          "content": "\\- Văn phòng Tổng Bí thư;"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.148,
+            0.375,
+            0.383,
+            0.391
+          ],
+          "content": "\\- Văn phòng Chủ tịch nước;"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.148,
+            0.39,
+            0.549,
+            0.408
+          ],
+          "content": "\\- Hội đồng Dân tộc và các Ủy ban của Quốc hội;"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.148,
+            0.408,
+            0.343,
+            0.424
+          ],
+          "content": "\\- Văn phòng Quốc hội;"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.148,
+            0.424,
+            0.368,
+            0.44
+          ],
+          "content": "\\- Tòa án nhân dân tối cao;"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.148,
+            0.44,
+            0.423,
+            0.457
+          ],
+          "content": "\\- Viện kiểm sát nhân dân tối cao;"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.689,
+            0.43,
+            0.857,
+            0.452
+          ],
+          "content": "**Đỗ Xuân Tuyên**"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.148,
+            0.457,
+            0.339,
+            0.473
+          ],
+          "content": "\\- Kiểm toán nhà nước;"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.148,
+            0.473,
+            0.413,
+            0.49
+          ],
+          "content": "\\- Ngân hàng Chính sách xã hội;"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.148,
+            0.489,
+            0.429,
+            0.506
+          ],
+          "content": "\\- Ngân hàng Phát triển Việt Nam;"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.147,
+            0.505,
+            0.563,
+            0.523
+          ],
+          "content": "\\- Ủy ban Trung ương Mặt trận Tổ quốc Việt Nam;"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.147,
+            0.522,
+            0.611,
+            0.539
+          ],
+          "content": "\\- Cơ quan Trung ương của các tổ chức chính trị - xã hội;"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.147,
+            0.539,
+            0.362,
+            0.555
+          ],
+          "content": "\\- Bộ trưởng (để báo cáo);"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.147,
+            0.554,
+            0.579,
+            0.572
+          ],
+          "content": "\\- Các đ/c Thứ trưởng Bộ Y tế (để phối hợp chỉ đạo);"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.147,
+            0.572,
+            0.585,
+            0.589
+          ],
+          "content": "\\- Các Sở Y tế tỉnh, thành phố trực thuộc Trung ương;"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.147,
+            0.588,
+            0.542,
+            0.605
+          ],
+          "content": "\\- Công báo; Cổng Thông tin điện tử Chính phủ;"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.147,
+            0.604,
+            0.456,
+            0.621
+          ],
+          "content": "\\- Các Vụ, Cục, Văn phòng - Bộ Y tế;"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.147,
+            0.62,
+            0.431,
+            0.637
+          ],
+          "content": "\\- Cổng Thông tin điện tử Bộ Y tế;"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.147,
+            0.637,
+            0.339,
+            0.654
+          ],
+          "content": "\\- Lưu: VT, ATTP, PC."
+        }
+      ]
+    },
+    {
+      "page_idx": 5,
+      "blocks": [
+        {
+          "type": "page_number",
+          "bbox": [
+            0.516,
+            0.036,
+            0.532,
+            0.051
+          ],
+          "content": "6"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.465,
+            0.069,
+            0.581,
+            0.087
+          ],
+          "content": "**PHỤ LỤC I**"
+        },
+        {
+          "type": "doc_title",
+          "bbox": [
+            0.177,
+            0.084,
+            0.81,
+            0.123
+          ],
+          "level": 1,
+          "content": "DANH MỤC MẪU BIỂU BÁO CÁO VỀ AN TOÀN THỰC PHẨM THUỘC PHẠM VI QUẢN LÝ CỦA NGÀNH Y TẾ"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.134,
+            0.122,
+            0.9,
+            0.16
+          ],
+          "content": "(Ban hành kèm theo Thông tư số /2026/TT-BYT ngày tháng năm 2026 của Bộ trưởng Bộ Y tế)"
+        },
+        {
+          "type": "table",
+          "bbox": [
+            0.081,
+            0.173,
+            0.926,
+            0.71
+          ],
+          "content": "<table><tbody><tr><td>TT</td><td>Ký hiệu mẫu biểu</td><td>Tên mẫu biểu</td><td>Loại báo cáo</td><td>Đơn vị thực hiện báo cáo</td></tr><tr><td colspan=\"5\">1. Các mẫu biểu báo cáo cấp tỉnh</td></tr><tr><td>1</td><td>BM 1A</td><td>Báo cáo công tác an toàn thực phẩm thuộc phạm vi quản lý của ngành y tế cấp tỉnh</td><td>Định kỳ</td><td rowspan=\"3\">Cơ quan chuyên môn về an toàn thực phẩm trong phạm vi quản lý của ngành Y tế thuộc Ủy ban nhân dân cấp tỉnh</td></tr><tr><td>2</td><td>BM 1B</td><td>Báo cáo Tháng hành động vì an toàn thực phẩm cấp tỉnh</td><td>Chuyên đề</td></tr><tr><td>3</td><td>BM 1C</td><td>Báo cáo dịp Tết Nguyên đán và mùa Lễ hội Xuân cấp tỉnh</td><td>Chuyên đề</td></tr><tr><td colspan=\"5\">2. Các mẫu biểu báo cáo cấp xã</td></tr><tr><td>4</td><td>BM 2A</td><td>Báo cáo công tác an toàn thực phẩm thuộc phạm vi quản lý của ngành y tế cấp xã</td><td>Định kỳ</td><td rowspan=\"3\">Ủy ban nhân dân cấp xã</td></tr><tr><td>5</td><td>BM 2B</td><td>Báo cáo Tháng hành động vì an toàn thực phẩm cấp xã</td><td>Chuyên đề</td></tr><tr><td>6</td><td>BM 2C</td><td>Báo cáo dịp Tết Nguyên đán và mùa Lễ hội Xuân cấp xã</td><td>Chuyên đề</td></tr><tr><td colspan=\"5\">3. Các mẫu biểu báo cáo vụ ngộ độc thực phẩm</td></tr><tr><td>7</td><td>BM 3A</td><td>Báo cáo ban đầu vụ nghi ngờ ngộ độc thực phẩm</td><td>Đột xuất</td><td rowspan=\"2\">Cơ quan chuyên môn về an toàn thực phẩm trong phạm vi quản lý của ngành Y tế thuộc Ủy ban nhân dân cấp tỉnh; Ủy ban nhân dân cấp xã</td></tr><tr><td>8</td><td>BM 3B</td><td>Báo cáo kết thúc vụ nghi ngờ ngộ độc thực phẩm</td><td>Đột xuất</td></tr></tbody></table>",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_5_table_4.jpg"
+        }
+      ]
+    },
+    {
+      "page_idx": 6,
+      "blocks": [
+        {
+          "type": "page_number",
+          "bbox": [
+            0.516,
+            0.035,
+            0.531,
+            0.051
+          ],
+          "content": "7"
+        },
+        {
+          "type": "doc_title",
+          "bbox": [
+            0.46,
+            0.069,
+            0.586,
+            0.087
+          ],
+          "level": 1,
+          "content": "PHỤ LỤC II"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.388,
+            0.087,
+            0.659,
+            0.106
+          ],
+          "content": "**Danh mục mẫu biểu báo cáo**"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.133,
+            0.104,
+            0.901,
+            0.143
+          ],
+          "content": "(Ban hành kèm theo Thông tư số /2026/TT-BYT ngày tháng năm 2026 của Bộ trưởng Bộ Y tế)"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.138,
+            0.175,
+            0.906,
+            0.221
+          ],
+          "content": "1. BM 1A: Báo cáo công tác an toàn thực phẩm thuộc phạm vi quản lý của ngành y tế cấp tỉnh;"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.138,
+            0.228,
+            0.745,
+            0.249
+          ],
+          "content": "2. BM 1B: Báo cáo Tháng hành động vì an toàn thực phẩm cấp tỉnh;"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.138,
+            0.255,
+            0.76,
+            0.275
+          ],
+          "content": "3. BM 1C: Báo cáo dịp Tết Nguyên đán và mùa Lễ hội Xuân cấp tỉnh;"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.137,
+            0.281,
+            0.906,
+            0.328
+          ],
+          "content": "4. BM 2A: Báo cáo công tác an toàn thực phẩm thuộc phạm vi quản lý của ngành y tế cấp xã;"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.138,
+            0.335,
+            0.731,
+            0.356
+          ],
+          "content": "5. BM 2B: Báo cáo Tháng hành động vì an toàn thực phẩm cấp xã;"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.138,
+            0.361,
+            0.746,
+            0.382
+          ],
+          "content": "6. BM 2C: Báo cáo dịp Tết Nguyên đán và mùa Lễ hội Xuân cấp xã;"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.138,
+            0.388,
+            0.68,
+            0.409
+          ],
+          "content": "7. BM 3A: Báo cáo ban đầu vụ nghi ngờ ngộ độc thực phẩm;"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.138,
+            0.415,
+            0.678,
+            0.436
+          ],
+          "content": "8. BM 3B: Báo cáo kết thúc vụ nghi ngờ ngộ độc thực phẩm."
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "file_suffix": "pdf",
+    "producer": {
+      "name": "mineru",
+      "version": "4.4.3"
+    },
+    "document": {
+      "title": "THƯ VIỆN PHÁP LUẬT",
+      "authors": [
+        "LawSoft"
+      ],
+      "languages": [
+        "vi-VN"
+      ],
+      "created_at": "2026-11-30T11:39:10+07:00",
+      "modified_at": "2026-12-03T09:07:38+07:00",
+      "creator_application": "Microsoft® Word LTSC",
+      "producer_application": "Microsoft® Word LTSC; modified using iTextSharp™ 5.5.5 ©2000-2014 iText Group NV (AGPL-version)",
+      "page_count": 7,
+      "page_count_kind": "physical"
+    }
+  },
+  "extensions": {
+    "mineru": {
+      "tier": "standard",
+      "parse_mode": "txt"
+    },
+    "docvortex_layout": {
+      "version": 1,
+      "pages": [
+        {
+          "page_idx": 0,
+          "width_pt": 595,
+          "height_pt": 842
+        },
+        {
+          "page_idx": 1,
+          "width_pt": 595,
+          "height_pt": 842
+        },
+        {
+          "page_idx": 2,
+          "width_pt": 595,
+          "height_pt": 842
+        },
+        {
+          "page_idx": 3,
+          "width_pt": 595,
+          "height_pt": 842
+        },
+        {
+          "page_idx": 4,
+          "width_pt": 595,
+          "height_pt": 842
+        },
+        {
+          "page_idx": 5,
+          "width_pt": 595,
+          "height_pt": 842
+        },
+        {
+          "page_idx": 6,
+          "width_pt": 595,
+          "height_pt": 842
+        }
+      ]
+    }
+  },
+  "is_full_document": true
+}

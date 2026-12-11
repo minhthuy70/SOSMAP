@@ -1,0 +1,943 @@
+{
+  "metadata": {
+    "file_suffix": "pdf",
+    "producer": {
+      "name": "mineru",
+      "version": "4.4.3"
+    },
+    "document": {
+      "created_at": "2017-08-29T03:32:46+01:00",
+      "modified_at": "2017-08-29T03:32:46+01:00",
+      "page_count": 1,
+      "page_count_kind": "physical"
+    }
+  },
+  "extensions": {
+    "mineru": {
+      "tier": "standard",
+      "parse_mode": "txt"
+    },
+    "docvortex_layout": {
+      "version": 1,
+      "pages": [
+        {
+          "page_idx": 0,
+          "width_pt": 618,
+          "height_pt": 1014
+        }
+      ]
+    }
+  },
+  "pages": [
+    {
+      "page_idx": 0,
+      "blocks": [
+        {
+          "type": "doc_title",
+          "index": 0,
+          "bbox": [
+            0.054,
+            0.026,
+            0.465,
+            0.055
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Ⳬ⟗ⱺ Ⲗᖆ ៪⌮ ⭾ᴣ"
+            }
+          ],
+          "level": 1
+        },
+        {
+          "type": "paragraph_title",
+          "index": 1,
+          "bbox": [
+            0.304,
+            0.063,
+            0.702,
+            0.089
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "산불 관련 안전 점검 사항"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.051,
+            0.101,
+            0.396,
+            0.228
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "숲속, 시골 또는 산악 지대에 집을 짓는 사람이 점차 늘어나고 있습니다. 이곳은 아름다운 곳이지만 그만큼 산불의 위험 성도 큽니다. 산불은 부지불식간에 발생 되는 경우가 종종 있어 순식간에 번지고 크고 작은 나무와 집을 태워버리고 맙니 다. 이처럼 산불은 촌각을 다투는 일입 니다!"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 3,
+          "bbox": [
+            0.416,
+            0.108,
+            0.724,
+            0.124
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "산불로 인한 대피 시 챙겨야 할 물품"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.413,
+            0.129,
+            0.94,
+            0.227
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• 식수 – 하루 1인당 1갤런(3일분) • 식량 – 비부패성, 조리가 간편한 음식(3 일분) • 손전등 • 배터리 작동 또는 수동식 라디오(가능하다면 NOAA 기상 방송) • 여분의 배터리 • 구급 상자 • 약품(7일분) 및 의료 용품 • 다목적 공 구 • 공중위생 및 개인위생 품목 • 개인 문서 사본(약품 목록, 해당 약품 정 보, 부동산/임차 문서, 여권, 출생증명서, 보험증서) • 휴대전화와 충전기 • 가족 및 비상 연락처 정보 • 여분의 현금 • 비상용 담요 • 주변 지도 • 파괴 시 교체가 불가능한 기타 필수 품목"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 5,
+          "bbox": [
+            0.153,
+            0.261,
+            0.232,
+            0.276
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "대처 사항"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "image",
+          "index": 6,
+          "bbox": [
+            0.074,
+            0.293,
+            0.299,
+            0.387
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 6,
+              "bbox": [
+                0.074,
+                0.293,
+                0.299,
+                0.387
+              ],
+              "image_path": "images/page_0_image_6.jpg",
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.047,
+            0.395,
+            0.337,
+            0.422
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "❐ 해당 지역에서 발생하는 산불 위험에 대해 알아둔다."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.047,
+            0.427,
+            0.338,
+            0.466
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "❐ 가족들과 산불에 대해 이야기하고 예방 방 법과 산불 발생 시 대응 방식에 대해 이야기 한다."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.047,
+            0.471,
+            0.337,
+            0.498
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "❐ 집의 모든 전화기에 비상 연락처를 붙여 놓 는다."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.047,
+            0.503,
+            0.338,
+            0.529
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "❐ 주차장 입구와 집 전화번호 또는 주소가 분 명하게 표시되어 있는지 확인한다."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.046,
+            0.534,
+            0.338,
+            0.561
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "❐ 집밖의 연못, 수조, 우물, 수영장 등 적절한 물 공급처를 찾아 관리한다."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.047,
+            0.566,
+            0.339,
+            0.619
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "❐ 소화 도구로 사용할 수 있는 가재도구, 즉 갈퀴, 도끼, 톱이나 실톱, 양동이, 삽 등은 따 로 보관한다. 응급상황 담당자가 도착하기 전에 작은 화재를 처리해야 할수 있다."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 13,
+          "bbox": [
+            0.046,
+            0.623,
+            0.307,
+            0.637
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "❐ 내화성 건축 자재나 식물을 선택한다."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 14,
+          "bbox": [
+            0.047,
+            0.642,
+            0.303,
+            0.656
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "❐ 지붕과 홈통을 정기적으로 청소한다."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 15,
+          "bbox": [
+            0.047,
+            0.661,
+            0.339,
+            0.687
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "산불이 발생할 경우 미리 계획하고 가능한 한 안전을 유지하십시오"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 16,
+          "bbox": [
+            0.047,
+            0.692,
+            0.338,
+            0.719
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "❐ 주요 경로가 차단될 경우 이웃집에 가는 두 가지 길을 계획하고 연습한다."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 17,
+          "bbox": [
+            0.047,
+            0.724,
+            0.337,
+            0.751
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "❐ 집에 갈수 없고 대피해야 하는 경우 이웃집 앞에서 가족들과 만날 장소를 정해둔다."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 18,
+          "bbox": [
+            0.046,
+            0.755,
+            0.337,
+            0.782
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "❐ 지역 전화가 불통일 경우 다른 곳의 연락처 를 정해둔다."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 19,
+          "bbox": [
+            0.399,
+            0.261,
+            0.584,
+            0.29
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "거주하는 지역에 산불이 발생할 경우 대처 방법"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "image",
+          "index": 20,
+          "bbox": [
+            0.379,
+            0.295,
+            0.597,
+            0.381
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 20,
+              "bbox": [
+                0.379,
+                0.295,
+                0.597,
+                0.381
+              ],
+              "image_path": "images/page_0_image_20.jpg",
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 21,
+          "bbox": [
+            0.353,
+            0.394,
+            0.632,
+            0.408
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "❐ 즉각적인 안내에 따라 대피 준비를 한다."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 22,
+          "bbox": [
+            0.353,
+            0.413,
+            0.635,
+            0.439
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "❐ 현지 뉴스나 TV 방송국의 뉴스 속보를 경 청한다."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 23,
+          "bbox": [
+            0.353,
+            0.444,
+            0.636,
+            0.471
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "❐ 차량은 항상 차고에 갖다 두거나 대피 방 향 쪽으로 나 있는 바깥에 주차한다."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 24,
+          "bbox": [
+            0.353,
+            0.476,
+            0.635,
+            0.502
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "❐ 신속하게 대피해야 할 경우 찾기 쉽도록 애 완동물들을 한 장소에 집합시켜 놓는다."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 25,
+          "bbox": [
+            0.353,
+            0.507,
+            0.635,
+            0.534
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "❐ 위험한 지역에서 떨어져 사는 친구나 친 척 집을 임시로 이용하도록 한다."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 26,
+          "bbox": [
+            0.355,
+            0.539,
+            0.592,
+            0.553
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "연기와 먼지에 노출을 제한하십시오"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 27,
+          "bbox": [
+            0.353,
+            0.558,
+            0.635,
+            0.585
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "❐ 연기 성분 보고서와 건강 관련 경고에 귀 를 기울이고 조심한다."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 28,
+          "bbox": [
+            0.353,
+            0.589,
+            0.636,
+            0.629
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "❐ 창문과 문을 닫아 실내 공기를 깨끗하게 유지하고 외부 연기가 들어오지 못하도록 한다."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 29,
+          "bbox": [
+            0.353,
+            0.634,
+            0.635,
+            0.686
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "❐ 집이나 차 안에서 에어컨의 순환 또는 재 순환 모드를 사용한다. 에어컨이 없어서 창문을 닫은 채 실내에서 지내는 것이 너 무 힘든 경우 다른 대피 장소를 찾아둔다."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 30,
+          "bbox": [
+            0.353,
+            0.691,
+            0.636,
+            0.756
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "❐ 연기가 너무 짙으면 실내 공기를 오염시 킬 촛불, 벽난로, 가스 레인지 등을 사용해 서는 안 된다. 진공 청소를 하면 집안의 먼 지를 일으키므로 진공 청소를 하지 않는 다."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 31,
+          "bbox": [
+            0.353,
+            0.761,
+            0.636,
+            0.8
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "❐ 천식이나 기타 폐 질환이 있을 경우 의료 서비스 제공자의 조언에 따르고 증상이 악화되면 의학적 치료를 받는다."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 32,
+          "bbox": [
+            0.72,
+            0.263,
+            0.869,
+            0.278
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "산불 발생 후 귀가…"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "image",
+          "index": 33,
+          "bbox": [
+            0.695,
+            0.295,
+            0.906,
+            0.381
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 33,
+              "bbox": [
+                0.695,
+                0.295,
+                0.906,
+                0.381
+              ],
+              "image_path": "images/page_0_image_33.jpg",
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 34,
+          "bbox": [
+            0.66,
+            0.394,
+            0.959,
+            0.421
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "❐ 소방 관계 기관이 안전하다고 할 때까지 집 에 들어가지 않는다."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 35,
+          "bbox": [
+            0.66,
+            0.425,
+            0.96,
+            0.465
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "❐ 산불 빈발 지역을 포함한 연소된 지역에 들 어갈 때 위험 물질이 존재할 수 있으므로 주 의한다."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 36,
+          "bbox": [
+            0.66,
+            0.47,
+            0.96,
+            0.497
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "❐ 손상되거나 떨어진 전선, 전봇대, 늘어진 전 선을 피한다."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 37,
+          "bbox": [
+            0.66,
+            0.501,
+            0.96,
+            0.528
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "❐ 잿더미를 조심하고 표시해 둔다. 가족들과 이웃에게 다가가지 않도록 일러둔다."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 38,
+          "bbox": [
+            0.66,
+            0.533,
+            0.96,
+            0.572
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "❐ 애완동물들을 가까이에서 관찰하고 직접 돌 본다. 보이지 않은 불씨와 뜨거운 물체로 애 완동물이 발이나 배에 화상을 입힐 수 있다."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 39,
+          "bbox": [
+            0.66,
+            0.577,
+            0.96,
+            0.604
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "❐ 안전한 잿더미 청소와 마스크 사용에 대한 공공 보건 지침을 준수한다."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 40,
+          "bbox": [
+            0.66,
+            0.609,
+            0.96,
+            0.636
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "❐ 마시는 먼지 입자를 최소화하기 위해 먼지에 물을 끼얹어 가라앉힌다."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 41,
+          "bbox": [
+            0.66,
+            0.64,
+            0.959,
+            0.667
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "❐ 가죽 장갑과 밑창이 두꺼운 신발을 착용하여 손과 발을 보호한다."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 42,
+          "bbox": [
+            0.66,
+            0.672,
+            0.959,
+            0.699
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "❐ 세제, 페인트, 배터리, 손상된 연료통 등은 위 험을 피하기 위해 폐기한다."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 43,
+          "bbox": [
+            0.66,
+            0.703,
+            0.913,
+            0.717
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "음식과 식수의 안전성을 확인하십시오"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 44,
+          "bbox": [
+            0.66,
+            0.723,
+            0.96,
+            0.749
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "❐ 열, 연기 또는 매연에 노출되었을 수 있는 음 식을 모두 폐기한다."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 45,
+          "bbox": [
+            0.66,
+            0.754,
+            0.96,
+            0.794
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "❐ 설거지, 양치질, 음식 조리, 손씻기, 식용 얼 음, 분유 등에 오염되었을 가능성이 있는 물 은 사용하지 않는다."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 46,
+          "bbox": [
+            0.062,
+            0.864,
+            0.425,
+            0.88
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "가족에게 자신의 안전을 알리십시오"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 47,
+          "bbox": [
+            0.061,
+            0.88,
+            0.617,
+            0.928
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "지역사회에 산불이나 재난이 발생한 경우 "
+            },
+            {
+              "type": "hyperlink",
+              "url": "https://disastersafe.redcross.org/",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "RedCross.org/SafeandWell",
+                  "styles": [
+                    "bold"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": "를 통해 이용 가능 한 American Red Cross Safe and Well 웹사이트에 등록하여 가족과 친지들에게 안전함을 알 리십시오. 인터넷 접속이 어려운 경우 "
+            },
+            {
+              "type": "text",
+              "content": "1-866-GET-INFO",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": "로 연락하여 자신과 가족을 등록하 십시오."
+            }
+          ]
+        },
+        {
+          "type": "footer",
+          "index": 48,
+          "bbox": [
+            0.065,
+            0.95,
+            0.125,
+            0.986
+          ],
+          "content": []
+        },
+        {
+          "type": "footer",
+          "index": 49,
+          "bbox": [
+            0.138,
+            0.952,
+            0.239,
+            0.977
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "American Red Cross"
+            }
+          ]
+        },
+        {
+          "type": "footer",
+          "index": 50,
+          "bbox": [
+            0.323,
+            0.96,
+            0.885,
+            0.973
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "재난 및 비상 사태 대책에 대한 자세한 정보는 "
+            },
+            {
+              "type": "hyperlink",
+              "url": "http://www.redcross.org/en/",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "RedCross.org"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": "를 방문하십시오."
+            }
+          ]
+        },
+        {
+          "type": "footer",
+          "index": 51,
+          "bbox": [
+            0.797,
+            0.977,
+            0.96,
+            0.988
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Copyright © 2009 미국적십자사"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "is_full_document": true,
+  "schema": "docvortex.middle",
+  "schema_version": "2.0"
+}

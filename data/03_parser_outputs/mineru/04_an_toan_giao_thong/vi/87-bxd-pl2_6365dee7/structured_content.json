@@ -1,0 +1,468 @@
+{
+  "pages": [
+    {
+      "page_idx": 0,
+      "blocks": [
+        {
+          "type": "header",
+          "bbox": [
+            0.461,
+            0.096,
+            0.611,
+            0.197
+          ],
+          "content": ""
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.296,
+            0.215,
+            0.775,
+            0.241
+          ],
+          "content": "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.299,
+            0.346,
+            0.77,
+            0.374
+          ],
+          "content": "**SỬA ĐỔI 1:2026 QCVN 25:2025/BXD**"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.158,
+            0.481,
+            0.912,
+            0.582
+          ],
+          "content": "**QUY CHUẨN KỸ THUẬT QUỐC GIA VỀ TOA XE, PHƯƠNG TIỆN CHUYÊN DÙNG KHÔNG TỰ HÀNH TRONG KIỂM TRA SẢN XUẤT LẮP RÁP VÀ NHẬP KHẨU MỚI**"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.147,
+            0.614,
+            0.925,
+            0.687
+          ],
+          "content": "**Amendment 1:2026 National technical regulation on railway cars and non-propelled special purpose railway vehicles for the inspection of newly manufactured, assembled and imported vehicles**"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.464,
+            0.889,
+            0.606,
+            0.911
+          ],
+          "content": "**HÀ NỘI - 2026**"
+        }
+      ]
+    },
+    {
+      "page_idx": 1,
+      "blocks": [
+        {
+          "type": "header",
+          "bbox": [
+            0.067,
+            0.042,
+            0.42,
+            0.06
+          ],
+          "content": "SỬA ĐỔI 1:2026 QCVN 25:2025/BXD"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.077,
+            0.338,
+            0.194,
+            0.357
+          ],
+          "level": 2,
+          "content": "Lời nói đầu"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.075,
+            0.406,
+            0.861,
+            0.475
+          ],
+          "content": "\\- Sửa đổi 1:2026 QCVN 25:2025/BXD do Cục Đăng kiểm Việt Nam biên soạn, trình duyệt, Vụ Khoa học công nghệ, môi trường và Vật liệu xây dựng (Bộ Xây dựng) thẩm định, Bộ Khoa học và Công nghệ có ý kiến, Bộ trưởng Bộ Xây dựng ban hành theo Thông tư số 87/2026/TT-BXD ngày 03 tháng 12 năm 2026."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.075,
+            0.478,
+            0.861,
+            0.546
+          ],
+          "content": "\\- Sửa đổi 1:2026 QCVN 25:2025/BXD sửa đổi, bổ sung một số nội dung của QCVN 25:2025/BXD ban hành kèm theo Thông tư số 44/2025/TT-BXD ngày 09 tháng 12 năm 2025 của Bộ trưởng Bộ Xây dựng ban hành các Quy chuẩn kỹ thuật quốc gia về đường sắt."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.075,
+            0.552,
+            0.86,
+            0.586
+          ],
+          "content": "\\- Các nội dung không được nêu tại Sửa đổi này tiếp tục được áp dụng theo QCVN 25:2025/BXD."
+        },
+        {
+          "type": "page_number",
+          "bbox": [
+            0.456,
+            0.941,
+            0.472,
+            0.956
+          ],
+          "content": "2"
+        }
+      ]
+    },
+    {
+      "page_idx": 2,
+      "blocks": [
+        {
+          "type": "header",
+          "bbox": [
+            0.578,
+            0.042,
+            0.931,
+            0.06
+          ],
+          "content": "SỬA ĐỔI 1:2026 QCVN 25:2025/BXD"
+        },
+        {
+          "type": "doc_title",
+          "bbox": [
+            0.228,
+            0.088,
+            0.841,
+            0.18
+          ],
+          "level": 1,
+          "content": "SỬA ĐỔI 1:2026 QCVN 25:2025/BXD QUY CHUẨN KỸ THUẬT QUỐC GIA VỀ TOA XE, PHƯƠNG TIỆN CHUYÊN DÙNG KHÔNG TỰ HÀNH TRONG KIỂM TRA SẢN XUẤT LẮP RÁP VÀ NHẬP KHẨU MỚI"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.137,
+            0.215,
+            0.598,
+            0.235
+          ],
+          "content": "**1. Sửa đổi, bổ sung điểm 1.1.1 như sau:**"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.136,
+            0.247,
+            0.932,
+            0.292
+          ],
+          "content": "“1.1.1 Quy chuẩn này quy định yêu cầu kỹ thuật và quy định kiểm tra đối với các loại phương tiện sau:"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.137,
+            0.304,
+            0.932,
+            0.347
+          ],
+          "content": "a) Toa xe, phương tiện chuyên dùng không tự hành sản xuất lắp ráp, nhập khẩu mới;"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.137,
+            0.36,
+            0.76,
+            0.38
+          ],
+          "content": "b) Toa xe đường sắt đô thị sản xuất lắp ráp, nhập khẩu mới.”"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.137,
+            0.391,
+            0.598,
+            0.411
+          ],
+          "content": "**2. Sửa đổi, bổ sung điểm 1.1.2 như sau:**"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.136,
+            0.423,
+            0.811,
+            0.443
+          ],
+          "content": "“1.1.2 Quy chuẩn này không áp dụng đối với các loại phương tiện sau:"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.137,
+            0.455,
+            0.933,
+            0.5
+          ],
+          "content": "a) Phương tiện giao thông đường sắt của quân đội, công an sử dụng vào mục đích quốc phòng, an ninh;"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.137,
+            0.511,
+            0.875,
+            0.532
+          ],
+          "content": "b) Phương tiện giao thông đường sắt có tốc độ thiết kế lớn hơn 120 km/h;"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.137,
+            0.543,
+            0.801,
+            0.564
+          ],
+          "content": "c) Phương tiện giao thông đường sắt nhập khẩu đã qua sử dụng;"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.136,
+            0.575,
+            0.932,
+            0.619
+          ],
+          "content": "d) Toa xe đường sắt đô thị không được đỡ và dẫn hướng bằng bánh xe thép lăn trên ray thép;"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.136,
+            0.631,
+            0.933,
+            0.701
+          ],
+          "content": "đ) Toa xe đường sắt đô thị thuộc hệ thống xe điện mặt đất (Tramway/tram system), vận hành trên kết cấu hạ tầng dùng chung hoặc tách biệt hoặc hỗn hợp với giao thông đường bộ."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.225,
+            0.711,
+            0.933,
+            0.776
+          ],
+          "content": "CHÚ THÍCH: Hệ thống xe điện mặt đất vận hành trên kết cấu hạ tầng tách biệt với giao thông đường bộ còn được gọi là hệ thống đường sắt nhẹ (LRS - light rail system).”"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.136,
+            0.786,
+            0.932,
+            0.831
+          ],
+          "content": "**3. Bỏ cụm từ “nhập khẩu mới” tại tên điểm 2.3, tên điểm 3.3, câu dẫn của điểm 3.3 và tiêu đề Bảng 6.**"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.136,
+            0.842,
+            0.933,
+            0.913
+          ],
+          "content": "**4. Thay thế cụm từ “kiểm tra, chứng nhận chất lượng an toàn kỹ thuật và bảo vệ môi trường phương tiện” bằng cụm từ “kiểm tra, chứng nhận phương tiện” tại điểm 5.3.**"
+        },
+        {
+          "type": "page_number",
+          "bbox": [
+            0.527,
+            0.941,
+            0.544,
+            0.956
+          ],
+          "content": "3"
+        }
+      ]
+    },
+    {
+      "page_idx": 3,
+      "blocks": [
+        {
+          "type": "header",
+          "bbox": [
+            0.067,
+            0.042,
+            0.42,
+            0.06
+          ],
+          "content": "SỬA ĐỔI 1:2026 QCVN 25:2025/BXD"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.065,
+            0.089,
+            0.862,
+            0.159
+          ],
+          "content": "**5. Thay thế cụm từ “loạt nhập khẩu” và cụm từ “loạt nhập khẩu mới” bằng cụm từ “loạt sản xuất lắp ráp, nhập khẩu mới” tại điểm G2.1 và điểm G2.3 Phụ lục G.**"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.065,
+            0.17,
+            0.862,
+            0.239
+          ],
+          "content": "**6. Thay thế cụm từ “Tổ chức đăng kiểm” bằng cụm từ “Tổ chức kiểm tra là đơn vị sự nghiệp công lập trực thuộc Cục Đăng kiểm Việt Nam” tại điểm 5.1.**"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.066,
+            0.251,
+            0.86,
+            0.296
+          ],
+          "content": "**7. Sửa đổi các dòng số thứ tự 4, 5, 6 Bảng G1 và các dòng số thứ tự 8, 9, 10 Bảng G2 Phụ lục G như sau:**"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.157,
+            0.308,
+            0.533,
+            0.328
+          ],
+          "content": "**a) Các dòng số thứ tự 4, 5, 6 Bảng G1:**"
+        },
+        {
+          "type": "table",
+          "bbox": [
+            0.164,
+            0.339,
+            0.862,
+            0.409
+          ],
+          "content": "| STT | Thông số kỹ thuật | Diễn giải nội dung |\n| --- | --- | --- |\n| 4 | Chiều dài danh nghĩa thân xe | Xác định theo 1.3.16 |\n| 5 | Chiều rộng danh nghĩa thân xe | Xác định theo 1.3.17 |\n| 6 | Chiều cao danh nghĩa xe | Xác định theo 1.3.18 |",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_3_table_5.jpg"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.158,
+            0.416,
+            0.544,
+            0.435
+          ],
+          "content": "**b) Các dòng số thứ tự 8, 9, 10 Bảng G2:**"
+        },
+        {
+          "type": "table",
+          "bbox": [
+            0.164,
+            0.446,
+            0.862,
+            0.549
+          ],
+          "content": "| STT | Thông số kỹ thuật | Diễn giải nội dung |\n| --- | --- | --- |\n| 8 | Chiều dài danh nghĩa thân xe | Chiều dài của từng loại toa xe trong đoàn tàu, xác định theo 1.3.16 |\n| 9 | Chiều rộng danh nghĩa thân xe | Xác định theo 1.3.17 |\n| 10 | Chiều cao danh nghĩa xe | Xác định theo 1.3.18 |",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_3_table_7.jpg"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.19,
+            0.557,
+            0.211,
+            0.573
+          ],
+          "content": "./."
+        },
+        {
+          "type": "page_number",
+          "bbox": [
+            0.456,
+            0.941,
+            0.472,
+            0.956
+          ],
+          "content": "4"
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "file_suffix": "pdf",
+    "producer": {
+      "name": "mineru",
+      "version": "4.4.3"
+    },
+    "document": {
+      "created_at": "2026-12-09T15:58:57+07:00",
+      "modified_at": "2026-12-09T15:59:01+07:00",
+      "producer_application": "iText® 5.5.7 ©2000-2015 iText Group NV (AGPL-version); modified using openPdf® Core 7.2.3 (AGPL version) ©2000-2020 openPdf",
+      "page_count": 4,
+      "page_count_kind": "physical"
+    }
+  },
+  "extensions": {
+    "mineru": {
+      "tier": "standard",
+      "parse_mode": "txt"
+    },
+    "docvortex_layout": {
+      "version": 1,
+      "pages": [
+        {
+          "page_idx": 0,
+          "width_pt": 595,
+          "height_pt": 842
+        },
+        {
+          "page_idx": 1,
+          "width_pt": 595,
+          "height_pt": 842
+        },
+        {
+          "page_idx": 2,
+          "width_pt": 595,
+          "height_pt": 842
+        },
+        {
+          "page_idx": 3,
+          "width_pt": 595,
+          "height_pt": 842
+        }
+      ]
+    }
+  },
+  "is_full_document": true
+}

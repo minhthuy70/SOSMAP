@@ -1,0 +1,494 @@
+{
+  "pages": [
+    {
+      "page_idx": 0,
+      "blocks": [
+        {
+          "type": "aside_text",
+          "bbox": [
+            0.031,
+            0.026,
+            0.065,
+            0.316
+          ],
+          "content": "NFIRS Data Snapshot"
+        },
+        {
+          "type": "doc_title",
+          "bbox": [
+            0.189,
+            0.026,
+            0.841,
+            0.063
+          ],
+          "level": 1,
+          "content": "Nursing Home Fires (2012-2014)"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.09,
+            0.076,
+            0.926,
+            0.132
+          ],
+          "content": "For each year from 2012 to 2014, an estimated 5,700 medical facility fires were reported to fire departments in the United States. Nearly half of those, 2,700 fires, were in nursing homes. It is estimated that these fires caused fewer than five deaths, 125 injuries and \\$13 million in property loss per year.<sup>1</sup>"
+        },
+        {
+          "type": "table",
+          "bbox": [
+            0.108,
+            0.188,
+            0.644,
+            0.305
+          ],
+          "content": "| Loss Measure | Nursing Home Fires | All Other Medical Facility Fires |\n| --- | --- | --- |\n| Average Loss: |  |  |\n| Fatalities/1,000 fires | 0.5 | 0.6 |\n| Injuries/1,000 fires | 27.9 | 11.2 |\n| Dollar loss/fire | $6,080 | $14,170 |",
+          "captions": [
+            {
+              "bbox": [
+                0.107,
+                0.143,
+                0.645,
+                0.183
+              ],
+              "content": "Loss Measures for Nursing Homes and All Other Medical Facility Fires (Three-Year Average, 2012-2014)"
+            }
+          ],
+          "footnotes": [
+            {
+              "bbox": [
+                0.106,
+                0.307,
+                0.364,
+                0.32
+              ],
+              "content": "Source: National Fire Incident Reporting System (NFIRS) 5.0."
+            }
+          ],
+          "image_source": "images/page_0_table_4.jpg"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.668,
+            0.143,
+            0.922,
+            0.286
+          ],
+          "content": "The average number of fatalities per 1,000 nursing home fires was only slightly lower than the same measure for all other medical facility fires. The number of injuries, however, was more than double that of other medical facilities.<sup>2</sup>"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.091,
+            0.335,
+            0.364,
+            0.584
+          ],
+          "content": "The majority of nursing home fires are fires that are confined to cooking pots (66 percent). Confined fires are smaller fires that rarely result in death, serious injury or large content losses.<sup>3</sup> Fires in trash bins, incinerators or compactors composed 5 percent of confined fires, while fuel burner or chimney fires accounted for 3 percent. Nonconfined fires, generally larger structure fires, made up 26 percent of nursing home fires."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.425,
+            0.335,
+            0.9,
+            0.356
+          ],
+          "content": "Nursing Home Fires by Incident Type (2012-2014)"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.384,
+            0.517,
+            0.47,
+            0.531
+          ],
+          "content": "Source: NFIRS 5.0."
+        },
+        {
+          "type": "chart",
+          "bbox": [
+            0.384,
+            0.358,
+            0.942,
+            0.525
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_0_chart_10.jpg"
+        },
+        {
+          "type": "chart",
+          "bbox": [
+            0.13,
+            0.621,
+            0.904,
+            0.828
+          ],
+          "content": "",
+          "captions": [
+            {
+              "bbox": [
+                0.275,
+                0.598,
+                0.758,
+                0.618
+              ],
+              "content": "Nursing Home Fires by Time of Alarm (2012-2014)"
+            }
+          ],
+          "footnotes": [
+            {
+              "bbox": [
+                0.106,
+                0.826,
+                0.414,
+                0.85
+              ],
+              "content": "Source: NFIRS 5.0. Note: Total percentages do not add up to 100 percent due to rounding."
+            }
+          ],
+          "image_source": "images/page_0_chart_12.jpg"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.104,
+            0.855,
+            0.912,
+            0.91
+          ],
+          "content": "Nursing home fires occurred most frequently during the morning as well as the late afternoon and early evening hours. The fires peaked between the hours of 8 and 9 a.m. These periods of high fire incidence coincide with morning and evening meal preparations."
+        },
+        {
+          "type": "footer",
+          "bbox": [
+            0.699,
+            0.925,
+            0.881,
+            0.975
+          ],
+          "content": "PART FEMA"
+        },
+        {
+          "type": "footer",
+          "bbox": [
+            0.902,
+            0.929,
+            0.941,
+            0.971
+          ],
+          "content": ""
+        }
+      ]
+    },
+    {
+      "page_idx": 1,
+      "blocks": [
+        {
+          "type": "text",
+          "bbox": [
+            0.091,
+            0.574,
+            0.4,
+            0.598
+          ],
+          "content": "Source: NFIRS 5.0. Note: Total percentages do not add up to 100 percent due to rounding."
+        },
+        {
+          "type": "aside_text",
+          "bbox": [
+            0.031,
+            0.026,
+            0.065,
+            0.245
+          ],
+          "content": "NFIRS Data Snapshot"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.105,
+            0.036,
+            0.496,
+            0.055
+          ],
+          "content": "The leading causes of all nursing home fires were:"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.106,
+            0.055,
+            0.31,
+            0.072
+          ],
+          "content": "•\t Cooking (72 percent)."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.106,
+            0.073,
+            0.318,
+            0.09
+          ],
+          "content": "•\t Appliances (7 percent)."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.106,
+            0.09,
+            0.296,
+            0.108
+          ],
+          "content": "•\t Heating (5 percent)."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.106,
+            0.108,
+            0.404,
+            0.125
+          ],
+          "content": "•\t Electrical malfunction (4 percent)."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.105,
+            0.124,
+            0.489,
+            0.213
+          ],
+          "content": "While cooking was the leading reported cause of nursing home fires overall, it only accounted for 9 percent of all nonconfined nursing home fires. Nonconfined fires are larger, more serious fires. The leading causes of nonconfined fires were:"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.106,
+            0.214,
+            0.327,
+            0.231
+          ],
+          "content": "•\t Appliances (28 percent)."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.106,
+            0.231,
+            0.411,
+            0.249
+          ],
+          "content": "•\t Electrical malfunction (16 percent)."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.106,
+            0.249,
+            0.295,
+            0.266
+          ],
+          "content": "•\t Heating (9 percent)."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.106,
+            0.267,
+            0.299,
+            0.285
+          ],
+          "content": "•\t Cooking (9 percent)."
+        },
+        {
+          "type": "chart",
+          "bbox": [
+            0.515,
+            0.058,
+            0.932,
+            0.274
+          ],
+          "content": "",
+          "captions": [
+            {
+              "bbox": [
+                0.52,
+                0.036,
+                0.922,
+                0.056
+              ],
+              "content": "Causes of Nursing Home Fires (2012-2014)"
+            }
+          ],
+          "footnotes": [
+            {
+              "bbox": [
+                0.515,
+                0.269,
+                0.696,
+                0.281
+              ],
+              "content": "Note:\t Unknown causes are apportioned."
+            }
+          ],
+          "image_source": "images/page_1_chart_13.jpg"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.09,
+            0.305,
+            0.923,
+            0.341
+          ],
+          "content": "Eighty-three percent of all nursing home fires were limited to the object of origin. Only 3 percent extended beyond the room of origin."
+        },
+        {
+          "type": "chart",
+          "bbox": [
+            0.185,
+            0.375,
+            0.852,
+            0.57
+          ],
+          "content": "",
+          "captions": [
+            {
+              "bbox": [
+                0.248,
+                0.351,
+                0.784,
+                0.371
+              ],
+              "content": "Extent of Fire Spread in Nursing Home Fires (2012-2014)"
+            }
+          ],
+          "footnotes": [],
+          "image_source": "images/page_1_chart_17.jpg"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.09,
+            0.608,
+            0.905,
+            0.645
+          ],
+          "content": "For more information on nursing homes, including fire safety inspections and quality of care data, please visit: https://www.medicare.gov/nursinghomecompare/About/What-Is-NHC.html."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.091,
+            0.655,
+            0.723,
+            0.673
+          ],
+          "content": "For additional fire statistics, please visit http://www.usfa.fema.gov/data/statistics/."
+        },
+        {
+          "type": "page_footnote",
+          "bbox": [
+            0.091,
+            0.69,
+            0.368,
+            0.702
+          ],
+          "content": "Sources: NFIRS 5.0 and the National Fire Protection Association."
+        },
+        {
+          "type": "page_footnote",
+          "bbox": [
+            0.091,
+            0.7,
+            0.945,
+            0.742
+          ],
+          "content": "Notes: 1. Medical facilities are defined by Property Use codes 311-343. Nursing homes are defined by Property Use code 311. Fires are defined as a subset of nonresidential building fires in NFIRS by using Incident Types 111-123 (excluding Incident Type 112). For Incident Types 113-118, the structure type is 1, 2 or null, and for Incident Types 111 and 120-123, the structure type is 1 or 2. Aid Types 3 (mutual aid given) and 4 (automatic aid given) were excluded to avoid double counting of incidents. Estimates of fires are rounded to the nearest 100, deaths to the nearest five, injuries to the nearest 25, and dollar loss to the nearest million dollars."
+        },
+        {
+          "type": "page_footnote",
+          "bbox": [
+            0.132,
+            0.742,
+            0.944,
+            0.774
+          ],
+          "content": "2. The average loss measures computed from the NFIRS data alone in the table differ from the average loss measures computed from national estimates. Average loss for fatalities and injuries is computed per 1,000 fires. Average dollar loss is computed per fire and rounded to the nearest \\$10. The 2012 and 2013 dollar-loss values were adjusted to 2014 dollars. 3. In NFIRS, confined fires are defined by Incident Types 113 to 118."
+        },
+        {
+          "type": "footer",
+          "bbox": [
+            0.699,
+            0.925,
+            0.881,
+            0.975
+          ],
+          "content": "PART FEMA"
+        },
+        {
+          "type": "footer",
+          "bbox": [
+            0.902,
+            0.929,
+            0.942,
+            0.971
+          ],
+          "content": ""
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "file_suffix": "pdf",
+    "producer": {
+      "name": "mineru",
+      "version": "4.4.3"
+    },
+    "document": {
+      "title": "Nursing Home Fires (2012-2014)",
+      "authors": [
+        "U.S. Fire Administration"
+      ],
+      "languages": [
+        "en"
+      ],
+      "created_at": "2016-06-29T14:26:13-04:00",
+      "modified_at": "2016-06-29T14:41:43-04:00",
+      "creator_application": "Adobe InDesign CS6 (Windows)",
+      "producer_application": "Adobe PDF Library 10.0.1",
+      "page_count": 2,
+      "page_count_kind": "physical"
+    }
+  },
+  "extensions": {
+    "mineru": {
+      "tier": "standard",
+      "parse_mode": "txt"
+    },
+    "docvortex_layout": {
+      "version": 1,
+      "pages": [
+        {
+          "page_idx": 0,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 1,
+          "width_pt": 612,
+          "height_pt": 792
+        }
+      ]
+    }
+  },
+  "is_full_document": true
+}

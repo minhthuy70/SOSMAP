@@ -1,0 +1,689 @@
+{
+  "metadata": {
+    "file_suffix": "pdf",
+    "producer": {
+      "name": "mineru",
+      "version": "4.4.3"
+    },
+    "document": {
+      "title": "Heating Fires in Residential Buildings (2017-2019) at a Glance",
+      "authors": [
+        "U.S. Fire Administration/National Fire Data Center"
+      ],
+      "languages": [
+        "en-US"
+      ],
+      "created_at": "2021-12-02T08:45:38-05:00",
+      "modified_at": "2021-12-02T08:53:58-05:00",
+      "creator_application": "Adobe InDesign 17.0 (Windows)",
+      "producer_application": "Adobe PDF Library 16.0.3",
+      "page_count": 1,
+      "page_count_kind": "physical"
+    }
+  },
+  "extensions": {
+    "mineru": {
+      "tier": "standard",
+      "parse_mode": "txt"
+    },
+    "docvortex_layout": {
+      "version": 1,
+      "pages": [
+        {
+          "page_idx": 0,
+          "width_pt": 612,
+          "height_pt": 792
+        }
+      ]
+    }
+  },
+  "pages": [
+    {
+      "page_idx": 0,
+      "blocks": [
+        {
+          "type": "header",
+          "index": 0,
+          "bbox": [
+            0.069,
+            0.026,
+            0.371,
+            0.051
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Topical Fire Report Series"
+            }
+          ]
+        },
+        {
+          "type": "header",
+          "index": 1,
+          "bbox": [
+            0.626,
+            0.038,
+            0.931,
+            0.056
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "December 2021 | Volume 21, Issue 10"
+            }
+          ]
+        },
+        {
+          "type": "header",
+          "index": 2,
+          "bbox": [
+            0.069,
+            0.061,
+            0.254,
+            0.088
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "At a Glance"
+            }
+          ]
+        },
+        {
+          "type": "doc_title",
+          "index": 3,
+          "bbox": [
+            0.069,
+            0.099,
+            0.865,
+            0.186
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Heating Fires in Residential Buildings (2017-2019)"
+            }
+          ],
+          "level": 1
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.099,
+            0.245,
+            0.271,
+            0.296
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Each year, from 2017 to 2019, an estimated average of"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.104,
+            0.3,
+            0.265,
+            0.335
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "34,200",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.093,
+            0.339,
+            0.276,
+            0.375
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "heating fires in residential buildings",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.099,
+            0.38,
+            0.271,
+            0.43
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "were reported to fire departments in the United States."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 8,
+          "bbox": [
+            0.314,
+            0.244,
+            0.744,
+            0.263
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "These fires caused an estimated annual average of:"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "image",
+          "index": 9,
+          "bbox": [
+            0.311,
+            0.271,
+            0.48,
+            0.397
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 9,
+              "bbox": [
+                0.311,
+                0.271,
+                0.48,
+                0.397
+              ],
+              "image_path": "images/page_0_image_9.jpg",
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.345,
+            0.331,
+            0.449,
+            0.389
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "165 deaths",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 11,
+          "bbox": [
+            0.505,
+            0.285,
+            0.704,
+            0.344
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 11,
+              "bbox": [
+                0.505,
+                0.285,
+                0.704,
+                0.344
+              ],
+              "image_path": "images/page_0_image_11.jpg",
+              "content": ""
+            },
+            {
+              "type": "image_footnote",
+              "index": 12,
+              "bbox": [
+                0.564,
+                0.371,
+                0.645,
+                0.393
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "injuries"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 13,
+          "bbox": [
+            0.726,
+            0.267,
+            0.908,
+            0.377
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 13,
+              "bbox": [
+                0.726,
+                0.267,
+                0.908,
+                0.377
+              ],
+              "image_path": "images/page_0_image_13.jpg",
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 14,
+          "bbox": [
+            0.737,
+            0.384,
+            0.898,
+            0.405
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "in property loss",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 15,
+          "bbox": [
+            0.152,
+            0.45,
+            0.272,
+            0.533
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 15,
+              "bbox": [
+                0.152,
+                0.45,
+                0.272,
+                0.533
+              ],
+              "image_path": "images/page_0_image_15.jpg",
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 16,
+          "bbox": [
+            0.089,
+            0.55,
+            0.338,
+            0.602
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Heating was the second leading cause of all residential building fires, following cooking."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 17,
+          "bbox": [
+            0.152,
+            0.632,
+            0.284,
+            0.703
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 17,
+              "bbox": [
+                0.152,
+                0.632,
+                0.284,
+                0.703
+              ],
+              "image_path": "images/page_0_image_17.jpg",
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 18,
+          "bbox": [
+            0.096,
+            0.706,
+            0.339,
+            0.791
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Confined fires, specifically those fires confined to chimneys, flues or fuel burners, accounted for 77% of residential building heating fires."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 19,
+          "bbox": [
+            0.442,
+            0.442,
+            0.558,
+            0.53
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 19,
+              "bbox": [
+                0.442,
+                0.442,
+                0.558,
+                0.53
+              ],
+              "image_path": "images/page_0_image_19.jpg",
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 20,
+          "bbox": [
+            0.372,
+            0.536,
+            0.623,
+            0.605
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Residential building heating fires peaked in the early evening hours from 5 to 9 p.m., with the highest peak from 6 to 8 p.m."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 21,
+          "bbox": [
+            0.403,
+            0.629,
+            0.591,
+            0.694
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 21,
+              "bbox": [
+                0.403,
+                0.629,
+                0.591,
+                0.694
+              ],
+              "image_path": "images/page_0_image_21.jpg",
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 22,
+          "bbox": [
+            0.371,
+            0.706,
+            0.622,
+            0.774
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "The heat source was too close to combustibles in 27% of the nonconfined residential building heating fires."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 23,
+          "bbox": [
+            0.742,
+            0.442,
+            0.822,
+            0.51
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 23,
+              "bbox": [
+                0.742,
+                0.442,
+                0.822,
+                0.51
+              ],
+              "image_path": "images/page_0_image_23.jpg",
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 24,
+          "bbox": [
+            0.655,
+            0.524,
+            0.909,
+            0.609
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Residential building heating fire incidence peaked in January at 20% and declined to the lowest point during the months of June, July and August."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 25,
+          "bbox": [
+            0.732,
+            0.629,
+            0.833,
+            0.706
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 25,
+              "bbox": [
+                0.732,
+                0.629,
+                0.833,
+                0.706
+              ],
+              "image_path": "images/page_0_image_25.jpg",
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 26,
+          "bbox": [
+            0.656,
+            0.71,
+            0.909,
+            0.761
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Smoke alarms were present in 56% of nonconfined heating fires in occupied residential buildings."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 27,
+          "bbox": [
+            0.073,
+            0.802,
+            0.924,
+            0.857
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "The U.S. Fire Administration’s (USFA’s) topical reports are designed to explore facets of the U.S. fire problem as depicted through data collected in the USFA’s National Fire Incident Reporting System (NFIRS) from incidents reported by local response agencies. Each topical report briefly addresses the nature of the specific fire or fire-related topic, highlights important findings from the data, and may suggest other resources to consider for further information."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 28,
+          "bbox": [
+            0.069,
+            0.865,
+            0.413,
+            0.883
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "To read the full report, "
+            },
+            {
+              "type": "text",
+              "content": "visit",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " "
+            },
+            {
+              "type": "hyperlink",
+              "url": "http://usfa.fema.gov",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "usfa.fema.gov",
+                  "styles": [
+                    "bold"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": ".",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "footer",
+          "index": 29,
+          "bbox": [
+            0.054,
+            0.923,
+            0.231,
+            0.973
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "FEMA"
+            }
+          ]
+        },
+        {
+          "type": "footer",
+          "index": 30,
+          "bbox": [
+            0.274,
+            0.925,
+            0.519,
+            0.973
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "U.S. Fire Administration Working for a fire-safe America"
+            }
+          ]
+        },
+        {
+          "type": "footer",
+          "index": 31,
+          "bbox": [
+            0.737,
+            0.915,
+            0.929,
+            0.978
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "National Fire Data Center 16825 S. Seton Ave. Emmitsburg, MD 21727 "
+            },
+            {
+              "type": "hyperlink",
+              "url": "http://usfa.fema.gov",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "usfa.fema.gov"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "is_full_document": true,
+  "schema": "docvortex.middle",
+  "schema_version": "2.0"
+}

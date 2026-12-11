@@ -1,0 +1,951 @@
+{
+  "pages": [
+    {
+      "page_idx": 0,
+      "blocks": [
+        {
+          "type": "header",
+          "bbox": [
+            0.044,
+            0.035,
+            0.224,
+            0.079
+          ],
+          "content": "\\+ American Red Cross"
+        },
+        {
+          "type": "header",
+          "bbox": [
+            0.679,
+            0.036,
+            0.951,
+            0.078
+          ],
+          "content": "Prêts comme la Croix-Rouge Prepare so you can protect."
+        },
+        {
+          "type": "doc_title",
+          "bbox": [
+            0.044,
+            0.102,
+            0.423,
+            0.142
+          ],
+          "level": 1,
+          "content": "Feux de forêt"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.04,
+            0.148,
+            0.241,
+            0.168
+          ],
+          "content": "Liste de préparation"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.038,
+            0.177,
+            0.711,
+            0.283
+          ],
+          "content": "Un feu de forêt est un incendie non planifié dans une zone naturelle. Les feux de forêt affectent tout le monde. Ils peuvent se propager rapidement, nous nuire et détruire nos maisons. Le changement climatique rend certaines régions des États-Unis plus chaudes et plus sèches, ce qui favorise l’expansion des feux de forêt et les rend plus destructeurs. De plus en plus de personnes vivent dans des zones exposées aux feux de forêt. Cependant, nous pouvons prendre des mesures pour nous préparer. Préparez-vous dès maintenant pour vous protéger, protéger vos proches et votre maison."
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.795,
+            0.156,
+            0.915,
+            0.275
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_0_image_5.jpg"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.384,
+            0.314,
+            0.616,
+            0.334
+          ],
+          "level": 2,
+          "content": "Que faire : en amont"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.041,
+            0.36,
+            0.104,
+            0.408
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_0_image_7.jpg"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.115,
+            0.36,
+            0.417,
+            0.376
+          ],
+          "level": 2,
+          "content": "Soyez prêts à évacuer rapidement"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.115,
+            0.379,
+            0.445,
+            0.411
+          ],
+          "content": "Évacuer signifie passer d’un endroit dangereux à un endroit sûr."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.115,
+            0.415,
+            0.475,
+            0.447
+          ],
+          "content": "• Vous devrez peut-être quitter votre domicile rapidement pour rester en sécurité."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.115,
+            0.45,
+            0.455,
+            0.465
+          ],
+          "content": "Sachez où aller, comment vous y rendre et où rester."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.115,
+            0.467,
+            0.452,
+            0.5
+          ],
+          "content": "Prévoyez différents itinéraires d'évacuation de votre maison et de votre communauté."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.115,
+            0.503,
+            0.466,
+            0.535
+          ],
+          "content": "Répétez ces itinéraires pour que tous les membres de votre foyer les connaissent."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.115,
+            0.538,
+            0.411,
+            0.571
+          ],
+          "content": "Assurez-vous de comprendre comment votre communauté réagira à un feu de forêt."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.115,
+            0.574,
+            0.464,
+            0.642
+          ],
+          "content": "Prévoyez un plan d'évacuation pour les animaux domestiques et le bétail.Assurez-vous que votre réservoir d'essence est plein et que vous êtes prêts à partir au pied levé."
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.52,
+            0.524,
+            0.585,
+            0.572
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_0_image_16.jpg"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.519,
+            0.444,
+            0.582,
+            0.492
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_0_image_17.jpg"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.042,
+            0.66,
+            0.104,
+            0.708
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_0_image_18.jpg"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.115,
+            0.664,
+            0.38,
+            0.68
+          ],
+          "level": 2,
+          "content": "Prévoyez de rester en contact"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.114,
+            0.683,
+            0.451,
+            0.716
+          ],
+          "content": "Les informations les plus importantes proviennent de votre administration locale."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.115,
+            0.719,
+            0.476,
+            0.751
+          ],
+          "content": "•Les autorités vous feront savoir quand vous devez partir pour rester en sécurité."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.115,
+            0.754,
+            0.468,
+            0.786
+          ],
+          "content": "Inscrivez-vous aux alertes d'urgence gratuites de votre administration locale."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.115,
+            0.79,
+            0.442,
+            0.822
+          ],
+          "content": "Prévoyez une batterie de secours ou un moyen de recharger votre téléphone portable."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.115,
+            0.824,
+            0.455,
+            0.875
+          ],
+          "content": "Prévoyez une radio à piles.Prévoyez de surveiller les conditions météorologiques et les incendies près de chez vous."
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.519,
+            0.773,
+            0.582,
+            0.82
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_0_image_25.jpg"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.042,
+            0.892,
+            0.104,
+            0.941
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_0_image_26.jpg"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.115,
+            0.897,
+            0.425,
+            0.915
+          ],
+          "level": 2,
+          "content": "Apprenez les techniques d’urgence"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.115,
+            0.917,
+            0.445,
+            0.95
+          ],
+          "content": "• Apprenez les premiers secours et la réanimation cardiorespiratoire."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.593,
+            0.359,
+            0.942,
+            0.429
+          ],
+          "content": "• Les services publics peuvent être hors service. Soyez prêts à vivre sans électricité, sans gaz et sans eau. Prévoyez comment combler vos besoins en électricité, y compris les téléphones portables et les équipements médicaux."
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.594,
+            0.446,
+            0.89,
+            0.462
+          ],
+          "level": 2,
+          "content": "Comprenez les effets sur la santé"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.594,
+            0.465,
+            0.952,
+            0.517
+          ],
+          "content": "▪La fumée des feux de forêt est un mélange de polluants atmosphériques nocifs pour votre santé. Apprenez comment réduire votre exposition."
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.593,
+            0.528,
+            0.926,
+            0.565
+          ],
+          "level": 2,
+          "content": "Rassemblez les fournitures d’urgence à l’avance"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.593,
+            0.569,
+            0.945,
+            0.602
+          ],
+          "content": "Rassemblez de la nourriture, de l’eau et des médicaments. Les magasins et les pharmacies peuvent être fermés."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.592,
+            0.605,
+            0.942,
+            0.637
+          ],
+          "content": "Organisez vos affaires dans un kit d’évacuation au cas où vous devriez partir rapidement."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.593,
+            0.64,
+            0.957,
+            0.672
+          ],
+          "content": "Kit d'évacuation : 3 jours de provisions que vous pouvez facilement transporter avec vous."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.593,
+            0.675,
+            0.948,
+            0.708
+          ],
+          "content": "• Prévoyez une réserve de 1 mois de médicaments dans une boîte équipée d’une sécurité pour les enfants."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.592,
+            0.71,
+            0.947,
+            0.762
+          ],
+          "content": "Conservez vos dossiers personnels, financiers et médicaux dans un endroit sûr et facile d'accès (copies papier ou sauvegardées de manière sécurisée)."
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.594,
+            0.774,
+            0.846,
+            0.79
+          ],
+          "level": 2,
+          "content": "Créez un espace défendable"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.594,
+            0.793,
+            0.955,
+            0.844
+          ],
+          "content": "• Créer un espace défendable signifie limiter la présence de matériaux inflammables (herbe, arbres, arbustes) à une certaine distance de votre maison."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.594,
+            0.847,
+            0.956,
+            0.898
+          ],
+          "content": "• En changeant la façon dont vous prenez soin de votre maison et de votre terrain, vous pouvez réduire les risques que votre maison prenne feu."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.593,
+            0.9,
+            0.954,
+            0.968
+          ],
+          "content": "• Utilisez le concept de zone défendable de l’Association nationale de protection contre les incendies (National Fire Protection Association, NFPA). Pour plus d’informations, rendez-vous sur **Firewise.org.**"
+        }
+      ]
+    },
+    {
+      "page_idx": 1,
+      "blocks": [
+        {
+          "type": "footer",
+          "bbox": [
+            0.084,
+            0.955,
+            0.914,
+            0.967
+          ],
+          "content": "Les icônes des dangers et des actions de protection sont utilisées avec l’aimable autorisation de la FEMA et sont disponibles sur le site [community.fema.gov/ProtectiveActions/s/protective-actions-icons](https://community.fema.gov/ProtectiveActions/s/protective-actions-icons)."
+        },
+        {
+          "type": "header",
+          "bbox": [
+            0.721,
+            0.032,
+            0.958,
+            0.047
+          ],
+          "content": "Liste de préparation aux feux de forêt"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.042,
+            0.073,
+            0.104,
+            0.12
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_1_image_2.jpg"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.115,
+            0.073,
+            0.457,
+            0.09
+          ],
+          "level": 2,
+          "content": "Participez aux efforts communautaires"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.115,
+            0.093,
+            0.502,
+            0.127
+          ],
+          "content": "Soyez un bon voisin. La plupart des feux de forêt sont d’origine humaine. Faites votre part et pratiquez la prévention."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.115,
+            0.129,
+            0.495,
+            0.162
+          ],
+          "content": "▪Les feux de forêt touchent les communautés dans leur ensemble. Tout le monde doit travailler ensemble pour gérer"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.598,
+            0.074,
+            0.952,
+            0.125
+          ],
+          "continues_prev": true,
+          "content": "la végétation et utiliser des constructions résistantes au feu. Découvrez quels sont les efforts entrepris dans votre région et n’hésitez pas à y participer."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.593,
+            0.127,
+            0.95,
+            0.16
+          ],
+          "content": "• Avant un incendie, vérifiez auprès de vos voisins s’ils ont besoin d’aide pour évacuer."
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.39,
+            0.189,
+            0.61,
+            0.209
+          ],
+          "level": 2,
+          "content": "Que faire : Pendant"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.042,
+            0.241,
+            0.104,
+            0.289
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_1_image_9.jpg"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.122,
+            0.242,
+            0.451,
+            0.259
+          ],
+          "level": 2,
+          "content": "Soyez attentifs à ce qui vous entoure"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.122,
+            0.261,
+            0.484,
+            0.295
+          ],
+          "content": "• Surveillez la météo, les incendies à proximité et écoutez les consignes des autorités locales."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.122,
+            0.297,
+            0.504,
+            0.313
+          ],
+          "content": "• Soyez prêts à partir rapidement avec votre kit d’évacuation."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.593,
+            0.25,
+            0.886,
+            0.282
+          ],
+          "content": "• Vous ne recevrez peut-être pas d’avis officiel d’évacuation."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.593,
+            0.285,
+            0.918,
+            0.319
+          ],
+          "content": "• Soyez prêts à partir si les autorités locales vous le conseillent, ou si vous vous sentez en danger."
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.396,
+            0.345,
+            0.604,
+            0.365
+          ],
+          "level": 2,
+          "content": "Que faire : En aval"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.041,
+            0.392,
+            0.104,
+            0.439
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_1_image_16.jpg"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.123,
+            0.392,
+            0.289,
+            0.408
+          ],
+          "level": 2,
+          "content": "Restez en sécurité"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.122,
+            0.411,
+            0.483,
+            0.445
+          ],
+          "content": "• Attendez que les autorités indiquent que la situation est sans danger avant de rentrer chez vous."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.122,
+            0.447,
+            0.498,
+            0.515
+          ],
+          "content": "Évitez les cendres chaudes, les arbres calcinés, les débris fumants et les braises vivantes. Le sol peut contenir des poches de chaleur qui peuvent vous brûler ou déclencher un autre incendie."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.122,
+            0.517,
+            0.454,
+            0.568
+          ],
+          "content": "Évitez les lignes et les poteaux électriques qui sont endommagés ou sont tombés. lls peuvent vous électrocuter."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.122,
+            0.57,
+            0.505,
+            0.64
+          ],
+          "content": "Faites attention aux fosses dans le sol remplies de cendres Elles peuvent contenir des braises chaudes qui pourraient vous brûler. Marquez-les par sécurité et prévenez votre famille et vos voisins de ne pas s'en approcher."
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.041,
+            0.66,
+            0.104,
+            0.708
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_1_image_22.jpg"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.122,
+            0.661,
+            0.328,
+            0.678
+          ],
+          "level": 2,
+          "content": "Restez en bonne santé"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.519,
+            0.388,
+            0.581,
+            0.435
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_1_image_24.jpg"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.122,
+            0.68,
+            0.475,
+            0.731
+          ],
+          "content": "•Les incendies de forêt peuvent rendre l'eau potable dangereuse. Renseignez-vous auprès de votre service de santé local sur la sécurité de l’eau potable."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.122,
+            0.734,
+            0.482,
+            0.784
+          ],
+          "content": "En cas de doute, jetez ! Jetez les aliments qui ont été exposés à la chaleur, à la fumée, à des émanations ou à des produits chimiques."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.122,
+            0.786,
+            0.474,
+            0.838
+          ],
+          "content": "Renseignez-vous auprès de votre prestataire de soins de santé ou de votre médecin sur l’utilisation des médicaments réfrigérés"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.519,
+            0.694,
+            0.582,
+            0.741
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_1_image_28.jpg"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.594,
+            0.391,
+            0.828,
+            0.408
+          ],
+          "level": 2,
+          "content": "Nettoyez en toute sécurité"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.594,
+            0.41,
+            0.914,
+            0.444
+          ],
+          "content": "Suivez les règles de santé publique et portez des équipements de sécurité."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.594,
+            0.446,
+            0.875,
+            0.461
+          ],
+          "content": "Évitez tout contact direct avec les cendres."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.594,
+            0.464,
+            0.964,
+            0.568
+          ],
+          "content": "• Protégez-vous contre les cendres lorsque vous nettoyez. Portez des gants, des chemises à manches longues, des pantalons, des chaussures et des chaussettes pour protéger votre peau. Portez des lunettes de protection pour protéger vos yeux. Limitez la quantité de cendres que vous respirez en portant un masque respiratoire N95."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.593,
+            0.57,
+            0.926,
+            0.603
+          ],
+          "content": "• Lavez dès que possible les cendres qui entrent en contact avec votre peau, vos yeux ou votre bouche."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.593,
+            0.605,
+            0.929,
+            0.674
+          ],
+          "content": "• Les enfants, les femmes enceintes et les personnes souffrant d’asthme ou de problèmes cardiaques ou pulmonaires ne doivent pas respirer la poussière des cendres."
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.594,
+            0.696,
+            0.774,
+            0.712
+          ],
+          "level": 2,
+          "content": "Prenez soin de vous"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.593,
+            0.715,
+            0.946,
+            0.747
+          ],
+          "content": "• Il est normal d'avoir beaucoup de mauvais sentiments, de stress ou d'anxiété."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.594,
+            0.75,
+            0.945,
+            0.783
+          ],
+          "content": "• Mangez des aliments sains et dormez suffisamment pour vous aider à gérer le stress."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.593,
+            0.786,
+            0.959,
+            0.855
+          ],
+          "content": "• Vous pouvez joindre gratuitement la ligne d’assistance en cas de détresse après une catastrophe si vous avez besoin de parler à quelqu’un. Appelez le **1-800-985-5990** ou envoyez un SMS."
+        },
+        {
+          "type": "footer",
+          "bbox": [
+            0.057,
+            0.882,
+            0.889,
+            0.905
+          ],
+          "content": "Pour plus d’informations, rendez-vous sur redcross.org/prepare Télécharger l’application d’urgence"
+        },
+        {
+          "type": "footer",
+          "bbox": [
+            0.899,
+            0.879,
+            0.935,
+            0.907
+          ],
+          "content": ""
+        },
+        {
+          "type": "footer",
+          "bbox": [
+            0.258,
+            0.928,
+            0.741,
+            0.942
+          ],
+          "content": "Copyright © 2021 American National Red Cross. Version 1. Publiée le 1er janvier 2022"
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "file_suffix": "pdf",
+    "producer": {
+      "name": "mineru",
+      "version": "4.4.3"
+    },
+    "document": {
+      "title": "Wildfire-Preparedness-Checklist-French-R1",
+      "languages": [
+        "fr"
+      ],
+      "created_at": "2022-06-16T17:25:31-07:00",
+      "modified_at": "2022-06-30T19:41:52+05:30",
+      "creator_application": "Adobe InDesign 17.3 (Windows)",
+      "producer_application": "Adobe PDF Library 16.0.7",
+      "page_count": 2,
+      "page_count_kind": "physical"
+    }
+  },
+  "extensions": {
+    "mineru": {
+      "tier": "standard",
+      "parse_mode": "txt"
+    },
+    "docvortex_layout": {
+      "version": 1,
+      "pages": [
+        {
+          "page_idx": 0,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 1,
+          "width_pt": 612,
+          "height_pt": 792
+        }
+      ]
+    }
+  },
+  "is_full_document": true
+}

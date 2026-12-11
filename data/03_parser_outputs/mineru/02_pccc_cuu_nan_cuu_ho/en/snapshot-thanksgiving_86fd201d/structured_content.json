@@ -1,0 +1,403 @@
+{
+  "pages": [
+    {
+      "page_idx": 0,
+      "blocks": [
+        {
+          "type": "header",
+          "bbox": [
+            0.056,
+            0.026,
+            0.308,
+            0.05
+          ],
+          "content": "NFIRS Data Snapshot"
+        },
+        {
+          "type": "header",
+          "bbox": [
+            0.789,
+            0.039,
+            0.92,
+            0.055
+          ],
+          "content": "November 2021"
+        },
+        {
+          "type": "header",
+          "bbox": [
+            0.056,
+            0.071,
+            0.155,
+            0.152
+          ],
+          "content": ""
+        },
+        {
+          "type": "doc_title",
+          "bbox": [
+            0.192,
+            0.072,
+            0.897,
+            0.16
+          ],
+          "level": 1,
+          "content": "Thanksgiving Day Fires in Residential Buildings (2017-2019)"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.066,
+            0.201,
+            0.611,
+            0.319
+          ],
+          "content": "Although voluntary, the National Fire Incident Reporting System (NFIRS) is the world’s largest national, annual database of fire incident information. By contributing to the NFIRS, the fire service is helping in making data-based decisions from local budget development to the identification of national preparedness initiatives. It is important that fire departments participate in the NFIRS and critical that the data they report is complete and accurate so that sound decisions can be made."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.635,
+            0.2,
+            0.945,
+            0.319
+          ],
+          "content": "For each year from 2017 to 2019, an estimated average of 2,300 residential building fires were reported to fire departments in the U.S. on Thanksgiving Day. These fires caused an estimated annual average of 5 deaths, 25 injuries and \\$26 million in property loss.<sup>1</sup>"
+        },
+        {
+          "type": "table",
+          "bbox": [
+            0.057,
+            0.376,
+            0.941,
+            0.501
+          ],
+          "content": "<table><tbody><tr><td rowspan=\"2\">Loss measure Average loss:</td><td rowspan=\"2\">Thanksgiving Day fires in residential buildings</td><td rowspan=\"2\">Non-Thanksgiving Day fires in residential buildings</td></tr><tr></tr><tr><td>Fatalities/1,000 fires</td><td>1.9</td><td>6.2</td></tr><tr><td>Injuries/1,000 fires</td><td>11.1</td><td>25.5</td></tr><tr><td>Dollar loss/fire</td><td>$9,570</td><td>$18,770</td></tr></tbody></table>",
+          "captions": [
+            {
+              "bbox": [
+                0.061,
+                0.336,
+                0.886,
+                0.371
+              ],
+              "content": "Loss measures for Thanksgiving Day and non-Thanksgiving Day fires in residential buildings (3-year average, 2017-2019)"
+            }
+          ],
+          "footnotes": [
+            {
+              "bbox": [
+                0.055,
+                0.504,
+                0.158,
+                0.518
+              ],
+              "content": "Source: NFIRS 5.0."
+            }
+          ],
+          "image_source": "images/page_0_table_7.jpg"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.053,
+            0.54,
+            0.945,
+            0.593
+          ],
+          "content": "The average number of reported residential building fires on Thanksgiving Day was more than double (2.3 times more) the average number of fires in residential buildings on all other days. The average losses for these fires, however, were less than the same measures for non-Thanksgiving Day fires in residential buildings.<sup>2</sup>"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.067,
+            0.616,
+            0.526,
+            0.735
+          ],
+          "content": "Cooking fires in residential buildings occurred more often on Thanksgiving Day than any other day of the year. Cooking was, by far, the leading cause of all Thanksgiving Day fires in residential buildings at 74% followed by heating at 8%. By comparison, cooking was the cause of 51% of residential building fires that occurred on all days of the year other than Thanksgiving."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.547,
+            0.61,
+            0.927,
+            0.645
+          ],
+          "content": "Causes of Thanksgiving Day fires in residential buildings (2017-2019)"
+        },
+        {
+          "type": "chart",
+          "bbox": [
+            0.545,
+            0.645,
+            0.936,
+            0.799
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [
+            {
+              "bbox": [
+                0.54,
+                0.792,
+                0.645,
+                0.806
+              ],
+              "content": "Source: NFIRS 5.0."
+            },
+            {
+              "bbox": [
+                0.54,
+                0.805,
+                0.936,
+                0.831
+              ],
+              "content": "Note: Percent\tof\tThanksgiving\tDay\tfires\tin\tresidential\tbuildings\twith sufficient\tdata\tto\tdetermine\tcause."
+            }
+          ],
+          "image_source": "images/page_0_chart_12.jpg"
+        },
+        {
+          "type": "footer",
+          "bbox": [
+            0.055,
+            0.923,
+            0.231,
+            0.973
+          ],
+          "content": "FEMA"
+        },
+        {
+          "type": "footer",
+          "bbox": [
+            0.744,
+            0.915,
+            0.928,
+            0.978
+          ],
+          "content": "National Fire Data Center 16825 S. Seton Ave. Emmitsburg, MD 21727 [usfa.fema.gov](http://usfa.fema.gov)"
+        }
+      ]
+    },
+    {
+      "page_idx": 1,
+      "blocks": [
+        {
+          "type": "text",
+          "bbox": [
+            0.592,
+            0.305,
+            0.705,
+            0.32
+          ],
+          "content": "Time of alarm"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.304,
+            0.065,
+            0.926,
+            0.082
+          ],
+          "content": "Thanksgiving Day fires in residential buildings by time of alarm (2017-2019)"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.075,
+            0.064,
+            0.285,
+            0.298
+          ],
+          "content": "O v e r h a l f ( 5 4 % ) o f Thanksgiving Day fires in residential buildings occurred from 10 a.m. to 5 p.m., when many people are preparing Thanksgiving dinner. Fires then declined throughout the evening. This stands in contrast to the rest of the year, when residential building fires peaked during “normal” dinnertime hours of 5 to 8 p.m."
+        },
+        {
+          "type": "chart",
+          "bbox": [
+            0.299,
+            0.082,
+            0.942,
+            0.3
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [
+            {
+              "bbox": [
+                0.298,
+                0.318,
+                0.602,
+                0.34
+              ],
+              "content": "Source: NFIRS 5.0. Note:\t Total does not add up to 100% due to rounding."
+            }
+          ],
+          "image_source": "images/page_1_chart_3.jpg"
+        },
+        {
+          "type": "chart",
+          "bbox": [
+            0.062,
+            0.39,
+            0.634,
+            0.569
+          ],
+          "content": "",
+          "captions": [
+            {
+              "bbox": [
+                0.068,
+                0.356,
+                0.568,
+                0.39
+              ],
+              "content": "Extent of fire spread in Thanksgiving Day fires in residential buildings (2017-2019)"
+            }
+          ],
+          "footnotes": [
+            {
+              "bbox": [
+                0.145,
+                0.572,
+                0.552,
+                0.588
+              ],
+              "content": "Percent of Thanksgiving Day fires in residential buildings"
+            }
+          ],
+          "image_source": "images/page_1_chart_6.jpg"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.649,
+            0.362,
+            0.934,
+            0.595
+          ],
+          "content": "In 75% of Thanksgiving Day fires in residential buildings, the fire was limited to the object of origin. An additional 11% of these fires were limited to the room of origin. The remaining 14% of Thanksgiving Day fires in residential buildings extended beyond the room of origin. Annually among all other residential building fires, 56% were limited to the object of origin, an additional 19% were limited to the room of origin, and the remaining 25% extended beyond the room of origin."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.062,
+            0.59,
+            0.166,
+            0.603
+          ],
+          "content": "Source: NFIRS 5.0."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.054,
+            0.615,
+            0.504,
+            0.716
+          ],
+          "content": "Most Thanksgiving Day fires in residential buildings took place in one- and two-family dwellings (60%) followed by multifamily dwellings (33%). This is fairly comparable to non-Thanksgiving Day fires in residential buildings, with one- and two-family dwellings at 63%, multifamily dwellings at 29%, and other dwellings at 9%.<sup>3</sup>"
+        },
+        {
+          "type": "chart",
+          "bbox": [
+            0.523,
+            0.653,
+            0.934,
+            0.816
+          ],
+          "content": "",
+          "captions": [
+            {
+              "bbox": [
+                0.524,
+                0.615,
+                0.937,
+                0.65
+              ],
+              "content": "Thanksgiving Day fires in residential buildings by general property type (2017-2019)"
+            }
+          ],
+          "footnotes": [
+            {
+              "bbox": [
+                0.519,
+                0.809,
+                0.619,
+                0.821
+              ],
+              "content": "Source: NFIRS 5.0."
+            }
+          ],
+          "image_source": "images/page_1_chart_12.jpg"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.061,
+            0.825,
+            0.931,
+            0.86
+          ],
+          "content": "For additional information on fire prevention and public education, visit https://www.usfa.fema.gov/prevention/.For additional fire statistics, please visit https://www.usfa.fema.gov/data/statistics/."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.054,
+            0.873,
+            0.945,
+            0.965
+          ],
+          "content": "Notes: <sup>1</sup>Thanksgiving Day fires are defined as fires that occurred on Nov. 23, 2017, Nov. 22, 2018, and Nov. 28, 2019. Estimates of fires are rounded to the nearest 100, deaths to the nearest 5, injuries to the nearest 25, and losses to the nearest million. Sources: NFIRS and the National Fire Protection Association. <sup>2</sup>The average loss measures computed from the raw NFIRS data in the loss measures table will differ from the average loss measures computed from national estimates. The fire death rate computed from national estimates is (1,000 x (5/2,300)) = 2.2 deaths per 1,000 Thanksgiving Day fires in residential buildings, and the fire injury rate is (1,000 x (25/2,300)) = 10.9 injuries per 1,000 Thanksgiving Day fires in residential buildings. Average loss for fatalities and injuries is computed per 1,000 fires. Average dollar loss is computed per fire and rounded to the nearest \\$10. The 2017 and 2018 dollar-loss values were adjusted to 2019 dollars. <sup>3</sup>Total does not add up to 100% due to rounding."
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "file_suffix": "pdf",
+    "producer": {
+      "name": "mineru",
+      "version": "4.4.3"
+    },
+    "document": {
+      "title": "Thanksgiving Day Fires in Residential Buildings (2017-2019)",
+      "authors": [
+        "U.S. Fire Administration/National Fire Data Center"
+      ],
+      "languages": [
+        "en-US"
+      ],
+      "created_at": "2021-09-13T08:13:47-04:00",
+      "modified_at": "2021-09-14T11:44:27-04:00",
+      "creator_application": "Adobe InDesign 16.4 (Windows)",
+      "producer_application": "Adobe PDF Library 16.0",
+      "page_count": 2,
+      "page_count_kind": "physical"
+    }
+  },
+  "extensions": {
+    "mineru": {
+      "tier": "standard",
+      "parse_mode": "txt"
+    },
+    "docvortex_layout": {
+      "version": 1,
+      "pages": [
+        {
+          "page_idx": 0,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 1,
+          "width_pt": 612,
+          "height_pt": 792
+        }
+      ]
+    }
+  },
+  "is_full_document": true
+}

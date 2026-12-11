@@ -1,0 +1,2539 @@
+{
+  "metadata": {
+    "file_suffix": "pdf",
+    "producer": {
+      "name": "mineru",
+      "version": "4.4.3"
+    },
+    "document": {
+      "created_at": "1601-01-01T00:00:00Z",
+      "modified_at": "1601-01-01T00:00:00Z",
+      "producer_application": "ABBYY FineReader 11",
+      "page_count": 21,
+      "page_count_kind": "physical"
+    }
+  },
+  "extensions": {
+    "mineru": {
+      "tier": "standard",
+      "parse_mode": "ocr"
+    },
+    "docvortex_layout": {
+      "version": 1,
+      "pages": [
+        {
+          "page_idx": 0,
+          "width_pt": 588,
+          "height_pt": 790
+        },
+        {
+          "page_idx": 1,
+          "width_pt": 590,
+          "height_pt": 791
+        },
+        {
+          "page_idx": 2,
+          "width_pt": 588,
+          "height_pt": 789
+        },
+        {
+          "page_idx": 3,
+          "width_pt": 591,
+          "height_pt": 791
+        },
+        {
+          "page_idx": 4,
+          "width_pt": 589,
+          "height_pt": 791
+        },
+        {
+          "page_idx": 5,
+          "width_pt": 587,
+          "height_pt": 790
+        },
+        {
+          "page_idx": 6,
+          "width_pt": 590,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 7,
+          "width_pt": 588,
+          "height_pt": 790
+        },
+        {
+          "page_idx": 8,
+          "width_pt": 588,
+          "height_pt": 790
+        },
+        {
+          "page_idx": 9,
+          "width_pt": 590,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 10,
+          "width_pt": 590,
+          "height_pt": 791
+        },
+        {
+          "page_idx": 11,
+          "width_pt": 593,
+          "height_pt": 793
+        },
+        {
+          "page_idx": 12,
+          "width_pt": 629,
+          "height_pt": 818
+        },
+        {
+          "page_idx": 13,
+          "width_pt": 625,
+          "height_pt": 815
+        },
+        {
+          "page_idx": 14,
+          "width_pt": 593,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 15,
+          "width_pt": 588,
+          "height_pt": 789
+        },
+        {
+          "page_idx": 16,
+          "width_pt": 609,
+          "height_pt": 802
+        },
+        {
+          "page_idx": 17,
+          "width_pt": 618,
+          "height_pt": 810
+        },
+        {
+          "page_idx": 18,
+          "width_pt": 613,
+          "height_pt": 805
+        },
+        {
+          "page_idx": 19,
+          "width_pt": 635,
+          "height_pt": 822
+        },
+        {
+          "page_idx": 20,
+          "width_pt": 638,
+          "height_pt": 825
+        }
+      ]
+    }
+  },
+  "pages": [
+    {
+      "page_idx": 0,
+      "blocks": [
+        {
+          "type": "header",
+          "index": 0,
+          "bbox": [
+            0.047,
+            0.049,
+            0.225,
+            0.086
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "WORLD HEALTH\nORGANIZATION"
+            }
+          ]
+        },
+        {
+          "type": "header",
+          "index": 1,
+          "bbox": [
+            0.438,
+            0.028,
+            0.53,
+            0.091
+          ],
+          "content": []
+        },
+        {
+          "type": "header",
+          "index": 2,
+          "bbox": [
+            0.631,
+            0.049,
+            0.925,
+            0.086
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "ORGANISATION MONDIALE\nDE LA SANTE"
+            }
+          ]
+        },
+        {
+          "type": "doc_title",
+          "index": 3,
+          "bbox": [
+            0.324,
+            0.108,
+            0.645,
+            0.152
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "ВСЕМИРНАЯ ОРГАНИЗАЦИЯ ЗДРАВООХРАНЕНИЯ"
+            }
+          ],
+          "level": 1
+        },
+        {
+          "type": "doc_title",
+          "index": 4,
+          "bbox": [
+            0.048,
+            0.169,
+            0.924,
+            0.216
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "REGIONAL COMMITTEE FOR EUROPE COMITE REGIONAL DE L'EUROPE ЕВРОПЕЙСКИЙ РЕГИОНАЛЬНЫЙ КОМИТЕТ"
+            }
+          ],
+          "level": 1
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.042,
+            0.236,
+            0.371,
+            0.268
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Thirteenth Session\nStockholm, 17-20 September 1963"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.656,
+            0.234,
+            0.88,
+            0.268
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "EUR/RC13/Tech.Disc./3\n30 May 1963"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.657,
+            0.281,
+            0.85,
+            0.298
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "ORIGINAL: ENGLISH"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.197,
+            0.342,
+            0.758,
+            0.375
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "ASPECTS OF FIRST AID WITH SPECIAL REFERENCE TO SUPPORT OF VITAL FUNCTIONS IN ROAD TRAFFIC INJURIES"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.288,
+            0.39,
+            0.666,
+            0.469
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "by\nDr Martin H:son Holmdahl\nAssociate Professor of Physiology\nChief, Department of Anaesthesiology\nUniversity Hospital, Uppsala, Sweden"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.042,
+            0.496,
+            0.918,
+            0.56
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "A general knowledge of appropriate first aid measures, and their speedy application, are among the most important factors for reducing the alarmingly high accident mortality rate in modern industrial society."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.043,
+            0.572,
+            0.921,
+            0.889
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Sudden death following an accident is, in many cases, not due to the severity of the injuries sustained, but to the victim's inability to maintain his vital functions without the support of a competent rescuer. Concussion following a head trauma may, for example, result in deep unconsciousness with inability to keep the air passages free and lead to death by suffocation - an outcome that could have been prevented by simple means such as tilting the head backwards and placing the subject in a suitable position. However, such aid must be given immediately. For this important, often decisive, reason, it must be given, in the vast majority of cases, by laymen, all of whom, therefore, need to be trained in proper first aid measures. For such training to be effective, they should acquire a clear knowledge of the principal vital functions, how they may be affected by accidents, and how they may be supported without the use of complicated methods or equipment. This calls for a better understanding of these problems among doctors themselves, who are very often poorly trained in these matters."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 1,
+      "blocks": [
+        {
+          "type": "header",
+          "index": 0,
+          "bbox": [
+            0.054,
+            0.045,
+            0.277,
+            0.076
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "EUR/RC13/Tech.Disc./3\npage 2"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.054,
+            0.12,
+            0.921,
+            0.229
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Social responsibility for resuscitation and casualty services is not limited to organizing hospitals for modern accident surgery. In spite of the best possible surgical facilities, many lives will be unnecessarily lost if resuscitative measures cannot be started on the scene of the accident and continued during transport to the nearest hospital."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.054,
+            0.243,
+            0.943,
+            0.351
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "It has been estimated that there would be a reduction of 20% in the accident mortality rate if traffic casualties were given proper treatment before arrival in hospital. As far back as 1957, over 100 000 people were killed during the year through road traffic accidents all over the world (1). Thus, at least 20 000 lives yearly could be saved simply by better first aid and care during transport."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.054,
+            0.365,
+            0.921,
+            0.518
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Not only victims of road traffic accidents, but also of other accidents, and patients with acute illnesses, require competent first aid and good emergency transport services. Road traffic accidents, however, due to their high frequency and often complex nature, provide a suitable background for discussion of the essentials of the problem. First aid measures to support the vital functions of accident victims will, therefore, be discussed here in the light of common injuries caused by road traffic accidents."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.054,
+            0.531,
+            0.666,
+            0.547
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "1. Frequency of severe injuries in road traffic accidents"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.054,
+            0.561,
+            0.918,
+            0.899
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "In all categories of road users, head injuries are very frequent in accidents. Different studies have shown that, depending on the percentage of motor-vehicle drivers and passengers, pedal cyclists or pedestrians, the incidence varies between 50% and 80%, while for thoracic injuries it is between 10% and 40%. In a survey of traffic accidents in Scandinavia (2), with a comparatively high percentage of pedal cyclists and pedestrians, every second casualty had head injuries, and in 69% of fatal accidents this was the main cause of death. Thoracic injuries represented the second highest percentage of fatal injuries, being the main cause of death in 13%. Injuries to the upper and lower extremities were found in 30% and 38% respectively, but they contributed only 2.3% of the deaths. Of the fatal injuries, 31% died at the scene of the accident and 10% during transport to hospital. In these two groups, a special study showed that out of 36 deaths with head injuries, in 16 there was obstruction of the air passages with blood, mucus or gastric contents and that in 10 this obstruction was the main cause of death, the cranio-cerebral and other injuries per se being considered compatible with life."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 2,
+      "blocks": [
+        {
+          "type": "header",
+          "index": 0,
+          "bbox": [
+            0.669,
+            0.046,
+            0.893,
+            0.078
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "EUR/RC13/Tech.Disc./3\npage 3"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.055,
+            0.123,
+            0.952,
+            0.232
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "This alarmingly high death rate due primarily to airway obstruction is also found in other investigations. Läuppi (3) analysed 300 deaths in traffic accidents and found airway obstruction in 52%. In 14% this was considered to be the main cause of death, in 26% contributory, and in 12% only of secondary importance compared with other injuries sustained."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.054,
+            0.244,
+            0.946,
+            0.401
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "In the Scandinavian investigations (2) previously referred to, head and thoracic injuries were considered the main cause of death in four-fifths of the fatal accidents. Similar figures are reported by others (4, 5). It is often not the injury in itself, but its consequences for the vital functions, that lead to the fatal outcome. Unconsciousness, with airway obstruction following head trauma, multiple rib fractures, or pressure pneumothorax, has, in many cases, led to death from respiratory insufficiency."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.054,
+            0.413,
+            0.933,
+            0.522
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Conclusion: In head and thoracic injuries, interference with the respiration is an important factor contributing to a fatal outcome, and in many cases early elimination of this factor may save the victim. The rescuer must, therefore, have a clear knowledge of the mechanism of this interference with vital functions in order to give the casualty the best possible chance of survival."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 4,
+          "bbox": [
+            0.054,
+            0.535,
+            0.586,
+            0.553
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2. Necessity for immediate support of respiration"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.053,
+            0.566,
+            0.945,
+            0.882
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Most head injuries are immediately followed by unconsciousness. This may be due merely to the temporary functional impairment of cerebral activity, and does not necessarily mean that there is cerebral tissue damage or intracranial haemorrhage. Whatever the cause, the consequences for respiration are likely to be the same. Unrestricted breathing demands perfect functioning of the nervous processes involved. Whenever there is a disturbance of consciousness, ventilation of the lungs may cease for no other reason than that the air passage is no longer actively held open. The tongue is no longer actively held in such a position that air can pass freely, and protective reflexes such as swallowing and closure of the larynx may not be functioning to prevent foreign matter - e.g., blood - from blocking the pharynx or being inhaled. This will result in partial or complete obstruction of respiration. A cerebral trauma can also directly influence and reduce central respiratory activity, and damage to the thoracic cage, pleura or lungs will impair the normal mechanics of lung ventilation."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 3,
+      "blocks": [
+        {
+          "type": "header",
+          "index": 0,
+          "bbox": [
+            0.058,
+            0.043,
+            0.281,
+            0.075
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "EUR/RC13/Tech.Disc./3\npage 4"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.058,
+            0.121,
+            0.931,
+            0.297
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "The resulting insufficiency in blood oxygenation will worsen the haemodynamic situation, which may already be in a state of collapse, due to bleeding or impairment of central vasomotor regulation. To respond to the urgency for help in situations causing asphyxia, it is essential to know how short is the time available for re-oxygenation before the central nervous system and the circulation are irreversibly damaged. Very briefly, therefore, let us elucidate what may be called \"respite for re-oxygenation\", i.e., the maximum lapse of time permissible before starting resuscitation."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.058,
+            0.313,
+            0.931,
+            0.351
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "In acute obstruction of the airway (obstructive asphyxia), the resistance of the brain to anoxia is all-important."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.059,
+            0.366,
+            0.949,
+            0.588
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Animal experiments have shown that the brain tolerates 3 minutes' complete circulatory arrest at normal body temperature if the oxygen supply was normal beforehand. This time also seems to be correct for man according to experience in heart operations, with arrest of the circulation when the body temperature is normal. Very young individuals seem to have an increased resistance to anoxia. Kabat (6) found that ten-day-old pups tolerated 15 minutes' arrest of the blood supply to the brain without any residual cerebral damage, while adult animals tolerated 6 minutes' arrest. In these experiments, the blood circulation in the rest of the body was not interrupted. This may have resulted in more efficient re-oxygenation of the brain after re-opening the cerebral circulation and thus explain the longer toleration of anoxia."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.059,
+            0.602,
+            0.92,
+            0.754
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "In acute obstructive asphyxia, when the supply of air is cut off, the victim usually has a certain oxygen reserve in the lungs and the blood, which makes the \"respite for re-oxygenation\" somewhat longer than in experiments with temporary circulatory arrest; this oxygen reserve corresponds to approximately 3 to 4 minutes' basal oxygen uptake in man. Thus, in acute total obstruction of the airway in a healthy individual, the \"respite for re-oxygenation\" may be estimated to be from 6 to 10 minutes."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.06,
+            0.769,
+            0.933,
+            0.877
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "In incomplete obstruction of the airway, with impaired gas exchange resulting in hypoxia and hypercapnia, the circulation usually stops and the brain is already damaged at the time of total respiratory arrest. Thus, partial airway obstruction and respiratory insufficiency must be diagnosed and treated before respiratory arrest occurs."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 4,
+      "blocks": [
+        {
+          "type": "header",
+          "index": 0,
+          "bbox": [
+            0.66,
+            0.04,
+            0.885,
+            0.072
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "EJR/RC12/Tech.Disc./3\npage 5"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.047,
+            0.116,
+            0.923,
+            0.226
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "As pointed out earlier, if the vital functions are strained both by insufficient oxygen supply and by insufficient oxygen-carrying capacity due to bleeding, the situation for the casualty is even more urgent. Deficient oxygenation and deficient removal of carbon dioxide promotes shock, i.e., the subject has a reduced ability to adapt his blood vessels through contraction to a decreased blood volume."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.045,
+            0.239,
+            0.909,
+            0.487
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Conclusion: The time available for relieving airway obstruction and beginning artificial respiration in an accident with respiratory difficulties is very short, as, owing to hypoxia, other vital functions sometimes fail before the complete cessation of respiratory movements. If the oxygen supply to the body before sudden failure of air supply was normal, and the circulation during failure is not strained by factors other than anoxia, effective artificial respiration should be successful if it is begun within 6 to 10 minutes. With low body temperature, and in the neonatal period, the available time for renewal of oxygen supply may be reckoned as somewhat longer, but in most instances the time is shorter. Speed is therefore of the greatest importance, and in every case those resuscitative measures are to be recommended which most rapidly convey oxygen to the casualty."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 3,
+          "bbox": [
+            0.046,
+            0.499,
+            0.394,
+            0.516
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "3. Essential steps in first aid"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.045,
+            0.529,
+            0.923,
+            0.592
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "This short description of the pathological and physiological mechanisms that can rapidly lead to circulatory collapse and irreversible damage to vital organs makes clear the essential steps in first aid:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.094,
+            0.604,
+            0.574,
+            0.622
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Respiration (1) establish a free airway;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.268,
+            0.634,
+            0.941,
+            0.676
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "(2) give artificial ventilation if the victim does not breathe properly in spite of measures undertaken to keep the airway free;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.095,
+            0.688,
+            0.472,
+            0.706
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Circulation (3) stop bleeding;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.27,
+            0.718,
+            0.502,
+            0.736
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "(4) counteract shock."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.096,
+            0.749,
+            0.747,
+            0.766
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Four main categories of rescuer are involved in this first aid:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.097,
+            0.779,
+            0.227,
+            0.798
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "(a) laymen;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.097,
+            0.81,
+            0.807,
+            0.828
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "(b) paramedical personnel (e.g., ambulance and Red Cross personnel);"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.097,
+            0.84,
+            0.339,
+            0.859
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "(c) medical personnel;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 13,
+          "bbox": [
+            0.097,
+            0.871,
+            0.421,
+            0.889
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "(d) resuscitation specialists."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 5,
+      "blocks": [
+        {
+          "type": "header",
+          "index": 0,
+          "bbox": [
+            0.052,
+            0.04,
+            0.277,
+            0.072
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "EUR/RC13/Tech.Disc./3\npage 6"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.052,
+            0.118,
+            0.947,
+            0.226
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "As all measures to fulfil the four demands for effective first aid must be undertaken swiftly, it is essential at the outset to discuss what the first person on the scene of the accident can and must do without any other resources than effective first-aid training, i.e., equipped with a knowledge of how to make the best possible use of his own resources in order to support the vital functions of the victim."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 2,
+          "bbox": [
+            0.053,
+            0.24,
+            0.677,
+            0.256
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "3.1 Principal measures for dealing with airway obstruction"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.053,
+            0.272,
+            0.962,
+            0.495
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Airway obstruction is common in unconscious victims. The diagnosis must be made immediately. The air passage is partly blocked when there is some abnormal breathing sound such as snoring, whistling, rale or stridor. The air passage is completely blocked when there is no sound of breathing at all, despite respiratory efforts by the victim. Except in cases in which the passage of air is obviously free, the first thing to do, if possible, before moving the patient, is to relieve the airway obstruction. This is most simply, and often effectively done, by tilting back the head as far as possible and by pressing the lower jaw upward (fig. 1 (a) and (b)) as, by stretching the front of the neck, the tongue is lifted upwards and no longer causes pharyngeal obstruction (7)."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.051,
+            0.508,
+            0.951,
+            0.799
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "The only contra-indication to tilting the head backwards is fracture of the cervical spine. If there are obvious signs of this, the head must be kept as steady as possible and forward displacement of the jaw alone may be the only safe way to free an obstructed airway. This is then best done by lifting the mandible forward by pressure on the angles or by gripping it between a thumb placed in the mouth and fingers on the point of the jaw. A neck fracture may, however, be difficult to diagnose in an unconscious patient. Thus, to reduce the risk of causing unnecessary damage, it is best perhaps to start with forward displacement of the jaw in any situation where cervical spine fracture may be suspected. If this fails to give a free airway, the head should immediately be tilted backwards. In most cases, these simple procedures will result in more effective respiration. If, however, this does not occur, or no respiration at all is noticeable, one of the following two things must be done immediately:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.102,
+            0.813,
+            0.949,
+            0.875
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "If there are obvious signs that vomitus or blood are causing the obstruction, an attempt should be made to clear the pharynx with two fingers. This is best done if the victim can be brought to the horizontal position with the head low"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 6,
+      "blocks": [
+        {
+          "type": "header",
+          "index": 0,
+          "bbox": [
+            0.664,
+            0.043,
+            0.887,
+            0.074
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "EUR/RCL3/Tech.Disc./3\npage 7"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.103,
+            0.119,
+            0.927,
+            0.159
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "and turned to one side. Manual clearing of the pharynx requires experience and judgement, as it may provoke further vomiting and delay oxygenation."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.103,
+            0.172,
+            0.915,
+            0.487
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "If, therefore, there is no obvious sign of foreign matter causing obstruction, the rescuer should immediately start insufflation (see below). If the chest moves freely, there is no airway obstruction, and the failure to breathe is of central origin. He then continues artificial respiration until the subject breathes again. In most cases this occurs after a few insufflations if the central nervous system is not irreversibly damaged due to the trauma or to too long a period of anoxia. If, during insufflation, the rescuer senses increased airway resistance, and he is not able to reduce this by controlling the backward tilt of the subject's head, holding the lower jaw up and clearing the upper airway, his only chance to save the patient is to increase the insufflation pressure to overcome the obstruction. In this way he may supply the casualty with enough oxygen to survive until a \"professional life-saver\" - an ambulance man, nurse or doctor - arrives with equipment, such as breathing tubes and sucker apparatus, to establish a free airway."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.049,
+            0.501,
+            0.915,
+            0.721
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "If the subject breathes spontaneously but still remains unconscious after the airway obstruction has been relieved, it is essential to place him in a position that favours the maintenance of a free airway and prevents the aspiration of foreign matter. All unconscious persons breathing spontaneously should therefore be placed in the semi-prone position, if possible with the head lower than the feet. This keeps the tongue away from the posterior wall of the pharynx and facilitates the escape of mucus, blood or vomitus. This position is best maintained if the arms and legs are placed in the position shown in fig. 2. To enable transport in such a position, the stretcher must be at least 55 cm in breadth and there must be facilities for lowering the head during transport in the ambulance."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.049,
+            0.735,
+            0.723,
+            0.751
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "3.2 Effective artificial respiration by exhaled-air ventilation"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.049,
+            0.765,
+            0.944,
+            0.874
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Exhaled-air ventilation, also called mouth-to-mouth or mouth-to-nose ventilation, is now almost universally accepted as the best, and often the only, possible field method of re-oxygenation of asphyxiated accident victims (8). It is now taught widely to medical and paramedical personnel, and laymen, and has been successfully applied in many cases of asphyxia. As the method involves very little risk of further damaging"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 7,
+      "blocks": [
+        {
+          "type": "header",
+          "index": 0,
+          "bbox": [
+            0.05,
+            0.044,
+            0.275,
+            0.073
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "EUN/NC12/tech.Disc./9\npage 8"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.049,
+            0.119,
+            0.927,
+            0.204
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "the victim in contrast to external cardiac compression, for example, it can be recommended for use by all people in all situations where spontaneous respiration after tilting the head backwards is still inadequate. The main advantages of the method are as follows:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.102,
+            0.218,
+            0.805,
+            0.235
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "(1) It offers the quickest way of beginning artificial ventilation."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.101,
+            0.249,
+            0.936,
+            0.312
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "The lungs can usually be ventilated, whatever the position of the patient, if the rescuer can get access to the head. After insufflation has been started, the patient should be placed in the supine position without undue loss of time."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.1,
+            0.325,
+            0.949,
+            0.547
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "(2) The rescuer can keep constant check that the airway is free and, by observing chest movements, make sure that air is passing down into the lungs. Previously recommended, so-called manual methods of artificial ventilation do not allow of such constant attention to the all-important airway or make it possible to check whether the air is passing down into the lungs. Investigations (9, 10) have been made in anaesthetized paralysed volunteers to check the effectiveness of different methods, as carried out without access to pharyngeal airways or other apparatus for keeping the airway free. They have shown that in the majority of cases the manual methods failed to oxygenate the subject owing to airway obstruction, whereas exhaled-air ventilation was effective."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.098,
+            0.561,
+            0.958,
+            0.784
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "There are perhaps very rare instances, e.g., lacerations of the face, in which a manual method is to be preferred. In these situations a method in which the patient is in a supine position gives better access to the airway and a better chance of keeping the airway free by holding the head tilted back. If an alternative to exhaled-air ventilation should be taught at all, most experts now seem to recommend the Silvester arm-lift/chest-pressure method, or a modification of it. In the author's opinion, however, there will be very few cases where any alternative method can succeed after exhaled-air ventilation has failed. It would be safer to teach this method only in case the inexperienced first aider uses, and fails with, a manual method, where exhaled-air ventilation would have saved a life."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.098,
+            0.797,
+            0.937,
+            0.906
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "(3) The rescuer can sense resistance due to mucus, blood or other foreign matter in the lower respiratory tract and compensate for it by increasing the pressure after having cleared the upper airways. The manual methods will often fail to ventilate the lungs, as it is impossible to compensate for resistance by increasing the inspiratory pressure."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 8,
+      "blocks": [
+        {
+          "type": "header",
+          "index": 0,
+          "bbox": [
+            0.666,
+            0.036,
+            0.891,
+            0.067
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "EUR/RC15/Tech.Disc./page 9"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.096,
+            0.112,
+            0.922,
+            0.151
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "(4) The ventilation of the lungs will be greater by this method than by any of the others in common use."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.052,
+            0.165,
+            0.935,
+            0.482
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "The exhaled-air ventilation method is easy to perform and should therefore be taught in simple terms. To make the principles understood is more essential than to give strict rules, which it may not be possible to apply in the actual case. Man usually breathes through the nose, and when he needs more air or when the nose is blocked, through the mouth. The same applies when giving exhaled-air ventilation. First of all, a free air passage is established by tilting the head backwards. This is best done with one hand on the forehead and the other under the chin. The rescuer then fits his wide-open mouth firmly over the nose of the casualty and blows in while simultaneously observing the chest. If the nose is blocked or crushed in the accident, he blows through the mouth. He then keeps the subject's head in the same position but separates the lips with the thumb of the hand which is holding the chin (fig. 1 (c)). Where a small child is concerned, a rescuer may blow through both mouth and nose simultaneously. The mouth is then removed from the subject's mouth (and/or nose) to allow for passive exhalation."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.051,
+            0.496,
+            0.941,
+            0.626
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Some laymen have performed head-tilt and mouth-to-mouth resuscitation effectively simply after reading about the method in a newspaper or instruction leaflet, hearing a radio programme, or seeing it on the television or in a film. The success rate has been greatly enhanced by supplementing training films with supervised practice on \"training lungs\" and realistic manikins, which can simulate airway obstruction (8, 11)."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.05,
+            0.639,
+            0.941,
+            0.701
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "An important thing to stress, when teaching laymen this method of artificial ventilation, is that normal rhythmic filling and emptying of the lungs, even with exhaled air, is enough to saturate the blood with oxygen."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 5,
+          "bbox": [
+            0.051,
+            0.714,
+            0.258,
+            0.732
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "3.3 Stop bleeding"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.05,
+            0.745,
+            0.944,
+            0.9
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Every layman is certainly aware of the danger of a big blood loss and must be taught the importance of estimating the rate and volume of bleeding. The quantity of external bleeding is often overrated by the layman. Most external wound bleeding will stop of itself, and here it is better not to interfere with the wound in an unsterile manner. Marked pulsating bleeding can be controlled by direct manual pressure over the bleeding point. This can be done directly with a finger or with - if possible - a clean cloth pad, applying firm pressure with the fingers and hands. As this"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 9,
+      "blocks": [
+        {
+          "type": "header",
+          "index": 0,
+          "bbox": [
+            0.052,
+            0.041,
+            0.277,
+            0.07
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "page 10"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.052,
+            0.114,
+            0.945,
+            0.314
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "interferes with the old rule not to touch open wounds, direct pressure should only be used when the bleeding would otherwise endanger life. If an extremity is injured, it should be elevated, provided there is no broken bone involved. Tourniquets are rarely necessary, but occasionally haemorrhage may be uncontrollable, for example, in traumatic amputation of an extremity. In such an instance a tourniquet applied close to the injury will halt the flow of blood. The time of application of the tourniquet must be recorded. When the patient is transferred from first aider to ambulance man and finally to the hospital, the estimated volume of blood loss and existence of a tourniquet should be brought to the attention of all those concerned."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.052,
+            0.326,
+            0.898,
+            0.365
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "It is also wise to remember not to underrate internal bleedings around closed multiple fractures."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 3,
+          "bbox": [
+            0.053,
+            0.379,
+            0.411,
+            0.395
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "3.4 Measures to counteract shock"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.053,
+            0.409,
+            0.946,
+            0.723
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "In every accident casualty, a look-out should be kept for signs of shock. These are cold, and often clammy skin, faint pulse, and a pale, often cyanotic skin colour. The importance of sufficient ventilation and control of external bleeding in order to counteract shock has already been stressed. In the acute phase of shock, good oxygenation and substitution of lost blood volume are of prime importance. The first aider, unless he is a doctor with an infusion set ready, cannot substitute lost blood volume, but he can help the subject to use his reduced blood volume in the best possible way, i.e., to increase his circulating blood volume. This can be done by placing the victim's body in a tilted position, with the head lower than the feet, or simply by raising his legs from the horizontal position. This will act in the same way as giving him a transfusion. Shock-promoting factors like anxiety and pain must also be reduced by the conscious victim's attendant. This can best be done if the attendant appears calm and collected and reassures the victim. Splinting of fractured legs will also reduce pain."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.054,
+            0.736,
+            0.971,
+            0.798
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "The above points cover what all first-aid workers, including doctors, ought to be taught and be able to do immediately, without equipment, to protect the accident victim's vital functions."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.054,
+            0.811,
+            0.931,
+            0.873
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Conclusion: There are simple measures which can be applied without equipment to deal with airway obstruction, respiratory failure, bleeding and circulatory shock. These simple measures for the support of the accident victim's vital functions ought"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 10,
+      "blocks": [
+        {
+          "type": "header",
+          "index": 0,
+          "bbox": [
+            0.667,
+            0.042,
+            0.89,
+            0.074
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "EUR/RC13/Tech.Disc./3\npage 11"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.054,
+            0.119,
+            0.948,
+            0.228
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "to be widely taught, starting with school education and continuing afterwards, using the opportunities afforded, among others, by military service, motoring schools, civil defence, etc. If the first person present at the scene of every accident were competent to apply these measures, the alarmingly high mortality rate from accidents would be considerably reduced."
+            }
+          ],
+          "continues_prev": true
+        },
+        {
+          "type": "paragraph_title",
+          "index": 2,
+          "bbox": [
+            0.055,
+            0.241,
+            0.697,
+            0.257
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "4. Essentials in first aid by professional casualty services"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.054,
+            0.272,
+            0.941,
+            0.359
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "So far we have discussed first aid measures that can be undertaken without equipment by any person on the scene of an accident. There are, however, further measures that could certainly save an additional number of lives. However, in order not to cause more harm than good, diagnostic skill is required, and often some equipment."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.055,
+            0.372,
+            0.938,
+            0.459
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "A few, only, of these measures need be mentioned here in order to stress the need for the organization of modern medical facilities for emergency resuscitation and intensive care in such a way that they can be brought to the scene of an accident as quickly as possible:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.099,
+            0.471,
+            0.959,
+            0.534
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "(1) Airway obstruction, for example, owing to serious face injuries, can effectively be dealt with by means of an endotracheal tube. In many instances a suction pump is necessary to keep the air passages free from blood, mucus and vomitus."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.104,
+            0.547,
+            0.94,
+            0.633
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "(2) Respiration may fail owing to pressure pneumothorax, in which case the diagnostic skill of a doctor is required to detect the condition, which can be dealt with rapidly and effectively by puncturing the pleura with a large-bore needle. Apparatus may make extended artificial ventilation easier to perform."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.105,
+            0.645,
+            0.949,
+            0.685
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "(3) Bleeding can more efficiently be judged, and sterile pressure bandage to stop it can be applied."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.105,
+            0.698,
+            0.929,
+            0.739
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "(4) To counteract shock, substitution of lost volume can be given by intravenous infusion of plasma expanders or blood."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.052,
+            0.752,
+            0.968,
+            0.907
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "In case of heart arrest, external cardiac compression may be instituted. This method, as recommended by Kouwenhoven, Jude and Knickerbocker in 1960 (12), can give effective artificial circulation, but must be combined with effective artificial ventilation. The rhythmic sternal pressure, even if applied correctly, often leads to multiple rib fractures, and incorrect pressure may lead to rupture of the liver. In order not to cause unnecessary damage, therefore, it is essential to make a correct diagnosis of circulatory arrest and to know exactly how to perform the cardiac compression."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 11,
+      "blocks": [
+        {
+          "type": "header",
+          "index": 0,
+          "bbox": [
+            0.048,
+            0.041,
+            0.271,
+            0.071
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "EUR/RCL3/Tech.Disc./page 12"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.048,
+            0.118,
+            0.929,
+            0.203
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Signs of circulatory arrest, such as widening of the pupils, pulselessness, and absence of capillary refilling, cannot easily be evaluated by the layman who may apply the method unnecessarily and cause damage to a patient only in need of a free airway and respiratory resuscitation to help a failing circulation."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.048,
+            0.217,
+            0.925,
+            0.348
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "External cardiac compression should therefore be reserved for use strictly by medical and paramedical personnel until further experience of the method has been obtained. This, however, does mean that ambulance men and other paramedical personnel should be given sufficient education and practical training in emergency resuscitation and intensive care, so that they know when to use and how to perform this method, which has already saved many lives in hospital."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.048,
+            0.361,
+            0.944,
+            0.537
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "To these examples of first aid in support of the vital functions many others could be added, underlining the need for improved services and suitably equipped and trained staff. Such personnel, if they arrive quickly on the scene of the accident, can also get valuable information of importance for diagnosis and treatment of the injuries sustained. The position of the casualty in a car damaged in collision, for example, may lead to suspicion of a ruptured liver or spleen. The hospital treatment of a patient with head injuries must depend on the changes in his condition. Thus, recorded changes in degree of consciousness before the patient is brought to hospital are of importance."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.049,
+            0.551,
+            0.949,
+            0.704
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "To give better emergency service, ambulances must be well equipped and their personnel properly trained. The need for an improvement in this respect is felt in many countries. For example, an ambulance study committee in Denmark (13) found the aspiration rate among unconscious patients to be 38% in long transports, whereas it was only 13% in short transports. The following are some points to which attention must be paid if these services are to give the best possible support to the vital functions in accident victims."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.049,
+            0.718,
+            0.947,
+            0.803
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "The ambulance must carry equipment to guarantee a free airway (e.g., suction pumps, laryngoscopes, nasal, pharyngeal and endotracheal tubes), to give oxygen therapy and artificial ventilation and to give intravenous infusions. It must be constructed so as to allow enough room to nurse and treat the patient in the ambulance."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.049,
+            0.815,
+            0.939,
+            0.877
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "The ambulance personnel must be effectively trained. Short courses in first aid cannot be considered enough. They must practise emergency resuscitation continuously. Their knowledge and behaviour in dealing with emergency situations must be tested and"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 12,
+      "blocks": [
+        {
+          "type": "header",
+          "index": 0,
+          "bbox": [
+            0.655,
+            0.057,
+            0.865,
+            0.088
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "EUR/RC13/Tech.Disc./3\npage 13"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.08,
+            0.131,
+            0.91,
+            0.325
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "supervised. A training programme of this kind would be facilitated if the ambulances were stationed at the hospital and their personnel were part of the hospital staff. This would, where necessary, also facilitate the rapid arrival of doctors on the scene of an accident. The ambulances must be equipped for short wave radio communication with the hospital so that any necessary emergency measures can be prepared before the patient arrives. All doctors, even general practitioners outside hospitals, must be familiar with, and equipped for, effective resuscitation measures, and in all densely populated areas, a duty rota system for doctors must be arranged to cover emergency calls to severe accidents."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.079,
+            0.339,
+            0.908,
+            0.533
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Conclusion: Recent advances in the care of patients in cases of sudden respiratory or circulatory failure caused by accidents or disease have considerably improved the chances of survival. Expert knowledge and equipment to make use of these advances must be on hand as soon as possible in emergency situations. In modern hospitals, special intensive care units (14) and services for heart and lung resuscitation have been set up. But this is not enough. The adequate treatment of the patient whose vital functions are threatened must begin as soon as possible on the scene of the accident. To facilitate this, the hospital must send out suitable equipment for the victim and bring him back safely."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.078,
+            0.545,
+            0.897,
+            0.695
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "To this end, all doctors, nurses and ambulance personnel should know how to act in emergency situations. To achieve better standards in this respect, it is especially important to improve knowledge of resuscitation among doctors. The essential steps to take in support of the vital functions must be more extensively taught in all medical schools. The anaesthesiologist, whose expert knowledge is directed towards the control and support of respiration and circulation in unconscious patients, is here the natural teacher."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 4,
+          "bbox": [
+            0.078,
+            0.708,
+            0.204,
+            0.724
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "5. Summary"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.077,
+            0.737,
+            0.89,
+            0.82
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "The need for swift and competent first aid in all situations where the vital functions - respiration and circulation - are endangered as a consequence of injuries, often in themselves non-fatal, has been stressed, taking road traffic accidents as an example."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.077,
+            0.834,
+            0.9,
+            0.872
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "The very low resistance of the brain and heart to anoxia makes rapid resuscitation and continuous support of failing and strained respiration and blood circulation"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 13,
+      "blocks": [
+        {
+          "type": "header",
+          "index": 0,
+          "bbox": [
+            0.078,
+            0.057,
+            0.289,
+            0.087
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "EUR/RC13/Tech.Disc./3\npage 14"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.077,
+            0.129,
+            0.876,
+            0.169
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "of prime importance. The \"respite for re-oxygenation\" is so short that the first man on the scene of an accident must be able to give effective first aid."
+            }
+          ],
+          "continues_prev": true
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.127,
+            0.181,
+            0.576,
+            0.198
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Important measures in effective first aid are:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.126,
+            0.211,
+            0.903,
+            0.25
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "(1) establishment of a free airway and prevention of aspiration by proper positioning;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.127,
+            0.263,
+            0.868,
+            0.347
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "(2) artificial respiration by intermittent positive pressure ventilation in cases of insufficient spontaneous breathing (full extension of the head and blowing through the mouth or nose are recommended as the best way of achieving these two objectives);"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.127,
+            0.359,
+            0.868,
+            0.421
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "(3) support of circulation by stopping bleeding and placing the victim in a proper position, together with reduction of pain by splinting fractured legs and avoiding unnecessary movements to prevent shock."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.078,
+            0.433,
+            0.883,
+            0.583
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Table 1 summarizes the recommended resuscitation techniques and shows that all essential steps in the very important first phase of resuscitation can be taken by laymen, provided they are given proper training. Without these important first steps in treatment, the subject may die before further aid can be summoned. However, once summoned, further aid, in the form of well organized and equipped emergency casualty services, must rapidly arrive on the scene to give the victim the best chance of survival."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 14,
+      "blocks": [
+        {
+          "type": "header",
+          "index": 0,
+          "bbox": [
+            0.668,
+            0.045,
+            0.891,
+            0.078
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "EUR/RC13/Tech.Disc./3\npage 15"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 1,
+          "bbox": [
+            0.443,
+            0.118,
+            0.539,
+            0.136
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "APPENDIX"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.053,
+            0.162,
+            0.943,
+            0.902
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "The following recommendations were made by the Symposium on Mouth-to-Mouth Resuscitation and External Cardiac Resuscitation in Stavanger, 1961, and signed by all the participants, who were experts from Austria, Canada, Denmark, France, Germany (Federal Republic of), Norway, Sweden, the United Kingdom and the United States of America.\n\n1. The method of artificial respiration recommended in an emergency is full extension of the head and blowing through the mouth or nose.\n\n2. The immediate start of resuscitation should be given priority over clearing the airway and draining water from the body of the victim.\n\n3. The prone position should not be regarded as superior to the supine position either with regard to patency of the airways or with regard to drainage from the lungs.\n\n4. First-aid workers of all categories, schoolchildren and the general public should be taught mouth-to-mouth and mouth-to-nose resuscitation.\n\n5. Organizations and individuals concerned with teaching life-saving should try to obtain training aids, which include dolls or manikins, airway models, films and filmstrips, diagrams and pictures.\n\n6. The use of airways and other adjuncts should be taught only to medical personnel, nurses, and recognized life-savers.\n\n7. External cardiac resuscitation should be taught and used only in conjunction with artificial ventilation, and for the present its use should be confined to medical personnel, nurses, and recognized life-savers.\n\n8. The best way of disseminating the knowledge of artificial respiration would be its compulsory teaching to schoolchildren.\n\n9. A central information bureau should be set up in each country to collect information about incidents occurring outside hospitals in which methods of resuscitation have been applied.\n\n10. The World Health Organization should be asked to act as an international information centre to collect and classify information from national centres."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 15,
+      "blocks": [
+        {
+          "type": "header",
+          "index": 0,
+          "bbox": [
+            0.053,
+            0.042,
+            0.277,
+            0.075
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "EUR/RC13/Tech.Disc./3\npage 16"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.053,
+            0.12,
+            0.915,
+            0.344
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "These recommendations are in agreement with opinions expressed in this paper. Point 3, however, deserves some comment. When giving artificial ventilation, i.e., when there is someone immediately at hand to maintain the head in an extended position or to turn it to prevent aspiration in case of vomiting, the prone position should not be regarded as superior to the supine position with regard to patency of the airways. That this is so, is obvious to everyone who has administered general anaesthesia by mask in either position. This does not, however, invalidate the rule that any man with adequate spontaneous respiration but deficient protective reflexes must be placed in the semi-prone position in order to prevent obstruction of the airway by aspiration."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 16,
+      "blocks": [
+        {
+          "type": "header",
+          "index": 0,
+          "bbox": [
+            0.661,
+            0.053,
+            0.88,
+            0.086
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "EUR/RC13/Tech.Disc./3\npage 17"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 1,
+          "bbox": [
+            0.442,
+            0.127,
+            0.552,
+            0.145
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "REFERENCES"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "ref_text",
+          "index": 2,
+          "bbox": [
+            0.069,
+            0.172,
+            0.895,
+            0.205
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "1. Norman, L.G. (1962) Road traffic accidents: epidemiology, control and prevention, Public Health Papers, No. 12, pp. 1-110, WHO, Geneva"
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 3,
+          "bbox": [
+            0.068,
+            0.217,
+            0.889,
+            0.25
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2. Wulff, H.B. (1957) Trafikskador i Skandinavien, Del I (Road traffic accidents in Scandinavia, Part I), Berlingska Boktryckeriet, Lund, pp. 1-265"
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 4,
+          "bbox": [
+            0.068,
+            0.262,
+            0.903,
+            0.296
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "3. Läuppi, E. (1954) Die Aspiration bei Opfern des Strassenverkehrs, Schweiz. med. Wschr., 84, 335-338"
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 5,
+          "bbox": [
+            0.068,
+            0.306,
+            0.874,
+            0.341
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "4. Braunstein, P.W. (1957) Medical aspects of automotive crash injury research, J. Amer. med. Ass., 163, 249-255"
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 6,
+          "bbox": [
+            0.067,
+            0.352,
+            0.857,
+            0.386
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "5. Slätis, P. (1962) Injuries in fatal traffic accidents: an analysis of 347 medico-legal autopsies, Acta chir. scand., Supplement, 297, pp. 1-40"
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 7,
+          "bbox": [
+            0.067,
+            0.397,
+            0.876,
+            0.431
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "6. Kabat, H. (1940) Greater resistance of very young animals to arrest of brain circulation, Amer. J. Physiol., 130, 588-599"
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 8,
+          "bbox": [
+            0.067,
+            0.443,
+            0.902,
+            0.476
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "7. Elam, J.O., et al. (1960) Head-tilt method of oral resuscitation, J. Amer. med. Ass., 172, 812-815"
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 9,
+          "bbox": [
+            0.067,
+            0.487,
+            0.893,
+            0.537
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "8. Emergency Resuscitation: proceedings of the Symposium on Mouth-to-Mouth Resuscitation and External Cardiac Resuscitation, Stavanger (1961) Acta anaesth. scand., Supplement, IX, pp. 1-207"
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 10,
+          "bbox": [
+            0.065,
+            0.548,
+            0.886,
+            0.596
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "9. Safar, P., Escarraga, L. & Elam, J. (1958) A comparison of the mouth-to-mouth and mouth-to-airway methods of artificial respiration with the chest-pressure arm-lift methods, New Eng. J. Med., 258, 671-677"
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 11,
+          "bbox": [
+            0.057,
+            0.607,
+            0.876,
+            0.627
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "10. Safar, P. (1959) Failure of manual respiration, J. appl. Physiol., 14, S4-88"
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 12,
+          "bbox": [
+            0.057,
+            0.638,
+            0.895,
+            0.671
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "11. Lind, B. & Stovner, J. (1963) Mouth-to-mouth resuscitation in Norway, accepted for publication in J. Amer. med. Ass. (in press)"
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 13,
+          "bbox": [
+            0.057,
+            0.682,
+            0.904,
+            0.716
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "12. Kouwenhoven, W.B., Jude, J.R. & Knickerbocker, G.G. (1960) Closed-chest cardiac massage, J. Amer. med. Ass., 173, 1064-1067"
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 14,
+          "bbox": [
+            0.057,
+            0.727,
+            0.904,
+            0.776
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "13. Dam, W., et al. (1959) Anaesthesiologiske synspunkter på patienttransport i ambulancer og sygevogner (Anaesthesiological considerations in the transport of patients by ambulance) Nord. Med., 61, 24-28"
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 15,
+          "bbox": [
+            0.057,
+            0.787,
+            0.904,
+            0.807
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "14. Holmdahl, M.H.:son (1962) The respiratory care unit, Anesthesiology, 23, 559-568"
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 16,
+          "bbox": [
+            0.056,
+            0.818,
+            0.901,
+            0.852
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "15. Safar, P. (1963) The physician's role in modern resuscitation, Curr. med. Dig., XXX, 53-63"
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 17,
+          "bbox": [
+            0.057,
+            0.863,
+            0.875,
+            0.895
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "16. Safar, P., et al. (1963) Resuscitative principles for sudden cardiopulmonary collapse, Dis. Chest, 43, 34-49"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 17,
+      "blocks": [
+        {
+          "type": "header",
+          "index": 0,
+          "bbox": [
+            0.077,
+            0.052,
+            0.288,
+            0.084
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "EUR/RC13/Tech,Disc./3\npage 18"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.455,
+            0.127,
+            0.531,
+            0.145
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Table 1"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 2,
+          "bbox": [
+            0.322,
+            0.157,
+            0.665,
+            0.198
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "PHASES OF RESUSCITATION (Modified, after P. Safar (15, 16))"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "table",
+          "index": 3,
+          "bbox": [
+            0.079,
+            0.223,
+            0.919,
+            0.73
+          ],
+          "content": [
+            {
+              "type": "table_body",
+              "index": 3,
+              "bbox": [
+                0.079,
+                0.223,
+                0.919,
+                0.73
+              ],
+              "image_path": "images/page_17_table_3.jpg",
+              "content": "<table><tr><td></td><td>Methods</td><td>Lay pub-lic</td><td>Para-medical person-nel</td><td>Physi-cians</td><td>Resusci-tation team in hospital</td></tr><tr><td rowspan=\"17\">Phase I Emergency Re-oxygen-ation of central nervous system</td><td rowspan=\"14\">(A) Airway:Backward tilt of headAlternative forward displacement of man-dible (where cervical spine fracture may be suspected)Clearing of pharynxPharyngeal tubeOro-tracheal tubeCricothyroid membrane puncture(B) Breathing:Mouth-to-mouthMouth-to-noseMouth-to-adjunct (tubes or masks)Ruben bag-mask (or bellows),Air or <eq>O_{2}</eq>(C) Circulation:Stop bleedingCounteract shock by positioningRecognition of cardiac arrestExternal cardiac compressionOpen chest cardiac compression</td><td rowspan=\"14\">X</td><td rowspan=\"14\">X</td><td rowspan=\"14\">X</td><td rowspan=\"14\">X</td></tr><tr></tr><tr></tr><tr></tr><tr></tr><tr></tr><tr></tr><tr></tr><tr></tr><tr></tr><tr></tr><tr></tr><tr></tr><tr></tr><tr><td rowspan=\"3\">?</td><td rowspan=\"3\">X</td><td rowspan=\"3\">X</td><td rowspan=\"3\">X</td><td rowspan=\"3\">X</td></tr><tr></tr><tr></tr></table>"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 18,
+      "blocks": [
+        {
+          "type": "header",
+          "index": 0,
+          "bbox": [
+            0.659,
+            0.052,
+            0.873,
+            0.084
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "EUR/RC13/Tech.Disc./3\npage 19"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "index": 2,
+          "bbox": [
+            0.066,
+            0.223,
+            0.922,
+            0.647
+          ],
+          "content": [
+            {
+              "type": "table_caption",
+              "index": 1,
+              "bbox": [
+                0.413,
+                0.179,
+                0.567,
+                0.197
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Table 1 (contd)"
+                }
+              ]
+            },
+            {
+              "type": "table_body",
+              "index": 2,
+              "bbox": [
+                0.066,
+                0.223,
+                0.922,
+                0.647
+              ],
+              "image_path": "images/page_18_table_2.jpg",
+              "content": "<table><tr><td></td><td>Methods</td><td>Lay pub-lic</td><td>Para-medical person-nel</td><td>Physi-cians</td><td>Resusci-tation team in hospital</td></tr><tr><td rowspan=\"3\">Phase II Restora-tion of sponta-neous circula-tion</td><td rowspan=\"3\">(D) Drugs:EpinephrineNorepinephrineSodium bicarbonate(E) ECG:Defibrillation(F) Fluids:SalinePlasmaBlood</td><td></td><td></td><td>X</td><td>X</td></tr><tr><td></td><td></td><td>X</td><td>X</td></tr><tr><td></td><td>?</td><td>X</td><td>X</td></tr><tr><td rowspan=\"2\">Phase III Long-term resuscita-tion</td><td rowspan=\"2\">(G) Decision whether life can be saved(H) Attention to body temperature (hypothermia)(I) Intensive care:TracheotomyProlonged artificial ventilation (mechanical)Fluid and electrolyte balance</td><td></td><td></td><td>X</td><td>X</td></tr><tr><td></td><td></td><td></td><td>X</td></tr></table>"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 19,
+      "blocks": [
+        {
+          "type": "image",
+          "index": 0,
+          "bbox": [
+            0.069,
+            0.09,
+            0.88,
+            0.904
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 0,
+              "bbox": [
+                0.069,
+                0.09,
+                0.88,
+                0.904
+              ],
+              "image_path": "images/page_19_image_0.jpg",
+              "content": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 20,
+      "blocks": [
+        {
+          "type": "image",
+          "index": 0,
+          "bbox": [
+            0.128,
+            0.101,
+            0.901,
+            0.47
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 0,
+              "bbox": [
+                0.128,
+                0.101,
+                0.901,
+                0.47
+              ],
+              "image_path": "images/page_20_image_0.jpg",
+              "content": ""
+            },
+            {
+              "type": "image_caption",
+              "index": 1,
+              "bbox": [
+                0.152,
+                0.595,
+                0.758,
+                0.627
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Fig. 2 Semi-prone position recommended to prevent aspiration in patients with deficient protective reflexes"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "is_full_document": true,
+  "schema": "docvortex.middle",
+  "schema_version": "2.0"
+}

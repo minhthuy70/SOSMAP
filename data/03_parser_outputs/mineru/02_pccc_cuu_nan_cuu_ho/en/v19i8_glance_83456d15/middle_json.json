@@ -1,0 +1,614 @@
+{
+  "metadata": {
+    "file_suffix": "pdf",
+    "producer": {
+      "name": "mineru",
+      "version": "4.4.3"
+    },
+    "document": {
+      "title": "Residential Building Electrical Fires (2014-2016) at a Glance",
+      "authors": [
+        "U.S. Fire Administration/National Fire Data Center"
+      ],
+      "languages": [
+        "en-US"
+      ],
+      "created_at": "2018-11-01T13:58:14-04:00",
+      "modified_at": "2018-11-05T07:54:54-05:00",
+      "creator_application": "Adobe InDesign CC 13.1 (Windows)",
+      "producer_application": "Adobe PDF Library 15.0",
+      "page_count": 1,
+      "page_count_kind": "physical"
+    }
+  },
+  "extensions": {
+    "mineru": {
+      "tier": "standard",
+      "parse_mode": "txt"
+    },
+    "docvortex_layout": {
+      "version": 1,
+      "pages": [
+        {
+          "page_idx": 0,
+          "width_pt": 612,
+          "height_pt": 792
+        }
+      ]
+    }
+  },
+  "pages": [
+    {
+      "page_idx": 0,
+      "blocks": [
+        {
+          "type": "header",
+          "index": 0,
+          "bbox": [
+            0.069,
+            0.026,
+            0.371,
+            0.051
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Topical Fire Report Series"
+            }
+          ]
+        },
+        {
+          "type": "header",
+          "index": 1,
+          "bbox": [
+            0.622,
+            0.038,
+            0.918,
+            0.056
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "December 2018 | Volume 19, Issue 8"
+            }
+          ]
+        },
+        {
+          "type": "header",
+          "index": 2,
+          "bbox": [
+            0.069,
+            0.06,
+            0.253,
+            0.085
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "At a Glance"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 3,
+          "bbox": [
+            0.07,
+            0.1,
+            0.877,
+            0.185
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Residential Building Electrical Fires (2014-2016)"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.091,
+            0.28,
+            0.268,
+            0.315
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "From 2014 to 2016, an estimated"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.093,
+            0.317,
+            0.266,
+            0.354
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "24,000",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.092,
+            0.356,
+            0.269,
+            0.392
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "residential building electrical fires",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.091,
+            0.403,
+            0.269,
+            0.454
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "were reported to United States fire departments each year."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.304,
+            0.27,
+            0.582,
+            0.289
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "These fires caused an estimated:"
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 9,
+          "bbox": [
+            0.309,
+            0.315,
+            0.475,
+            0.372
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 9,
+              "bbox": [
+                0.309,
+                0.315,
+                0.475,
+                0.372
+              ],
+              "image_path": "images/page_0_image_9.jpg",
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.342,
+            0.375,
+            0.444,
+            0.438
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "310 deaths",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 11,
+          "bbox": [
+            0.508,
+            0.34,
+            0.706,
+            0.397
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 11,
+              "bbox": [
+                0.508,
+                0.34,
+                0.706,
+                0.397
+              ],
+              "image_path": "images/page_0_image_11.jpg",
+              "content": ""
+            },
+            {
+              "type": "image_footnote",
+              "index": 12,
+              "bbox": [
+                0.567,
+                0.426,
+                0.647,
+                0.447
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "injuries"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 13,
+          "bbox": [
+            0.729,
+            0.303,
+            0.911,
+            0.415
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 13,
+              "bbox": [
+                0.729,
+                0.303,
+                0.911,
+                0.415
+              ],
+              "image_path": "images/page_0_image_13.jpg",
+              "content": ""
+            },
+            {
+              "type": "image_footnote",
+              "index": 14,
+              "bbox": [
+                0.739,
+                0.426,
+                0.901,
+                0.447
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "in property loss"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 15,
+          "bbox": [
+            0.141,
+            0.49,
+            0.289,
+            0.565
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 15,
+              "bbox": [
+                0.141,
+                0.49,
+                0.289,
+                0.565
+              ],
+              "image_path": "images/page_0_image_15.jpg",
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 16,
+          "bbox": [
+            0.09,
+            0.576,
+            0.34,
+            0.645
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Residential building electrical fires resulted in over twice the dollar loss per fire than residential building nonelectrical fires did."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 17,
+          "bbox": [
+            0.402,
+            0.495,
+            0.598,
+            0.565
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 17,
+              "bbox": [
+                0.402,
+                0.495,
+                0.598,
+                0.565
+              ],
+              "image_path": "images/page_0_image_17.jpg",
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 18,
+          "bbox": [
+            0.375,
+            0.569,
+            0.625,
+            0.637
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Residential building electrical fires occurred most often in one- and two-family dwellings (83 percent)."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 19,
+          "bbox": [
+            0.745,
+            0.495,
+            0.825,
+            0.562
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 19,
+              "bbox": [
+                0.745,
+                0.495,
+                0.825,
+                0.562
+              ],
+              "image_path": "images/page_0_image_19.jpg",
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 20,
+          "bbox": [
+            0.098,
+            0.667,
+            0.21,
+            0.752
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "17%"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 21,
+          "bbox": [
+            0.229,
+            0.681,
+            0.482,
+            0.75
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "In only 17 percent of residential building electrical fires, the fire spread was limited to the object where the fire started."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 22,
+          "bbox": [
+            0.518,
+            0.685,
+            0.62,
+            0.739
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 22,
+              "bbox": [
+                0.518,
+                0.685,
+                0.62,
+                0.739
+              ],
+              "image_path": "images/page_0_image_22.jpg",
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 23,
+          "bbox": [
+            0.659,
+            0.568,
+            0.91,
+            0.639
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Residential building electrical fires occurred most often in the winter month of January (12 percent)."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 24,
+          "bbox": [
+            0.638,
+            0.681,
+            0.91,
+            0.75
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Residential building electrical fires most often started in bedrooms (15 percent) and attics or vacant crawl spaces (13 percent)."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 25,
+          "bbox": [
+            0.074,
+            0.772,
+            0.924,
+            0.815
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "These topical reports are designed to explore facets of the U.S. fire problem as depicted through data collected in the U.S. Fire Administration’s National Fire Incident Reporting System. Each topical report briefly addresses the nature of the specific fire or fire-related topic, highlights important findings from the data, and may suggest other resources to consider for further information."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 26,
+          "bbox": [
+            0.069,
+            0.83,
+            0.684,
+            0.849
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "To read the full report, visit: "
+            },
+            {
+              "type": "hyperlink",
+              "url": "http://www.usfa.fema.gov/data/statistics/reports.html",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "www.usfa.fema.gov/data/statistics/reports.html",
+                  "styles": [
+                    "bold"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": "."
+            }
+          ]
+        },
+        {
+          "type": "footer",
+          "index": 27,
+          "bbox": [
+            0.054,
+            0.923,
+            0.231,
+            0.973
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "FEMA"
+            }
+          ]
+        },
+        {
+          "type": "footer",
+          "index": 28,
+          "bbox": [
+            0.274,
+            0.925,
+            0.519,
+            0.973
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "U.S. Fire Administration Working for a fire-safe America"
+            }
+          ]
+        },
+        {
+          "type": "footer",
+          "index": 29,
+          "bbox": [
+            0.631,
+            0.915,
+            0.931,
+            0.978
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "National Fire Data Center 16825 S. Seton Ave. Emmitsburg, MD 21727 https://www.usfa.fema.gov/data/statistics/"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "is_full_document": true,
+  "schema": "docvortex.middle",
+  "schema_version": "2.0"
+}

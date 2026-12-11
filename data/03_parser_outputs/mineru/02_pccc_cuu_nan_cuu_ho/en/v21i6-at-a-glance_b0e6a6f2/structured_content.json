@@ -1,0 +1,394 @@
+{
+  "pages": [
+    {
+      "page_idx": 0,
+      "blocks": [
+        {
+          "type": "image",
+          "bbox": [
+            0.312,
+            0.291,
+            0.48,
+            0.418
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_0_image_0.jpg"
+        },
+        {
+          "type": "header",
+          "bbox": [
+            0.069,
+            0.026,
+            0.371,
+            0.051
+          ],
+          "content": "Topical Fire Report Series"
+        },
+        {
+          "type": "header",
+          "bbox": [
+            0.675,
+            0.038,
+            0.918,
+            0.056
+          ],
+          "content": "July 2021 | Volume 21, Issue 6"
+        },
+        {
+          "type": "header",
+          "bbox": [
+            0.069,
+            0.06,
+            0.253,
+            0.085
+          ],
+          "content": "At a Glance"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.07,
+            0.098,
+            0.822,
+            0.19
+          ],
+          "level": 2,
+          "content": "One- and Two-Family Residential Building Fires (2017-2019)"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.098,
+            0.256,
+            0.271,
+            0.307
+          ],
+          "content": "Each year, from 2017 to 2019, an estimated average of"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.092,
+            0.311,
+            0.276,
+            0.346
+          ],
+          "content": "**230,500**"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.094,
+            0.35,
+            0.276,
+            0.405
+          ],
+          "content": "**one- and two-family residential building fires**"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.1,
+            0.409,
+            0.269,
+            0.459
+          ],
+          "content": "were reported to fire departments in the United States."
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.314,
+            0.255,
+            0.744,
+            0.275
+          ],
+          "level": 2,
+          "content": "These fires caused an estimated annual average of:"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.315,
+            0.35,
+            0.478,
+            0.417
+          ],
+          "content": "**2,220 deaths**"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.506,
+            0.306,
+            0.702,
+            0.362
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [
+            {
+              "bbox": [
+                0.564,
+                0.39,
+                0.644,
+                0.411
+              ],
+              "content": "injuries"
+            }
+          ],
+          "image_source": "images/page_0_image_11.jpg"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.726,
+            0.291,
+            0.908,
+            0.4
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [
+            {
+              "bbox": [
+                0.736,
+                0.403,
+                0.898,
+                0.424
+              ],
+              "content": "in property loss"
+            }
+          ],
+          "image_source": "images/page_0_image_13.jpg"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.145,
+            0.472,
+            0.282,
+            0.52
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_0_image_15.jpg"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.089,
+            0.532,
+            0.338,
+            0.617
+          ],
+          "content": "Deaths in one- and two-family r e s i d e n t i a l b u i l d i n g f i r e s accounted for far more deaths in most years than all natural disasters combined."
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.177,
+            0.636,
+            0.257,
+            0.704
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_0_image_17.jpg"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.097,
+            0.717,
+            0.338,
+            0.787
+          ],
+          "content": "One- and two-family residential building fires occurred more often in the cooler months, peaking in January at 11%."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.426,
+            0.473,
+            0.57,
+            0.518
+          ],
+          "content": "**63%**"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.372,
+            0.534,
+            0.622,
+            0.586
+          ],
+          "content": "One- and two-family residential building fires accounted for 63% of all residential building fires."
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.448,
+            0.637,
+            0.546,
+            0.707
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_0_image_21.jpg"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.372,
+            0.719,
+            0.622,
+            0.788
+          ],
+          "content": "In 54% of nonconfined one- and two-family residential building fires, the fire extended beyond the room of fire origin."
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.724,
+            0.477,
+            0.84,
+            0.546
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_0_image_23.jpg"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.656,
+            0.557,
+            0.907,
+            0.61
+          ],
+          "content": "Cooking, at 37%, was the leading cause of one- and two-family residential building fires."
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.731,
+            0.638,
+            0.832,
+            0.715
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_0_image_25.jpg"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.656,
+            0.718,
+            0.908,
+            0.786
+          ],
+          "content": "Smoke alarms were not present in 23% of nonconfined fires in occupied one- and two-family residential buildings."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.074,
+            0.798,
+            0.922,
+            0.841
+          ],
+          "content": "These topical reports are designed to explore facets of the U.S. fire problem as depicted through data collected in the U.S. Fire Administration’s National Fire Incident Reporting System. Each topical report briefly addresses the nature of the specific fire or fire-related topic, highlights important findings from the data, and may suggest other resources to consider for further information."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.068,
+            0.856,
+            0.404,
+            0.875
+          ],
+          "content": "To read the full report, visit **u**[**sfa.fema.gov**](http://www.usfa.fema.gov)**.**"
+        },
+        {
+          "type": "footer",
+          "bbox": [
+            0.054,
+            0.923,
+            0.231,
+            0.974
+          ],
+          "content": "FEMA AND"
+        },
+        {
+          "type": "footer",
+          "bbox": [
+            0.274,
+            0.925,
+            0.519,
+            0.973
+          ],
+          "content": "U.S. Fire Administration Working for a fire-safe America"
+        },
+        {
+          "type": "footer",
+          "bbox": [
+            0.737,
+            0.915,
+            0.929,
+            0.978
+          ],
+          "content": "National Fire Data Center 16825 S. Seton Ave. Emmitsburg, MD 21727 [usfa.fema.gov](http://www.usfa.fema.gov)"
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "file_suffix": "pdf",
+    "producer": {
+      "name": "mineru",
+      "version": "4.4.3"
+    },
+    "document": {
+      "title": "One- and Two-Family Residential Building Fires (2017-2019) at a Glance",
+      "authors": [
+        "U.S. Fire Administration/National Fire Data Center"
+      ],
+      "languages": [
+        "en-US"
+      ],
+      "created_at": "2021-07-06T13:32:59-04:00",
+      "modified_at": "2021-07-12T07:53:30-04:00",
+      "creator_application": "Adobe InDesign 16.2 (Windows)",
+      "producer_application": "Adobe PDF Library 15.0",
+      "page_count": 1,
+      "page_count_kind": "physical"
+    }
+  },
+  "extensions": {
+    "mineru": {
+      "tier": "standard",
+      "parse_mode": "txt"
+    },
+    "docvortex_layout": {
+      "version": 1,
+      "pages": [
+        {
+          "page_idx": 0,
+          "width_pt": 612,
+          "height_pt": 792
+        }
+      ]
+    }
+  },
+  "is_full_document": true
+}

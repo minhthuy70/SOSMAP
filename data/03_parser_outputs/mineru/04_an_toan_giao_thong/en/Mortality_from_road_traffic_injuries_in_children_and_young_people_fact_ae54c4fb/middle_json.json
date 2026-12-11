@@ -1,0 +1,1222 @@
+{
+  "metadata": {
+    "file_suffix": "pdf",
+    "producer": {
+      "name": "mineru",
+      "version": "4.4.3"
+    },
+    "document": {
+      "title": "Fact sheet 1.1",
+      "authors": [
+        "Dagmar Bengs"
+      ],
+      "created_at": "2007-05-29T21:26:05+02:00",
+      "modified_at": "2007-05-29T21:26:35+02:00",
+      "creator_application": "QuarkXPress: pictwpstops filter 1.0",
+      "producer_application": "Acrobat Distiller 7.0 for Macintosh",
+      "page_count": 4,
+      "page_count_kind": "physical"
+    }
+  },
+  "extensions": {
+    "mineru": {
+      "tier": "standard",
+      "parse_mode": "txt"
+    },
+    "docvortex_layout": {
+      "version": 1,
+      "pages": [
+        {
+          "page_idx": 0,
+          "width_pt": 595,
+          "height_pt": 842
+        },
+        {
+          "page_idx": 1,
+          "width_pt": 595,
+          "height_pt": 842
+        },
+        {
+          "page_idx": 2,
+          "width_pt": 595,
+          "height_pt": 842
+        },
+        {
+          "page_idx": 3,
+          "width_pt": 595,
+          "height_pt": 842
+        }
+      ]
+    }
+  },
+  "pages": [
+    {
+      "page_idx": 0,
+      "blocks": [
+        {
+          "type": "header",
+          "index": 0,
+          "bbox": [
+            0.092,
+            0.024,
+            0.212,
+            0.136
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "EUROPE"
+            }
+          ]
+        },
+        {
+          "type": "header",
+          "index": 1,
+          "bbox": [
+            0.771,
+            0.026,
+            0.953,
+            0.138
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "ENHIS"
+            }
+          ]
+        },
+        {
+          "type": "doc_title",
+          "index": 2,
+          "bbox": [
+            0.328,
+            0.138,
+            0.912,
+            0.193
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Mortality from road traffic injuries in children and young people"
+            }
+          ],
+          "level": 1
+        },
+        {
+          "type": "image",
+          "index": 3,
+          "bbox": [
+            0.097,
+            0.173,
+            0.209,
+            0.226
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 3,
+              "bbox": [
+                0.097,
+                0.173,
+                0.209,
+                0.226
+              ],
+              "image_path": "images/page_0_image_3.jpg",
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.329,
+            0.207,
+            0.712,
+            0.222
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "FACT SHEET NO. 2.1 · MAY 2007 · CODE: RPG2_Traf_E1",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.328,
+            0.242,
+            0.856,
+            0.272
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Mortality rates per 100 000 population for road traffic injuries in children and young people aged 0–24 years.",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.308,
+            0.436,
+            0.956,
+            0.495
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "This indicator presents mortality from road traffic injuries (RTIs) for people aged 0–24 years in Europe, drawn from the WHO health for all mortality database (1). It also contains information on the environment and health context and the policy relevance and context, and an assessment of the situation in the WHO European Region."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 7,
+          "bbox": [
+            0.373,
+            0.52,
+            0.516,
+            0.537
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "KEY MESSAGE"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "image",
+          "index": 8,
+          "bbox": [
+            0.315,
+            0.552,
+            0.346,
+            0.575
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 8,
+              "bbox": [
+                0.315,
+                0.552,
+                0.346,
+                0.575
+              ],
+              "image_path": "images/page_0_image_8.jpg",
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.311,
+            0.55,
+            0.957,
+            0.624
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "60 Road traffic injuries are the leading cause of death in children and young people in the Region and the rates are unacceptably high. An eightfold difference exists between the lowest and highest rates in the Region. Encouragingly, the comparatively low mortality rates achieved by some countries indicate that deaths from RTIs are preventable. This underscores the urgent need to implement safe transport policies and preventive strategies."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 10,
+          "bbox": [
+            0.373,
+            0.652,
+            0.484,
+            0.669
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "RATIONALE"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.308,
+            0.678,
+            0.957,
+            0.767
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "RTIs are the leading cause of death in children and young people aged 5–24 years in the Region. Up to 6400 deaths per year are estimated to occur among children aged 0–14 years and up to 25 500 among young people aged 15–24 years in the Region (2). These deaths may be reduced through the concerted efforts of institutions and civil society and the implementation of effective measures which address leading risk factors. Thus, this indicator reflects the impact and effectiveness of measures aimed at reducing RTIs and preventing them through safety."
+            }
+          ]
+        },
+        {
+          "type": "page_number",
+          "index": 12,
+          "bbox": [
+            0.487,
+            0.976,
+            0.498,
+            0.989
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 1,
+      "blocks": [
+        {
+          "type": "chart",
+          "index": 1,
+          "bbox": [
+            0.055,
+            0.088,
+            0.699,
+            0.614
+          ],
+          "content": [
+            {
+              "type": "chart_caption",
+              "index": 0,
+              "bbox": [
+                0.042,
+                0.035,
+                0.914,
+                0.067
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Fig. 1. Standardised Mortality rates for road traffic injuries in children and young people aged 0–24 years in the WHO European Region, as averages for 2002–2004 or the most recent three years"
+                }
+              ]
+            },
+            {
+              "type": "chart_body",
+              "index": 1,
+              "bbox": [
+                0.055,
+                0.088,
+                0.699,
+                0.614
+              ],
+              "image_path": "images/page_1_chart_1.jpg",
+              "content": ""
+            },
+            {
+              "type": "chart_footnote",
+              "index": 2,
+              "bbox": [
+                0.723,
+                0.515,
+                0.928,
+                0.543
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "*TFYR Macedonia = The former Yugoslav Republic of Macedonia"
+                }
+              ]
+            },
+            {
+              "type": "chart_footnote",
+              "index": 3,
+              "bbox": [
+                0.72,
+                0.554,
+                0.949,
+                0.582
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Source: WHO health for all mortality database, January 2007 (1)."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 4,
+          "bbox": [
+            0.105,
+            0.632,
+            0.255,
+            0.665
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "PRESENTATION OF DATA"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.042,
+            0.678,
+            0.337,
+            0.823
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Figure 1 shows the standardized mortality rates (SMR) for RTIs in people aged less than 25 years for countries in the Region with available data and more than one million inhabitants. SMRs are the three-year average for the most recent years with data, as reported in the WHO health for all mortality database (1). Wide variations in SMRs are evident, with relatively high rates occurring in both high- and low-income countries."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.042,
+            0.835,
+            0.337,
+            0.951
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Figure 2 shows the estimated proportion of deaths caused by RTIs in people aged less than 25 years for countries in the Region, based on the most recent estimates in the WHO Statistical Information System (3). The graph shows that deaths from RTIs contribute significantly to the overall burden of mortality in this group in the majority of countries."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 7,
+          "bbox": [
+            0.356,
+            0.633,
+            0.643,
+            0.666
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "HEALTH – ENVIRONMENT CONTEXT"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.351,
+            0.678,
+            0.647,
+            0.823
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Worldwide, it is estimated that there were 1.2 million deaths from RTIs in 2002. Ten percent of these occurred in the Region, where RTIs are the leading cause of death for children and young people aged 5–24 years. Estimates suggest that each year RTIs cause as many as 6400 deaths in children aged 0–14 years and up to 37 000 in young people aged 15–24 years, 5% and 33% of all deaths from RTIs, respectively (4)."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.35,
+            0.835,
+            0.648,
+            0.965
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Children and young people are particularly vulnerable to road traffic injuries as they have different physical and psychological characteristics than adults. Children aged less than ten years have a limited ability to cope with traffic and are disproportionately represented in deaths involving pedestrians. They are more at risk in conditions of heavy or fast traffic, limited visibility, or when a driver’s attention is"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.66,
+            0.635,
+            0.957,
+            0.824
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "focused away from pedestrians and cyclists. In the event of an accident, children are particularly vulnerable. Their head-to-body ratio increases the risk of head injury, and their height increases the likelihood that vital body parts are hit when collisions occur. Further, RTIs lead to post-traumatic stress disorder in up to 33% of the children. Of drivers and riders of motorcycles incurring RTIs, a disproportionate number are young people. This is due to a combination of limited experience, a tendency to engage in risky behaviour and greater vulnerability to the effects of alcohol (4)."
+            }
+          ],
+          "continues_prev": true
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.66,
+            0.835,
+            0.957,
+            0.966
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Environmental conditions are believed to contribute significantly to RTIs in Europe, with the attributable mean fraction estimated at 25%. For RTI mortality, 35% (44 000 deaths annually) may be attributed to environmental conditions. This points to the importance of addressing land use policies and practices; road design, urban structure and density; and the matching of road design and vehicles (5)."
+            }
+          ]
+        },
+        {
+          "type": "page_number",
+          "index": 12,
+          "bbox": [
+            0.486,
+            0.975,
+            0.498,
+            0.987
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 2,
+      "blocks": [
+        {
+          "type": "chart",
+          "index": 1,
+          "bbox": [
+            0.1,
+            0.089,
+            0.652,
+            0.611
+          ],
+          "content": [
+            {
+              "type": "chart_caption",
+              "index": 0,
+              "bbox": [
+                0.042,
+                0.035,
+                0.806,
+                0.067
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Fig. 2. Estimated proportion of deaths due to RTIs in children and young people aged 0–24 years in the WHO European Region, for 2002 or last available year"
+                }
+              ]
+            },
+            {
+              "type": "chart_body",
+              "index": 1,
+              "bbox": [
+                0.1,
+                0.089,
+                0.652,
+                0.611
+              ],
+              "image_path": "images/page_2_chart_1.jpg",
+              "content": ""
+            },
+            {
+              "type": "chart_footnote",
+              "index": 2,
+              "bbox": [
+                0.665,
+                0.527,
+                0.92,
+                0.556
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "*TFYR Macedonia = The former Yugoslav Republic of Macedonia"
+                }
+              ]
+            },
+            {
+              "type": "chart_footnote",
+              "index": 3,
+              "bbox": [
+                0.663,
+                0.566,
+                0.955,
+                0.582
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Source: WHO Statistical Information System (3)."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 4,
+          "bbox": [
+            0.105,
+            0.633,
+            0.3,
+            0.666
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "POLICY RELEVANCE AND CONTEXT"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.042,
+            0.678,
+            0.337,
+            0.767
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Strong political commitment and leadership are required for the adoption of a comprehensive approach to road safety. These measures are discussed in greater detail in ENHIS-2 fact sheet No. 2.5 on policies to promote safe mobility and transport for children (6)."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.042,
+            0.778,
+            0.338,
+            0.966
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Within the Region, several policy developments have taken place which provide a reference for addressing RTIs. In 2004, the Fourth Ministerial Conference on Environment and Health adopted the Children’s Health and Environment Action Plan for Europe, which includes four regional priority goals to reduce the burden of environment-related diseases in children (7). One of the goals (RPG II) aims to reduce mortality and morbidity from injuries, including from RTIs, and to ensure the provision of safe conditions which also facilitate more physical activity among children."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.351,
+            0.635,
+            0.646,
+            0.723
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Indicators based on mortality from RTIs support policy evaluation with respect to the desired final outcome (reduction of RTI mortality) by providing benchmarks and setting a baseline against which progress can be monitored over time."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 8,
+          "bbox": [
+            0.415,
+            0.777,
+            0.551,
+            0.794
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "ASSESSMENT"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.351,
+            0.806,
+            0.648,
+            0.966
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Mortality rates due to RTIs in children and young people in the Region are unacceptably high. There are wide differences between countries, with an eightfold difference between the lowest and highest rates in the Region (2). In general, mortality rates are lower in the northern and western parts of the Region and in the countries belonging to the European Union before May 2004, but high mortality rates occur in some of these countries, including Greece and Portugal. Importantly, lower"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.66,
+            0.635,
+            0.957,
+            0.751
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "mortality rates are evident in countries that have implemented safe transport policies, such as Sweden, indicating that there are major opportunities for reducing mortality. In terms of overall mortality in children and young people in the Region, RTI mortality contributes a significant proportion, reaching 25% in some countries."
+            }
+          ],
+          "continues_prev": true
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.66,
+            0.764,
+            0.957,
+            0.966
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "RTIs have a high burden of disease in young people due to the considerable number of years of life lost to premature mortality, and the often severe and lifelong disability in survivors. This, accompanied by the devastating impact on the lives of victims and their families and the loss in productivity, results in high costs to society: estimates suggest that RTIs cost about 2% of gross domestic product (8). Of further interest is that large inequalities exist within countries; children and young people from socially disadvantaged groups are at much higher risk than those who are better off."
+            }
+          ]
+        },
+        {
+          "type": "page_number",
+          "index": 12,
+          "bbox": [
+            0.486,
+            0.974,
+            0.498,
+            0.985
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "3"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 3,
+      "blocks": [
+        {
+          "type": "paragraph_title",
+          "index": 0,
+          "bbox": [
+            0.105,
+            0.033,
+            0.331,
+            0.066
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "DATA UNDERLYING THE INDICATOR"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "paragraph_title",
+          "index": 1,
+          "bbox": [
+            0.044,
+            0.081,
+            0.127,
+            0.094
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Data source"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.042,
+            0.094,
+            0.337,
+            0.239
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Data on standardized mortality rates from transport accidents come from the WHO health for all mortality database (released January 2007 for age-specific and standardized rates) (1). The statistics are compiled by WHO. Data used for illustrating the relative burden of child mortality caused by road traffic accidents come from the WHO statistical system, global burden of disease database (released January 2005 for absolute figures) (2)."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 3,
+          "bbox": [
+            0.043,
+            0.251,
+            0.172,
+            0.265
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Description of data"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.042,
+            0.265,
+            0.338,
+            0.41
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "The mortality indicator for “Standardized death rates, Transport accidents, per 100 000” is based on the WHO health for all mortality database (January 2007 edition). It is defined as including: ICD-9 BTL codes: B47; ICD-9 codes: 800–848; ICD-10 codes: V01–V99; ex-USSR 175 list: 160–162; ICD-10 Mortality Condensed list 1: 1096; EUROSTAT list of 65 causes: 60). The data presented include European countries with more than 1 million"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.351,
+            0.037,
+            0.646,
+            0.08
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "inhabitants (as these present very unstable data) for which data are available in the WHO health for all database."
+            }
+          ],
+          "continues_prev": true
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.351,
+            0.08,
+            0.647,
+            0.253
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "It should be noted that, as some countries have stopped reporting mortality data on motor-vehicle traffic accidents (ICD–9 BTL codes: B471 ICD–9 codes: 810–819; ICD–10 codes: V02–V04, V09, V12–V14, V19–V79, V82–V87, V89 ex–USSR 175 list: 160, 161), the indicator on transport accidents is a proxy that allows a more comprehensive and up-to-date comparison to be made at the European level, although it should be understood that it includes deaths occurred in other types of transport accident (for example, railway and aviation)."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 7,
+          "bbox": [
+            0.352,
+            0.265,
+            0.582,
+            0.28
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Method of calculating the indicator"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.351,
+            0.28,
+            0.648,
+            0.41
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "The indicator represents the SMRs of children and young people aged 0–24 years who died as a result of transport accidents per 100 000 population. The age-standardized death rate is calculated using the direct method and standard European population structure. Mortality rates have been calculated by the WHO Regional Office for Europe using the data on deaths by cause/age/sex and mid-year population by"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.66,
+            0.037,
+            0.956,
+            0.123
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "age/sex, annually reported to WHO by Member States. It should be noted that mortality rates for some countries may be biased due to the underregistration of deaths, particularly in the central Asian republics, the Caucasus countries and some countries in the Balkans region."
+            }
+          ],
+          "continues_prev": true
+        },
+        {
+          "type": "paragraph_title",
+          "index": 10,
+          "bbox": [
+            0.662,
+            0.124,
+            0.814,
+            0.137
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Geographical coverage"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.661,
+            0.137,
+            0.957,
+            0.296
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Albania, Armenia, Austria, Azerbaijan, Belarus, Belgium, Bulgaria, Croatia, the Czech Republic, Denmark, Estonia, Finland, France, Georgia, Germany, Greece, Hungary, Ireland, Israel, Italy, Kazakhstan, Latvia, Lithuania, the Netherlands, Norway, Poland, Portugal, Republic of Moldova, Romania, the Russian Federation, Slovakia, Slovenia, Spain, Sweden, Switzerland, Tajikistan, The former Yugoslav Republic of Macedonia, Turkmenistan, Ukraine, the United Kingdom and Uzbekistan."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 12,
+          "bbox": [
+            0.662,
+            0.308,
+            0.788,
+            0.322
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Period of coverage"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 13,
+          "bbox": [
+            0.66,
+            0.322,
+            0.957,
+            0.41
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Mortality rates for the average of the last three years, as reported in the WHO health for all mortality data-base, January 2007 version. The percentage contribution of children’s deaths used data from the last available year for each country."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 14,
+          "bbox": [
+            0.043,
+            0.465,
+            0.122,
+            0.479
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "References"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "ref_text",
+          "index": 15,
+          "bbox": [
+            0.054,
+            0.49,
+            0.718,
+            0.519
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "1. European mortality database [online database]. Copenhagen, WHO Regional Office for Europe, 2007 (http://www.euro.who.int/InformationSources/Data/20011017_1, accessed 6 April 2007)."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 16,
+          "bbox": [
+            0.054,
+            0.528,
+            0.832,
+            0.555
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2. Global burden of disease database [online database]. Geneva, World Health Organization, 2002 (http://www3.who.int/whosis/mort/table1.cfm?path=whosis,mort,mort_table1&language=english, accessed 6 April 2007)."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 17,
+          "bbox": [
+            0.054,
+            0.564,
+            0.691,
+            0.591
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "3. WHO statistical information system [online database]. Geneva, World Health Organization, 2007 (http://www.who.int/whosis/en/, accessed 6 April 2007)."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 18,
+          "bbox": [
+            0.054,
+            0.6,
+            0.906,
+            0.64
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "4. Transport, Health and Environment Pan-European Programme - The PEP. Transport-related health effects with a particular focus on children. Geneva, World Health Organization and United Nations Economic Commission for Europe, 2004 (http://www.euro.who.int/Document/trt/PEPSynthesis.pdf), accessed 6 April 2007)."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 19,
+          "bbox": [
+            0.055,
+            0.649,
+            0.943,
+            0.687
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "5. Prüss-Üstün A, Corvalán C. Preventing disease through health environments: Towards an estimate of the environmental burden of disease. Geneva, World Health Organization, 2006 (http://www.who.int/quantifying_ehimpacts/publications/preventingdisease.pdf, accessed 6 April 2007)."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 20,
+          "bbox": [
+            0.054,
+            0.697,
+            0.92,
+            0.725
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "6. WHO European Centre for Environment and Health. Policies to promote safe mobility and transport for children. Copenhagen, WHO Regional Office for Europe, 2007 (ENHIS-2 fact sheet No. 2.5)."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 21,
+          "bbox": [
+            0.054,
+            0.734,
+            0.937,
+            0.761
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "7. Children’s Environment and Health Action Plan for Europe. Fourth Ministerial Conference on Environment and Health, Budapest, 23–25 June 2004 (http://www.euro.who.int/document/e83338.pdf, accessed 2 March 2007)."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 22,
+          "bbox": [
+            0.054,
+            0.77,
+            0.793,
+            0.797
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "8. Transport safety performance in the EU: A statistical overview. Brussels, European Transport Safety Council, 2003 (http://www.etsc.be/oldsite/statoverv.pdf, accessed 6 April 2007)."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 23,
+          "bbox": [
+            0.044,
+            0.82,
+            0.106,
+            0.832
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Authors:"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 24,
+          "bbox": [
+            0.042,
+            0.83,
+            0.479,
+            0.859
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "María José Carroquino, Instituto de Salud Carlos III, Madrid, Spain; Sara Farchi, Public Health Agency of Lazio region, Rome, Italy."
+            }
+          ]
+        },
+        {
+          "type": "footer",
+          "index": 25,
+          "bbox": [
+            0.05,
+            0.888,
+            0.943,
+            0.922
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "© 2007 World Health Organization All rights reserved. The views expressed do not necessarily represent the decisions, opinions or stated policy of the European Commission or the World Health Organization. For further information, see the web site of the WHO European Centre for Environment and Health, Bonn www.euro.who.int/ecehbonn."
+            }
+          ]
+        },
+        {
+          "type": "footer",
+          "index": 26,
+          "bbox": [
+            0.045,
+            0.925,
+            0.95,
+            0.951
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "World Health Organization · Regional Office for Europe Scherfigsvej 8 · DK-2100 Copenhagen Ø · Denmark · Tel.: +45 39 17 17 17 · Fax: +45 39 17 18 18 · postmaster@euro.who.int · www.euro.who.int"
+            }
+          ]
+        },
+        {
+          "type": "footer",
+          "index": 27,
+          "bbox": [
+            0.045,
+            0.964,
+            0.384,
+            0.977
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Document number: WHO/EURO:2007-6382-46148-66763"
+            }
+          ]
+        },
+        {
+          "type": "page_number",
+          "index": 28,
+          "bbox": [
+            0.487,
+            0.977,
+            0.5,
+            0.988
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "4"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "is_full_document": true,
+  "schema": "docvortex.middle",
+  "schema_version": "2.0"
+}
