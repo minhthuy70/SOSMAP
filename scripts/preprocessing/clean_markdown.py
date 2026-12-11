@@ -26,6 +26,8 @@ logger = logging.getLogger("sosmap.clean_markdown")
 def _balance_prose_dollars(text: str) -> str:
     """Cân bằng ký tự `$` ngoài code block để không vỡ bộ render KaTeX."""
     safe = text.replace(r"\$", "__ESC_DOLLAR__")
+    if safe.count("$$") % 2 != 0:
+        safe = safe.replace("$$", r"__ESC_DOLLAR__ __ESC_DOLLAR__")
     single_dollars = len(re.findall(r"(?<!\$)\$(?!\$)", safe))
     if single_dollars % 2 != 0:
         safe = re.sub(r"(?<!\$)\$(?=\s|[a-zA-Z0-9_\-\"'\(\)])", r"\$", safe)
