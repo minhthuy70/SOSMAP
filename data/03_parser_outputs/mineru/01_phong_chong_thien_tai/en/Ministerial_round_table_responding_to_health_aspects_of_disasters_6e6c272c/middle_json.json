@@ -1,0 +1,584 @@
+{
+  "metadata": {
+    "file_suffix": "pdf",
+    "producer": {
+      "name": "mineru",
+      "version": "4.4.3"
+    },
+    "document": {
+      "created_at": "2011-03-29T13:09:01+08:00",
+      "modified_at": "2014-06-18T14:34:15+08:00",
+      "producer_application": "Adobe Acrobat 9.32 Paper Capture Plug-in",
+      "page_count": 3,
+      "page_count_kind": "physical"
+    }
+  },
+  "extensions": {
+    "mineru": {
+      "tier": "standard",
+      "parse_mode": "ocr"
+    },
+    "docvortex_layout": {
+      "version": 1,
+      "pages": [
+        {
+          "page_idx": 0,
+          "width_pt": 591,
+          "height_pt": 831
+        },
+        {
+          "page_idx": 1,
+          "width_pt": 574,
+          "height_pt": 832
+        },
+        {
+          "page_idx": 2,
+          "width_pt": 591,
+          "height_pt": 835
+        }
+      ]
+    }
+  },
+  "pages": [
+    {
+      "page_idx": 0,
+      "blocks": [
+        {
+          "type": "doc_title",
+          "index": 0,
+          "bbox": [
+            0.154,
+            0.115,
+            0.851,
+            0.149
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "MINISTERIAL ROUND TABLE: RESPONDING TO HEALTH ASPECTS OF DISASTERS"
+            }
+          ],
+          "level": 1
+        },
+        {
+          "type": "paragraph_title",
+          "index": 1,
+          "bbox": [
+            0.399,
+            0.181,
+            0.606,
+            0.199
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Summary of discussion"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.137,
+            0.229,
+            0.852,
+            0.263
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Member States expressed their appreciation for the relevance and timeliness of the topic on responding to the health aspects of disasters."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.138,
+            0.277,
+            0.572,
+            0.294
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "The discussions revolved around seven main themes:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.138,
+            0.31,
+            0.278,
+            0.326
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "1. Preparedness"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.139,
+            0.327,
+            0.394,
+            0.343
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2. Health emergency response"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.139,
+            0.343,
+            0.339,
+            0.358
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "3. Simulation exercises"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.138,
+            0.358,
+            0.441,
+            0.374
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "4. Community as the first responder"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.138,
+            0.375,
+            0.529,
+            0.391
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "5. Post-emergency reconstruction and recovery"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.139,
+            0.391,
+            0.332,
+            0.406
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "6. Information sharing"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.139,
+            0.407,
+            0.385,
+            0.424
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "7. International collaboration"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 11,
+          "bbox": [
+            0.138,
+            0.439,
+            0.262,
+            0.456
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Preparedness"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.137,
+            0.471,
+            0.867,
+            0.602
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Member States emphasized that a core prerequisite for the successful response to disasters is preparedness. Preparedness for disasters encompasses functioning surveillance systems, smooth networking and health sector coordination, effective interagency and intersectoral collaboration and established mechanisms for sharing of human, material and other essential resources. Preparedness to deal with natural disasters and major disease outbreaks such as pandemic flu require the highest level of political support. It is also necessary to have a dedicated office within the Ministry of Health that is supervised by a focal point who has the full support from high level policy-makers."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 13,
+          "bbox": [
+            0.137,
+            0.615,
+            0.868,
+            0.681
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "One aspect of preparedness emphasized by the Member States is to insure health facilities remain intact after disasters. There was greater awareness through the discussions of the recent World Conference on Disaster Reduction that there is a need to ensure resilience of health facilities to disasters."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 14,
+          "bbox": [
+            0.139,
+            0.696,
+            0.383,
+            0.714
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Health emergency response"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 15,
+          "bbox": [
+            0.137,
+            0.728,
+            0.869,
+            0.843
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "It was emphasized that every Member State should have a national plan to deal with health emergency response. Experiences from several Member States showed that it would be best to have the health sector plan integrated into an overall national disaster plan. In dealing with major public health emergencies arising from natural disasters or diseases outbreaks such as SARS or avian influenza, Member States emphasized the need to address the issues comprehensively from every aspect of humanitarian needs, such as safety, security, shelter and sanitation. It was also recommended that because of certain"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 1,
+      "blocks": [
+        {
+          "type": "text",
+          "index": 0,
+          "bbox": [
+            0.138,
+            0.121,
+            0.82,
+            0.156
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "emerging issues, there would be a need for plans to address terrorism and human-generated emergencies."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.138,
+            0.168,
+            0.88,
+            0.236
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Emergency response planning should be developed at all levels. Health emergency plans at national, regional and district levels should utilize standard guidelines and operating procedures. It was also suggested that there should be a single platform for information system support that will guide all the agencies involved in disaster response."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 2,
+          "bbox": [
+            0.139,
+            0.249,
+            0.33,
+            0.265
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Simulation exercises"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.138,
+            0.281,
+            0.877,
+            0.365
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Member States shared the necessity and value of holding simulation exercises to test the emergency plans. It will always be useful to look at possible weak links and gaps in emergency response. It is also helpful to conduct such activities on a regular basis involving all stakeholders and also at the district and community levels. It was recommended to explore the possibility of conducting international exercises as well."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 4,
+          "bbox": [
+            0.141,
+            0.378,
+            0.448,
+            0.395
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Community as the first responder"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.139,
+            0.409,
+            0.877,
+            0.524
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Experiences with cyclones, floods and even with recent terrorist incidents have shown that the community is the first responder to any disaster. It was expressed that there is a need to further empower the communities and to provide needed support to conduct community-based health emergency management activities. To strengthen community health emergency preparedness and response, activities should include risk communication and coordination/networking activities with nongovernmental organizations and civil society."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 6,
+          "bbox": [
+            0.142,
+            0.538,
+            0.545,
+            0.555
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Post-emergency reconstruction and recovery"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.14,
+            0.57,
+            0.891,
+            0.653
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "It was recognized that post-emergency reconstruction and recovery areas may be neglected in most disaster response plans. In the past, human resources have been provided for emergency health services delivery while the longer term needs of population are inadequately addressed. A neglected area which will definitely manifest at the post-emergency phase would be the need for psychosocial support."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.141,
+            0.666,
+            0.887,
+            0.749
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Disasters have resulted in a reduction of the number of health personnel since they can also be victims. The loss and damage of facilities and equipment which will require long-range planning for actual recovery and rehabilitation. With this constraint on the supply of health services, the health sector must get back quickly to the pre-disaster state of supply for health services."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 9,
+          "bbox": [
+            0.143,
+            0.762,
+            0.334,
+            0.78
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Information sharing"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.142,
+            0.794,
+            0.888,
+            0.846
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Member States shared positive experiences on how technology could bridge the information gap during emergencies. Web-based information sharing was identified as a possible option. Regular meetings may be organized to discuss past experiences, lessons"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 2,
+      "blocks": [
+        {
+          "type": "text",
+          "index": 0,
+          "bbox": [
+            0.125,
+            0.122,
+            0.796,
+            0.155
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "learnt and ways to further improve health emergency management among Member States."
+            }
+          ],
+          "continues_prev": true
+        },
+        {
+          "type": "paragraph_title",
+          "index": 1,
+          "bbox": [
+            0.126,
+            0.17,
+            0.372,
+            0.187
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "International Collaboration"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.125,
+            0.202,
+            0.851,
+            0.285
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "WHO has contributed in bringing Member States together to discuss preparedness and response activities. Regional collaboration such as the Pacific Public Health Surveillance Network, training and capacity-building in emergency management, deployment of health personnel for emergency response, and intercountry arrangements like FRANZ for emergency response in the Pacific were highlighted by Member States."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.126,
+            0.298,
+            0.841,
+            0.349
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "It was recommended that arrangements could be made for the formation of a network of health personnel that could be deployed for disasters. Mechanisms could be developed for pre-departure preparations and training of these health response teams."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.127,
+            0.362,
+            0.831,
+            0.43
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Through the discussions it was evident that there is a wealth of experience in ways and means to further strengthen response to health effects of disasters. It was further recognized that WHO could play an important role in catalyzing and coordinating all these efforts so that Member States are better prepared for the next health emergency."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "is_full_document": true,
+  "schema": "docvortex.middle",
+  "schema_version": "2.0"
+}

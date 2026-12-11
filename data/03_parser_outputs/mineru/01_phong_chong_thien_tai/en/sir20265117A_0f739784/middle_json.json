@@ -1,0 +1,4586 @@
+{
+  "metadata": {
+    "file_suffix": "pdf",
+    "producer": {
+      "name": "mineru",
+      "version": "4.4.3"
+    },
+    "document": {
+      "title": "Methodology for Quantitative Spatial Sensitivity Analysis of Volcanic Geodetic Networks",
+      "authors": [
+        "Emily K. Montgomery-Brown"
+      ],
+      "subject": "U.S. Geological Survey Scientific Investigations Report 2026–5117, chapter A",
+      "keywords": [
+        "Methodology for Quantitative Spatial Sensitivity Analysis; Volcanic Geodetic Networks; USGS -- U.S. Geological Survey; Volcano Hazards Program"
+      ],
+      "description": "U.S. Geological Survey Scientific Investigations Report 2026–5117, chapter A",
+      "languages": [
+        "en-US"
+      ],
+      "created_at": "2026-08-31T12:38:10-05:00",
+      "modified_at": "2026-09-02T12:51:17-05:00",
+      "creator_application": "Adobe InDesign 21.4 (Windows)",
+      "producer_application": "Adobe PDF Library 18.0",
+      "page_count": 24,
+      "page_count_kind": "physical"
+    }
+  },
+  "extensions": {
+    "mineru": {
+      "tier": "standard",
+      "parse_mode": "txt"
+    },
+    "docvortex_layout": {
+      "version": 1,
+      "pages": [
+        {
+          "page_idx": 0,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 1,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 2,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 3,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 4,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 5,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 6,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 7,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 8,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 9,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 10,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 11,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 12,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 13,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 14,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 15,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 16,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 17,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 18,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 19,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 20,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 21,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 22,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 23,
+          "width_pt": 612,
+          "height_pt": 792
+        }
+      ]
+    }
+  },
+  "pages": [
+    {
+      "page_idx": 0,
+      "blocks": [
+        {
+          "type": "header",
+          "index": 0,
+          "bbox": [
+            0.054,
+            0.011,
+            0.275,
+            0.078
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "¿USGS science for a changing world"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.054,
+            0.131,
+            0.299,
+            0.154
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Volcano Hazards Program",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "doc_title",
+          "index": 2,
+          "bbox": [
+            0.055,
+            0.182,
+            0.922,
+            0.245
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Methodology for Quantitative Spatial Sensitivity Analysis of Volcanic Geodetic Networks"
+            }
+          ],
+          "level": 1
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.055,
+            0.272,
+            0.177,
+            0.294
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Chapter A of"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.055,
+            0.293,
+            0.707,
+            0.317
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Quantitative Analysis of the Geodetic Networks on Volcanoes",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 5,
+          "bbox": [
+            0.06,
+            0.325,
+            0.939,
+            0.776
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 5,
+              "bbox": [
+                0.06,
+                0.325,
+                0.939,
+                0.776
+              ],
+              "image_path": "images/page_0_image_5.jpg",
+              "content": ""
+            },
+            {
+              "type": "image_footnote",
+              "index": 6,
+              "bbox": [
+                0.055,
+                0.795,
+                0.592,
+                0.825
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Scientific Investigations Report 2026–5117–A"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.054,
+            0.905,
+            0.302,
+            0.943
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "U.S. Department of the Interior U.S. Geological Survey",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 1,
+      "blocks": [
+        {
+          "type": "footer",
+          "index": 0,
+          "bbox": [
+            0.28,
+            0.927,
+            0.896,
+            0.944
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Cover. Global Navigation Satellite System station P665 near Lassen Peak. Photograph by C. Pyatt"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 2,
+      "blocks": [
+        {
+          "type": "doc_title",
+          "index": 0,
+          "bbox": [
+            0.084,
+            0.13,
+            0.622,
+            0.223
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Methodology for Quantitative Spatial Sensitivity Analysis of Volcanic Geodetic Networks"
+            }
+          ],
+          "level": 1
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.084,
+            0.258,
+            0.339,
+            0.279
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "By Emily K. Montgomery-Brown"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.084,
+            0.306,
+            0.208,
+            0.328
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Chapter A of"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.083,
+            0.327,
+            0.621,
+            0.374
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Quantitative Analysis of the Geodetic Networks on Volcanoes",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.083,
+            0.668,
+            0.294,
+            0.689
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Volcano Hazards Program"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.084,
+            0.813,
+            0.527,
+            0.839
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Scientific Investigations Report 2026–5117–A"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.083,
+            0.905,
+            0.332,
+            0.945
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "U.S. Department of the Interior U.S. Geological Survey",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 3,
+      "blocks": [
+        {
+          "type": "paragraph_title",
+          "index": 0,
+          "bbox": [
+            0.281,
+            0.132,
+            0.635,
+            0.153
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "U.S. Geological Survey, Reston, Virginia: 2026"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.279,
+            0.25,
+            0.901,
+            0.28
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "For more information on the USGS—the Federal source for science about the Earth, its natural and living resources, natural hazards, and the environment—visit https://www.usgs.gov."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.279,
+            0.285,
+            0.915,
+            0.315
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "For an overview of USGS information products, including maps, imagery, and publications, visit https://store.usgs.gov/or contact the store at 1–888–275–8747."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.28,
+            0.335,
+            0.882,
+            0.364
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Any use of trade, firm, or product names is for descriptive purposes only and does not imply endorsement by the U.S. Government."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.279,
+            0.37,
+            0.913,
+            0.4
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Although this information product, for the most part, is in the public domain, it also may contain copyrighted materials as noted in the text. Permission to reproduce "
+            },
+            {
+              "type": "hyperlink",
+              "url": "https://www.usgs.gov/survey-manual/11006-use-copyrighted-material-usgs-information-products",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "copyrighted items"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": " must be secured from the copyright owner."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 5,
+          "bbox": [
+            0.281,
+            0.412,
+            0.39,
+            0.426
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Suggested citation:"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.28,
+            0.426,
+            0.901,
+            0.47
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Montgomery-Brown, E.K., 2026, Methodology for quantitative spatial sensitivity analysis of volcanic geodetic networks, chap. A of Quantitative analysis of the geodetic networks on volcanoes: U.S. Geological Survey Scientific Investigations Report 2026–5117–A, 14 p., "
+            },
+            {
+              "type": "hyperlink",
+              "url": "https://doi.org/10.3133/sir20265117A",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "https://doi.org/10.3133/sir20265117A"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": "."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.281,
+            0.489,
+            0.379,
+            0.501
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "ISSN 2328-0328 (online)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 4,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.915,
+            0.052,
+            0.934,
+            0.067
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "iii"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 1,
+          "bbox": [
+            0.084,
+            0.133,
+            0.173,
+            0.155
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Preface"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.083,
+            0.169,
+            0.718,
+            0.32
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "The U.S. Geological Survey Volcano Observatories have a responsibility to monitor volcanic activity and forecast volcanic hazards at about 170 potentially active volcanoes in the United States and U.S. territories. Understanding how volcanoes deform, or change shape, is critical for understanding how magma or other fluids might move underground. Ensuring that U.S. volcanoes are monitored at a level commensurate with their threat requires a method to quantitatively determine that a geodetic network is adequate for the required capabilities. Thus, this report introduces a methodology for assessing the state of the U.S. Geological Survey Volcano Observatories’ geodetic monitoring networks by highlighting the strengths and potential vulnerabilities in an actionable visual format."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 5
+    },
+    {
+      "page_idx": 6,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.921,
+            0.055,
+            0.934,
+            0.066
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "v"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 1,
+          "bbox": [
+            0.085,
+            0.132,
+            0.184,
+            0.155
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Contents"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "index",
+          "index": 2,
+          "bbox": [
+            0.084,
+            0.166,
+            0.719,
+            0.468
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Preface....iii  "
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Introduction....1  "
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Background....1  "
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Introduction to Geodetic Volcano Monitoring and Definition of Capabilities....1  "
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Instrumentation Partnerships for Volcanic Data Collection and Monitoring Sites....2  "
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Global Navigation Satellite System Data Sources, Processing, and Archiving....3  "
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Global Navigation Satellite System Noise Models....3  "
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Contributions from Campaign Global Navigation Satellite System, Interferometric Synthetic Aperture Radar, and Other Data....4  "
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Network Analysis Methods....5  "
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Synthetic Deformation Source....5  "
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Global Navigation Satellite System Network Quality Analysis Algorithm....5  "
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Interpreting Example Results....7  "
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Summary....10  "
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Acknowledgments....10  "
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "References Cited....10  "
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Appendix A1. How Much Magma is Concerning?....13"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 3,
+          "bbox": [
+            0.084,
+            0.497,
+            0.155,
+            0.519
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Figures"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "index",
+          "index": 4,
+          "bbox": [
+            0.108,
+            0.528,
+            0.72,
+            0.759
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "A1. Graphs showing example input source-time functions representing potential volumetric inflations of an instantaneous input or gradually accumulating velocity .....4"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "A2. Illustration of the Mogi model to provide the predicted synthetic deformation fields to assess the sensitivity of the ground-based Global Navigation Satellite System monitoring networks....5"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "A3. Model domain showing an example of a sparse grid of inflating Mogi sources at Mount Shasta in California....6"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "A4. Network quality model domain showing an example result from a network analysis at Lassen Volcanic Center....8"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "A5. Network quality model domains showing the example results from the Lassen Volcanic Center for variable depth sources....9"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "A6. Network quality model domains for Lassen Volcanic Center comparing summer and winter geodetic network coverage at Lassen Peak, California before station improvements....10"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 7,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.066,
+            0.053,
+            0.083,
+            0.067
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "vi"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 1,
+          "bbox": [
+            0.281,
+            0.133,
+            0.489,
+            0.155
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Conversion Factors"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "table",
+          "index": 3,
+          "bbox": [
+            0.282,
+            0.189,
+            0.913,
+            0.445
+          ],
+          "content": [
+            {
+              "type": "table_caption",
+              "index": 2,
+              "bbox": [
+                0.281,
+                0.168,
+                0.568,
+                0.183
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "International System of Units to U.S. customary units"
+                }
+              ]
+            },
+            {
+              "type": "table_body",
+              "index": 3,
+              "bbox": [
+                0.282,
+                0.189,
+                0.913,
+                0.445
+              ],
+              "image_path": "images/page_7_table_3.jpg",
+              "content": "<table><tbody><tr><td>Multiply</td><td>By</td><td>To obtain</td></tr><tr><td colspan=\"3\">Length</td></tr><tr><td>meter (m)</td><td>1.094</td><td>yard (yd)</td></tr><tr><td>meter (m)</td><td>3.281</td><td>foot (ft)</td></tr><tr><td>kilometer (km)</td><td>0.6214</td><td>mile (mi)</td></tr><tr><td colspan=\"3\">Area</td></tr><tr><td>square kilometer (km<sup>2</sup>)</td><td>247.1</td><td>acre</td></tr><tr><td>square kilometer (km<sup>2</sup>)</td><td>0.3861</td><td>square mile (mi<sup>2</sup>)</td></tr><tr><td colspan=\"3\">Volume</td></tr><tr><td>cubic meter (m<sup>3</sup>)</td><td>264.2</td><td>gallon (gal)</td></tr><tr><td>cubic meter (m<sup>3</sup>)</td><td>0.0002642</td><td>million gallons (Mgal)</td></tr><tr><td>cubic meter (m<sup>3</sup>)</td><td>35.31</td><td>cubic foot (ft<sup>3</sup>)</td></tr><tr><td>cubic meter (m<sup>3</sup>)</td><td>1.308</td><td>cubic yard (yd<sup>3</sup>)</td></tr><tr><td>cubic meter (m<sup>3</sup>)</td><td>0.0008107</td><td>acre-foot (acre-ft)</td></tr></tbody></table>"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 4,
+          "bbox": [
+            0.28,
+            0.48,
+            0.434,
+            0.503
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Abbreviations"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.28,
+            0.515,
+            0.545,
+            0.535
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "ESC Earthquake Science Center"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.28,
+            0.538,
+            0.693,
+            0.557
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "FAIR Findable, Accessible, Interoperable, and Reusable"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.28,
+            0.56,
+            0.712,
+            0.58
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "GAGE Geodetic Facility for the Advancement of Geoscience"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.281,
+            0.583,
+            0.592,
+            0.603
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "GNSS Global Navigation Satellite System"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.281,
+            0.606,
+            0.536,
+            0.625
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "JPL Jet Propulsion Laboratory"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.28,
+            0.629,
+            0.676,
+            0.648
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "NASA National Aeronautics and Space Administration"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.28,
+            0.651,
+            0.635,
+            0.671
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "InSAR Interferometric Synthetic Aperture Radar"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.28,
+            0.675,
+            0.516,
+            0.694
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "USGS U.S. Geological Survey"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 13,
+          "bbox": [
+            0.28,
+            0.697,
+            0.529,
+            0.716
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "NOTA Network of the Americas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 8,
+      "blocks": [
+        {
+          "type": "doc_title",
+          "index": 0,
+          "bbox": [
+            0.084,
+            0.131,
+            0.915,
+            0.192
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Methodology for Quantitative Spatial Sensitivity Analysis of Volcanic Geodetic Networks"
+            }
+          ],
+          "level": 1
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.084,
+            0.228,
+            0.338,
+            0.247
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "By Emily K. Montgomery-Brown"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 2,
+          "bbox": [
+            0.084,
+            0.279,
+            0.218,
+            0.3
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Introduction"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.082,
+            0.315,
+            0.498,
+            0.529
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "This report introduces a methodology for assessing the state of the U.S. Geological Survey (USGS) Volcano Observatories’ geodetic monitoring networks that measure how volcanoes deform or change shape. This new method uses a model-based approach that considers the uniqueness of the instrument environments at each volcano. This report focuses on simplified volcanic sources, is independent of the shape or size of the volcano, or the network geometry, and thus highlights the strengths and potential vulnerabilities of each volcano’s geodetic network in an actionable visual format. This analysis can help observatories to make informed decisions about whether volcanoes have an adequate level of geodetic monitoring and indicate where improvements are needed."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 4,
+          "bbox": [
+            0.084,
+            0.56,
+            0.218,
+            0.583
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Background"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.082,
+            0.597,
+            0.5,
+            0.902
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "The USGS Volcano Observatories have a responsibility to monitor volcanic activity and forecast volcanic hazards in the United States. The Alaska Volcano Observatory monitors volcanoes in Alaska, the Aleutian Islands, and the Commonwealth of the Northern Mariana Islands; the California Volcano Observatory monitors volcanoes in California and Nevada; the Cascades Volcano Observatory monitors volcanoes in Washington, Oregon, and Idaho; the Hawaiian Volcano Observatory monitors volcanoes in Hawaii and Territory of American Samoa; and the Yellowstone Volcano Observatory monitors volcanoes in Wyoming, Utah, Colorado, Arizona, and New Mexico. Understanding how volcanoes deform during periods of unrest is an important component of volcano monitoring. Initial detection of deformation, and then further analysis of the data to determine what is causing the volcano to deform, can contribute valuable information to unrest assessments and hazard forecasts. However, it is important to understand the limitations of the tools used for detection and analysis to ensure these assessments are accurate."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.514,
+            0.276,
+            0.935,
+            0.475
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Analogous quality studies have been done for other monitoring tools (for example, locating earthquakes in seismology; Thelen, 2014), as well as for ground-based geodesy for earthquake hazards (Evans and others, 2020; Hodgkinson and others, 2020). Volcanic studies have focused on detection capabilities of single networks (for example, Mount Rainier, Washington; Pauk, 2000) or depth-sensitivity of a single source location (for example, Grapenthin and others, 2013). The calculations described in the “Network Analysis Methods” section make use of simplified deformation models to map areas of the model domain where geodetic networks provide sufficient coverage of deformation processes in volcanically active areas."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 7,
+          "bbox": [
+            0.515,
+            0.505,
+            0.866,
+            0.578
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Introduction to Geodetic Volcano Monitoring and Definition of Capabilities"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.514,
+            0.591,
+            0.926,
+            0.757
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Potential volcanic hazard forecasts depend on understanding the plumbing and magmatic processes underneath volcanoes, for which geodetic measurements have become a powerful tool. For example, the deformation field of a volcano, as measured at the surface, can provide fundamental information about mass movements below the surface (for example, Poland and others, 2006; Dzurisin, 2007; Segall, 2010). Within the United States and worldwide, geodetic monitoring networks are a staple of volcano observatories (for example, Puglisi and others, 2005; Sturkell and others, 2006; Aoki, 2017)."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.514,
+            0.757,
+            0.935,
+            0.941
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Volcano geodesy, or the study of how volcanoes change shape, has historically used instruments that were developed for other purposes but happen to be well suited to making the highly precise measurements of ground position required at volcanoes (Poland and Zeeuw-van Dalfsen, 2022). Historically used geodetic instruments include leveling, triangulation, electronic distance measurements, tiltmeters, Global Navigation Satellite System (GNSS) instruments, repeat photography, and satellite-based Interferometric Synthetic Aperture Radar (InSAR). In addition, geodetic measurements can contribute to understanding additional processes like snow depth, soil moisture, ash clouds, and disturbances that help"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 9,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.065,
+            0.053,
+            0.078,
+            0.065
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2"
+            }
+          ]
+        },
+        {
+          "type": "header",
+          "index": 1,
+          "bbox": [
+            0.104,
+            0.052,
+            0.694,
+            0.068
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Methodology for Quantitative Spatial Sensitivity Analysis of Volcanic Geodetic Networks"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.063,
+            0.088,
+            0.481,
+            0.194
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "forecasting volcanic hazards beyond typical eruption dynamics (for example, volcanic mudflow, ash plume migration, or explosion dynamics; a glossary for terms is also available at the USGS Volcano Hazards Program website ["
+            },
+            {
+              "type": "hyperlink",
+              "url": "https://www.usgs.gov/glossary/volcano-hazards-program-glossary",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "https:// www.usgs.gov/glossary/volcano-hazards-program-glossary"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": "]).Thus, geodetic networks are a critical component of volcano monitoring networks."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.063,
+            0.195,
+            0.48,
+            0.558
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Discussions to define an appropriate number of geodetic stations to install at any given volcano are ongoing and depend on each volcano’s geography, eruptive history, and logistical considerations. Ewert and others (2005) introduced the National Volcano Early Warning System and defined the monitoring “gap” as the difference between the current (updated in realtime) monitoring level of a volcano and the level called for by the hazards posed to people and infrastructure. Following Ewert and others (2005), recommended levels of instrumentation and geodetic monitoring capabilities, along with other monitoring methods such as seismic, gas, hydrologic, and remote sensing, were included in the instrumentation best practices for quantifying the level of monitoring at U.S. volcanoes by Moran and others (2008) and updated by Flinders and others (2024). Moran and others (2008) and Flinders and others (2024) address specific capabilities of geodetic networks, focusing on desired products and outcomes, including an ability to detect deformation pattern changes, locate deformation sources, estimate magnitude and geometry, and distinguish volcanic from nonvolcanic surface deformation. The following are general best practices from Flinders and others (2024) for geodetic network quality levels to achieve the required capabilities for geodetic volcano monitoring:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.064,
+            0.558,
+            0.467,
+            0.619
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Level 0.—No real-time data from ground-based sensors are available. Eruption confirmation (as much as hours after the fact) is provided only by remote-sensing data or from people observing the event."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.064,
+            0.619,
+            0.478,
+            0.679
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "“Level 1.—Baseline deformation measurements using InSAR. Establish baseline GNSS and gravity survey networks and repeat surveys occasional in case future unrest warrants additional data collection” (Flinders and others, 2024, p. 41)."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.064,
+            0.68,
+            0.468,
+            0.77
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "“Level 2.—InSAR images acquired annually or every few years and incorporated into automated processing and analysis. GNSS and gravity surveys repeated every several years (depending on logistics). A single, continuous-mode GNSS station within 5–10 [kilometers] km of the deforming source” (Flinders and others, 2024, p. 41)."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.063,
+            0.77,
+            0.476,
+            0.908
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "“Level 3.—About 5–10 telemetered continuous-mode GNSS stations, of which four are within 5–10 km of the deforming source and one is outside the area of expected deformation. If conditions permit, two to four borehole tiltmeters within 5–10 km of the deforming source. InSAR processing on at least an annual basis, and GNSS and gravity surveys (as appropriate) every several years to supplement data collected from continuously operating stations” (Flinders and others, 2024, p. 41)."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.495,
+            0.088,
+            0.907,
+            0.225
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "“Level 4.—At least 16 continuous-mode GNSS stations, of which at least eight are within 5–10 km of the deformation. If conditions are appropriate, four to six borehole tiltmeters within 5–10 km of the deforming source and one continuous gravimeter. Regular InSAR acquisition and processing, including multitemporal approaches as conditions warrant. GNSS and gravity surveys to supplement data collected from continuously operating stations” (Flinders and others, 2024, p. 41)."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.495,
+            0.225,
+            0.911,
+            0.466
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Monitoring quality levels for geodetic instruments outlined in Moran and others (2008) and Flinders and others (2024) are more qualitative than those levels for seismic instrumentation but still frame the level of monitoring in terms of quantities of stations at different distances (for example, 8 GNSS stations within 20 km of a volcano). Quantity and distance-based recommendations for instrumentation assume each volcano is a point source—such as a stratovolcano. However, many volcanoes in the United States (for example, large calderas like Long Valley Caldera, California, and Yellowstone Caldera, Wyoming, distributed volcanic systems like the Mono-Inyo Craters in California or the Three Sisters, Oregon, and those volcanoes with extensive rift systems like Kīlauea, Hawaii) are spatially expansive, making it difficult to determine the adequacy of monitoring at more distributed volcanoes."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.494,
+            0.467,
+            0.909,
+            0.62
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "In addition to data collection, GNSS also requires computational resources for processing, visualization, archiving, and analysis. Data collection and processing are done at different facilities for all the observatories and leverage partnerships with other USGS Science Centers and academic collaborators. The complex raw messages sent from the GNSS satellites to the receivers are not directly useful, so significant computational resources are necessary to process the raw GNSS data into readily interpretable station positions and velocities."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 11,
+          "bbox": [
+            0.496,
+            0.64,
+            0.902,
+            0.679
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Instrumentation Partnerships for Volcanic Data Collection and Monitoring Sites"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.494,
+            0.69,
+            0.912,
+            0.935
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "The USGS currently (2025) monitors volcano deformation daily using a couple hundred continuous GNSS stations (USGS and partner stations), but other existing available stations may be added if they become relevant (that is, if deformation occurs unexpectedly far from a volcano, or in an under-monitored region, such as a distributed volcanic field). USGS operates and maintains about 175 stations and uses data from partner organizations’ stations when they are available. Strong cooperative data partnerships are essential when there is the potential for multihazard monitoring (volcanic eruption, earthquake, landslide, and so forth). The USGS Volcano Observatories’ current (2025) daily monitoring includes GNSS stations owned and operated by a combination of partners including the USGS Earthquake Science Center, the National Aeronautics and Space Administration (NASA) Jet Propulsion Laboratory (JPL), Harvard University, and the"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 10,
+      "blocks": [
+        {
+          "type": "header",
+          "index": 0,
+          "bbox": [
+            0.402,
+            0.052,
+            0.894,
+            0.068
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Introduction to Geodetic Volcano Monitoring and Definition of Capabilities"
+            }
+          ]
+        },
+        {
+          "type": "page_number",
+          "index": 1,
+          "bbox": [
+            0.921,
+            0.053,
+            0.934,
+            0.066
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "3"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.083,
+            0.088,
+            0.501,
+            0.196
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Network of the Americas (NOTA, operated by the EarthScope Consortium for the National Science Foundation’s Geodetic Facility for the Advancement of Geoscience [GAGE] Facility), University of Nevada, Reno, University of Alaska Fairbanks, and University of Hawai’i at Mānoa. Many other survey markers are measured by GNSS on a campaign schedule (annual or whenever feasible)."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 3,
+          "bbox": [
+            0.084,
+            0.216,
+            0.432,
+            0.255
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Global Navigation Satellite System Data Sources, Processing, and Archiving"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.083,
+            0.266,
+            0.499,
+            0.615
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "The GNSS data used for monitoring by the USGS Cascades and California Volcano Observatories are processed by the USGS Earthquake Science Center (ESC) that provides a unified USGS GNSS position product for the continental United States, including positions, velocities, and noise models. The data are processed with the GipsyX software package from the NASA JPL ("
+            },
+            {
+              "type": "hyperlink",
+              "url": "https://gipsy-oasis.jpl.nasa.gov/",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "https://gipsy-oasis.jpl.nasa.gov/"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": ")with the full processing scheme and analysis procedures detailed in Murray and Svarc (2017). In brief, the processing produces a nightly rapid static daily position time series using a point positioning strategy (Zumberge and others, 1997) using JPL’s rapid orbit and clock products. The rapid solutions are updated to final positions approximately 2 weeks later when JPL releases precise final orbit and clock files (Murray and Svarc, 2017). Position and velocity products are provided by the ESC in several reference frame realizations, including global “ITRF2014,” and North America fixed (“nafixed”) files (also available at the USGS “GPS Data” website ["
+            },
+            {
+              "type": "hyperlink",
+              "url": "https://earthquake.usgs.gov/monitoring/gps",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "https://earthquake.usgs.gov/monitoring/gps"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": "]). Murray and Svarc (2017) provide additional details regarding antenna calibrations, observation elevation weighting, tides (Earth, pole, and ocean), ionosphere corrections, and wet and dry troposphere delays."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.082,
+            0.615,
+            0.497,
+            0.86
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "The USGS Hawaiian Volcano Observatory processes its own data also using the GipsyX software package and following the methods of Murray and Svarc (2017). The University of Alaska Fairbanks processes GNSS data for the Alaska Volcano Observatory also using GipsyX. The EarthScope Consortium processes data for the USGS Yellowstone Volcano Observatory using their standard processing workflow (data also available at EarthScope Consortium [2025]). Potential forthcoming modernization efforts through the National Volcano Information Service may provide opportunities to consolidate some of these efforts across USGS Volcano Observatories and other USGS Science Centers. After data collection, GNSS data from all USGS Volcano Observatories are archived at EarthScope, which is a Findable, Accessible, Interoperable, and Reusable (FAIR; "
+            },
+            {
+              "type": "hyperlink",
+              "url": "https://www.go-fair.org/",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "https://www.go-fair.org/"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": ") compliant trusted repository."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 6,
+          "bbox": [
+            0.515,
+            0.087,
+            0.874,
+            0.126
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Global Navigation Satellite System Noise Models"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.514,
+            0.138,
+            0.933,
+            0.441
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Station motions are analyzed for steady-state processes, such as plate motion and steady tectonic deformation, and time-varying signals, including offsets, seasonal transients, postseismic effects, and correlated noise (Murray and Svarc, 2017). Each regionally filtered component of each station is estimated using the methods of Langbein (2004, 2008, 2012, 2017), which consider white, flicker, random walk, and bandpass-filtered (0.5–2 cycles per year) noise processes. Seasonal transient signals are accounted for by applying band-pass filters over different frequencies instead of treating them as pure sinusoidal signals. The random walk component accounts for local benchmark motions, which are generally present in all GNSS time series but are only characterizable at stations with decadal or longer time spans. Example synthetic time series are shown in figure A1A–C, which illustrates how white noise and random walk noise can affect the appearance of data with offsets or velocities. Processing of campaign GNSS data (stations that are measured only annually or on other periodic cycles) is simplified, and estimates only linear velocities (Murray and Svarc, 2017)."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.514,
+            0.441,
+            0.931,
+            0.714
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "For many GNSS stations, noise models have a seasonally variable component, or transient, with higher amplitudes in the winter. This component can sometimes be modeled by a sinusoid (Langbein, 2010; Murray and Svarc, 2017). The years-long severe drought in California, from 2011 to 2019 (Svoboda and others, 2002), however, altered the sinusoidal pattern of seasonal noise, especially at high-altitude GNSS stations often present at volcanoes that are subject to deep snowfall (for example, those GNSS stations at the margin of Long Valley, California; Silverii and others, 2021). Additionally, the year-to-year variability in the accumulation of precipitation (Margulis and others, 2016) shifts the times of seasonal transients within about a 6-month window; thus, they are not always aligned with calendar months. Vertical transients due to snowfall can occur as early as October and as late as February, whereas spring runoff-induced horizontal transients can sometimes occur as early as March or as late as September."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.514,
+            0.714,
+            0.929,
+            0.942
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "In the method introduced in the “Network Analysis Methods” section to assess the quality of GNSS coverage around volcanoes, the calculated white noise amplitudes (Murray and Svarc, 2017) are used at GNSS stations around each volcano as a proxy for the amount of volcanic deformation needed to be detectable. This simplification implies that the detection thresholds displayed on the maps are assumed to result from an impulsive inflation (that is, an instantaneous step increase). In the future, other models could be explored where the input fluid volumes are gradually changed and compared to time-dependent noise estimates. For the white noise amplitudes in the following calculations, publicly available ESC white noise estimates were used for the entire time series at each continuous GNSS station (data described in Murray and Svarc, 2017; data also available at"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 11,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.066,
+            0.053,
+            0.078,
+            0.066
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "4"
+            }
+          ]
+        },
+        {
+          "type": "header",
+          "index": 1,
+          "bbox": [
+            0.104,
+            0.051,
+            0.693,
+            0.069
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Methodology for Quantitative Spatial Sensitivity Analysis of Volcanic Geodetic Networks"
+            }
+          ]
+        },
+        {
+          "type": "chart",
+          "index": 2,
+          "bbox": [
+            0.097,
+            0.09,
+            0.879,
+            0.519
+          ],
+          "content": [
+            {
+              "type": "chart_body",
+              "index": 2,
+              "bbox": [
+                0.097,
+                0.09,
+                0.879,
+                0.519
+              ],
+              "image_path": "images/page_11_chart_2.jpg",
+              "content": ""
+            },
+            {
+              "type": "chart_caption",
+              "index": 3,
+              "bbox": [
+                0.088,
+                0.534,
+                0.891,
+                0.597
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Figure A1. Graphs showing examples of input source-time functions (displacement, in meters) representing potential volumetric inflations of an instantaneous (step) input or gradually accumulating velocity. Those input sources are embedded into synthetic A, white noise and random walk noise models. These B, input source examples show C, how the time history of the input source function can be affected by noise characteristics and be less easily detectable in the time series."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.063,
+            0.62,
+            0.468,
+            0.683
+          ],
+          "content": [
+            {
+              "type": "hyperlink",
+              "url": "https://earthquake.usgs.gov/monitoring/gps",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "https://earthquake.usgs.gov/monitoring/gps"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": "), when they are available. Otherwise, if the USGS noise models were not available (for example, Hawaii), we calculated a white noise estimate during a period between eruptions."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 5,
+          "bbox": [
+            0.064,
+            0.701,
+            0.476,
+            0.761
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Contributions from Campaign Global Navigation Satellite System, Interferometric Synthetic Aperture Radar, and Other Data"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.062,
+            0.771,
+            0.476,
+            0.94
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "In the event of unrest, additional data could be collected. For example, the density of stations could be improved by reoccupying campaign GNSS stations. Campaign GNSS data, for the most part, have higher noise levels and much higher data latency (that is, a person needs to deploy, let sit, and recollect the instrument before data are available). Although these data are useful for slowly deforming volcanoes, campaign GNSS are generally unable to provide data immediately before rapidly emerging new episodes of unrest. Semipermanent deployments using campaign GNSS equipment with more substantial power supply were designed"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.494,
+            0.62,
+            0.908,
+            0.802
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "for and are deployed annually at Yellowstone Caldera and the Three Sisters to improve station density with temporary equipment in protected wilderness areas (Dzurisin and others, 2017). These supplemental data have been helpful for constraining long-term deformation, but they are not telemetered, and upgraded hardware would be needed for collecting data during rapid unrest. Power and telemetry upgrades were made to deploy semipermanent stations during a rapid response at Kīlauea during the 2018 eruption because of the new and distant location of the eruption site from the summit, and these sites successfully monitored the lower east rift zone dike intrusion."
+            }
+          ],
+          "continues_prev": true
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.494,
+            0.801,
+            0.912,
+            0.94
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "InSAR satellite imagery data can also be critical because the satellites can image wide areas of volcanic regions. InSAR measurements require clear ground conditions (that is, no snow or substantial tree cover), and availability depends on satellite orbits, mission priorities, and having data sharing or purchase contracts in place. Although the broad coverage of InSAR is a great benefit, typical periods resulting in multiple days between satellite revisits may preclude imaging the onset of volcanic unrest."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 12,
+      "blocks": [
+        {
+          "type": "header",
+          "index": 0,
+          "bbox": [
+            0.709,
+            0.052,
+            0.894,
+            0.068
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Network Analysis Methods"
+            }
+          ]
+        },
+        {
+          "type": "page_number",
+          "index": 1,
+          "bbox": [
+            0.921,
+            0.053,
+            0.934,
+            0.065
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "5"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.082,
+            0.088,
+            0.498,
+            0.485
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Tiltmeters and strainmeters are available on some volcanoes and fill an observational niche in the observable range of deformation strain rates. These instruments can be useful when expected deformation occurs rapidly (for example, Kīlauea’s rapid deformation events at the summit and rift zones, or dome extrusion events at Mount St. Helens, Washington). They are, however, a substantial investment to install. Tiltmeters and strainmeters require being close to the source of deformation (generally less than 5 km), and often function best in a borehole; drilling a borehole can be logistically complicated in rough terrain, requiring substantial installation time for the best results, and due to difficulty to obtain a permit. During unrest, it may not be feasible to install such instruments close enough to the deformation source without putting the installation crew in danger. Broadband seismometers may also be able to measure tilt effectively and are easier to install. Structure from motion is also used to calculate deformation from photographic images, but these methods work best for large motions in localized areas, which exceed the small-strain assumptions for deformation modeling. Although these other tools can be useful during unrest, and the following method could be expanded to assess these tools, we choose to keep this analysis focused solely on the quality of GNSS networks; GNSS is the most prevalent workhorse geodetic measurement tool, and GNSS networks are present on nearly all high- and very-high threat volcanoes."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 3,
+          "bbox": [
+            0.084,
+            0.515,
+            0.377,
+            0.537
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Network Analysis Methods"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.083,
+            0.551,
+            0.491,
+            0.675
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "The network analysis is accomplished using a simplified model of volcanic deformation to calculate displacements at the GNSS station locations around each volcano. Before describing the analysis method, it is important to understand the assumptions in the synthetic deformation source model used (refer to the “Synthetic Deformation Source” section; Mogi, 1958) and how much magma may be intruded (app. A1)."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 5,
+          "bbox": [
+            0.084,
+            0.695,
+            0.346,
+            0.714
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Synthetic Deformation Source"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.082,
+            0.725,
+            0.501,
+            0.94
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "A point source of inflation, or “Mogi source” (fig. A2; Mogi, 1958), is used for the network analysis because of its simple implementation and fast computational time that allows for rapid calculation of the deformation from many sources. Multiple Mogi sources are placed at a series of grid locations (fig. A3) within the domain, and the volume change of each one is subsequently increased in strength until the resulting surface deformation exceeds the white noise level of any three components in the network. This change represents the capability to detect and locate the source of the deformation if it occurs at that location. Sometimes, where the GNSS network is minimal (that is, one station), only a base level of detection confirming whether or not deformation is occurring may be possible without the capability of locating the source"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.514,
+            0.088,
+            0.929,
+            0.164
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "process. The resulting network capabilities are presented as a spatial map of the model domain showing the maximum amount of magma change that could remain undetected (equivalent to the minimum detectable magma change) determined from the noise levels of individual GNSS stations."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.514,
+            0.164,
+            0.928,
+            0.378
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "The Mogi (1958) model exists in a simple elastic halfspace domain and does not account for important effects, including topography, heterogeneous rheology, inelastic deformation, effects of nonsphericity, local faults, and magma compressibility (refer to Masterlark, 2007). Although these models are simplified, the framework provides a repeatable structure and a visual output that is understandable by a wide range of audiences. Further work could address known complexities in more detail at individual volcanic systems, but this work may require a substantial time investment, for example, in building finite element models specific to each volcano. Adding these complex effects may only be justified for particular volcanoes that have enough existing research to constrain the parameters of more complex models."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 9,
+          "bbox": [
+            0.516,
+            0.397,
+            0.899,
+            0.437
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Global Navigation Satellite System Network Quality Analysis Algorithm"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.515,
+            0.448,
+            0.918,
+            0.48
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "The following steps describe the algorithm used to determine the adequate spatial coverage of GNSS networks:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.536,
+            0.483,
+            0.93,
+            0.561
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "1. Define region of interest.—The region of interest around each volcano is different and affected by the extent of existing eruptive vents and likely future eruption locations. It typically spans about 20–50 km in all directions from the central volcano (refer to the example"
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 12,
+          "bbox": [
+            0.578,
+            0.627,
+            0.872,
+            0.832
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 12,
+              "bbox": [
+                0.578,
+                0.627,
+                0.872,
+                0.832
+              ],
+              "image_path": "images/page_12_image_12.jpg",
+              "content": ""
+            },
+            {
+              "type": "image_caption",
+              "index": 13,
+              "bbox": [
+                0.565,
+                0.851,
+                0.875,
+                0.945
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Figure A2. Illustration of the Mogi model (Mogi, 1958) used to provide the predicted synthetic deformation fields to assess the sensitivity of the ground-based Global Navigation Satellite System monitoring networks (modified from U.S. Geological Survey, 2020)."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 13,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.065,
+            0.053,
+            0.078,
+            0.066
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "6"
+            }
+          ]
+        },
+        {
+          "type": "header",
+          "index": 1,
+          "bbox": [
+            0.104,
+            0.051,
+            0.694,
+            0.069
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Methodology for Quantitative Spatial Sensitivity Analysis of Volcanic Geodetic Networks"
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 2,
+          "bbox": [
+            0.155,
+            0.094,
+            0.818,
+            0.666
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 2,
+              "bbox": [
+                0.155,
+                0.094,
+                0.818,
+                0.666
+              ],
+              "image_path": "images/page_13_image_2.jpg",
+              "content": ""
+            },
+            {
+              "type": "image_caption",
+              "index": 3,
+              "bbox": [
+                0.146,
+                0.696,
+                0.825,
+                0.776
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Figure A3. Model domain showing an example of a sparse (4 kilometer) grid of inflating spherical magma “Mogi” sources (Mogi, 1958) at Mount Shasta, California. In practice, the gridded source spacing used in the analysis is 1 kilometer. The volumes of undetectable magma are indicated by the size of the red circles and are larger outside the Global Navigation Satellite System (GNSS) network. The example displacement vectors show displacements from the last source computed (the largest red circle in the upper right corner)."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.101,
+            0.797,
+            0.464,
+            0.844
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "in fig. A3). For volcanic fields or rift zones, the spatial area that the models cover can easily be expanded to cover arbitrary areas."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.083,
+            0.852,
+            0.475,
+            0.9
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2. Collect GNSS station locations and white noise estimates.—The locations of existing GNSS stations are collected in the area of interest around each volcano"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.531,
+            0.797,
+            0.912,
+            0.845
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "along with estimates of the typical amplitude of white noise at each station (Langbein, 2004, 2008, 2012, 2017; Murray and Svarc, 2017)."
+            }
+          ],
+          "continues_prev": true
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.515,
+            0.852,
+            0.915,
+            0.93
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "3. Place grid of Mogi sources.—A regular grid of Mogi sources is distributed across the area of interest at a spacing of 1 km at a fixed depth (illustrated in fig. A3 with larger spacing). The default depth of these sources is 5 km, unless there is specific information known about"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 14,
+      "blocks": [
+        {
+          "type": "header",
+          "index": 0,
+          "bbox": [
+            0.699,
+            0.052,
+            0.894,
+            0.068
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Interpreting Example Results"
+            }
+          ]
+        },
+        {
+          "type": "page_number",
+          "index": 1,
+          "bbox": [
+            0.921,
+            0.053,
+            0.934,
+            0.065
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "7"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.119,
+            0.088,
+            0.501,
+            0.18
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "potential subsurface magma locations at a given volcano (for example, tomographic studies), suggesting a different preferred depth, or multiple depths, for analysis. It is also possible to assess shallower source depths (for example, about 1 km); however, shallow sources are the most difficult for a sparse network to detect."
+            }
+          ],
+          "continues_prev": true
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.104,
+            0.189,
+            0.484,
+            0.297
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "4. Inflate each Mogi source until deformation is detectable.—Each Mogi source is inflated until the predicted deformation exceeds the white noise level on three components of displacement (east, north, and up). The required three components could be multiple components (east, north, up) at a single station or a single component deformation of multiple stations."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.104,
+            0.305,
+            0.48,
+            0.382
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "5. Color code the detection threshold on a map.—The volume at which the Mogi source exceeds three components of displacement is stored for each source location, and a color-coded map is created with the intensity of red color relating to that volume."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 5,
+          "bbox": [
+            0.084,
+            0.42,
+            0.394,
+            0.442
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Interpreting Example Results"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.082,
+            0.455,
+            0.498,
+            0.655
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Figure A4 is an example model domain showing the results of a network analysis from the area around Lassen Peak, California, referred to as the “Lassen Volcanic Center” (Clynne and Muffler, 2010; Muffler and Clynne, 2015), which describes the long-lived focus of volcanism, including Lassen Peak (erupted in 1914–17), Cinder Cone (erupted in 1666), Chaos Crags (erupted 1,100 years ago), and hundreds of vents scattered more than 500 square kilometers that have erupted in the last 0.5–1 million years. The network analysis model domain includes an annotation showing how to interpret the map. The color scale indicates the amount of magma that could be injected at each grid location before being detectable above the noise threshold of the network. The existing"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.514,
+            0.088,
+            0.935,
+            0.225
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "network has adequate coverage below the white areas to detect about 1x10"
+            },
+            {
+              "type": "text",
+              "content": "6",
+              "styles": [
+                "superscript"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " cubic meters (m"
+            },
+            {
+              "type": "text",
+              "content": "3",
+              "styles": [
+                "superscript"
+              ]
+            },
+            {
+              "type": "text",
+              "content": ") of magma at a depth of 5 km under good noise conditions, although it would be unlikely that the network could detect deformation because of that amount of magma under red areas of the model domain. The threshold of interest, and thus the color intensity, is determined from a comprehensive survey of erupted volumes in the Cascades Range (O’Hara and others, 2020; fig. A1.1) and published deformation models cited in appendix A1."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.514,
+            0.225,
+            0.931,
+            0.421
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Deformation models have an inherent tradeoff between depth and volume change in the subsurface (Segall, 2010). Thus, the spatial resolution of a GNSS network is highly dependent on the depth of the reservoir. Figure A5A–C shows examples of network quality model domains from the Lassen Volcanic Center with gridded sources at different depths. At Lassen Peak, however, active deformation from continuing cooling-induced subsidence of the 1914–17 eruption reservoir suggests likely source depths of deformation deeper than 8 km (Poland and others, 2004; Parker and others, 2016). Thus, in this example, more regional GNSS stations, or other data (for example, InSAR), may be needed to detect and constrain deeper deformation."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.514,
+            0.422,
+            0.934,
+            0.62
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "The GNSS data can also be affected significantly by seasonal effects that can be modeled and removed (for example, regional hydrologic deformation) as well as effects that cannot be modeled and removed (for example, snow accumulation on the antenna or limited data collection because of inconsistent power). For example, figure A6A, B shows degraded operational GNSS capabilities at Lassen Volcanic Center because of increased noise and missing data in winter months. InSAR is not a viable alternative in winter because of snow cover incoherence. These stations were rebuilt in the summer of 2022 with additional battery banks to improve data continuity through the winter, although the GNSS antennas were not raised, and they still get covered in snow."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 15,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.065,
+            0.053,
+            0.078,
+            0.066
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "8"
+            }
+          ]
+        },
+        {
+          "type": "header",
+          "index": 1,
+          "bbox": [
+            0.104,
+            0.051,
+            0.694,
+            0.069
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Methodology for Quantitative Spatial Sensitivity Analysis of Volcanic Geodetic Networks"
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 2,
+          "bbox": [
+            0.127,
+            0.095,
+            0.849,
+            0.675
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 2,
+              "bbox": [
+                0.127,
+                0.095,
+                0.849,
+                0.675
+              ],
+              "image_path": "images/page_15_image_2.jpg",
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 3,
+          "bbox": [
+            0.165,
+            0.675,
+            0.751,
+            0.81
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 3,
+              "bbox": [
+                0.165,
+                0.675,
+                0.751,
+                0.81
+              ],
+              "image_path": "images/page_15_image_3.jpg",
+              "content": ""
+            },
+            {
+              "type": "image_caption",
+              "index": 4,
+              "bbox": [
+                0.118,
+                0.821,
+                0.858,
+                0.915
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Figure A4. Network quality model domain showing an example result from a network analysis at the Lassen Volcanic Center in California. Areas near Lassen Peak are well-monitored by the Global Navigation Satellite System (GNSS) network (white areas labeled “good”) and have a higher likelihood of detecting magma intruding below them. It will be more difficult to detect magma intrusions in the red (labeled “poor”) areas that are farther from Lassen Peak and outside of the GNSS network. In this example, the focus of the GNSS network is around Lassen Peak, leaving much of the surrounding volcanic field without the ability to detect magma intruding."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 16,
+      "blocks": [
+        {
+          "type": "header",
+          "index": 0,
+          "bbox": [
+            0.699,
+            0.052,
+            0.894,
+            0.069
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Interpreting Example Results"
+            }
+          ]
+        },
+        {
+          "type": "page_number",
+          "index": 1,
+          "bbox": [
+            0.921,
+            0.053,
+            0.934,
+            0.065
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "9"
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 2,
+          "bbox": [
+            0.099,
+            0.093,
+            0.913,
+            0.43
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 2,
+              "bbox": [
+                0.099,
+                0.093,
+                0.913,
+                0.43
+              ],
+              "image_path": "images/page_16_image_2.jpg",
+              "content": ""
+            },
+            {
+              "type": "image_caption",
+              "index": 3,
+              "bbox": [
+                0.092,
+                0.46,
+                0.924,
+                0.538
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Figure A5. Network quality model domains showing the example results from the Lassen Volcanic Center in California, showing the volume of magma for Lassen Peak at A, 2-kilometer, B, 5-kilometer, and C, 8-kilometer depth sources and Global Navigation Satellite System (GNSS) station locations. ”Good” areas are well-monitored by the GNSS network and provide a higher likelihood of detecting magma intruding below them. “Poor” areas are not well-covered by the GNSS network, and magma intrusions below these areas would likely be missed by the current (2025) network."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 17,
+      "blocks": [
+        {
+          "type": "image",
+          "index": 0,
+          "bbox": [
+            0.105,
+            0.089,
+            0.87,
+            0.502
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 0,
+              "bbox": [
+                0.105,
+                0.089,
+                0.87,
+                0.502
+              ],
+              "image_path": "images/page_17_image_0.jpg",
+              "content": ""
+            },
+            {
+              "type": "image_caption",
+              "index": 3,
+              "bbox": [
+                0.096,
+                0.535,
+                0.877,
+                0.583
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Figure A6. Network quality model domains for Lassen Volcanic Center comparing A, summer and B, winter geodetic network coverage before station improvements. This analysis, done in 2025, may be redone when several winters of data are collected at the rebuilt stations. GNSS, Global Navigation Satellite System."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "page_number",
+          "index": 1,
+          "bbox": [
+            0.066,
+            0.053,
+            0.085,
+            0.066
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "10"
+            }
+          ]
+        },
+        {
+          "type": "header",
+          "index": 2,
+          "bbox": [
+            0.112,
+            0.051,
+            0.701,
+            0.069
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Methodology for Quantitative Spatial Sensitivity Analysis of Volcanic Geodetic Networks"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 4,
+          "bbox": [
+            0.065,
+            0.605,
+            0.17,
+            0.627
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Summary"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.063,
+            0.641,
+            0.476,
+            0.825
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "This report presents a methodology to quantitatively analyze the sensitivity of deformation monitoring networks at volcanoes. The method uses a fast-computing, simple model that uses multiple point sources of inflation to determine thresholds of magma detectability across a volcanic region, not just locally at the summit. Development of this algorithm will enable analysis of geodetic monitoring on individual U.S. volcanoes across all of the volcano observatories and can assist observatories in quantitatively designing sufficient Global Navigation Satellite System monitoring instrumentation in the context of the unique hazards posed by each volcano."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 6,
+          "bbox": [
+            0.495,
+            0.605,
+            0.7,
+            0.627
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Acknowledgments"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.494,
+            0.64,
+            0.911,
+            0.703
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "This report was improved with comments and suggestions from Jessica Murray (U.S. Geological Survey [USGS]), Jonah Bettger (USGS), Weston Thelen (USGS), and Andrew Barbour (USGS)."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 8,
+          "bbox": [
+            0.496,
+            0.735,
+            0.682,
+            0.757
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "References Cited"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "ref_text",
+          "index": 9,
+          "bbox": [
+            0.498,
+            0.776,
+            0.901,
+            0.851
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Aoki, Y., 2017, Space geodetic tools provide early warnings for earthquakes and volcanic eruptions: Journal of Geophysical Research—Solid Earth, v. 122, no. 4, p. 3241–3244, accessed September 2016 at https://doi.org"
+            },
+            {
+              "type": "hyperlink",
+              "url": "https://doi.org/10.1002/2017JB014287",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "10.1002/2017JB014287"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": "."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 10,
+          "bbox": [
+            0.498,
+            0.862,
+            0.908,
+            0.938
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Clynne, M.A., and Muffler, L.J.P., 2010, Geologic map of Lassen Volcanic National Park and vicinity, California: U.S. Geological Survey Scientific Investigations Map 2899, 3 sheets, scale 1:50,000, 116-p. pamphlet, accessed May 5, 2025, at "
+            },
+            {
+              "type": "hyperlink",
+              "url": "https://pubs.usgs.gov/publication/sim2899",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "https://pubs.usgs.gov/publication/sim2899"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": "."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 18,
+      "blocks": [
+        {
+          "type": "header",
+          "index": 0,
+          "bbox": [
+            0.769,
+            0.052,
+            0.887,
+            0.067
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "References Cited"
+            }
+          ]
+        },
+        {
+          "type": "page_number",
+          "index": 1,
+          "bbox": [
+            0.914,
+            0.053,
+            0.934,
+            0.066
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "11"
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 2,
+          "bbox": [
+            0.086,
+            0.088,
+            0.501,
+            0.165
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Dzurisin, D., 2007, Volcano deformation—New geodetic monitoring techniques (1st ed): Heidelberg, Berlin, Springer Berlin, and United Kingdom, Praxis Publishing, 442 p. [Also available at "
+            },
+            {
+              "type": "hyperlink",
+              "url": "https://doi.org/10.1007/978-3-540-49302-0",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "https://doi.org/10.1007/978-3-540-49302-0"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": ".]"
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 3,
+          "bbox": [
+            0.086,
+            0.174,
+            0.481,
+            0.265
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Dzurisin, D., Lisowski, M. and Wicks, C.W., Jr., 2017, Semipermanent GPS (SPGPS) as a volcano monitoring tool—Rationale, method, and applications: Journal of Volcanology and Geothermal Research, v. 344, p. 40–51, accessed February 2025 at "
+            },
+            {
+              "type": "hyperlink",
+              "url": "https://doi.org/10.1016/j.jvolgeores.2017.03.007",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "https://doi.org/10.1016/j.jvolgeores.2017.03.007"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": "."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 4,
+          "bbox": [
+            0.085,
+            0.275,
+            0.488,
+            0.322
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "EarthScope Consortium, 2025, GPS/GNSS data: EarthScope Consortium website, accessed June 24, 2025, at "
+            },
+            {
+              "type": "hyperlink",
+              "url": "https://www.unavco.org/data/gps-gnss/gps-gnss.html",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "https://www.unavco.org/data/gps-gnss/gps-gnss.html"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": "."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 5,
+          "bbox": [
+            0.086,
+            0.33,
+            0.496,
+            0.421
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Evans, E., Minson, S., and Chadwell, C.D., 2020, Imaging the next Cascadia earthquake—Optimal design for a seafloor observation network given realistic uncertainties [abs.], in American Geophysical Union Fall Meeting, virtual, December 1–17, 2020: American Geophysical Union, abstract G017-07."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 6,
+          "bbox": [
+            0.086,
+            0.431,
+            0.497,
+            0.523
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Ewert, J., Guffanti, M., and Murray, T., 2005, An assessment of volcanic threat and monitoring capabilities in the United States—Framework for a National Volcanic Early Warning System: U.S. Geological Survey Open-File Report 2005–1164, 62 p., accessed February 2016 at "
+            },
+            {
+              "type": "hyperlink",
+              "url": "https://pubs.usgs.gov/publication/ofr20051164",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "https://pubs.usgs.gov/publication/ofr20051164"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": "."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 7,
+          "bbox": [
+            0.085,
+            0.532,
+            0.496,
+            0.625
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Flinders, A.F., Lowenstern, J.B., Coombs, M.L. and Poland, M.P., 2024, Recommended capabilities and instrumentation for volcano monitoring in the United States: U.S. Geological Survey Scientific Investigations Report 2024–5062, [variously paged], accessed June 5, 2025, at "
+            },
+            {
+              "type": "hyperlink",
+              "url": "https://pubs.usgs.gov/publication/sir20245062",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "https://pubs.usgs.gov/publication/sir20245062"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": "."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 8,
+          "bbox": [
+            0.086,
+            0.633,
+            0.495,
+            0.71
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Grapenthin, R., Freymueller, J.T., and Kaufman, A.M., 2013, Geodetic observations during the 2009 eruption of Redoubt Volcano, Alaska: Journal of Volcanology and Geothermal Research, v. 259, p. 115–132, accessed September 2017 at "
+            },
+            {
+              "type": "hyperlink",
+              "url": "https://doi.org/10.1016/j.jvolgeores.2012.04.021",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "https://doi.org/10.1016/j.jvolgeores.2012.04.021"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": "."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 9,
+          "bbox": [
+            0.086,
+            0.719,
+            0.498,
+            0.826
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Hodgkinson, K.M., Mencin, D.J., Feaux, K., Sievers, C., and Mattioli, G.S., 2020, Evaluation of earthquake magnitude estimation and event detection thresholds for real‐time GNSS networks—Examples from recent events captured by the network of the Americas: Seismological Research Letters, v. 91, no. 3, p. 1628–1645, accessed August 2021 at "
+            },
+            {
+              "type": "hyperlink",
+              "url": "https://doi.org/10.1785/0220190269",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "https://doi.org/10.1785/0220190269"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": "."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 10,
+          "bbox": [
+            0.086,
+            0.835,
+            0.491,
+            0.897
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Langbein, J., 2004, Noise in two-color electronic distance meter measurements revisited: Journal of Geophysical Research—Solid Earth, v. 109, no. B4, 16 p., accessed September 2017 at "
+            },
+            {
+              "type": "hyperlink",
+              "url": "https://doi.org/10.1029/2003JB002819",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "https://doi.org/10.1029/2003JB002819"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": "."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 11,
+          "bbox": [
+            0.518,
+            0.088,
+            0.928,
+            0.163
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Langbein, J., 2008, Noise in GPS displacement measurements from southern California and southern Nevada: Journal of Geophysical Research: Solid Earth, v. 113, no. B5, 12 p., accessed September 2017 at "
+            },
+            {
+              "type": "hyperlink",
+              "url": "https://doi.org/10.1029/2007JB005247",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "https://doi.org/10.1029/2007JB005247"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": "."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 12,
+          "bbox": [
+            0.517,
+            0.174,
+            0.886,
+            0.249
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Langbein, J., 2010, Computer algorithm for analyzing and processing borehole strainmeter data: Computers & Geosciences, v. 36, no. 5, p. 611–619, accessed September 2017 at "
+            },
+            {
+              "type": "hyperlink",
+              "url": "https://doi.org/10.1016/j.cageo.2009.08.011",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "https://doi.org/10.1016/j.cageo.2009.08.011"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": "."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 13,
+          "bbox": [
+            0.517,
+            0.26,
+            0.932,
+            0.335
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Langbein, J., 2012, Estimating rate uncertainty with maximum likelihood—Differences between power-law and flicker– random-walk models: Journal of Geodesy, v. 86, no. 9, p. 775–783, accessed September 2017 at https://doi.org"
+            },
+            {
+              "type": "hyperlink",
+              "url": "https://doi.org/10.1007/s00190-012-0556-5",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "10.1007/s00190-012-0556-5"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": "."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 14,
+          "bbox": [
+            0.517,
+            0.345,
+            0.931,
+            0.421
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Langbein, J., 2017, Improved efficiency of maximum likelihood analysis of time series with temporally correlated errors: Journal of Geodesy, v. 91, p. 1–10, accessed November 2020 at "
+            },
+            {
+              "type": "hyperlink",
+              "url": "https://doi.org/10.1007/s00190-017-1002-5",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "https://doi.org/10.1007/s00190-017-1002-5"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": "."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 15,
+          "bbox": [
+            0.517,
+            0.431,
+            0.931,
+            0.507
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Margulis, S.A., Cortés, G., Girotto, M., and Durand, M., 2016, A Landsat-era Sierra Nevada snow reanalysis (1985–2015): Journal of Hydrometeorology, v. 17, no. 4, p. 1203–1221, accessed June 2020 at "
+            },
+            {
+              "type": "hyperlink",
+              "url": "https://doi.org/10.1175/JHM-D-15-0177.1",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "https://doi.org/10.1175/JHM-D-15-0177.1"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": "."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 16,
+          "bbox": [
+            0.517,
+            0.517,
+            0.93,
+            0.593
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Masterlark, T., 2007, Magma intrusion and deformation predictions—Sensitivities to the Mogi assumptions: Journal of Geophysical Research—Solid Earth, v. 112, no. B6, 17 p., accessed May 2025 at "
+            },
+            {
+              "type": "hyperlink",
+              "url": "https://doi.org/10.1029/2006JB004860",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "https://doi.org/10.1029/2006JB004860"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": "."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 17,
+          "bbox": [
+            0.517,
+            0.603,
+            0.928,
+            0.665
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Mogi, K., 1958, Relations between the eruptions of various volcanoes and the deformations of the ground surfaces around them: Bulletin of the Earthquake Research Institute, v. 36, p. 99–134."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 18,
+          "bbox": [
+            0.517,
+            0.674,
+            0.934,
+            0.795
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Moran, S.C., Freymueller, J.T., Lahusen, R.G., McGee, K.A., Poland, M.P., Power, J.A., Schmidt, D.A., Schneider, D.J., Stephens, G., Werner, C.A., and White, R.A., 2008, Instrumentation recommendations for volcano monitoring at U.S. volcanoes under the National Volcano Early Warning System: U.S. Geological Survey Scientific Investigations Report 2008–5114, 47 p., accessed February 2016 at "
+            },
+            {
+              "type": "hyperlink",
+              "url": "https://doi.org/10.3133/sir20085114",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "https://doi.org/10.3133/sir20085114"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": "."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 19,
+          "bbox": [
+            0.518,
+            0.805,
+            0.93,
+            0.881
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Muffler, L.J.P., and Clynne, M.A., 2015, Geologic fieldtrip guide to Lassen Volcanic National Park and vicinity, California: U.S. Geological Survey Scientific Investigations Report 2015–5067, 67 p., accessed May 5, 2025, at "
+            },
+            {
+              "type": "hyperlink",
+              "url": "https://doi.org/10.3133/sir20155067",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "https://doi.org/10.3133/sir20155067"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": "."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 19,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.066,
+            0.053,
+            0.085,
+            0.065
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "12"
+            }
+          ]
+        },
+        {
+          "type": "header",
+          "index": 1,
+          "bbox": [
+            0.112,
+            0.052,
+            0.701,
+            0.068
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Methodology for Quantitative Spatial Sensitivity Analysis of Volcanic Geodetic Networks"
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 2,
+          "bbox": [
+            0.066,
+            0.088,
+            0.472,
+            0.165
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Murray, J.R., and Svarc, J., 2017, Global positioning system data collection, processing, and analysis conducted by the U.S. Geological Survey Earthquake Hazards Program: Seismological Research Letters, v. 88, no. 3, p. 916–925, accessed May 2017 at "
+            },
+            {
+              "type": "hyperlink",
+              "url": "https://doi.org/10.1785/0220160204",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "https://doi.org/10.1785/0220160204"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": "."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 3,
+          "bbox": [
+            0.066,
+            0.174,
+            0.471,
+            0.249
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "O’Hara, D., Karlstrom, L., and Ramsey, D.W., 2020, Timeevolving surface and subsurface signatures of Quaternary volcanism in the Cascades arc: Geology, v. 48, no. 11, p. 1088–1093, accessed September 2022 at "
+            },
+            {
+              "type": "hyperlink",
+              "url": "https://doi.org/10.1130/G47706.1",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "https://doi.org/10.1130/G47706.1"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": "."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 4,
+          "bbox": [
+            0.066,
+            0.26,
+            0.462,
+            0.336
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Parker, A.L., Biggs, J., and Lu, Z., 2016, Time-scale and mechanism of subsidence at Lassen Volcanic Center, CA, from InSAR: Journal of Volcanology and Geothermal Research, v. 320, p. 117–127, accessed October 2017 at "
+            },
+            {
+              "type": "hyperlink",
+              "url": "https://doi.org/10.1016/j.jvolgeores.2016.04.013",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "https://doi.org/10.1016/j.jvolgeores.2016.04.013"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": "."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 5,
+          "bbox": [
+            0.066,
+            0.345,
+            0.457,
+            0.422
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Pauk, B.A., 2000, Statistical analysis of global positioning systems data for applications to volcanic deformational monitoring and Pacific North American coastal uplift: Ellensburg, Washington, Central Washington University, M.S. thesis, 87 p."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 6,
+          "bbox": [
+            0.066,
+            0.431,
+            0.458,
+            0.523
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Poland, M., Bawden, G., Lisowski, M., and Dzurisin, D., 2004, Newly discovered subsidence at Lassen Peak, southern Cascade Range, California, from InSAR and GPS, in American Geophysical Union Fall Meeting, San Francisco, Calif., December 13–17, 2004: American Geophysical Union, abstracts G51A-0068."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 7,
+          "bbox": [
+            0.066,
+            0.532,
+            0.467,
+            0.624
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Poland, M., Hamburger, M., and Newman, A., 2006, The changing shapes of active volcanoes—History, evolution, and future challenges for volcano geodesy: Journal of Volcanology and Geothermal Research: v. 150, no. 1–3, p. 1–13, accessed January 2016 at "
+            },
+            {
+              "type": "hyperlink",
+              "url": "https://doi.org/10.1016/j.jvolgeores.2005.11.005",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "https://doi.org/10.1016/j.jvolgeores.2005.11.005"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": "."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 8,
+          "bbox": [
+            0.066,
+            0.633,
+            0.455,
+            0.724
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Poland, M.P., and Zeeuw-van Dalfsen, E., de, 2022, The centenary of IAVCEI 1919–2019 and beyond— The people, places, and things of volcano geodesy: Bulletin of Volcanology, v. 84, no. 10, p. 1–23, accessed December 2022 at "
+            },
+            {
+              "type": "hyperlink",
+              "url": "https://doi.org/10.1007/s00445-022-01598-w",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "https://doi.org/10.1007/s00445-022-01598-w"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": "."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 9,
+          "bbox": [
+            0.066,
+            0.734,
+            0.471,
+            0.826
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Puglisi, G., Bonaccorso, A., Mattia, M., Aloisi, M., Bonforte, A., Campisi, O., Cantarero, M., Falzone, G., Puglisi, B., and Rossi, M., 2005, New integrated geodetic monitoring system at Stromboli volcano (Italy): Engineering Geology, v. 79, no. 1, p. 13–31, accessed September 2017 at "
+            },
+            {
+              "type": "hyperlink",
+              "url": "https://doi.org/10.1016/j.enggeo.2004.10.013",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "https://doi.org/10.1016/j.enggeo.2004.10.013"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": "."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 10,
+          "bbox": [
+            0.497,
+            0.088,
+            0.888,
+            0.135
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Segall, P., ed., 2010, Earthquake and volcano deformation: Princeton, N.J., Princeton University Press, 456 p. [Also available at "
+            },
+            {
+              "type": "hyperlink",
+              "url": "https://doi.org/10.1515/9781400833856",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "https://doi.org/10.1515/9781400833856"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": ".]"
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 11,
+          "bbox": [
+            0.498,
+            0.143,
+            0.895,
+            0.25
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Silverii, F., Pulvirenti, F., Montgomery-Brown, E.K., Borsa, A.A. and Neely, W.R., 2021, The 2011–2019 Long Valley Caldera inflation—New insights from separation of superimposed geodetic signals and 3D modeling: Earth and Planetary Science Letters, v. 569, art. 117055, 42 p., accessed November 2021 at "
+            },
+            {
+              "type": "hyperlink",
+              "url": "https://doi.org/10.1016/j.epsl.2021.117055",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "https://doi.org/10.1016/j.epsl.2021.117055"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": "."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 12,
+          "bbox": [
+            0.498,
+            0.26,
+            0.902,
+            0.366
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Sturkell, E., Einarsson, P., Sigmundsson, F., Geirsson, H., Ólafsson, H., Pedersen, R., Zeeuw-van Dalfsen, E., de, Linde, A.T., Sacks, S.I., and Stefánsson, R., 2006, Volcano geodesy and magma dynamics in Iceland: Journal of Volcanology and Geothermal Research, v. 150, no. 1–3, p. 14–34, accessed September 2017 at "
+            },
+            {
+              "type": "hyperlink",
+              "url": "https://doi.org/10.1016/j.jvolgeores.2005.07.010",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "https://doi.org/10.1016/j.jvolgeores.2005.07.010"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": "."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 13,
+          "bbox": [
+            0.497,
+            0.376,
+            0.911,
+            0.467
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Svoboda, M., LeComet, D., Hayes, M., Heim, R., Gleason, K., Angel, J., Rippey, B., Tinker, R., Palecki, M., Stooksbury, D., Miskus, D., and Stephens,S., 2002, The drought monitor: Bulletin of the American Meteorological Society, v. 83, no. 8, p. 1181–1190, accessed August 2020 at "
+            },
+            {
+              "type": "hyperlink",
+              "url": "https://doi.org/10.1175/1520-0477-83.8.1181",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "https://doi.org/10.1175/1520-0477-83.8.1181"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": "."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 14,
+          "bbox": [
+            0.498,
+            0.477,
+            0.909,
+            0.539
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Thelen, W., 2014, Seismic instrumentation plan for the Hawaiian volcano observatory: U.S. Geological Survey Scientific Investigations Report 2014–5179, 43 p., accessed January 2016 at "
+            },
+            {
+              "type": "hyperlink",
+              "url": "https://doi.org/10.3133/sir20145179",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "https://doi.org/10.3133/sir20145179"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": "."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 15,
+          "bbox": [
+            0.498,
+            0.547,
+            0.908,
+            0.624
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "U.S. Geological Survey, 2020, Deformation that results from pressurization of a \"Mogi\" source model: U.S. Geological Survey website, accessed January 15, 2025, at "
+            },
+            {
+              "type": "hyperlink",
+              "url": "https://www.usgs.gov/media/images/deformation-results-pressurization-a-mogi-source-model",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "https://www.usgs.gov/media/images/deformation-results-pressurization-a-mogi-source-model"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": "."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 16,
+          "bbox": [
+            0.497,
+            0.633,
+            0.913,
+            0.723
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Zumberge, J.F., Heflin, M.B., Jefferson, D.C., Watkins, M.M., and Webb, F.H., 1997, Precise point positioning for the efficient and robust analysis of GPS data from large networks: Journal of Geophysical Research, v. 102, no. B3, p. 5005–5017, accessed May 2017 at https://doi.org"
+            },
+            {
+              "type": "hyperlink",
+              "url": "https://doi.org/10.1029/96JB03860",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "10.1029/96JB03860"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": "."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 20,
+      "blocks": [
+        {
+          "type": "header",
+          "index": 0,
+          "bbox": [
+            0.551,
+            0.051,
+            0.887,
+            0.069
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Appendix A1. How Much Magma is Concerning?"
+            }
+          ]
+        },
+        {
+          "type": "page_number",
+          "index": 1,
+          "bbox": [
+            0.914,
+            0.053,
+            0.934,
+            0.066
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "13"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 2,
+          "bbox": [
+            0.083,
+            0.132,
+            0.619,
+            0.157
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Appendix A1. How Much Magma is Concerning?"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.082,
+            0.169,
+            0.501,
+            0.612
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "There is no way to construct a realistic geodetic network that could detect a small amount of magma; the smallest volumes that have been detected at volcanoes are in the range of hundreds to thousands of cubic meters. Thus, the following question that needs to be addressed is: How much magma change is concerning? This question is also difficult to specifically answer because the volume of magma detected underground is often different from the volume of erupted magmas because of effects like magma compressibility, which is dependent on temperature, composition, volatile content, the shape of the reservoir, and compliance of the host rock (for example, Mastin and others, 2008; Rivalta and Segall, 2008). Thus, estimates of how much magma is required to be eruptible vary widely. Previous geodetic models also produce a wide range of volumes of intruded magmas compared to erupted volumes. At Kīlauea, Hawaii, for example, small eruptions are common with 1,500 cubic meters (m"
+            },
+            {
+              "type": "text",
+              "content": "3",
+              "styles": [
+                "superscript"
+              ]
+            },
+            {
+              "type": "text",
+              "content": "; 0.0015 x10"
+            },
+            {
+              "type": "text",
+              "content": "6",
+              "styles": [
+                "superscript"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " m"
+            },
+            {
+              "type": "text",
+              "content": "3",
+              "styles": [
+                "superscript"
+              ]
+            },
+            {
+              "type": "text",
+              "content": ") erupted during the June 17th, 2007 “Father’s Day” eruption, but they are often associated with larger subsurface intrusions (Poland and others, 2008). On the other end of the scale, however, one of the largest known erupted volumes from a single eruptive episode is 5,000 cubic kilometers from the Southern Rocky Mountain volcanic field, Colorado and northern New Mexico (Lipman, 2007). Additionally, many silicic magma chambers are thought to consist of a magma mush composed of a mixture of magma and crystals; the amount of eruptible material is expressed as a percentage, which further complicates interpretations of magmatic volume as it relates to deformation sources."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.514,
+            0.17,
+            0.933,
+            0.336
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "There are also examples where small volumes of magma could be concerning. For example, pre-eruptive inflation of Augustine Volcano, Alaska, in 2006 was only 0.4x10"
+            },
+            {
+              "type": "text",
+              "content": "6",
+              "styles": [
+                "superscript"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " m"
+            },
+            {
+              "type": "text",
+              "content": "3",
+              "styles": [
+                "superscript"
+              ]
+            },
+            {
+              "type": "text",
+              "content": ", which was noted as two orders of magnitude smaller than typical erupted volumes from Augustine Volcano (Cervelli and others, 2006). Additionally, there was no detectable precursory deformation more than 1 week before the reawakening of Mount St. Helens, Washington, in 2004, and yet the effusive eruption proceeded and lasted for several years building an about 0.1 km"
+            },
+            {
+              "type": "text",
+              "content": "3",
+              "styles": [
+                "superscript"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " dome within the crater of Mount St. Helens (Lisowski and others, 2008; Anderson and Segall, 2013)."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.514,
+            0.336,
+            0.929,
+            0.535
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "To build a larger pool of statistics for this exercise, we consider examples compiled in O’Hara and others (2020; fig. A1.1) for edifice volumes in the Cascade Range, while recognizing that these edifice volumes may be associated with additional volumes of disbursed tephra or ash, or intruded magma, and may represent a minimum range for subsurface magma accumulation. This database from O’Hara and others (2020) includes thousands of volcano edifice volumes, which provide a range of what vent volumes are most likely to occur. For the following Global Navigation Satellite System network analyses, we chose a detection threshold of 1x10"
+            },
+            {
+              "type": "text",
+              "content": "6",
+              "styles": [
+                "superscript"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " m"
+            },
+            {
+              "type": "text",
+              "content": "3",
+              "styles": [
+                "superscript"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " of subsurface magma. This volume covers 80 percent of the erupted volumes."
+            }
+          ]
+        },
+        {
+          "type": "chart",
+          "index": 6,
+          "bbox": [
+            0.155,
+            0.666,
+            0.863,
+            0.899
+          ],
+          "content": [
+            {
+              "type": "chart_body",
+              "index": 6,
+              "bbox": [
+                0.155,
+                0.666,
+                0.863,
+                0.899
+              ],
+              "image_path": "images/page_20_chart_6.jpg",
+              "content": ""
+            },
+            {
+              "type": "chart_caption",
+              "index": 7,
+              "bbox": [
+                0.147,
+                0.911,
+                0.841,
+                0.945
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Figure A1.1. Histogram of at least 2,500 edifice volumes on a logarithmic scale "
+                },
+                {
+                  "type": "equation_inline",
+                  "content": "[\\log_{10}])"
+                },
+                {
+                  "type": "text",
+                  "content": " from O’Hara and others (2020), indicating that about 80 percent of the edifice volumes are more than 1x10"
+                },
+                {
+                  "type": "text",
+                  "content": "6",
+                  "styles": [
+                    "superscript"
+                  ]
+                },
+                {
+                  "type": "text",
+                  "content": " cubic meters. %, percent."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 21,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.066,
+            0.053,
+            0.085,
+            0.065
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "14"
+            }
+          ]
+        },
+        {
+          "type": "header",
+          "index": 1,
+          "bbox": [
+            0.112,
+            0.052,
+            0.701,
+            0.068
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Methodology for Quantitative Spatial Sensitivity Analysis of Volcanic Geodetic Networks"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 2,
+          "bbox": [
+            0.066,
+            0.088,
+            0.25,
+            0.109
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "References Cited"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "ref_text",
+          "index": 3,
+          "bbox": [
+            0.067,
+            0.13,
+            0.465,
+            0.22
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Anderson, K., and Segall, P., 2013, Bayesian inversion of data from effusive volcanic eruptions using physics-based models—Application to Mount St. Helens 2004–2008: Journal of Geophysical Research—Solid Earth, v. 118, no. 5, p. 2017–2037, accessed September 2016 at "
+            },
+            {
+              "type": "hyperlink",
+              "url": "https://doi.org/10.1002/jgrb.50169",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "https://doi.org/10.1002/jgrb.50169"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": "."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 4,
+          "bbox": [
+            0.067,
+            0.23,
+            0.474,
+            0.32
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Cervelli, P., Fournier, T., Freymueller, J., and Power, J., 2006, Ground deformation associated with the precursory unrest and early phases of the January 2006 eruption of Augustine Volcano, Alaska: Geophysical Research Letters, v. 33, no. 18, 5 p., accessed September 2016 at "
+            },
+            {
+              "type": "hyperlink",
+              "url": "https://doi.org/10.1029/2006GL027219",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "https://doi.org/10.1029/2006GL027219"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": "."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 5,
+          "bbox": [
+            0.066,
+            0.331,
+            0.47,
+            0.407
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Lipman, P.W., 2007, Incremental assembly and prolonged consolidation of Cordilleran magma chambers—Evidence from the Southern Rocky Mountain volcanic field: Geosphere, v. 3, no. 1, p. 42–70, accessed September 2017 at "
+            },
+            {
+              "type": "hyperlink",
+              "url": "https://doi.org/10.1130/GES00061.1",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "https://doi.org/10.1130/GES00061.1"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": "."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 6,
+          "bbox": [
+            0.066,
+            0.417,
+            0.474,
+            0.538
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Lisowski, M., Dzurisin, D., Denlinger, R., and Iwatsubo, E., 2008, Analysis of GPS-measured deformation associated with the 2004–2006 dome-building eruption of Mount St. Helens, Washington, chap. 15 of A volcano rekindled—The renewed eruption of Mount St. Helens, 2004–2006: U.S. Geological Survey Professional Paper 1750, p. 301–316, accessed September 2017 at "
+            },
+            {
+              "type": "hyperlink",
+              "url": "https://doi.org/10.3133/pp175015",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "https://doi.org/10.3133/pp175015"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": "."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 7,
+          "bbox": [
+            0.498,
+            0.088,
+            0.913,
+            0.225
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Mastin, L.G., Roeloffs, E., Beeler, N.M., and Quick, J.E., 2008, Constraints on the size, overpressure, and volatile content of the Mount St. Helens magma system from geodetic and dome-growth measurements during the 2004–2006+ eruption, chap 22 of A volcano rekindled—The renewed eruption of Mount St. Helens, 2004–2006: U.S. Geological Survey Professional Paper 1750, p. 461–488, accessed September 2017 at "
+            },
+            {
+              "type": "hyperlink",
+              "url": "https://pubs.usgs.gov/publication/pp175022",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "https://pubs.usgs.gov/publication/pp175022"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": "."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 8,
+          "bbox": [
+            0.498,
+            0.234,
+            0.902,
+            0.31
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "O’Hara, D., Karlstrom, L., and Ramsey, D.W., 2020, Timeevolving surface and subsurface signatures of Quaternary volcanism in the Cascades arc: Geology, v. 48, no. 11, p. 1088–1093, accessed September 2022 at "
+            },
+            {
+              "type": "hyperlink",
+              "url": "https://doi.org/10.1130/G47706.1",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "https://doi.org/10.1130/G47706.1"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": "."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 9,
+          "bbox": [
+            0.498,
+            0.32,
+            0.913,
+            0.396
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Poland, M., Miklius, A., Orr, T., Sutton, A.J., Thornber, C., and Wilson, D., 2008, New episodes of volcanism at Kilauea volcano, Hawaii: EOS Transactions American Geophysical Union, v. 89, no. 5, p. 37–48, accessed September 2009 at "
+            },
+            {
+              "type": "hyperlink",
+              "url": "https://doi.org/10.1029/2008EO050001",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "https://doi.org/10.1029/2008EO050001"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": "."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 10,
+          "bbox": [
+            0.498,
+            0.406,
+            0.906,
+            0.467
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Rivalta, E., and Segall, P., 2008, Magma compressibility and the missing source for some dike intrusions: Geophysical Research Letters, v. 35, no. 4, 5 p., accessed September 2008 at "
+            },
+            {
+              "type": "hyperlink",
+              "url": "https://doi.org/10.1029/2007GL032521",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "https://doi.org/10.1029/2007GL032521"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": "."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 22,
+      "blocks": [
+        {
+          "type": "footer",
+          "index": 0,
+          "bbox": [
+            0.515,
+            0.867,
+            0.918,
+            0.944
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Publishing support provided by the Science Publishing Network, Denver, Moffett Field, and Lafayette Publishing Service Centers For more information concerning the research in this report, visit the USGS Volcano Science Center website at "
+            },
+            {
+              "type": "hyperlink",
+              "url": "https://www.usgs.gov/centers/volcano-science-center",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "https://www.usgs.gov/centers/volcano-science-center"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 23,
+      "blocks": [
+        {
+          "type": "aside_text",
+          "index": 0,
+          "bbox": [
+            0.964,
+            0.011,
+            0.989,
+            0.075
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "USGS"
+            }
+          ]
+        },
+        {
+          "type": "footer",
+          "index": 1,
+          "bbox": [
+            0.538,
+            0.915,
+            0.682,
+            0.938
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "ISSN 2328-0328 (online) "
+            },
+            {
+              "type": "hyperlink",
+              "url": "https://doi.org/10.3133/sir20265117A",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "https://doi.org/10.3133/sir20265117A"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "aside_text",
+          "index": 2,
+          "bbox": [
+            0.965,
+            0.131,
+            0.988,
+            0.805
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Montgomery-Brown—Methodology for Quantitative Spatial Sensitivity Analysis of Volcanic Geodetic Networks—SIR 2026-5117-A"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "is_full_document": true,
+  "schema": "docvortex.middle",
+  "schema_version": "2.0"
+}

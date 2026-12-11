@@ -1,0 +1,928 @@
+{
+  "metadata": {
+    "file_suffix": "pdf",
+    "producer": {
+      "name": "mineru",
+      "version": "4.4.3"
+    },
+    "document": {
+      "created_at": "2017-08-29T03:39:16+01:00",
+      "modified_at": "2017-08-29T03:39:16+01:00",
+      "page_count": 1,
+      "page_count_kind": "physical"
+    }
+  },
+  "extensions": {
+    "mineru": {
+      "tier": "standard",
+      "parse_mode": "txt"
+    },
+    "docvortex_layout": {
+      "version": 1,
+      "pages": [
+        {
+          "page_idx": 0,
+          "width_pt": 618,
+          "height_pt": 1014
+        }
+      ]
+    }
+  },
+  "pages": [
+    {
+      "page_idx": 0,
+      "blocks": [
+        {
+          "type": "doc_title",
+          "index": 0,
+          "bbox": [
+            0.046,
+            0.026,
+            0.626,
+            0.051
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Pare jan Kwa-Wouj mande a"
+            }
+          ],
+          "level": 1
+        },
+        {
+          "type": "doc_title",
+          "index": 1,
+          "bbox": [
+            0.272,
+            0.062,
+            0.732,
+            0.085
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Lis kontwòl poubèt akdezas"
+            }
+          ],
+          "level": 1
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.043,
+            0.103,
+            0.328,
+            0.212
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Bèt domestiknouyobannouanpil plezi e nourenmenyo. Enretou, yo depanndenoupousekirite yoak byennèt yo. Pibonfasonpouasire sekirite fanmi wse poupare kò wgrsa yonplanpoudezas. Si ougenyonbèt domestik, plansa a dwe entegre bèt yo ladanl. Si wpare, sa gendwa sove lavi anpil moun.",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 3,
+          "bbox": [
+            0.356,
+            0.101,
+            0.592,
+            0.113
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Aprannbay bèt premye swen"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.354,
+            0.113,
+            0.932,
+            0.18
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Chen ak chat se plis pase bèt sèlman—yo nan fanmi w. E menm jan ak pou lòt moun nan fanmi w, bèt domestik yo merite pou yo swen ak pwoteje yo. Se pousa Kwa-Wouj Ameriken te envante Premye swen pou chen ak Premye swen pou chat, tiliv gid konplè pou ede w kenbe bèt ou an sante ak an sekirite. Pou responsabilite debaz, tankou kastrasyon/sterelizasyon e kijan pou bay medikaman, jere ijans kadyak e pare pou dezas, gid sa yo ofri mèt bèt yo enfòmasyon yo kapab itilize."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.354,
+            0.188,
+            0.929,
+            0.213
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Kontakte sikisal lokal ou pou achte liv gid ak twous premye swen yo oswa konekte w nan Magazen Kwa-Wouj la pou wè tout prodwi ki disponib yo."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 6,
+          "bbox": [
+            0.069,
+            0.237,
+            0.31,
+            0.251
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Kijanmwenkapabparekòm?"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "image",
+          "index": 7,
+          "bbox": [
+            0.08,
+            0.257,
+            0.297,
+            0.341
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 7,
+              "bbox": [
+                0.08,
+                0.257,
+                0.297,
+                0.341
+              ],
+              "image_path": "images/page_0_image_7.jpg",
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 8,
+          "bbox": [
+            0.044,
+            0.347,
+            0.322,
+            0.379
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Fè planpoupranbèt yoavèkoulè wap evakye. Si gendanje pouwrete, gendanje pouyotou."
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.045,
+            0.382,
+            0.328,
+            0.458
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "❐ Konnen ki otèl ak ki motèl ki sou evakyasyon ou ki pral aksepte pran ni oumenm ni bèt ou pandan yon ijans. Rele ann avans pou rezèvasyon si w konnen ou kapab bezwen evakye. Mande se yon kapab pa aplike politik entèdiksyon bèt pandan yon ijans."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.044,
+            0.461,
+            0.329,
+            0.515
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "❐ Pifò abri Kwa-Wouj yo pa kapab aksepte bèt poutèt kesyon sante ak sekirite ansanm ak lòt kesyon toujou. Bèt sèvis ki ede moun ki andikape otorize vini nan abri Kwa-Wouj yo."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.044,
+            0.519,
+            0.33,
+            0.573
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "❐ Konnen ki zanmi, ki fanmi, ki etablisman pou lojman ak repa, ki abri pou bèt oswa veterinè ki kapab swen bèt ou yo pandan yon ijans. Pare yon lis avèk nimewo telefòn ou kapab rele."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.044,
+            0.576,
+            0.328,
+            0.61
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "❐ Menmsi bèt ou yo gend wa pi konfòtab si yo ansanm, pare kò w pou mete yo nan lojman ki separe."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 13,
+          "bbox": [
+            0.044,
+            0.614,
+            0.328,
+            0.657
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "❐ Fè bèt ou patisipe nan egzèsis evakyasyon yo pou yo abitye antre e deplase kalmeman nan bwat pou transpòte yo."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 14,
+          "bbox": [
+            0.044,
+            0.661,
+            0.33,
+            0.725
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "❐ Asire w bèt ou te pran tout vaksen li e asire chat ak chen genyen kolye nan kou yo ki kapab idantifye yo avèk presizyon e ki byen tache. Anpil abri pou bèt egzije yon prèv bèt late pran tout vaksen li yo pou redwi pwopagasyon maladi yo."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 15,
+          "bbox": [
+            0.044,
+            0.729,
+            0.326,
+            0.752
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "❐ Wè si veterinè a pa kapab mete yon mikwopis (microchip) anba po bèt ou a."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 16,
+          "bbox": [
+            0.413,
+            0.238,
+            0.587,
+            0.251
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Kisa mwenta dwe fè ?"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "image",
+          "index": 17,
+          "bbox": [
+            0.431,
+            0.259,
+            0.57,
+            0.341
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 17,
+              "bbox": [
+                0.431,
+                0.259,
+                0.57,
+                0.341
+              ],
+              "image_path": "images/page_0_image_17.jpg",
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 18,
+          "bbox": [
+            0.354,
+            0.347,
+            0.622,
+            0.37
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Òganize yontwous pòtab avèkyonrezèv pouka ijans poubèt ouyo."
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 19,
+          "bbox": [
+            0.355,
+            0.373,
+            0.641,
+            0.407
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "❐ Kenbe atik yo nan yon kote ki aksesib e ranje yo nan kontenè ki solid pou w kapab pote yo fasilman. Twous ou ta dwe genyen—"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 20,
+          "bbox": [
+            0.385,
+            0.411,
+            0.642,
+            0.444
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• Lès, arnè e/oswa bwat ki solid pou transpòte bèt yo san danje e pou asire yo pa kapab chape."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 21,
+          "bbox": [
+            0.385,
+            0.447,
+            0.642,
+            0.48
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• Manje, dlo pou bwè, bòl, bak/bwat pou chat la fè twalèt li ansnam ak yon ouv-bwat ki pa elektrik."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 22,
+          "bbox": [
+            0.385,
+            0.484,
+            0.642,
+            0.517
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• Medikaman ak kopi dosye medikal ou mete andedan yon kontenè ki pa kite dlo antre."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 23,
+          "bbox": [
+            0.385,
+            0.521,
+            0.641,
+            0.575
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• Yon twous premye swen. Foto resan oumenm avèk bèt ou (yo) sizoka yo ta pèdi. Poutèt gen anpil bèt ki sanble, sa pral ede elimine konfizyon nan idantite bèt yo."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 24,
+          "bbox": [
+            0.385,
+            0.578,
+            0.641,
+            0.632
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• Enfòmasyon konsènan orè alimantasyon, eta sante, pwoblèm konpòtman ak non enimewo veterinè w sizoka ou ta dwe plase bèt ou kay lòt moun oswa enskri nan yon etablisman lojman."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 25,
+          "bbox": [
+            0.385,
+            0.636,
+            0.63,
+            0.659
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• Kabann bèt la ak jwèt li, si yo kapab transpòte fasil."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 26,
+          "bbox": [
+            0.355,
+            0.662,
+            0.614,
+            0.685
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Konnensa pouwfè pandandezas la ap pwoche."
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 27,
+          "bbox": [
+            0.355,
+            0.688,
+            0.631,
+            0.722
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "❐ Souvan, yo emèt avètisman plizyè lè, oswa menm plizyè jou alavans. Depi ou santi dezas la ap rive, aji pou pwoteje bèt ou."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 28,
+          "bbox": [
+            0.355,
+            0.725,
+            0.632,
+            0.759
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "❐ Rele alavans pou konfime plan òagnizasyon nan abri ijans lan pou oumenm ak pou bèt ou yo."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 29,
+          "bbox": [
+            0.355,
+            0.762,
+            0.635,
+            0.795
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "❐ Asire w tout bèt yo gen kolye yo nan kou yoki byen tache e ki gen enfòmasyon idantifikasyon ki resan."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 30,
+          "bbox": [
+            0.355,
+            0.799,
+            0.632,
+            0.823
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "❐ Tcheke si rezèv nan ka dezas pou bèt ou pare pou w kapab pran yo rapidman."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 31,
+          "bbox": [
+            0.355,
+            0.826,
+            0.629,
+            0.849
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "❐ Mennenbètyoandedananpouwpabezwen chècheyosiwbezwenalerapidman."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 32,
+          "bbox": [
+            0.741,
+            0.238,
+            0.88,
+            0.251
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Apre yondezas ..."
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "image",
+          "index": 33,
+          "bbox": [
+            0.695,
+            0.259,
+            0.934,
+            0.34
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 33,
+              "bbox": [
+                0.695,
+                0.259,
+                0.934,
+                0.34
+              ],
+              "image_path": "images/page_0_image_33.jpg",
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 34,
+          "bbox": [
+            0.667,
+            0.347,
+            0.948,
+            0.401
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "❐ Konpòtman bèt yo gen dwa chanje anpil apre yon dezas, yo gen dwa tounen agresif oswa defansif, kifè okipe byennèt yo e pwoteje yo kont danje yo pou asire sekirite lòt moun ak lòt bèt."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 35,
+          "bbox": [
+            0.667,
+            0.404,
+            0.95,
+            0.438
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "❐ Siveye bèt ou yo sere e kenbe yo anba kontwòl dirèk ou poutèt baryè ak kloti yo petèt te sibi domaj."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 36,
+          "bbox": [
+            0.666,
+            0.441,
+            0.95,
+            0.475
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "❐ Bèt yo gen dwa dezoryante, espesyalman si dezas la te afkte makè odoran yo ki anjeneral pèmèt yo jwenn kay yo."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 37,
+          "bbox": [
+            0.667,
+            0.479,
+            0.948,
+            0.533
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "❐ Detekte danje ki egziste ki onivo nen oswa pat oswa sabo bèt yo, espesyalman debri, prodwi chimik ki tonbe atè ansanm ak lòt sibstans ki pa sanble yo ta danjre pou moun."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 38,
+          "bbox": [
+            0.666,
+            0.536,
+            0.942,
+            0.559
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "❐ Konsilte veterinè w si pwoblèm konpòtman yo kontinye."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 39,
+          "bbox": [
+            0.666,
+            0.579,
+            0.946,
+            0.62
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Planaksyondijans poufanmi w ta dwe entegre bèt ouyo tou— tout bèt ouyo."
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 40,
+          "bbox": [
+            0.665,
+            0.625,
+            0.942,
+            0.722
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Pou kapab jwenn enfòmasyon konsènan aksyon planifikasyon ak ijans ou ta dwe pran pou betay, chwal, zwèzo, reptil oswa pou lòt ti bèt, tankou gèbiy (yon kalite wonjè) ak amstè, tanpri ale nan "
+            },
+            {
+              "type": "hyperlink",
+              "url": "http://www.redcross.org/en/",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "RedCross.org",
+                  "styles": [
+                    "bold"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": ", Sosyete pwoteksyon bèt Ozetazini (United States Humane Society, "
+            },
+            {
+              "type": "hyperlink",
+              "url": "http://www.hsus.org/",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "www.HSUS.org",
+                  "styles": [
+                    "bold"
+                  ]
+                },
+                {
+                  "type": "text",
+                  "content": ")"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": " oswa nan "
+            },
+            {
+              "type": "hyperlink",
+              "url": "http://www.ready.gov/",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Ready.gov",
+                  "styles": [
+                    "bold"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": "."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 41,
+          "bbox": [
+            0.055,
+            0.859,
+            0.423,
+            0.875
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Kite fanmi wkonnenoupa andanje"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 42,
+          "bbox": [
+            0.053,
+            0.877,
+            0.619,
+            0.924
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Si kominote w te sibi yon dezas, enskri w sou sit Wèb Kwa-Wouj Ameriken ki rele Ameriken An sekirite e anfòm ki disponib grasa "
+            },
+            {
+              "type": "hyperlink",
+              "url": "https://disastersafe.redcross.org/",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "RedCross.org/SafeandWell",
+                  "styles": [
+                    "bold"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": " pou kite fanmi w ak fanmi w konnen kijan ou ye. Si w pa gen aksè nan Entènèt, rele "
+            },
+            {
+              "type": "text",
+              "content": "1-866-GET INFO",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " pou kapab enskri tèt ou ansanm ak fanmi w."
+            }
+          ]
+        },
+        {
+          "type": "footer",
+          "index": 43,
+          "bbox": [
+            0.044,
+            0.944,
+            0.103,
+            0.98
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "+"
+            }
+          ]
+        },
+        {
+          "type": "footer",
+          "index": 44,
+          "bbox": [
+            0.117,
+            0.947,
+            0.217,
+            0.971
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "American Red Cross"
+            }
+          ]
+        },
+        {
+          "type": "footer",
+          "index": 45,
+          "bbox": [
+            0.759,
+            0.976,
+            0.953,
+            0.987
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Dwa dotè © 2009 anfavè Kwa-Wouj Ameriken"
+            }
+          ]
+        },
+        {
+          "type": "footer",
+          "index": 46,
+          "bbox": [
+            0.277,
+            0.952,
+            0.91,
+            0.966
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Si w bezwen plis enfòmasyon sou preparasyon pou dezas ak ijans, ale nan "
+            },
+            {
+              "type": "hyperlink",
+              "url": "http://www.redcross.org/en/",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "RedCross.org"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": "."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "is_full_document": true,
+  "schema": "docvortex.middle",
+  "schema_version": "2.0"
+}

@@ -1,0 +1,934 @@
+{
+  "metadata": {
+    "file_suffix": "pdf",
+    "producer": {
+      "name": "mineru",
+      "version": "4.4.3"
+    },
+    "document": {
+      "created_at": "2017-08-29T03:39:50+01:00",
+      "modified_at": "2017-08-29T03:39:50+01:00",
+      "page_count": 1,
+      "page_count_kind": "physical"
+    }
+  },
+  "extensions": {
+    "mineru": {
+      "tier": "standard",
+      "parse_mode": "txt"
+    },
+    "docvortex_layout": {
+      "version": 1,
+      "pages": [
+        {
+          "page_idx": 0,
+          "width_pt": 604,
+          "height_pt": 1000
+        }
+      ]
+    }
+  },
+  "pages": [
+    {
+      "page_idx": 0,
+      "blocks": [
+        {
+          "type": "footer",
+          "index": 0,
+          "bbox": [
+            0.769,
+            0.983,
+            0.964,
+            0.993
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Copyright © 2009 la Croix-Rouge américaine"
+            }
+          ]
+        },
+        {
+          "type": "doc_title",
+          "index": 1,
+          "bbox": [
+            0.035,
+            0.02,
+            0.706,
+            0.045
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Préparez-vous avec la Croix-Rouge"
+            }
+          ],
+          "level": 1
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.064,
+            0.055,
+            0.936,
+            0.07
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Liste de vérification de la sécurité pour les animaux domestiques en cas de catastrophe",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 3,
+          "bbox": [
+            0.034,
+            0.092,
+            0.236,
+            0.103
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Nos animaux domestiques"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.033,
+            0.102,
+            0.322,
+            0.205
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "enrichissent nos vies de plusieurs de manières. En retour, ils comptent sur nous pour leur sécurité et leur bienêtre. La meilleure façon d'assurer la sécurité de votre famille est d'être prêt avec un plan de catastrophe. Si vous êtes propriétaire d'un animal de compagnie, ce plan parle de vos animaux domestiques. Être prêt peut contribuer à sauver des vies.",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.349,
+            0.089,
+            0.949,
+            0.179
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Apprendre les premiers soins pour vos animaux de compagnie",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " Les chiens et les chats sont plus que des animaux de compagnie — ils font partie de la famille. Et tout comme un autre membre de la famille, les animaux domestiques méritent d'être soignés et protégés. C'est pourquoi, la Croix-Rouge américaine a développé les premiers soins pour chiens et les premiers soins pour chats, des guides complets pour aider à garder les animaux de compagnie en bonne santé et en sécurité. Des responsabilités de base, comme stériliser/châtrer et donner des médicaments, à la gestion des urgences cardiaque et à la préparation aux catastrophes, ces guides offrent des informations sur lesquelles les propriétaires d'animaux de compagnie peuvent compter."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.349,
+            0.185,
+            0.948,
+            0.207
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Contactez votre organisation locale pour acheter les guides et les kits de premiers soins ou connectez-vous à la boutique de la Croix-Rouge pour voir tous les produits disponibles."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 7,
+          "bbox": [
+            0.039,
+            0.234,
+            0.325,
+            0.248
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Comment puis-je me préparer ?"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "image",
+          "index": 8,
+          "bbox": [
+            0.071,
+            0.254,
+            0.293,
+            0.338
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 8,
+              "bbox": [
+                0.071,
+                0.254,
+                0.293,
+                0.338
+              ],
+              "image_path": "images/page_0_image_8.jpg",
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 9,
+          "bbox": [
+            0.033,
+            0.345,
+            0.299,
+            0.393
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Prévoyez d'emporter vos animaux domestiques avec vous lors d'une évacuation. Si ce n'est pas prudent pour vous de rester, cela n'est pas prudent pour eux non plus."
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.034,
+            0.396,
+            0.328,
+            0.487
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "❐ Connaissez les hôtels et les motels le long de votre itinéraire d'évacuation qui vous accepteront vous et votre animal domestique en cas d'urgence. Appelez à l'avance pour réserver, si vous savez que vous devrez peut-être évacuer. Demandez si les politiques contre les animaux domestiques peuvent être levées en cas d'urgence."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.033,
+            0.49,
+            0.329,
+            0.562
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "❐ La plupart des abris de la Croix-Rouge ne peuvent pas accepter les animaux de compagnie en raison de considérations sécuritaires et sanitaires. Les animaux d'aide qui accompagnent les personnes handicapées sont autorisés dans les abris de la Croix-Rouge."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.034,
+            0.565,
+            0.324,
+            0.617
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "❐ Sachez quel(le)s amis, personnes de la famille, pensions, refuges pour animaux ou vétérinaires peuvent s'occuper de vos animaux en cas d'urgence. Préparez une liste avec des numéros de téléphone."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 13,
+          "bbox": [
+            0.034,
+            0.619,
+            0.303,
+            0.651
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "❐ Bien que vos animaux peuvent se sentir plus à l'aise ensemble, soyez prêt à les héberger séparément."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 14,
+          "bbox": [
+            0.033,
+            0.654,
+            0.317,
+            0.695
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "❐ Inscrivez vos animaux de compagnie aux exercices d'évacuation afin qu'ils s'habituent à entrer et voyager calmement dans des paniers."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 15,
+          "bbox": [
+            0.033,
+            0.698,
+            0.327,
+            0.78
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "❐ Assurez-vous que les vaccins de vos animaux domestiques sont à jour et que tous les chiens et chats portent des colliers, solidement fixés, ayant des données d'identification mises à jour. De nombreux refuges pour animaux de compagnie exigent une preuve de vaccinations récentes pour réduire la propagation des maladies."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 16,
+          "bbox": [
+            0.033,
+            0.783,
+            0.324,
+            0.814
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "❐ Pensez à ce que votre animal de compagnie se fasse installer une « puce intégrée » par votre vétérinaire."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 17,
+          "bbox": [
+            0.417,
+            0.234,
+            0.584,
+            0.248
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Que dois-je faire ?"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "image",
+          "index": 18,
+          "bbox": [
+            0.429,
+            0.256,
+            0.571,
+            0.338
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 18,
+              "bbox": [
+                0.429,
+                0.256,
+                0.571,
+                0.338
+              ],
+              "image_path": "images/page_0_image_18.jpg",
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 19,
+          "bbox": [
+            0.351,
+            0.345,
+            0.625,
+            0.375
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Réunissez un kit portable avec des objets d'urgence pour vos animaux de compagnie."
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 20,
+          "bbox": [
+            0.352,
+            0.376,
+            0.642,
+            0.414
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "❐ Gardez les objets dans un endroit accessible et stockez-les dans des conteneurs résistants afin qu'ils puissent être transportés facilement. Votre kit doit comprendre :"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 21,
+          "bbox": [
+            0.382,
+            0.415,
+            0.642,
+            0.453
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• Laisses solides, harnais et/ou paniers pour transporter vos animaux domestiques en sécurité et faire en sorte qu'ils ne puissent s'échapper."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 22,
+          "bbox": [
+            0.383,
+            0.454,
+            0.641,
+            0.482
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• Nourriture, eau potable, bols, litières/paniers pour chats et un ouvreboîte manuel."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 23,
+          "bbox": [
+            0.382,
+            0.483,
+            0.639,
+            0.503
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• Médicaments et copies des dossiers médicaux stockés dans un conteneur étanche."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 24,
+          "bbox": [
+            0.383,
+            0.505,
+            0.532,
+            0.515
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• Kit de premiers soins."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 25,
+          "bbox": [
+            0.382,
+            0.517,
+            0.641,
+            0.572
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• Photos récentes de vous avec vos animaux de compagnie, au cas où ils se perdraient. Étant donné que de nombreux animaux se ressemblent, cela contribuera à éliminer les erreurs et les confusions d'identité."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 26,
+          "bbox": [
+            0.382,
+            0.573,
+            0.641,
+            0.629
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• Informations sur les horaires d'alimentation, les conditions médicales, les problèmes de comportement, et le nom et le numéro de votre vétérinaire dans le cas où vous auriez à nourrir ou loger votre animal de compagnie."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 27,
+          "bbox": [
+            0.383,
+            0.63,
+            0.635,
+            0.65
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• Lits et jouets de votre animal de compagnie, s'ils sont facilement transportables."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 28,
+          "bbox": [
+            0.352,
+            0.659,
+            0.611,
+            0.68
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Sachez quoi faire dans le cas où une catastrophe approche."
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 29,
+          "bbox": [
+            0.352,
+            0.682,
+            0.64,
+            0.72
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "❐ Souvent, des alertes sont émies des heures, voire des jours, à l'avance. À la première indication de catastrophes, agissez afin de protéger votre animal de compagnie."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 30,
+          "bbox": [
+            0.352,
+            0.721,
+            0.636,
+            0.75
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "❐ Appelez à l'avance pour confirmer les arrangements d'abris d'urgence pour vous et vos animaux de compagnie."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 31,
+          "bbox": [
+            0.352,
+            0.751,
+            0.641,
+            0.788
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "❐ Veillez à ce que tous les animaux de compagnie portent des colliers, solidement fixés, avec des données d'identification mises à jour."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 32,
+          "bbox": [
+            0.352,
+            0.789,
+            0.644,
+            0.818
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "❐ Vérifiez que les objets d'urgence de votre animal de compagnie sont prêts à emporter à tout moment."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 33,
+          "bbox": [
+            0.352,
+            0.819,
+            0.61,
+            0.858
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "❐ Laissez les animaux de compagnie à l'intérieur, ainsi vous n'aurez pas à les chercher si vous avez besoin de partir rapidementà tout moment."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 34,
+          "bbox": [
+            0.708,
+            0.234,
+            0.927,
+            0.248
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Après une catastrophe..."
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "image",
+          "index": 35,
+          "bbox": [
+            0.699,
+            0.255,
+            0.944,
+            0.338
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 35,
+              "bbox": [
+                0.699,
+                0.255,
+                0.944,
+                0.338
+              ],
+              "image_path": "images/page_0_image_35.jpg",
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 36,
+          "bbox": [
+            0.669,
+            0.345,
+            0.955,
+            0.417
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "❐ Le comportement des animaux de compagnie peut changer de façon spectaculaire après une catastrophe, devenant agressif ou défensif, soyez donc attentif à leur bien-être et protégez-les contre les dangers pour assurer la sécurité des autres personnes et des animaux."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 37,
+          "bbox": [
+            0.67,
+            0.419,
+            0.964,
+            0.451
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "❐ Surveillez vos animaux de près et gardez-les sous votre contrôle direct car les clôtures et les barrières ont pu être endommagées."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 38,
+          "bbox": [
+            0.67,
+            0.454,
+            0.958,
+            0.506
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "❐ Les animaux domestiques peuvent être désorientés, surtout si la catastrophe a affecté les marques olfactives qui leur permettent normalement de retrouver leur maison."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 39,
+          "bbox": [
+            0.67,
+            0.508,
+            0.964,
+            0.57
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "❐ Soyez conscient des dangers pour le nez et les pattes ou les sabots, notamment les débris, les produits chimiques répandus, les engrais et d'autres substances qui ne semblent pas être dangereuses pour les humains."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 40,
+          "bbox": [
+            0.67,
+            0.573,
+            0.939,
+            0.595
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "❐ Consultez votre vétérinaire si des problèmes de comportement persistent."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 41,
+          "bbox": [
+            0.669,
+            0.605,
+            0.942,
+            0.675
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Les plans d'action d'urgence pour votre famille doivent inclure vos animaux — tous vos animaux."
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 42,
+          "bbox": [
+            0.669,
+            0.678,
+            0.952,
+            0.761
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Pour de plus amples informations sur la planification des catastrophes et les mesures d'urgence à prendre pour le bétail, les chevaux, les oiseaux, les reptiles ou d'autres petits animaux, tels que les hamsters ou les gerbilles, veuillez visiter "
+            },
+            {
+              "type": "hyperlink",
+              "url": "http://www.redcross.org/en/",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "RedCross.org",
+                  "styles": [
+                    "bold"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": " la Humane Society des États-Unis ("
+            },
+            {
+              "type": "hyperlink",
+              "url": "http://www.hsus.org/",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "www.HSUS.org",
+                  "styles": [
+                    "bold"
+                  ]
+                },
+                {
+                  "type": "text",
+                  "content": ")"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": " ou "
+            },
+            {
+              "type": "hyperlink",
+              "url": "http://www.ready.gov/",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Ready.gov",
+                  "styles": [
+                    "bold"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": "."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 43,
+          "bbox": [
+            0.042,
+            0.867,
+            0.632,
+            0.931
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Faites savoir à votre famille que vous êtes en sécurité",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " Si votre communauté est confrontée à une catastrophe, enregistrez-vous sur le site Internet de la Croix-Rouge américaine Sain et en bonne santé, accessible à l'adresse "
+            },
+            {
+              "type": "hyperlink",
+              "url": "https://disastersafe.redcross.org/",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "RedCross.org/SafeandWell",
+                  "styles": [
+                    "bold"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": " pour faire savoir à votre famille et à vos amis que vous vous portez bien. Si vous n'avez pas accès à Internet, appelez le "
+            },
+            {
+              "type": "text",
+              "content": "1-866-GET-INFO",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " pour vous inscrire, vous et votre famille."
+            }
+          ]
+        },
+        {
+          "type": "footer",
+          "index": 44,
+          "bbox": [
+            0.036,
+            0.951,
+            0.097,
+            0.986
+          ],
+          "content": []
+        },
+        {
+          "type": "footer",
+          "index": 45,
+          "bbox": [
+            0.11,
+            0.953,
+            0.213,
+            0.977
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "American Red Cross"
+            }
+          ]
+        },
+        {
+          "type": "footer",
+          "index": 46,
+          "bbox": [
+            0.333,
+            0.952,
+            0.86,
+            0.977
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Pour de plus amples renseignements sur la prévention des catastrophes et des situations d'urgence, visitez "
+            },
+            {
+              "type": "hyperlink",
+              "url": "http://www.redcross.org/en/",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "RedCross.org."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "is_full_document": true,
+  "schema": "docvortex.middle",
+  "schema_version": "2.0"
+}

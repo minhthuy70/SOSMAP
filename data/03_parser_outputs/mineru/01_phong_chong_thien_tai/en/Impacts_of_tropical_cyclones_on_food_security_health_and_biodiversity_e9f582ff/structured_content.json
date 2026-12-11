@@ -1,0 +1,872 @@
+{
+  "pages": [
+    {
+      "page_idx": 0,
+      "blocks": [
+        {
+          "type": "header",
+          "bbox": [
+            0.101,
+            0.034,
+            0.183,
+            0.048
+          ],
+          "content": "Perspectives"
+        },
+        {
+          "type": "doc_title",
+          "bbox": [
+            0.091,
+            0.086,
+            0.876,
+            0.11
+          ],
+          "level": 1,
+          "content": "Impacts of tropical cyclones on food security, health and biodiversity"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.089,
+            0.112,
+            0.852,
+            0.145
+          ],
+          "content": "Andrea Monica D Ortiz,<sup>a</sup> Paul L C Chua,<sup>b</sup> Dante Salvador Jr,<sup>c</sup> Cecilie Dyngeland,<sup>d</sup> Jose Dante G Albao Jr<sup>e</sup> & Rene A Abesamis<sup>f</sup>"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.089,
+            0.169,
+            0.353,
+            0.375
+          ],
+          "content": "Food security, human health and wellbeing largely depend on biodiversity. Biodiversity supports agriculture through ecosystem services such as pollination and water purification, and provides access to natural medicines, which are the primary source of health care for 4 billion people worldwide.<sup>1</sup> However, climate stressors exert significant pressure on terrestrial and marine ecosystems.<sup>1,2</sup> Climate change causes increases to temperature and changes to precipitation patterns. Importantly, it will also cause changes to the frequency and intensity of extreme events globally.<sup>3</sup>"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.089,
+            0.375,
+            0.353,
+            0.634
+          ],
+          "content": "Tropical cyclones, also known as typhoons or hurricanes,<sup>4</sup> are among the most destructive natural hazards that threaten the nexus of food–health–biodiversity. Between 1998 and 2017, tropical cyclones killed 233 000 people and affected an estimated 726 million people worldwide.<sup>3</sup> While recent analyses show that between 1990 and 2020 the annual number of tropical cyclones has declined, losses and damages have significantly increased, likely due to population growth and higher value of coastal assets.5 Because of climate change, tropical cyclones are projected to become more powerful, with storm surges causing higher levels of inundation because of sea-level rise, as well as higher rates of associated precipitation (Box 1).<sup>6</sup>"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.09,
+            0.634,
+            0.354,
+            0.8
+          ],
+          "content": "Tropical cyclones occur in areas where large concentrations of people and infrastructure exist – as well as poverty and inequalities that contribute to countries’ vulnerability to climate risks. As biodiversity is highest around the tropics,<sup>2</sup> tropical cyclones and their associated hazards affect not only people and assets, but also species and ecosystems that support livelihoods, services and products for billions of people. Hence, weather extremes such as tropical cyclones have"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.367,
+            0.169,
+            0.63,
+            0.21
+          ],
+          "continues_prev": true,
+          "content": "important short- and long-term impacts on food security, health and nutrition, and biodiversity."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.367,
+            0.21,
+            0.631,
+            0.349
+          ],
+          "content": "However, much remains to be understood about the range of ecological impacts of tropical cyclones; researchers and policy-makers need to give more importance to the role of biodiversity in food systems, health and nutrition.<sup>7,8</sup> Here, we discuss how tropical cyclones affect the food–biodiversity–health nexus and highlight future research and policy opportunities."
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.369,
+            0.365,
+            0.495,
+            0.382
+          ],
+          "level": 2,
+          "content": "Food security"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.367,
+            0.387,
+            0.631,
+            0.566
+          ],
+          "content": "Because tropical cyclones destroy crops, cropland and terrestrial and marine ecosystems, food security is strained in their immediate aftermath. Many rural, coastal and indigenous communities depend on the access to wild and traditional foods rich in vitamins and minerals provided by tropical forests and coral reefs. Defoliated tree canopies, increased wood debris and decimated coral caused by tropical cyclones therefore affect food security, especially for poor households with fewer income-generating activities.<sup>9–11</sup>"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.367,
+            0.565,
+            0.631,
+            0.702
+          ],
+          "content": "In the long-term, the destruction of roads, agricultural infrastructure, grazing lands and assets can reduce production capacity, including livestock farming and farm-to-market connectivity. This impact can decrease the food supply and disrupt the supply chain. Furthermore, climate-related disasters are known contributors to civil tensions, forced migration and even conflict.<sup>12</sup>"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.367,
+            0.702,
+            0.631,
+            0.8
+          ],
+          "content": "Agricultural land can also become infertile over extended periods of time due to vegetation loss and coastal erosion caused by storm surges, violent winds and saltwater intrusion. Affected tropical forests will also alter the habitat of species that support agriculture and"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.644,
+            0.169,
+            0.909,
+            0.254
+          ],
+          "continues_prev": true,
+          "content": "provide less income from forestry activities.<sup>8,13</sup> Coastal land use and land cover (such as coastal vegetation, built areas and other man-made infrastructure) can modulate or amplify the extent of devastation caused by tropical cyclones.<sup>14</sup>"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.646,
+            0.268,
+            0.849,
+            0.286
+          ],
+          "level": 2,
+          "content": "Health and well-being"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.645,
+            0.292,
+            0.909,
+            0.443
+          ],
+          "content": "Tropical cyclones threaten the health and well-being of exposed and vulnerable populations. For example, flash floods and storm surges can cause drowning and physical trauma, including from hazardous materials and exposed electrical wiring. Furthermore, floodwater and contaminated water supplies increase the likelihood of acquiring water- and vector-borne infectious diseases."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.645,
+            0.442,
+            0.909,
+            0.608
+          ],
+          "content": "The indirect health impacts include disruptions to health systems and services by damaging basic infrastructure, food and water supplies, and safe shelter. These losses and damages can exacerbate strained health systems. For example, tropical cyclones that occurred concurrently with the coronavirus disease 2019 (COVID-19) pandemic resulted in a surge in COVID-19 cases and increased reports of poor mental health in the Philippines.<sup>15</sup>"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.646,
+            0.612,
+            0.845,
+            0.628
+          ],
+          "level": 2,
+          "content": "Nutrition and ecosystems"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.645,
+            0.633,
+            0.909,
+            0.743
+          ],
+          "content": "Tropical cyclones affect nutrition – a key component of health – because of the devastating effect such storms can have on food security. For example, pregnant mothers and their young children had poor nutritional and relative weight status several years after cyclone Aila in India in 2009.<sup>16</sup>"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.645,
+            0.743,
+            0.909,
+            0.799
+          ],
+          "content": "Tropical cyclones also affect another important, albeit less visible, aspect of nutrition, which is micronutrient adequacy. Around 2 billion people worldwide have"
+        },
+        {
+          "type": "page_footnote",
+          "bbox": [
+            0.089,
+            0.829,
+            0.72,
+            0.843
+          ],
+          "content": "a Instituto de Ecología y Biodiversidad, Universidad de Concepción, Victoria 631, Barrio Universitario, Concepción 4070374, Chile."
+        },
+        {
+          "type": "page_footnote",
+          "bbox": [
+            0.09,
+            0.841,
+            0.447,
+            0.855
+          ],
+          "content": "b Department of Global Health Policy, University of Tokyo, Tokyo, Japan."
+        },
+        {
+          "type": "page_footnote",
+          "bbox": [
+            0.09,
+            0.854,
+            0.498,
+            0.867
+          ],
+          "content": "c Institute of Social and Preventive Medicine, University of Bern, Bern, Switzerland."
+        },
+        {
+          "type": "page_footnote",
+          "bbox": [
+            0.089,
+            0.867,
+            0.599,
+            0.88
+          ],
+          "content": "d Department of Agricultural Sciences, Inland Norway University of Applied Sciences, Blæstad, Norway."
+        },
+        {
+          "type": "page_footnote",
+          "bbox": [
+            0.089,
+            0.878,
+            0.508,
+            0.893
+          ],
+          "content": "e Philippine Reef and Rainforest Conservation Foundation Inc., Cauayan, Philippines."
+        },
+        {
+          "type": "footer",
+          "bbox": [
+            0.466,
+            0.946,
+            0.908,
+            0.961
+          ],
+          "content": "Bull World Health Organ 2023;101:152–154 | doi: http://dx.doi.org/10.2471/BLT.22.288838"
+        },
+        {
+          "type": "page_footnote",
+          "bbox": [
+            0.089,
+            0.89,
+            0.666,
+            0.905
+          ],
+          "content": "f Silliman University-Angelo King Center for Research and Environmental Management, Dumaguete City, Philippines."
+        },
+        {
+          "type": "page_footnote",
+          "bbox": [
+            0.09,
+            0.903,
+            0.456,
+            0.917
+          ],
+          "content": "Correspondence to Andrea Monica D Ortiz (email: amdortiz@gmail.com)."
+        },
+        {
+          "type": "page_footnote",
+          "bbox": [
+            0.089,
+            0.916,
+            0.741,
+            0.93
+          ],
+          "content": "(Submitted: 30 June 2022 – Revised version received: 24 October 2022 – Accepted: 1 November 2022 – Published online: 1 December 2022 )"
+        },
+        {
+          "type": "page_number",
+          "bbox": [
+            0.093,
+            0.947,
+            0.119,
+            0.96
+          ],
+          "content": "152"
+        }
+      ]
+    },
+    {
+      "page_idx": 1,
+      "blocks": [
+        {
+          "type": "page_number",
+          "bbox": [
+            0.882,
+            0.948,
+            0.907,
+            0.96
+          ],
+          "content": "153"
+        },
+        {
+          "type": "header",
+          "bbox": [
+            0.092,
+            0.049,
+            0.251,
+            0.062
+          ],
+          "content": "Andrea Monica D Ortiz et al."
+        },
+        {
+          "type": "header",
+          "bbox": [
+            0.816,
+            0.034,
+            0.897,
+            0.047
+          ],
+          "content": "Perspectives"
+        },
+        {
+          "type": "header",
+          "bbox": [
+            0.516,
+            0.047,
+            0.898,
+            0.062
+          ],
+          "content": "Impacts of tropical cyclones on food security, health and biodiversity"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.102,
+            0.088,
+            0.244,
+            0.103
+          ],
+          "level": 2,
+          "content": "Box 1. Tropical cyclones"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.1,
+            0.109,
+            0.622,
+            0.159
+          ],
+          "content": "Tropical cyclones, also known as hurricanes or typhoons, are rapid rotating storms that develop over tropical oceans. They are called hurricanes when they occur in the Atlantic Ocean and the eastern north Pacific Ocean, typhoons in the western Pacific Ocean, or cyclones in the Bay of Bengal and Arabian Sea.<sup>4</sup>"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.1,
+            0.159,
+            0.622,
+            0.221
+          ],
+          "content": "Every year, about 45 tropical cyclones form worldwide.<sup>4</sup> These storms bring violent winds (exceeding 119 km/h), torrential rain, high waves and, in some cases, destructive storm surges and coastal flooding. While their powerful winds can cause massive losses and damages, the greatest damage to life and property is from events such as storm surges, flooding, landslides and tornadoes.<sup>3</sup>"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.1,
+            0.222,
+            0.622,
+            0.273
+          ],
+          "content": "Research indicates that climate change will increase the global tropical cyclone risk because of the likely increase in the proportion of intense tropical cyclones. Most studies project a decrease in the global frequency of tropical cyclones with warming, although with a large range of uncertainty that includes the potential for increases. <sup>6</sup>"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.09,
+            0.292,
+            0.353,
+            0.553
+          ],
+          "content": "micronutrient deficiency, and this hidden problem has lifelong consequences on health.<sup>5</sup> Tropical ecosystems providing nutritious food are the most susceptible to the combined effects of tropical cyclones, climate and land use change. Changes to the frequency and magnitude of tropical cyclones, in combination with other human disturbances, are leading to unprecedented negative ecological consequences for tropical forests and coral reefs, which in turn negatively affect human nutrition.<sup>2</sup> Micronutrient-rich tropical reef fish contribute significantly to nutrition and dietary quality where there is high consumption;<sup>17</sup> therefore, the destruction of coral reefs by tropical cyclones can have serious consequences for coastal communities."
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.091,
+            0.569,
+            0.245,
+            0.587
+          ],
+          "level": 2,
+          "content": "The way forward"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.091,
+            0.592,
+            0.166,
+            0.606
+          ],
+          "level": 2,
+          "content": "Research"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.089,
+            0.613,
+            0.354,
+            0.929
+          ],
+          "content": "Considerable evidence exists that tropical cyclones affect the nexus of food– biodiversity–health. We hypothesize that the changes in tropical cyclone activity will increase these events’ negative impacts on tropical ecosystems, which are already seriously threatened by the combined impacts of human activities, land use change and climate change. Projected changes in tropical cyclones intensity will in turn have impacts on dietary diversity, an important indicator of the connections between food security, nutritional status and biodiversity.<sup>10</sup> To help policy-makers develop evidence-based strategies to protect biodiversity, food security and health, quantifying the complex interactions and causal links of how tropical cyclones affect this nexus is needed in research. Modelling approaches can be used to link data on biodiversity (such as forest cover, coral reef extent, species richness"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.367,
+            0.292,
+            0.631,
+            0.417
+          ],
+          "continues_prev": true,
+          "content": "and species abundance), tropical storm activity and health outcomes, to develop scenario-based projections of dietary diversity. However, while many factors of this complex nexus are known, more research and interdisciplinary collaborations are needed to identify the roles and impacts of socioeconomic and policy factors, such as trade and land use.<sup>7</sup>"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.369,
+            0.428,
+            0.433,
+            0.442
+          ],
+          "level": 2,
+          "content": "Policies"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.367,
+            0.449,
+            0.631,
+            0.859
+          ],
+          "content": "In the policy domain, greater coordination across the major frameworks on biodiversity, climate change and disasters can aid in the development of cross-cutting programmes between national governments. For instance, the Sendai Framework for Disaster Risk Reduction<sup>18</sup> outlines four priority actions: (i) understanding disaster risk; (ii) strengthening governance; (iii) investing for resilience; and (iv) enhancing preparedness and recovery. These actions complement the United Nations Convention on Biological Diversity Post-2020 Global Biodiversity Framework,<sup>19</sup> which outlines three domains of specific action targets for 2030: (i) reducing threats to biodiversity; (ii) sustainable use and benefit sharing; and (iii) using tools and solutions for implementation and mainstreaming. Giving prominence to the role of ecosystems and sustainable agricultural landscapes across these conventions, including for climate change, is needed to address the food–health–biodiversity nexus.<sup>8</sup> Science-based targets for sustainable and healthy diets, and integrated approaches such as planetary health and One Health may be useful in this regard."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.367,
+            0.859,
+            0.631,
+            0.929
+          ],
+          "content": "Biodiversity, which is essential to human well-being, is threatened by tropical cyclones; at the same time, meeting the sustainable development goals is impossible without the protec-"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.644,
+            0.08,
+            0.909,
+            0.286
+          ],
+          "continues_prev": true,
+          "content": "tion of biodiversity. Therefore, continued and enhanced support for programmes and policies for biodiversity protection, alongside robust food and health systems, is needed to increase the resilience of local people and nature in future scenarios of climate change and variability. These initiatives include local management actions, including ecological approaches to landscapes and agricultural production, to protect rural and indigenous communities’ access to forests and fisheries for wild and traditional foods, ecological functioning and biodiversity.<sup>7,8,10,17</sup>"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.645,
+            0.285,
+            0.909,
+            0.409
+          ],
+          "content": "The impacts of tropical cyclones on health and well-being depend on people’s exposure, their vulnerability and their characteristics. Factors such as governance, building design, early warning systems and disaster risk reduction and management plans are critical in mitigating the impacts resulting from a tropical cyclone.<sup>3</sup>"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.645,
+            0.409,
+            0.909,
+            0.655
+          ],
+          "content": "In addition, tropical cyclones cause many intangible social impacts. The destruction from tropical cyclones can affect cultural ecosystem services (that is, the non-material benefits people gain from ecosystems, such as spiritual enrichment, recreation and aesthetic experiences), people’s cultures and identities, and their relationships that are intertwined with nature. For instance, while the destruction of cropland can be measured, the loss of a sacred tree and other intangible losses caused by tropical cyclones cannot, and these may have profound impacts on people.<sup>20</sup> Greater efforts are needed to understand and address intangible, social and personal losses in post-tropical cyclone recovery."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.645,
+            0.655,
+            0.909,
+            0.765
+          ],
+          "content": "More intense tropical cyclone activity increases the risks of significant losses and damages to the nexus of food security, health and biodiversity. Greater synergy in both research and policy frameworks is needed to protect biodiversity and its contributions to people’s food security, health and well-being. ■"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.646,
+            0.776,
+            0.77,
+            0.791
+          ],
+          "level": 2,
+          "content": "Acknowledgements"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.645,
+            0.79,
+            0.909,
+            0.861
+          ],
+          "content": "The authors thank the Philippine Reef and Rainforest Conservation Foundation and Karen Mejos. Andrea Monica Ortiz is also affiliated with the Manila Observatory, Philippines."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.645,
+            0.872,
+            0.908,
+            0.901
+          ],
+          "content": "**Funding:** Andrea Monica Ortiz is funded by Grant ANID/BASAL FB210006."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.646,
+            0.913,
+            0.869,
+            0.929
+          ],
+          "content": "**Competing interests:** None declared."
+        },
+        {
+          "type": "footer",
+          "bbox": [
+            0.091,
+            0.946,
+            0.53,
+            0.961
+          ],
+          "content": "Bull World Health Organ 2023;101:152–154| doi: http://dx.doi.org/10.2471/BLT.22.288838"
+        }
+      ]
+    },
+    {
+      "page_idx": 2,
+      "blocks": [
+        {
+          "type": "header",
+          "bbox": [
+            0.099,
+            0.034,
+            0.482,
+            0.064
+          ],
+          "content": "Perspectives Impacts of tropical cyclones on food security, health and biodiversity"
+        },
+        {
+          "type": "header",
+          "bbox": [
+            0.748,
+            0.049,
+            0.906,
+            0.062
+          ],
+          "content": "Andrea Monica D Ortiz et al."
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.093,
+            0.086,
+            0.172,
+            0.1
+          ],
+          "level": 2,
+          "content": "References"
+        },
+        {
+          "type": "ref_text",
+          "bbox": [
+            0.093,
+            0.104,
+            0.479,
+            0.159
+          ],
+          "content": "1. Global assessment report on biodiversity and ecosystem services of the Intergovernmental Science-Policy Platform on Biodiversity and Ecosystem Services. Paris: Intergovernmental Science-Policy Platform on Biodiversity and Ecosystem Services; 2019. Available from: [https://zenodo.org/record/3553579#.Y35LsuzMKLo](https://zenodo.org/record/3553579#.Y35LsuzMKLo) [cited 2022 Oct 24]."
+        },
+        {
+          "type": "ref_text",
+          "bbox": [
+            0.093,
+            0.16,
+            0.472,
+            0.215
+          ],
+          "content": "2. França FM, Benkwitt CE, Peralta G, Robinson JPW, Graham NAJ, Tylianakis JM, et al. Climatic and local stressor interactions threaten tropical forests and coral reefs. Philos Trans R Soc Lond B Biol Sci. 2020 Mar 16;375(1794):20190116. doi: [http://dx.doi.org/10.1098/rstb.2019.0116](http://dx.doi.org/10.1098/rstb.2019.0116)PMID: [31983328](http://www.ncbi.nlm.nih.gov/pubmed/31983328)"
+        },
+        {
+          "type": "ref_text",
+          "bbox": [
+            0.093,
+            0.217,
+            0.486,
+            0.239
+          ],
+          "content": "3. Tropical cyclones. Geneva: World Health Organization; 2022. Available from: [https://www.who.int/health-topics/tropical-cyclones](https://www.who.int/health-topics/tropical-cyclones) [cited 2022 Jun 27]."
+        },
+        {
+          "type": "ref_text",
+          "bbox": [
+            0.093,
+            0.24,
+            0.49,
+            0.272
+          ],
+          "content": "4. Tropical cyclones. Geneva: World Meteorological Organization; 2022. Available from: [https://public.wmo.int/en/our-mandate/focus-areas/natural-hazards-and-disaster-risk-reduction/tropical-cyclones](https://public.wmo.int/en/our-mandate/focus-areas/natural-hazards-and-disaster-risk-reduction/tropical-cyclones) [cited 2022 Jun 27]."
+        },
+        {
+          "type": "ref_text",
+          "bbox": [
+            0.093,
+            0.274,
+            0.473,
+            0.306
+          ],
+          "content": "5. Klotzbach PJ, Wood KM, Schreck CJ 3rd, Bowen SG, Patricola CM, Bell MM Trends in global tropical cyclone activity: 1990–2021. Geophys Res Lett. 2022;49(6):1–11. doi: [http://dx.doi.org/10.1029/2021GL095774](http://dx.doi.org/10.1029/2021GL095774)"
+        },
+        {
+          "type": "ref_text",
+          "bbox": [
+            0.093,
+            0.307,
+            0.485,
+            0.362
+          ],
+          "content": "6. Collins M, Sutherland M, Bouwer L, Cheong SM, Frölicher T, Jacot Des Combes H, et al. Chapter 6: Extremes, abrupt changes and managing risks. In: Special report on the ocean and cryosphere in a changing climate. Geneva: Intergovernmental Panel on Climate Change; 2019. Available from: [https://www.ipcc.ch/srocc/](https://www.ipcc.ch/srocc/) [cited 2022 Nov 25]."
+        },
+        {
+          "type": "ref_text",
+          "bbox": [
+            0.093,
+            0.363,
+            0.479,
+            0.407
+          ],
+          "content": "7. Ortiz AMD, Outhwaite CL, Dalin C, Newbold T. A review of the interactions between biodiversity, agriculture, climate change, and international trade: research and policy priorities. One Earth. 2021;4(1):88–101. doi: [http://dx.doi.org/10.1016/j.oneear.2020.12.008](http://dx.doi.org/10.1016/j.oneear.2020.12.008)"
+        },
+        {
+          "type": "ref_text",
+          "bbox": [
+            0.093,
+            0.408,
+            0.486,
+            0.453
+          ],
+          "content": "8. Hall CM, Rasmussen LV, Powell B, Dyngeland C, Jung S, Olesen RS. Deforestation reduces fruit and vegetable consumption in rural Tanzania. Proc Natl Acad Sci USA. 2022 Mar 8;119(10):e2112063119. doi: [http://dx.doi.org/10.1073/pnas.2112063119](http://dx.doi.org/10.1073/pnas.2112063119) PMID: [35238660](http://www.ncbi.nlm.nih.gov/pubmed/35238660)"
+        },
+        {
+          "type": "ref_text",
+          "bbox": [
+            0.093,
+            0.454,
+            0.484,
+            0.497
+          ],
+          "content": "9. Ickowitz A, Rowland D, Powell B, Salim MA, Sunderland T. Forests, trees, and micronutrient-rich food consumption in Indonesia. PLoS One. 2016 May 17;11(5):e0154139. doi: [http://dx.doi.org/10.1371/journal.pone.0154139](http://dx.doi.org/10.1371/journal.pone.0154139)PMID: [27186884](http://www.ncbi.nlm.nih.gov/pubmed/27186884)"
+        },
+        {
+          "type": "ref_text",
+          "bbox": [
+            0.094,
+            0.499,
+            0.467,
+            0.542
+          ],
+          "content": "10. Alva S, Johnson K, Jacob A, D’Agnes H, Mantovani R, Evans T. Marine protected areas and children’s dietary diversity in the Philippines. Popul Environ. 2016;37(3):341–61. doi: [http://dx.doi.org/10.1007/s11111-015-0240-9](http://dx.doi.org/10.1007/s11111-015-0240-9) PMID: [26924869](http://www.ncbi.nlm.nih.gov/pubmed/26924869)"
+        },
+        {
+          "type": "ref_text",
+          "bbox": [
+            0.51,
+            0.103,
+            0.885,
+            0.159
+          ],
+          "content": "11. Johnson KB, Jacob A, Brown ME. Forest cover associated with improved child health and nutrition: evidence from the Malawi Demographic and Health Survey and satellite data. Glob Health Sci Pract. 2013 Aug 14;1(2):237–48. doi: [http://dx.doi.org/10.9745/GHSP-D-13-00055](http://dx.doi.org/10.9745/GHSP-D-13-00055) PMID: [25276536](http://www.ncbi.nlm.nih.gov/pubmed/25276536)"
+        },
+        {
+          "type": "ref_text",
+          "bbox": [
+            0.51,
+            0.16,
+            0.897,
+            0.193
+          ],
+          "content": "12. The impact of disasters and crises on agriculture and food security. Rome: Food and Agriculture Organization; 2021. Available from: [https://www.fao.org/3/cb3673en/cb3673en.pdf](https://www.fao.org/3/cb3673en/cb3673en.pdf) [23 Nov 2022]"
+        },
+        {
+          "type": "ref_text",
+          "bbox": [
+            0.51,
+            0.194,
+            0.906,
+            0.238
+          ],
+          "content": "13. Baudron F, Tomscha SA, Powell B, Groot JCJ, Gergel SE, Sunderland T. Testing the various pathways linking forest cover to dietary diversity in tropical landscapes. Front Sustain Food Syst. 2019;3:(97):1–13. doi: [http://dx.doi.org/10.3389/fsufs.2019.00097](http://dx.doi.org/10.3389/fsufs.2019.00097)"
+        },
+        {
+          "type": "ref_text",
+          "bbox": [
+            0.51,
+            0.239,
+            0.902,
+            0.295
+          ],
+          "content": "14. Swain D. Tropical cyclones and coastal vulnerability: assessment and mitigation. In: Pandey A, Chowdary V, Dev Behera M, Singh V, editors. Geospatial technologies for land and water resources management. Cham: Springer Nature Switzerland; 2022. pp. 587–621.doi: [http://dx.doi.org/10.1007/978-3-030-90479-1\\_30](http://dx.doi.org/10.1007/978-3-030-90479-1_30)"
+        },
+        {
+          "type": "ref_text",
+          "bbox": [
+            0.511,
+            0.295,
+            0.903,
+            0.34
+          ],
+          "content": "15. Rocha ICN, Dos Santos Costa AC, Islam Z, Jain S, Goyal S, Mohanan P, et al. Typhoons during the COVID-19 pandemic in the Philippines: impact of a double crises on mental health. Disaster Med Public Health Prep. 2021 May 3;10–13:1–4. doi: [http://dx.doi.org/10.1017/dmp.2021.140](http://dx.doi.org/10.1017/dmp.2021.140) PMID: [33934727](http://www.ncbi.nlm.nih.gov/pubmed/33934727)"
+        },
+        {
+          "type": "ref_text",
+          "bbox": [
+            0.511,
+            0.341,
+            0.901,
+            0.385
+          ],
+          "content": "16. Nowak-Szczepanska N, Gomula A, Chakraborty R, Koziel S. Nutritional and weight status of Indian mother-child dyads experienced by a natural disaster. Matern Child Nutr. 2021 Jul;17(3):e13164. doi: [http://dx.doi.org/10.1111/mcn.13164](http://dx.doi.org/10.1111/mcn.13164) PMID: [33630397](http://www.ncbi.nlm.nih.gov/pubmed/33630397)"
+        },
+        {
+          "type": "ref_text",
+          "bbox": [
+            0.511,
+            0.386,
+            0.892,
+            0.43
+          ],
+          "content": "17. Robinson JPW, Maire E, Bodin N, Hempson TN, Graham NAJ, Wilson SK, et al. Climate-induced increases in micronutrient availability for coral reef fisheries. One Earth. 2022 Jan 21;5(1):98–108. doi: [http://dx.doi.org/10.1016/j.oneear.2021.12.005](http://dx.doi.org/10.1016/j.oneear.2021.12.005) PMID: [35128392](http://www.ncbi.nlm.nih.gov/pubmed/35128392)"
+        },
+        {
+          "type": "ref_text",
+          "bbox": [
+            0.511,
+            0.431,
+            0.906,
+            0.475
+          ],
+          "content": "18. Sendai Framework for Disaster Risk Reduction, 2015–2030. Sendai: United Nations Office for Disaster Risk Reduction; 2015. Available from: [https:// www.undrr.org/publication/sendai-framework-disaster-risk-reduction-2015-2030](https://www.undrr.org/publication/sendai-framework-disaster-risk-reduction-2015-2030) [cited 2022 Oct 24]."
+        },
+        {
+          "type": "ref_text",
+          "bbox": [
+            0.51,
+            0.476,
+            0.897,
+            0.52
+          ],
+          "content": "19. First draft of the Post-2020 Global Biodiversity Framework. Geneva: United Nations Environment Programme and Convention on Biological Diversity; 2021. Available from: [https://www.cbd.int/doc/c/abb5/591f/2e46096d3f0330b08ce87a45/wg2020-03-03-en.pdf](https://www.cbd.int/doc/c/abb5/591f/2e46096d3f0330b08ce87a45/wg2020-03-03-en.pdf) [cited 2022 Oct 24]."
+        },
+        {
+          "type": "ref_text",
+          "bbox": [
+            0.51,
+            0.521,
+            0.904,
+            0.565
+          ],
+          "content": "20. King D, Davidson J, Anderson-Berry L. Disaster mitigation and societal impacts. Singapore: World Scientific Series on Asia-Pacific Weather and Climate; 2010. Available from: [https://www.worldscientific.com/doi/abs/10.1142/9789814293488\\_0013](https://www.worldscientific.com/doi/abs/10.1142/9789814293488_0013) [cited 2022 Nov 25]."
+        },
+        {
+          "type": "page_number",
+          "bbox": [
+            0.093,
+            0.948,
+            0.119,
+            0.959
+          ],
+          "content": "154"
+        },
+        {
+          "type": "footer",
+          "bbox": [
+            0.47,
+            0.947,
+            0.907,
+            0.96
+          ],
+          "content": "Bull World Health Organ 2023;101:152–154| doi: http://dx.doi.org/10.2471/BLT.22.288838"
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "file_suffix": "pdf",
+    "producer": {
+      "name": "mineru",
+      "version": "4.4.3"
+    },
+    "document": {
+      "title": "Bulletin of the World Health Organization",
+      "authors": [
+        "World Health Organization"
+      ],
+      "languages": [
+        "ar-SA"
+      ],
+      "created_at": "2023-01-20T11:40:28+01:00",
+      "modified_at": "2023-01-20T11:40:28+01:00",
+      "creator_application": "Adobe InDesign 18.1 (Macintosh)",
+      "producer_application": "Adobe PDF Library 17.0",
+      "page_count": 3,
+      "page_count_kind": "physical"
+    }
+  },
+  "extensions": {
+    "mineru": {
+      "tier": "standard",
+      "parse_mode": "txt"
+    },
+    "docvortex_layout": {
+      "version": 1,
+      "pages": [
+        {
+          "page_idx": 0,
+          "width_pt": 595,
+          "height_pt": 842
+        },
+        {
+          "page_idx": 1,
+          "width_pt": 595,
+          "height_pt": 842
+        },
+        {
+          "page_idx": 2,
+          "width_pt": 595,
+          "height_pt": 842
+        }
+      ]
+    }
+  },
+  "is_full_document": true
+}

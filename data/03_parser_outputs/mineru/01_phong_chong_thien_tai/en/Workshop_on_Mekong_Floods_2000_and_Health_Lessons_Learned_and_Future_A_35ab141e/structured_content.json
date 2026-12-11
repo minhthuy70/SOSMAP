@@ -1,0 +1,4117 @@
+{
+  "pages": [
+    {
+      "page_idx": 0,
+      "blocks": [
+        {
+          "type": "text",
+          "bbox": [
+            0.171,
+            0.111,
+            0.774,
+            0.156
+          ],
+          "content": "WORLD HEALTH ORGANIZATION\nREGIONAL OFFICE FOR THE WESTERN PACIFIC"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.412,
+            0.271,
+            0.537,
+            0.355
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_0_image_1.jpg"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.427,
+            0.467,
+            0.524,
+            0.488
+          ],
+          "content": "REPORT"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.142,
+            0.502,
+            0.811,
+            0.547
+          ],
+          "content": "WORKSHOP ON MEKONG FLOODS 2000 AND HEALTH: LESSONS LEARNED AND FUTURE ACTION"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.388,
+            0.561,
+            0.565,
+            0.581
+          ],
+          "content": "Ha Noi, Viet Nam"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.375,
+            0.579,
+            0.578,
+            0.599
+          ],
+          "content": "19-22 November 2001"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.392,
+            0.825,
+            0.567,
+            0.861
+          ],
+          "content": "Manila, Philippines\nFebruary 2002"
+        }
+      ]
+    },
+    {
+      "page_idx": 1,
+      "blocks": [
+        {
+          "type": "text",
+          "bbox": [
+            0.119,
+            0.129,
+            0.366,
+            0.147
+          ],
+          "continues_prev": true,
+          "content": "(WP)EHA/ICP/EHA/001-E"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.118,
+            0.161,
+            0.487,
+            0.18
+          ],
+          "content": "Report Series No.: RS/2001/GE/38(VTN)"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.729,
+            0.163,
+            0.847,
+            0.182
+          ],
+          "content": "English only"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.443,
+            0.258,
+            0.537,
+            0.276
+          ],
+          "content": "REPORT"
+        },
+        {
+          "type": "doc_title",
+          "bbox": [
+            0.216,
+            0.305,
+            0.764,
+            0.34
+          ],
+          "level": 1,
+          "content": "WORKSHOP ON MEKONG FLOODS 2000 AND HEALTH: LESSONS LEARNED AND FUTURE ACTION"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.424,
+            0.371,
+            0.554,
+            0.389
+          ],
+          "content": "Convened by:"
+        },
+        {
+          "type": "doc_title",
+          "bbox": [
+            0.241,
+            0.419,
+            0.737,
+            0.454
+          ],
+          "level": 1,
+          "content": "WORLD HEALTH ORGANIZATION REGIONAL OFFICE FOR THE WESTERN PACIFIC"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.391,
+            0.516,
+            0.588,
+            0.55
+          ],
+          "content": "Ha Noi, Viet Nam\n19-22 November 2001"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.314,
+            0.644,
+            0.664,
+            0.696
+          ],
+          "content": "World Health Organization\nRegional Office for the Western Pacific\nManila, Philippines"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.42,
+            0.725,
+            0.559,
+            0.744
+          ],
+          "content": "February 2002"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.116,
+            0.838,
+            0.86,
+            0.874
+          ],
+          "content": "Keywords: Natural disasters / Emergency preparedness / Disasters / Mekong river / Emergency health response / Mitigation / Viet Nam"
+        }
+      ]
+    },
+    {
+      "page_idx": 2,
+      "blocks": [
+        {
+          "type": "text",
+          "bbox": [
+            0.144,
+            0.202,
+            0.828,
+            0.258
+          ],
+          "content": "The views expressed in this report are those of the participants in the Workshop on Mekong Floods 2000 and Health: Lessons Learned and Future Action and do not necessarily reflect the policies of the Organization."
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.482,
+            0.171,
+            0.549,
+            0.19
+          ],
+          "level": 2,
+          "content": "NOTE"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.134,
+            0.778,
+            0.866,
+            0.853
+          ],
+          "content": "This report has been prepared by the World Health Organization Regional Office for the Western Pacific for governments of Member States in the Region and for those who participated in the Workshop on Mekong Floods 2000 and Health: Lessons Learned and Future Action, which was held in Ha Noi, Viet Nam, from 19 to 22 November 2001."
+        }
+      ]
+    },
+    {
+      "page_idx": 3,
+      "blocks": [
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.453,
+            0.134,
+            0.562,
+            0.152
+          ],
+          "level": 2,
+          "content": "CONTENTS"
+        },
+        {
+          "type": "index",
+          "bbox": [
+            0.13,
+            0.164,
+            0.881,
+            0.4
+          ],
+          "content": "- Page 1. INTRODUCTION....1\n- 1.1 Objectives....1\n- 1.2 Participants and observers....1\n- 1.3 Organization of the meeting....1\n- 1.4 Opening and closing ceremonies....2\n- 2. PROCEEDINGS....3\n- 3. CONCLUSIONS AND RECOMMENDATIONS....4\n- 3.1 Overall recommendations....4\n- 3.2 Specific recommendations....5"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.169,
+            0.41,
+            0.274,
+            0.429
+          ],
+          "level": 2,
+          "content": "ANNEXES:"
+        },
+        {
+          "type": "index",
+          "bbox": [
+            0.168,
+            0.44,
+            0.877,
+            0.571
+          ],
+          "content": "- ANNEX 1 - LIST OF PARTICIPANTS, CONSULTANT, TEMPORARY ADVISERS, OBSERVERS, REPRESENTATIVE AND SECRETARIAT .... 15\n- ANNEX 2 - PROVISIONAL AGENDA .... 19\n- ANENX 3 - OPENING AND CLOSING REMARKS OF DR SHIGERU OMI, REGIONAL DIRECTOR, WHO .... 21"
+        }
+      ]
+    },
+    {
+      "page_idx": 4,
+      "blocks": []
+    },
+    {
+      "page_idx": 5,
+      "blocks": [
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.413,
+            0.127,
+            0.595,
+            0.143
+          ],
+          "level": 2,
+          "content": "1. INTRODUCTION"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.126,
+            0.186,
+            0.266,
+            0.202
+          ],
+          "level": 2,
+          "content": "1.1 Objectives"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.175,
+            0.216,
+            0.499,
+            0.233
+          ],
+          "content": "The objectives of the workshop were to:"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.206,
+            0.246,
+            0.868,
+            0.278
+          ],
+          "content": "1. to review the impact of Mekong floods in 2000 on health and health services in countries of the Mekong Basin;"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.205,
+            0.278,
+            0.868,
+            0.31
+          ],
+          "content": "2. to review the specific health-related interventions that were undertaken by each country and identify problems encountered;"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.206,
+            0.31,
+            0.877,
+            0.341
+          ],
+          "content": "3. to recommend solutions to these problems to ensure more effective public health interventions for future floods in the Mekong Basin, and"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.206,
+            0.342,
+            0.831,
+            0.39
+          ],
+          "content": "4. to establish mechanisms to promote intra-agency, interagency and inter country coordination and collaboration in implementing public health interventions for health emergency management in the Mekong Basin."
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.127,
+            0.403,
+            0.392,
+            0.42
+          ],
+          "level": 2,
+          "content": "1.2 Participants and observers"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.124,
+            0.433,
+            0.871,
+            0.546
+          ],
+          "content": "There were 27 participants from Cambodia, Lao People's Democratic Republic and Viet Nam attending the consultation. Observers from the Asian Disaster Preparedness Centre (ADPC) in Bangkok, the United Nations Children's Fund (UNICEF) Viet Nam and the Health Division of the International Federation of Red Cross and Red Crescent Societies (IFRC) Regional Office in Bangkok also participated. Temporary advisers from Viet Nam and Cambodia assisted with the management of the workshop and a consultant assisted with preparation for and organization of the technical sessions."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.126,
+            0.558,
+            0.873,
+            0.591
+          ],
+          "content": "A full list of participants, consultant, temporary advisers, observers, representative and the WHO secretariat is included in Annex 1."
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.128,
+            0.604,
+            0.406,
+            0.621
+          ],
+          "level": 2,
+          "content": "1.3 Organization of the meeting"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.125,
+            0.634,
+            0.882,
+            0.716
+          ],
+          "content": "The workshop was chaired in turn by the Temporary Advisers. The meeting followed a participatory approach, with short presentations introducing the emergency management programmes and policies in each country, followed by group discussions, for which the group facilitators were given a set of specific issues to be discussed. At the end of the group work, a plenary was held to discuss the issues raised and to obtain consensus where it was needed."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.177,
+            0.728,
+            0.772,
+            0.746
+          ],
+          "content": "The participants worked in groups to discuss the following technical areas:"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.21,
+            0.759,
+            0.488,
+            0.775
+          ],
+          "content": "1. needs and damage assessment;"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.21,
+            0.776,
+            0.422,
+            0.791
+          ],
+          "content": "2. disaster preparedness;"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.21,
+            0.791,
+            0.401,
+            0.806
+          ],
+          "content": "3. disaster mitigation;"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.21,
+            0.807,
+            0.419,
+            0.822
+          ],
+          "content": "4. environmental health;"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.211,
+            0.823,
+            0.398,
+            0.838
+          ],
+          "content": "5. food and nutrition;"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.211,
+            0.84,
+            0.451,
+            0.855
+          ],
+          "content": "6. information management;"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.211,
+            0.855,
+            0.592,
+            0.871
+          ],
+          "content": "7. intra agency and inter-agency coordination;"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.212,
+            0.872,
+            0.492,
+            0.887
+          ],
+          "content": "8. communicable disease control;"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.212,
+            0.887,
+            0.419,
+            0.903
+          ],
+          "content": "9. health education; and"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.214,
+            0.904,
+            0.416,
+            0.92
+          ],
+          "content": "10. supply management."
+        }
+      ]
+    },
+    {
+      "page_idx": 6,
+      "blocks": [
+        {
+          "type": "page_number",
+          "bbox": [
+            0.549,
+            0.083,
+            0.568,
+            0.097
+          ],
+          "content": "2"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.207,
+            0.138,
+            0.811,
+            0.159
+          ],
+          "content": "For each topic, each country delegation presented the following information:"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.236,
+            0.171,
+            0.884,
+            0.236
+          ],
+          "content": "1. health sector policies and programmes which support the effective response to emergencies (i.e. national policy, health sector policy, technical and administrative guidelines, standard reporting formats, in service training for staff, community preparedness activities); and"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.236,
+            0.234,
+            0.876,
+            0.255
+          ],
+          "content": "2. their experience in the floods of 2000, including positive and negative points."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.154,
+            0.264,
+            0.849,
+            0.297
+          ],
+          "content": "The group then discussed improvements that are needed in this technical area and developed recommendations for:"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.249,
+            0.311,
+            0.408,
+            0.327
+          ],
+          "content": "1. national action;"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.248,
+            0.328,
+            0.447,
+            0.343
+          ],
+          "content": "2. inter-country action;"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.248,
+            0.344,
+            0.664,
+            0.361
+          ],
+          "content": "3. international action to support the countries; and"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.247,
+            0.36,
+            0.544,
+            0.376
+          ],
+          "content": "4. the coordination of these actions."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.153,
+            0.389,
+            0.884,
+            0.424
+          ],
+          "content": "The outcome of the group work was summarized and presented to the plenary. At the end of the consultation, the final recommendations were drafted in a plenary session."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.202,
+            0.434,
+            0.613,
+            0.452
+          ],
+          "content": "The agenda of the workshop is included in Annex 2."
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.153,
+            0.463,
+            0.464,
+            0.482
+          ],
+          "level": 2,
+          "content": "1.4 Opening and closing ceremonies"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.149,
+            0.494,
+            0.905,
+            0.61
+          ],
+          "content": "The workshop was opened by the Minster of Health of Viet Nam, Professor Do Nguyen Phuong. He gave an overview of the impact of the floods in 2000 on the health of the people in the Mekong delta and presented statistics related to Mekong floods, highlighting some of the challenges faced by the authorities in Viet Nam in responding to the needs of the affected populations. He called on countries to enhance their mutual cooperation and to take advantage of opportunities such as this workshop to share experiences and learn from each other in limiting the impact of floods on health and health systems."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.147,
+            0.619,
+            0.904,
+            0.721
+          ],
+          "content": "Dr C. Tuñon, Programme Management Officer, WHO Viet Nam gave an address on behalf of the Regional Director of the WHO Regional Office for the Western Pacific, Dr S. Omi, in which he emphasized the significance of the meeting to all the member countries of the Western Pacific Region. He stressed the importance of inter-sectoral approaches in emergency management and urged participants to develop more effective health sector response mechanisms and more effective long term planning for emergency preparedness and response."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.146,
+            0.728,
+            0.897,
+            0.84
+          ],
+          "content": "The closing ceremony was attended by Mrs P. Brudon, WHO Representative to Viet Nam, who presented an address on behalf of the Regional Director of the WHO Regional Office for the Western Pacific. Dr Omi hoped that the ambitious programme of recommendations for strengthening emergency response in Mekong countries would serve as a blueprint for the sub-region and encouraged all to promote these issues in their own countries through national workshops. He thanked the agencies supporting the meeting for their contributions."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.145,
+            0.852,
+            0.874,
+            0.903
+          ],
+          "content": "On behalf of the participants, Dr Sithat Insisiengmay from Lao People's Democratic Republic expressed appreciation for the meeting and thanked the secretariat and resource persons for their support during the meeting."
+        }
+      ]
+    },
+    {
+      "page_idx": 7,
+      "blocks": [
+        {
+          "type": "page_number",
+          "bbox": [
+            0.526,
+            0.082,
+            0.544,
+            0.095
+          ],
+          "content": "3"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.182,
+            0.138,
+            0.647,
+            0.155
+          ],
+          "content": "Full texts of the official addresses are included in Annex 3."
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.427,
+            0.183,
+            0.595,
+            0.199
+          ],
+          "level": 2,
+          "content": "2. PROCEEDINGS"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.133,
+            0.241,
+            0.841,
+            0.273
+          ],
+          "content": "The meeting was held from 19 to 22 November 2001 at the Melia Hotel in Ha Noi, Viet Nam."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.132,
+            0.287,
+            0.877,
+            0.353
+          ],
+          "content": "Following the opening ceremony, Dr Yoshihiro Takashima, Technical Officer, Emergency and Humanitarian Action (EHA), presented a regional overview of the WHO programme on Emergency and Humanitarian Action, and an overview of the regional strategy for the EHA programme for the period 2001-2003."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.132,
+            0.365,
+            0.873,
+            0.445
+          ],
+          "content": "This was followed by a presentation by Dr Rodger Doran, Consultant on the Pan American Health Organization (PAHO) meeting held in February 1999 on “Lessons Learned from Hurricanes Georges and Mitch”, a meeting which served as a model for this workshop. The presentation highlighted the conclusions reached during that meeting on various technical aspects of emergency management."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.131,
+            0.458,
+            0.887,
+            0.696
+          ],
+          "content": "In the afternoon, representatives from each country gave a presentation on their experiences in the Mekong floods of 2000. The presentations demonstrated that although there were many similarities between the countries such as floods occurring at the same time of the year, similar national and local arrangements for emergency response and very active volunteer networks, there were also significant differences. Floods in Lao People's Democratic Republic are intense but last only a short time and cause primarily agricultural losses. In Cambodia, the Mekong traverses the whole country, so floods affect a high percentage of the population over a period of one to two months each year. In Viet Nam, Mekong floods affect only a small area of the country but that area is densely populated and the floods last many months. Each of these hazard characteristics pose differing management challenges for the authorities. The main epidemiological feature of floods in 2000 was that although there were no epidemics, there was a high mortality from drowning among children under 15 in Cambodia and Viet Nam. It was agreed that more research is needed to explain this unusual mortality pattern in floods and to develop appropriate intervention strategies that target the cause of this mortality."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.129,
+            0.709,
+            0.885,
+            0.852
+          ],
+          "content": "On the third day, a presentation was made by Ms Ann Wood, Principal Investigator for a WHO project on poverty and disasters. The project involves undertaking case studies in poor communities in Cambodia, the Philippines and Viet Nam which have recently experienced a disaster. The project aims to identify poverty issues that can be addressed through improved emergency management policies and practices. The activities in Viet Nam are being undertaken by a nongovernmental organization, CARE Viet Nam, whose staff gave an overview of their methodology and data in case-studies from poor communities in central and south Viet Nam, where flooding is an annual event. The data will be analysed and interpreted by the end of 2001."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.129,
+            0.865,
+            0.856,
+            0.928
+          ],
+          "content": "The second and third days started with group work in which the participants worked according to the methodology presented above. In the afternoons, the participants met in a plenary session to present their group work, discuss the issues raised and formulate specific recommendations."
+        }
+      ]
+    },
+    {
+      "page_idx": 8,
+      "blocks": [
+        {
+          "type": "page_number",
+          "bbox": [
+            0.506,
+            0.083,
+            0.524,
+            0.095
+          ],
+          "content": "4"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.11,
+            0.139,
+            0.854,
+            0.202
+          ],
+          "content": "On the fourth day, the participants reviewed the results of the group work and formulated the final workshop recommendations. These were presented during the closing ceremony, which was attended by representatives of the Embassy of France and the European Union and the World Bank."
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.279,
+            0.231,
+            0.699,
+            0.247
+          ],
+          "level": 2,
+          "content": "3. CONCLUSIONS AND RECOMMENDATIONS"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.111,
+            0.288,
+            0.37,
+            0.305
+          ],
+          "level": 2,
+          "content": "3.1 Overall recommendations"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.191,
+            0.32,
+            0.858,
+            0.399
+          ],
+          "content": "√ Floods are natural events that occur every year but every flood does not have to be a disaster. The incidence of flood disasters cannot be reduced unless action is taken on population growth, climate change, deforestation and land degradation. Countries of the Mekong Region must participate actively in global initiatives in these areas."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.191,
+            0.399,
+            0.864,
+            0.448
+          ],
+          "content": "√ There should be annual meetings of the heads of the national committees for disaster management from the Mekong Region and their technical staff to discuss inter-country collaboration in emergency management."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.191,
+            0.447,
+            0.854,
+            0.509
+          ],
+          "content": "√ National committees for disaster management should ensure that reporting formats for emergency response actions are standardized across sectors and that nongovernmental organizations delivering emergency relief follow the national standard."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.191,
+            0.509,
+            0.855,
+            0.558
+          ],
+          "content": "√ National committees for disaster management should always undertake an evaluation of impact and response after every disaster, as part of their mandated responsibility, and should publish the results."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.191,
+            0.557,
+            0.813,
+            0.59
+          ],
+          "content": "√ More national and international support is needed for in service training in emergency preparedness and response knowledge and skills in all sectors."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.191,
+            0.589,
+            0.803,
+            0.622
+          ],
+          "content": "√ More national and international development funds should be allocated to sectoral emergency preparedness and response programmes."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.19,
+            0.62,
+            0.823,
+            0.653
+          ],
+          "content": "√ Health volunteer networks need to be strengthened in order to enhance their effectiveness in emergency preparedness and response."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.19,
+            0.651,
+            0.831,
+            0.685
+          ],
+          "content": "√ Ministries of Health should participate more actively in national inter-agency mechanisms for emergency preparedness and response."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.189,
+            0.684,
+            0.848,
+            0.748
+          ],
+          "content": "√ Management, supervisory and technical skills for emergency management need to be strengthened in all departments and organizations of the Ministries of Health and these departments and organizations should coordinate better in emergency preparedness and response."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.189,
+            0.747,
+            0.839,
+            0.826
+          ],
+          "content": "√ Ministries of Health need support in developing capacity for preparing and maintaining digital maps with overlays of general infrastructure data, health sector resources data, epidemiological data and demographic data as this is an essential tool for improving the effectiveness of health sector emergency preparedness and response programmes."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.188,
+            0.826,
+            0.857,
+            0.891
+          ],
+          "content": "√ There is a need for high level committees within the Ministries of Health to review periodically health data trends (and data collection methodologies) and to amend or revise policies and guidelines for health sector emergency preparedness and response, based on trends in the data."
+        }
+      ]
+    },
+    {
+      "page_idx": 9,
+      "blocks": [
+        {
+          "type": "page_number",
+          "bbox": [
+            0.521,
+            0.083,
+            0.537,
+            0.095
+          ],
+          "content": "5"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.126,
+            0.139,
+            0.39,
+            0.156
+          ],
+          "level": 2,
+          "content": "3.2 Specific recommendations"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.126,
+            0.17,
+            0.505,
+            0.186
+          ],
+          "level": 2,
+          "content": "3.2.1 Session on damage and needs assessment"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.177,
+            0.2,
+            0.394,
+            0.215
+          ],
+          "level": 2,
+          "content": "National recommendations"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.207,
+            0.23,
+            0.871,
+            0.294
+          ],
+          "content": "√ After each emergency response, Ministries of Health should evaluate the impact of the disaster on health as well as the effectiveness of their actions in order to improve both damage and needs assessment effectiveness and the overall effectiveness of emergency preparedness and response."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.209,
+            0.293,
+            0.846,
+            0.325
+          ],
+          "content": "√ All government ministries need to make more funds available for assessment operations."
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.177,
+            0.339,
+            0.429,
+            0.355
+          ],
+          "level": 2,
+          "content": "Inter country recommendations"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.207,
+            0.369,
+            0.839,
+            0.401
+          ],
+          "content": "√ Mechanisms are needed to facilitate the timely sharing of damage and needs assessment information between Mekong countries."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.208,
+            0.4,
+            0.84,
+            0.448
+          ],
+          "content": "√ National policies and guidelines for damage and needs assessment should be reviewed to address issues of meeting inter country needs, such as faster information sharing."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.208,
+            0.448,
+            0.864,
+            0.544
+          ],
+          "content": "√ Technical support from Regional bodies (Asian Disaster Preparedness Centre (ADPC), Asian Disaster Reduction Centre (ADRC), Association of South-East Asian Nations Regional Forum, United Nations Economic and Social Commission for Asia and the Pacific ESCAP) is needed for improving national damage and needs assessment policies, guidelines and reporting formats in all Mekong countries."
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.177,
+            0.556,
+            0.426,
+            0.572
+          ],
+          "level": 2,
+          "content": "International recommendations"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.207,
+            0.587,
+            0.871,
+            0.65
+          ],
+          "content": "√ Development projects in flood prone areas which use Overseas Development Assistance funds should be hazard aware and should include a technical support component for contributing to national damage and needs assessments in the project area when a disaster occurs."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.208,
+            0.65,
+            0.871,
+            0.73
+          ],
+          "content": "√ Technical support is needed from agencies such as ADPC, IFRC, UNICEF, the WHO Regional Office for the Western Pacific, United Nations Office for the Coordination of Humanitarian Affairs (UNOCHA) and United Nations Disaster Assessment and Coordination (UNDAC) for training health sector staff in damage and needs assessment knowledge and skills."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.208,
+            0.73,
+            0.877,
+            0.779
+          ],
+          "content": "√ An intersectoral and interagency approach to damage and needs assessment must be encouraged by donor agencies and international nongovernmental organizations when contributing to disaster relief appeals."
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.126,
+            0.79,
+            0.44,
+            0.807
+          ],
+          "level": 2,
+          "content": "3.2.2 Session on disaster preparedness"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.177,
+            0.821,
+            0.395,
+            0.837
+          ],
+          "level": 2,
+          "content": "National recommendations"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.207,
+            0.851,
+            0.817,
+            0.884
+          ],
+          "content": "√ National budgets should allocate more development funds to sectoral and community emergency preparedness programmes."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.209,
+            0.883,
+            0.875,
+            0.915
+          ],
+          "content": "√ Emergency preparedness should have higher priority in the health policy in each country."
+        }
+      ]
+    },
+    {
+      "page_idx": 10,
+      "blocks": [
+        {
+          "type": "page_number",
+          "bbox": [
+            0.501,
+            0.085,
+            0.517,
+            0.098
+          ],
+          "content": "6"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.186,
+            0.14,
+            0.836,
+            0.174
+          ],
+          "content": "√ Ministries of Health should promote and operate community-based emergency preparedness programmes."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.186,
+            0.172,
+            0.851,
+            0.221
+          ],
+          "content": "√ Ministries of Health should establish a full time cadre of professional trainers to train and supervise health staff and health volunteers in emergency preparedness and response."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.185,
+            0.219,
+            0.842,
+            0.253
+          ],
+          "content": "√ More effort is needed in supporting public education and public information on hazards and community preparedness."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.184,
+            0.25,
+            0.835,
+            0.285
+          ],
+          "content": "√ Reporting systems need to be improved to document qualitatively the progress and impact of emergency preparedness programmes."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.184,
+            0.282,
+            0.838,
+            0.334
+          ],
+          "content": "√ Specific and comprehensive policies are needed for delivering health and other services to people living in temporary shelters after a disaster (the SPHERE guidelines could be a reference in national policy development)."
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.152,
+            0.344,
+            0.404,
+            0.36
+          ],
+          "level": 2,
+          "content": "Inter country recommendations"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.182,
+            0.374,
+            0.846,
+            0.439
+          ],
+          "content": "√ Formal mechanisms, such as an annual meeting of the national committees for disaster management from the Mekong Region, are needed to allow countries to share experiences and problems. This mechanism should include opportunities for technical staff to meet."
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.15,
+            0.451,
+            0.399,
+            0.468
+          ],
+          "level": 2,
+          "content": "International recommendations"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.181,
+            0.481,
+            0.845,
+            0.515
+          ],
+          "content": "√ More support is needed for training health sector staff at all levels in emergency preparedness and response knowledge and skills."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.181,
+            0.513,
+            0.782,
+            0.561
+          ],
+          "content": "√ Support is needed for improving the capacity of Ministries of Health to document and analyse the impact of disasters on health status and health services."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.18,
+            0.56,
+            0.845,
+            0.598
+          ],
+          "content": "√ Support is needed to establish a Mekong Region website for sharing information on health sector emergency preparedness and response programmes."
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.098,
+            0.604,
+            0.388,
+            0.623
+          ],
+          "level": 2,
+          "content": "3.2.3 Session on disaster mitigation"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.146,
+            0.635,
+            0.364,
+            0.652
+          ],
+          "level": 2,
+          "content": "National recommendations"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.177,
+            0.666,
+            0.799,
+            0.7
+          ],
+          "content": "√ Clearer guidelines are needed on how to undertake and evaluate mitigation activities in the health sector."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.177,
+            0.698,
+            0.839,
+            0.731
+          ],
+          "content": "√ Reporting systems for documenting mitigation activities need to be standardized across sectors."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.177,
+            0.73,
+            0.84,
+            0.751
+          ],
+          "content": "√ In service training on mitigation knowledge, skills and methodologies is needed."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.176,
+            0.745,
+            0.834,
+            0.78
+          ],
+          "content": "√ Post disaster evaluations should make specific recommendations for improving mitigation policies, guidelines and activities."
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.144,
+            0.79,
+            0.396,
+            0.808
+          ],
+          "level": 2,
+          "content": "Inter country recommendations"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.174,
+            0.821,
+            0.839,
+            0.887
+          ],
+          "content": "√ Formal mechanisms, such as an annual meeting of the national committees for disaster management from the Mekong Region, are needed to allow countries to share experiences and problems. This mechanism should include opportunities for technical staff to meet."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.174,
+            0.886,
+            0.821,
+            0.92
+          ],
+          "content": "√ Countries should coordinate mitigation research activities and should promote the publication of experiences in mitigation."
+        }
+      ]
+    },
+    {
+      "page_idx": 11,
+      "blocks": [
+        {
+          "type": "page_number",
+          "bbox": [
+            0.487,
+            0.067,
+            0.504,
+            0.08
+          ],
+          "content": "7"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.146,
+            0.128,
+            0.393,
+            0.143
+          ],
+          "level": 2,
+          "content": "International recommendations"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.176,
+            0.155,
+            0.845,
+            0.203
+          ],
+          "content": "√ Mitigation should be given higher priority in the development agenda of regional bodies such as Mekong River Commission (MRC), Asian Development Bank, ASEAN and ESCAP;"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.177,
+            0.202,
+            0.848,
+            0.235
+          ],
+          "content": "√ Support for in service training in mitigation knowledge, skills and methodologies is needed."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.178,
+            0.235,
+            0.823,
+            0.267
+          ],
+          "content": "√ Support for developing locally appropriate and community specific mitigation techniques and strategies is needed."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.179,
+            0.267,
+            0.796,
+            0.299
+          ],
+          "content": "√ Mechanisms for the promotion of positive experiences in mitigation in the Mekong Region are needed."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.179,
+            0.298,
+            0.814,
+            0.331
+          ],
+          "content": "√ There is a need to provide more opportunities for technical staff to meet and learn from each other (regional workshops, meetings, conferences, etc)."
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.1,
+            0.345,
+            0.41,
+            0.361
+          ],
+          "level": 2,
+          "content": "3.2.4 Session on environmental health"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.151,
+            0.376,
+            0.366,
+            0.391
+          ],
+          "level": 2,
+          "content": "National recommendations"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.181,
+            0.404,
+            0.841,
+            0.436
+          ],
+          "content": "√ Funds for urgent environmental health actions need to be released more quickly in a disaster."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.181,
+            0.436,
+            0.806,
+            0.468
+          ],
+          "content": "√ Health volunteer networks need to be strengthened in environmental health knowledge and skills."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.183,
+            0.468,
+            0.838,
+            0.515
+          ],
+          "content": "√ Reporting formats for environmental health actions need to be standardized across sectors and nongovernmental organizations should comply with national formats."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.183,
+            0.515,
+            0.841,
+            0.548
+          ],
+          "content": "√ Technical guidelines in environmental health need to be more practical and less theoretical."
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.154,
+            0.563,
+            0.406,
+            0.578
+          ],
+          "level": 2,
+          "content": "Inter country recommendations"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.185,
+            0.592,
+            0.824,
+            0.639
+          ],
+          "content": "√ Deforestation and land degradation have particular implications for environmental health; all national governments need to take this into account when setting long term development goals and polices."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.186,
+            0.639,
+            0.839,
+            0.702
+          ],
+          "content": "√ The MRC needs to improve its efforts to assist governments in mitigating and managing floods, such as providing timely information on planned discharges and providing timely data on fluctuations in baseline water quality or pollution events."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.188,
+            0.702,
+            0.847,
+            0.766
+          ],
+          "content": "√ Informal and formal mechanisms for mutual assistance need to be strengthened for sourcing and delivering relief supplies between border provinces in neighbouring countries, and in sourcing relief supplies from within the Mekong Region countries."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.189,
+            0.765,
+            0.84,
+            0.798
+          ],
+          "content": "√ Technical staff from Ministries of Health of all Mekong countries should meet annually to discuss environmental health issues related to flood management."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.189,
+            0.798,
+            0.823,
+            0.848
+          ],
+          "content": "√ Border provinces should increase technical cooperation with each other, especially in the prevention and management of water borne diseases and in epidemic early warning systems."
+        }
+      ]
+    },
+    {
+      "page_idx": 12,
+      "blocks": [
+        {
+          "type": "page_number",
+          "bbox": [
+            0.544,
+            0.067,
+            0.561,
+            0.08
+          ],
+          "content": "8"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.202,
+            0.124,
+            0.448,
+            0.14
+          ],
+          "level": 2,
+          "content": "International recommendations"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.231,
+            0.155,
+            0.894,
+            0.186
+          ],
+          "content": "√ Support is needed for training activities in management and supervisory skills in environmental health."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.232,
+            0.187,
+            0.899,
+            0.233
+          ],
+          "content": "√ Support is needed for development of information, education and communication (IEC) material for water and sanitation issues and the evaluation of the effectiveness of those IEC materials."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.233,
+            0.233,
+            0.882,
+            0.265
+          ],
+          "content": "√ Support is needed for the development of guidelines for the rapid and effective delivery of environmental health supplies and materials."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.232,
+            0.265,
+            0.89,
+            0.344
+          ],
+          "content": "√ Comprehensive computerized maps are needed for recording environmental health baseline data, emergency response resources and potential problems, e.g. water quality data, course of canals and tributary rivers, sites of wells and latrines, urban water supply systems, location of warehouses, manufacturers of chemicals and sources of potential pollution."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.232,
+            0.344,
+            0.874,
+            0.378
+          ],
+          "content": "√ Support is needed for improvement in the management of medical, liquid and solid waste and for the disposal of the dead during prolonged floods."
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.151,
+            0.389,
+            0.436,
+            0.405
+          ],
+          "level": 2,
+          "content": "3.2.5 Session on food and nutrition"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.201,
+            0.419,
+            0.415,
+            0.435
+          ],
+          "level": 2,
+          "content": "National recommendations"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.231,
+            0.45,
+            0.873,
+            0.528
+          ],
+          "content": "√ There is a need for developing national policies and standards for providing nutritionally adequate food relief in disasters, which take into account the age and health status of beneficiaries of food relief programmes (infants, elderly, pregnant and lactating mothers, disabled, chronically ill and residents of institutions)."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.231,
+            0.529,
+            0.882,
+            0.592
+          ],
+          "content": "√ Ministries of Health should have clear policies on appropriate food aid for infants and young children in disasters and on the appropriate use of milk powder and milk substitutes in disasters; also, they should ensure that food aid practices do not discourage breast feeding."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.231,
+            0.592,
+            0.884,
+            0.67
+          ],
+          "content": "√ There is a need for developing national standards for food safety in disaster management, covering all phases from international procurement to home preparation and storage. Standards to protect food safety during disasters, with guidelines, for farmers, factories, street vendors, food handlers and all food outlets are also needed."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.231,
+            0.67,
+            0.864,
+            0.702
+          ],
+          "content": "√ Public information material on appropriate food safety practices in the home during a disaster should be improved."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.231,
+            0.702,
+            0.856,
+            0.735
+          ],
+          "content": "√ Health staff need training in technical, managerial and supervisory skills in nutrition and food safety in disaster management."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.231,
+            0.734,
+            0.896,
+            0.766
+          ],
+          "content": "√ Sectors need to collaborate better in food distribution management and reporting in disasters."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.231,
+            0.767,
+            0.882,
+            0.813
+          ],
+          "content": "√ Epidemiological data collected by emergency preparedness and response programmes should include nutritional information to allow better targeting of food relief."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.231,
+            0.814,
+            0.83,
+            0.846
+          ],
+          "content": "√ In prolonged flooding, food relief should include targeted micronutrient supplementation to high risk groups."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.231,
+            0.846,
+            0.863,
+            0.878
+          ],
+          "content": "√ Studies are needed to determine if there is a relationship between nutritional status and morbidity in a disaster."
+        }
+      ]
+    },
+    {
+      "page_idx": 13,
+      "blocks": [
+        {
+          "type": "page_number",
+          "bbox": [
+            0.502,
+            0.077,
+            0.519,
+            0.089
+          ],
+          "content": "9"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.159,
+            0.137,
+            0.409,
+            0.152
+          ],
+          "level": 2,
+          "content": "Inter country recommendations"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.189,
+            0.164,
+            0.824,
+            0.197
+          ],
+          "content": "√ A formal mechanism for rapid sharing of information between neighbouring countries on outbreaks of food and water borne diseases is needed."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.191,
+            0.196,
+            0.801,
+            0.229
+          ],
+          "content": "√ Collaboration between neighbouring countries on interventions to control outbreaks of food and water borne diseases is needed."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.193,
+            0.228,
+            0.864,
+            0.245
+          ],
+          "content": "√ Donations of food between Mekong countries in a disaster should be encouraged."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.193,
+            0.245,
+            0.82,
+            0.277
+          ],
+          "content": "√ There is a need to develop common policies and common standards for the surveillance of food quality and nutritional status in disasters."
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.163,
+            0.291,
+            0.411,
+            0.307
+          ],
+          "level": 2,
+          "content": "International recommendations"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.195,
+            0.319,
+            0.834,
+            0.368
+          ],
+          "content": "√ International agencies should provide food and nutritional relief only through national and local government agencies, and should only provide locally appropriate foods as determined by the national government."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.196,
+            0.368,
+            0.853,
+            0.431
+          ],
+          "content": "√ International agencies should respect national policies for the feeding of infants and young children in disasters and should not provide infant foods (milk, milk powders, milk substitutes, feeding bottles) unless specifically requested by the Ministry of Health."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.198,
+            0.43,
+            0.863,
+            0.462
+          ],
+          "content": "√ More response funds should be allocated to identifying and managing nutritional issues in a disaster."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.198,
+            0.462,
+            0.811,
+            0.494
+          ],
+          "content": "√ Technical support is needed for developing country-specific guidelines on nutrition in disasters."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.198,
+            0.494,
+            0.831,
+            0.543
+          ],
+          "content": "√ More research on the nutritional aspects of disasters and the management of nutritional problems in a disaster is needed, especially on the impact of micronutrient deficient relief foods."
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.117,
+            0.557,
+            0.459,
+            0.573
+          ],
+          "level": 2,
+          "content": "3.2.6 Session on information management"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.168,
+            0.587,
+            0.385,
+            0.602
+          ],
+          "level": 2,
+          "content": "National recommendations"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.199,
+            0.615,
+            0.84,
+            0.647
+          ],
+          "content": "√ Systems for the coordination of information between national, provincial and district levels need to be strengthened."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.201,
+            0.647,
+            0.866,
+            0.663
+          ],
+          "content": "√ Better use of the internet should be made in providing and sourcing information."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.202,
+            0.664,
+            0.847,
+            0.695
+          ],
+          "content": "√ Appropriate equipment (such as mobile phones, boats and video cameras) is needed to improve communications and documentation capacity at local level."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.203,
+            0.696,
+            0.838,
+            0.711
+          ],
+          "content": "√ Health data needs to be included in existing national flood mapping systems;"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.203,
+            0.712,
+            0.801,
+            0.743
+          ],
+          "content": "√ Health sector reporting formats for all aspects of disaster response need improvement."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.204,
+            0.742,
+            0.84,
+            0.774
+          ],
+          "content": "√ Epidemiological data collection and analysis (age, sex, location and cause of death of victims) needs improvement."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.204,
+            0.774,
+            0.862,
+            0.808
+          ],
+          "content": "√ Ministries of Health should avoid creating burdens on field staff with excessive administrative and reporting workload during disasters."
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.174,
+            0.823,
+            0.426,
+            0.839
+          ],
+          "level": 2,
+          "content": "Inter country recommendations"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.206,
+            0.851,
+            0.872,
+            0.917
+          ],
+          "content": "√ Periodic meetings between the national committees for disaster management and their subcommittees are needed to evaluate emergency preparedness and response activities, review policies and guidelines and inform each other of experiences and problems."
+        }
+      ]
+    },
+    {
+      "page_idx": 14,
+      "blocks": [
+        {
+          "type": "page_number",
+          "bbox": [
+            0.541,
+            0.076,
+            0.566,
+            0.089
+          ],
+          "content": "10"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.233,
+            0.131,
+            0.729,
+            0.151
+          ],
+          "content": "√ Email networks for interested health staff should be set up."
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.201,
+            0.162,
+            0.449,
+            0.178
+          ],
+          "level": 2,
+          "content": "International recommendations"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.231,
+            0.192,
+            0.902,
+            0.224
+          ],
+          "content": "√ There is a need to set up a sub-regional (Mekong) specific website for health and disasters, hosted by WHO."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.232,
+            0.224,
+            0.875,
+            0.256
+          ],
+          "content": "√ The WHO Regional Information System For Emergency Management (RISEM) should be adopted in each country."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.231,
+            0.255,
+            0.887,
+            0.288
+          ],
+          "content": "√ Support is needed for an inter-country workshop on “Information Management In Emergency Preparedness and Response”."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.231,
+            0.287,
+            0.889,
+            0.321
+          ],
+          "content": "√ There is a need to develop and share technical references on health information management in emergency preparedness and response."
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.149,
+            0.331,
+            0.576,
+            0.35
+          ],
+          "level": 2,
+          "content": "3.2.7 Session on intra- and inter-agency coordination"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.199,
+            0.362,
+            0.416,
+            0.379
+          ],
+          "level": 2,
+          "content": "National recommendations"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.23,
+            0.392,
+            0.887,
+            0.441
+          ],
+          "content": "√ There is a need to improve the setting of clear goals/objectives for emergency response in each agency and to improve the allocation of responsibilities within and between agencies."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.23,
+            0.439,
+            0.893,
+            0.475
+          ],
+          "content": "√ The health sector should make better use of the mass media to inform the public on their role in coordination in emergency preparedness and response."
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.199,
+            0.485,
+            0.45,
+            0.502
+          ],
+          "level": 2,
+          "content": "Inter-country recommendations"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.229,
+            0.515,
+            0.876,
+            0.58
+          ],
+          "content": "√ There is a need for annual consultation meetings for the heads of national committees for disaster management, especially to coordinate issues related to the role of international donors in regional disaster management and the appropriateness of donated emergency relief supplies."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.229,
+            0.579,
+            0.841,
+            0.612
+          ],
+          "content": "√ There is a need for mechanisms for timely information exchange between countries in emergency preparedness and response."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.229,
+            0.61,
+            0.854,
+            0.658
+          ],
+          "content": "√ Regional bodies should make better use of the mass media to promote and inform on existing coordination mechanism in emergency preparedness and response."
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.197,
+            0.671,
+            0.445,
+            0.688
+          ],
+          "level": 2,
+          "content": "International recommendations"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.228,
+            0.701,
+            0.861,
+            0.72
+          ],
+          "content": "√ More support is needed for training health sector staff in coordination skills."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.228,
+            0.718,
+            0.735,
+            0.736
+          ],
+          "content": "√ Donors should coordinate better to avoid gaps and overlaps."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.228,
+            0.734,
+            0.859,
+            0.784
+          ],
+          "content": "√ Coordination mechanisms are needed to ensure that donors do not provide unwanted or unrequested relief supplies to countries and to allow sharing of donated relief between Mekong countries."
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.146,
+            0.794,
+            0.547,
+            0.813
+          ],
+          "level": 2,
+          "content": "3.2.8 Session on control of communicable disease"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.196,
+            0.825,
+            0.412,
+            0.842
+          ],
+          "level": 2,
+          "content": "National recommendations"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.227,
+            0.856,
+            0.884,
+            0.89
+          ],
+          "content": "√ There is a need for the regular review of health sector emergency preparedness and response policies, based on data from previous disasters."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.227,
+            0.889,
+            0.833,
+            0.921
+          ],
+          "content": "√ Health sector technical guidelines should take into account the difference between local areas within countries."
+        }
+      ]
+    },
+    {
+      "page_idx": 15,
+      "blocks": [
+        {
+          "type": "page_number",
+          "bbox": [
+            0.475,
+            0.077,
+            0.499,
+            0.091
+          ],
+          "content": "11"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.166,
+            0.135,
+            0.817,
+            0.183
+          ],
+          "content": "√ In service training programmes for health staff in the control of communicable diseases should include a programme of regular refresher courses for all staff levels."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.168,
+            0.183,
+            0.836,
+            0.231
+          ],
+          "content": "√ Emergency preparedness information for the public produced by the MOH should be developed from current epidemiological trends and its appropriateness, effectiveness and relevance should be reviewed periodically."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.169,
+            0.23,
+            0.829,
+            0.278
+          ],
+          "content": "√ There is a need for a clarification of policies on reporting and surveillance in disasters, such as specifying the conditions under which surveillance is required in addition to routine reporting."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.169,
+            0.278,
+            0.82,
+            0.325
+          ],
+          "content": "√ There is a need for a process of periodic review of case definitions used in disease surveillance in disasters (symptom clusters versus diagnosis, suspected versus confirmed cases)."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.169,
+            0.325,
+            0.841,
+            0.42
+          ],
+          "content": "√ There is a need to review periodically the administrative and reporting workload at grassroots level in disasters. In disasters, grassroots health staff frequently is unable to cope with intensified reporting requirements. Ministries of Health need to consider alternative strategies to ensure that quality reporting continues during a disaster, such as providing additional human resources to undertake specific reporting tasks in selected locations."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.171,
+            0.42,
+            0.83,
+            0.452
+          ],
+          "content": "√ The impact of health messages on the incidence of communicable diseases after disasters should be evaluated regularly."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.171,
+            0.451,
+            0.834,
+            0.499
+          ],
+          "content": "√ There is a need to determine direct and indirect causes death in disasters, and to distinguish disaster related deaths from non-disaster related deaths in reporting during prolonged events."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.172,
+            0.499,
+            0.845,
+            0.531
+          ],
+          "content": "√ Consolidated reporting of health data in a disaster should define excess morbidity and mortality, and should avoid drawing conclusions based on raw data alone."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.173,
+            0.531,
+            0.843,
+            0.609
+          ],
+          "content": "√ There is a need to improve the awareness of senior health sector managers of the role of laboratories in surveillance. Health sector relief activities create heavy workload and reporting burdens on laboratories and blood banks, in addition to the existing constraints of limited capacity and lack of reagents and other resources."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.174,
+            0.61,
+            0.797,
+            0.658
+          ],
+          "content": "√ There is a need to develop policies and guidelines defining the role and responsibilities of nongovernmental organizations/international agencies in communicable diseases surveillance and control."
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.144,
+            0.672,
+            0.397,
+            0.688
+          ],
+          "level": 2,
+          "content": "Inter country recommendations"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.175,
+            0.701,
+            0.849,
+            0.735
+          ],
+          "content": "√ There is a need for regular meetings between directors of communicable diseases control programmes in the Mekong Region to:"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.22,
+            0.749,
+            0.815,
+            0.797
+          ],
+          "content": "\\- develop common strategies for communicable disease surveillance and control in disasters (as is being done for malaria control and polio eradication);"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.221,
+            0.798,
+            0.67,
+            0.813
+          ],
+          "content": "◆ harmonize case definitions and treatment protocols;"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.222,
+            0.813,
+            0.704,
+            0.828
+          ],
+          "content": "share information from vector control programmes; and"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.222,
+            0.829,
+            0.677,
+            0.845
+          ],
+          "content": "share experiences in communicable diseases control."
+        }
+      ]
+    },
+    {
+      "page_idx": 16,
+      "blocks": [
+        {
+          "type": "page_number",
+          "bbox": [
+            0.541,
+            0.075,
+            0.566,
+            0.089
+          ],
+          "content": "12"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.232,
+            0.13,
+            0.892,
+            0.21
+          ],
+          "content": "√ There is a need to improve the effectiveness of existing political forums – ADB, ASEAN, ASEAN Regional Forum, ESCAP, MRC, WPRO – in addressing communicable diseases control issues in disasters, especially in relation to the consequences of flood mitigation activities on vector control and disease surveillance."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.232,
+            0.21,
+            0.844,
+            0.26
+          ],
+          "content": "√ There is a need to strengthen the existing “twin” programmes between neighbouring cross-border provinces in sharing of communicable diseases control information and experiences."
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.201,
+            0.271,
+            0.447,
+            0.288
+          ],
+          "level": 2,
+          "content": "International recommendations"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.229,
+            0.301,
+            0.856,
+            0.334
+          ],
+          "content": "√ There is a need for financial and political support for the national and inter-country initiatives detailed above."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.23,
+            0.333,
+            0.881,
+            0.38
+          ],
+          "content": "√ Regional bodies should lobby with manufacturers to reduce the price of certain medicines, reagents, pesticides and chemicals when ordered during declared disasters."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.229,
+            0.38,
+            0.86,
+            0.413
+          ],
+          "content": "√ WHO should develop detailed guidelines for undertaking disease surveillance under different disaster scenarios."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.229,
+            0.412,
+            0.86,
+            0.444
+          ],
+          "content": "√ Support is needed for technology transfer in areas relevant to communicable disease control in disasters."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.228,
+            0.443,
+            0.869,
+            0.506
+          ],
+          "content": "√ Support is needed for local research on communicable disease control in disasters such as providing scholarships and grants to academic institutions to offer PhD. and MSc. degrees in areas relevant to the control of communicable diseases."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.228,
+            0.506,
+            0.9,
+            0.555
+          ],
+          "content": "√ There is a need to evaluate the impact of existing public information messages on influencing human behaviour in relation to the transmission and spread of communicable diseases in disasters."
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.146,
+            0.566,
+            0.418,
+            0.583
+          ],
+          "level": 2,
+          "content": "3.2.9 Session on health education"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.195,
+            0.597,
+            0.411,
+            0.613
+          ],
+          "level": 2,
+          "content": "National recommendations"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.224,
+            0.628,
+            0.891,
+            0.662
+          ],
+          "content": "√ Health education programmes should submit routine reports on their activities in emergency preparedness and response."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.224,
+            0.66,
+            0.882,
+            0.694
+          ],
+          "content": "√ The effectiveness and impact of disaster-related health education activities need to be evaluated as a routine function of the Ministry of Health."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.224,
+            0.691,
+            0.851,
+            0.724
+          ],
+          "content": "√ Regular refresher training is needed for field staff and supervisors in health education programmes."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.224,
+            0.724,
+            0.882,
+            0.804
+          ],
+          "content": "√ Health education for emergency preparedness and response must be included in the curricula of all primary and secondary schools, medical, nursing and health sciences colleges and institutions training health volunteers. Where they exist already, there should be a national process of periodic review based on evaluations of their relevance, appropriateness and effectiveness."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.223,
+            0.802,
+            0.858,
+            0.835
+          ],
+          "content": "√ The existing health education capacity of the volunteer networks needs to be evaluated and strengthened."
+        }
+      ]
+    },
+    {
+      "page_idx": 17,
+      "blocks": [
+        {
+          "type": "page_number",
+          "bbox": [
+            0.508,
+            0.061,
+            0.533,
+            0.075
+          ],
+          "content": "13"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.169,
+            0.119,
+            0.42,
+            0.135
+          ],
+          "level": 2,
+          "content": "Inter country recommendations"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.2,
+            0.149,
+            0.859,
+            0.197
+          ],
+          "content": "√ Mechanisms are needed for sharing national experiences in health education for emergency preparedness and response with other countries of the Mekong Region."
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.169,
+            0.211,
+            0.418,
+            0.227
+          ],
+          "level": 2,
+          "content": "International recommendations"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.2,
+            0.241,
+            0.815,
+            0.273
+          ],
+          "content": "√ Support is needed for developing appropriate IEC material and improving educational skills of staff."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.201,
+            0.273,
+            0.834,
+            0.321
+          ],
+          "content": "√ Technical support is needed in undertaking knowledge, attitudes, practices (KAP) studies on hazards and evaluating the effectiveness of disaster related health messages."
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.119,
+            0.334,
+            0.458,
+            0.351
+          ],
+          "level": 2,
+          "content": "3.2.10 Session on supply management"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.169,
+            0.364,
+            0.386,
+            0.38
+          ],
+          "level": 2,
+          "content": "National recommendations"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.201,
+            0.395,
+            0.864,
+            0.442
+          ],
+          "content": "√ Governments need support in developing national standards for relief supplies for disasters (the Inter-Agency Procurement Services Office (IAPSO) guidelines are a good model)."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.201,
+            0.442,
+            0.852,
+            0.506
+          ],
+          "content": "√ Governments should provide international agencies, donors and nongovernmental organizations with advance information on generic needs for different kinds of disasters as well as the national policy and standards for emergency relief supplies in emergencies."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.201,
+            0.505,
+            0.862,
+            0.554
+          ],
+          "content": "√ International donation of unwanted, inappropriate and poor quality relief items remains a problem. Regional political bodies should address this issue and issue guidelines to both donors (prevention) and recipients (disposal)."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.201,
+            0.553,
+            0.859,
+            0.586
+          ],
+          "content": "√ There is a need to encourage the private sector to sell/supply materials relevant to disaster, e.g. chlorine-based water purification tablets."
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.169,
+            0.598,
+            0.558,
+            0.615
+          ],
+          "level": 2,
+          "content": "Inter country and international recommendations"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.201,
+            0.628,
+            0.72,
+            0.646
+          ],
+          "content": "√ Donated medical supplies should meet government standards:"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.22,
+            0.66,
+            0.524,
+            0.676
+          ],
+          "content": "◆ expiry date of at least one year;"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.22,
+            0.677,
+            0.524,
+            0.693
+          ],
+          "content": "◆ appropriate and safe packaging;"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.22,
+            0.693,
+            0.841,
+            0.723
+          ],
+          "content": "◆ labelling and instructions for use in a language specified by the recipient country;"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.221,
+            0.724,
+            0.783,
+            0.74
+          ],
+          "content": "✿ no items whose efficacy or toxicity has not been established; and"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.22,
+            0.74,
+            0.662,
+            0.757
+          ],
+          "content": "✿ no second hand, defective or obsolete equipment."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.202,
+            0.771,
+            0.866,
+            0.804
+          ],
+          "content": "√ Donors should be made aware that donations of (wanted and unwanted) supplies have logistics costs (transport and storage)."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.203,
+            0.803,
+            0.824,
+            0.834
+          ],
+          "content": "√ Support is needed to help countries develop standards for relief supplies in disasters."
+        }
+      ]
+    },
+    {
+      "page_idx": 18,
+      "blocks": [
+        {
+          "type": "page_number",
+          "bbox": [
+            0.483,
+            0.067,
+            0.516,
+            0.081
+          ],
+          "content": "14"
+        }
+      ]
+    },
+    {
+      "page_idx": 19,
+      "blocks": [
+        {
+          "type": "page_number",
+          "bbox": [
+            0.471,
+            0.061,
+            0.497,
+            0.076
+          ],
+          "content": "15"
+        },
+        {
+          "type": "header",
+          "bbox": [
+            0.777,
+            0.166,
+            0.864,
+            0.182
+          ],
+          "content": "ANNEX 1"
+        },
+        {
+          "type": "doc_title",
+          "bbox": [
+            0.223,
+            0.223,
+            0.807,
+            0.256
+          ],
+          "level": 1,
+          "content": "LIST OF PARTICIPANTS, CONSULTANT, TEMPORARY ADVISERS, OBSERVERS, REPRESENTATIVE AND SECRETARIAT"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.407,
+            0.275,
+            0.575,
+            0.292
+          ],
+          "level": 2,
+          "content": "1. PARTICIPANTS"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.114,
+            0.32,
+            0.231,
+            0.337
+          ],
+          "level": 2,
+          "content": "CAMBODIA"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.266,
+            0.318,
+            0.877,
+            0.368
+          ],
+          "content": "Ms Vatha BUOR, Deputy Director, Health Department, Stung Treng Province Ministry of Health, No. 151-153 Avenue Kampuchea Krom, Phnom Penh Tel no.: (855 12) 854 897"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.268,
+            0.379,
+            0.879,
+            0.429
+          ],
+          "content": "Ph. Srong CHEA CHHIV, Director, Central Medical Stores, No. 3, Street 139, Sangkat Veal Vong, Khan of Makara, Phnom Penh\nTel nos.: (012) 998 940, (023) 426 861"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.269,
+            0.444,
+            0.863,
+            0.494
+          ],
+          "content": "Dr Saem CHEAM, Director, Provincial Health Department, Kratie Province\nFax: (855) 072 971 605. Tel no.: (855-12) 935 561\nE-mail: kratiphd@camintel.com"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.271,
+            0.51,
+            0.846,
+            0.559
+          ],
+          "content": "Ph Chheav CHIN, Deputy Director, Hospital Services Department, Ministry of Health, No. 151-153 Avenue Kampuchea Krom, Phnom Penh Tel no.: (855-12) 854 897"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.272,
+            0.575,
+            0.872,
+            0.625
+          ],
+          "content": "Dr Sotheary IN, Chief, Technical Office, Prey Veng Provincial Health Department, No. 257 Road No. 11 – Khom Kampong, Leav Srok Prey Veng, Khet Prey Veng, Tel no.: (012) 962 579"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.273,
+            0.641,
+            0.862,
+            0.69
+          ],
+          "content": "Dr Eng Móny KHUON, Deputy Director, Preventive Medicine Department Ministry of Health, No. 151-153 Avenue Kampuchea Krom, Phnom Penh Fax: (855-23) 880 607. Tel no.: (855-12) 862 033"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.275,
+            0.716,
+            0.881,
+            0.767
+          ],
+          "content": "Dr Chan Rasmey LON, Deputy Director, Kampong Cham Health Department\nFax: (855-42) 941 683. Tel no.: (855-12) 420 222\nE-mail: lcrasmey@camintel.com"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.276,
+            0.782,
+            0.832,
+            0.832
+          ],
+          "content": "Dr Sophea MOK, Preventive Medicine Department, Ministry of Health\nNo. 151-153 Avenue Kampuchea Krom, Phnom Penh\nTel no.: (855-16) 888 461"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.277,
+            0.848,
+            0.854,
+            0.914
+          ],
+          "content": "Dr Savuth THAI, Communicable Disease Control Department  \nMinistry of Health, No. 151-153 Avenue Kampuchea Krom, Phnom Penh  \nFax: (855-23) 882 317. Tel no.: (855-23) 882 317  \nE-mail: savuth-th@yahoo.com"
+        }
+      ]
+    },
+    {
+      "page_idx": 20,
+      "blocks": [
+        {
+          "type": "page_number",
+          "bbox": [
+            0.526,
+            0.058,
+            0.552,
+            0.073
+          ],
+          "content": "16"
+        },
+        {
+          "type": "aside_text",
+          "bbox": [
+            0.133,
+            0.163,
+            0.276,
+            0.224
+          ],
+          "content": "LAO\nPEOPLE'S\nDEMOCRATIC\nREPUBLIC"
+        },
+        {
+          "type": "aside_text",
+          "bbox": [
+            0.129,
+            0.615,
+            0.268,
+            0.662
+          ],
+          "content": "VIET NAM,\nSOCIALIST\nREPUBLIC OF"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.286,
+            0.163,
+            0.899,
+            0.212
+          ],
+          "content": "Dr Kinta BAYAVONG, Director, Savannakhet Provincial Health Department, Ban Phonesavang Neua, Khanthabury District, Fax: 856 41 212664\nTel no.: 856 41 212 664"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.286,
+            0.225,
+            0.879,
+            0.273
+          ],
+          "content": "Dr Savengvong DOUANGSAVANH, Deputy Director, Department of Food and Drug, Ministry of Health, Vientiane, Fax: 856 214015\nTel no.: 856 21 214014. E-mail: Drug@laotel.com"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.286,
+            0.285,
+            0.901,
+            0.334
+          ],
+          "content": "Dr Sithat INSISIENGMAY, Director, Center for Laboratory and Epidemiology KM 3 Thadeua Road, Vientiane, Fax: 856 21 315347 Tel no.: 856 21 312351. E-mail: Laonambl@pan-laos.net.la"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.285,
+            0.346,
+            0.914,
+            0.38
+          ],
+          "content": "Dr Douangchanh KEOASA, Deputy Director of Hygiene and Disease Prevention Ministry of Health, Vientiane, Fax : 856 21 21252911. Tel no. 856 21 4010"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.285,
+            0.39,
+            0.898,
+            0.425
+          ],
+          "content": "Dr Sifeuang PASOMSOUK, Senior Officer, Foreign Relation and Cooperation Ministry of Health, Vientiane, Fax 856 21 214001. Tel no. 856 21 214006"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.284,
+            0.436,
+            0.924,
+            0.47
+          ],
+          "content": "Mr Khamphone PHOUTHAVONG, Deputy Director, Department Planning and Budget, Ministry of Health, Vientiane, Fax : 856 214007. Tel no. 856 21 517 094"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.285,
+            0.481,
+            0.89,
+            0.515
+          ],
+          "content": "Dr Bouapheng SAYALEUA, Director, Borikhamsay Provincial Health Office Parsane District, Fax 856 54 212395. Tel no.: 856 54 212254"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.284,
+            0.526,
+            0.854,
+            0.56
+          ],
+          "content": "Dr Chanpheng THAMMAVONG, Director, Mahosot Hospital, Vientiane Fax: 856 21 214018. Tel no.: 856 21 214018"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.284,
+            0.571,
+            0.915,
+            0.606
+          ],
+          "content": "Dr Toukham VANMIXAY, Director, Champasack Provincial Health Department\nChampasack Provincial Health, Fax: 856 31 212017. Tel no.: 856 31 212017"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.284,
+            0.617,
+            0.906,
+            0.652
+          ],
+          "content": "Mr Nguyen Huu AN, Expert, The Cabinet Office, Ministry of Health  \n138A Giang Vo Street, Ha Noi, Fax: (84 4) 846 4051. Tel no.: (84 4) 844 3039"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.283,
+            0.663,
+            0.89,
+            0.711
+          ],
+          "content": "Mrs Nguyen Thi Minh CHAU, Programme Officer, International Cooperation Department, Ministry of Health, 138A Giang Vo Street, Ha Noi Fax: (84 4) 846 2195. Tel no.: (84 4) 846 4050"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.282,
+            0.723,
+            0.872,
+            0.771
+          ],
+          "content": "Mr Hoang Trong DONG, Head, Division of Planning and Technical Affairs  \nKien Giang Provincial Health Service, Kien Giang  \nFax: (84 7) 786 1971. Tel no.: (84 7) 786 2157"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.282,
+            0.782,
+            0.787,
+            0.817
+          ],
+          "content": "Dr Doan HONG, Director, Dong Thap Provincial Health Service\nDong Thap, Fax: (84 6) 785 3113. Tel no.: (84 6) 785 1392"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.282,
+            0.828,
+            0.751,
+            0.862
+          ],
+          "content": "Mr Tran Ngoc HUU, Director, Preventive Medicine Center, Long An Province, Tel. & Fax: (84 7) 282 6961"
+        }
+      ]
+    },
+    {
+      "page_idx": 21,
+      "blocks": [
+        {
+          "type": "page_number",
+          "bbox": [
+            0.509,
+            0.051,
+            0.535,
+            0.066
+          ],
+          "content": "17"
+        },
+        {
+          "type": "aside_text",
+          "bbox": [
+            0.113,
+            0.154,
+            0.251,
+            0.218
+          ],
+          "content": "VIET NAM,\nSOCIALIST\nREPUBLIC OF\n(cont'd)"
+        },
+        {
+          "type": "aside_text",
+          "bbox": [
+            0.11,
+            0.743,
+            0.279,
+            0.792
+          ],
+          "content": "ASIAN DISASTER PREPAREDNESS CENTER (ADPC)"
+        },
+        {
+          "type": "aside_text",
+          "bbox": [
+            0.109,
+            0.819,
+            0.323,
+            0.9
+          ],
+          "content": "INTERNATIONAL\nFEDERATION OF RED\nCROSS AND RED\nCRESCENT\nSOCIETIES (IFRC)"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.336,
+            0.156,
+            0.888,
+            0.19
+          ],
+          "content": "Dr Nguyen Trung LAP, Director, An Giang Provincial Health Service, An Giang. Fax: (84 7) 685 7311. Tel no.: (84 7) 685 4246"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.336,
+            0.202,
+            0.871,
+            0.265
+          ],
+          "content": "Dr Tong Van QUY, Deputy Chief of Ministry of Health's Cabinet, Vice Director, Disaster Preparedness Committee, Ministry of Health 138A Giang Vo Street, Ha Noi. Fax: (84 4) 846 4051\nTel no.: (84 4) 823 3040"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.336,
+            0.277,
+            0.884,
+            0.328
+          ],
+          "content": "Professor Le The TRUNG, Chairman, Technical Advisory Council on Disaster Medicine and Burn, Burn Institute Ha Dong Township, Ha Tay Province. Fax: (84 4) 861 2180. Tel no.: (84 4) 861 1760"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.337,
+            0.338,
+            0.891,
+            0.388
+          ],
+          "content": "Dr Le Van TUAN, Public Health Department, Pasteur Institute\n167 Pasteur Street, District 3, Ho Chi Minh City. Fax: (84 8) 820 2814.\nTel no.: (84 8) 829 5911. Email: tuanlv@pasteurhcm.org.vn"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.409,
+            0.404,
+            0.569,
+            0.421
+          ],
+          "level": 2,
+          "content": "2. CONSULTANT"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.336,
+            0.464,
+            0.884,
+            0.513
+          ],
+          "content": "Dr Rodger DORAN, 1411 Petch 9 Tower, Petchburi Soi 9, Bangkok 9\nThailand. Fax: (662) 254 6031. Tel no.: (662) 253 5563\nE-mail: rodger@samart.co.th"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.404,
+            0.53,
+            0.652,
+            0.548
+          ],
+          "level": 2,
+          "content": "3. TEMPORARY ADVISERS"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.336,
+            0.574,
+            0.871,
+            0.624
+          ],
+          "content": "Dr Trinh Quan HUAN, Director of Preventive Medicine Department Ministry of Health, 138A Giang Vo Street, Ha Noi Viet Nam. Fax: (844)846 2195. Tel no.: (844) 844 4050"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.335,
+            0.635,
+            0.916,
+            0.685
+          ],
+          "content": "Dr Prak Piseth RAINGSEY, Director, Department of Preventive Medicine Ministry of Health, Phnom Penh, Cambodia. Fax: (855-23) 880 407.\nTel no.: (855-12) 862 022. E-mail: praksey@hotmail.com"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.399,
+            0.701,
+            0.541,
+            0.718
+          ],
+          "level": 2,
+          "content": "4. OBSERVERS"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.335,
+            0.746,
+            0.814,
+            0.81
+          ],
+          "content": "Mr Robin WILLISON, Director, Technical Services Division\nP.O. Box 4 Klong Luang, Pathumthani 12120, Thailand\nFax: 66 2 524 5350. Tel no.: 66-2 524 5354 Ext 350\nE-mail: rwillison@ait.ac.th"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.335,
+            0.822,
+            0.853,
+            0.887
+          ],
+          "content": "Dr Stefan SEEBACHER, Head of Regional Health Unit 75/26 $18^{\\text{th}}$ Floor Ocean Tower Building 2, Sukhumvit 19, Wattana Bangkok 10110, Thailand. Fax: +66 (0) 2 66 169 37 Tel no.: +66 (0) 2 66 169 33. E-mail: ifrcth13@ifrc.org"
+        }
+      ]
+    },
+    {
+      "page_idx": 22,
+      "blocks": [
+        {
+          "type": "page_number",
+          "bbox": [
+            0.523,
+            0.048,
+            0.549,
+            0.062
+          ],
+          "content": "18"
+        },
+        {
+          "type": "aside_text",
+          "bbox": [
+            0.133,
+            0.153,
+            0.342,
+            0.246
+          ],
+          "content": "INTERNATIONAL FEDERATION OF RED CROSS AND RED CRESCENT SOCIETIES (IFRC) (con't)"
+        },
+        {
+          "type": "aside_text",
+          "bbox": [
+            0.133,
+            0.337,
+            0.317,
+            0.385
+          ],
+          "content": "UNITED NATIONS CHILDREN'S FUND (UNICEF)"
+        },
+        {
+          "type": "aside_text",
+          "bbox": [
+            0.133,
+            0.463,
+            0.301,
+            0.494
+          ],
+          "content": "WORLD HEALTH ORGANIZATION"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.355,
+            0.153,
+            0.871,
+            0.218
+          ],
+          "content": "Mr Jim CATAMPONGAN, Regional Health Programme Officer 75/26 $18^{\\text{th}}$ Floor Ocean Tower Building 2, Sukhumvit 19, Wattana Bangkok 10110, Thailand, Fax: +66 (0) 2 66 169 37 Tel no.: +66 (0) 2 66 169 33 ext. 211, E-mail: ifrcth13@ifrc.org"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.356,
+            0.227,
+            0.843,
+            0.276
+          ],
+          "content": "Dr Dao Van Tran, Health Department, Red Cross of Viet Nam  \n68 Ba Trieu Street, Ha Noi, Viet Nam  \nFax: (844) 942 4285. Tel no.: (844) 822 5680"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.419,
+            0.294,
+            0.614,
+            0.311
+          ],
+          "level": 2,
+          "content": "5. REPRESENTATIVE"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.356,
+            0.338,
+            0.732,
+            0.387
+          ],
+          "content": "Ms Nguyen Thi The YEN, Monitoring Officer 72 Ly Thuong Kiet Street, Ha Noi, Viet Nam Fax: (84 4) 942 2641. Tel no.: (84 4) 942 1170"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.414,
+            0.42,
+            0.579,
+            0.437
+          ],
+          "level": 2,
+          "content": "6. SECRETARIAT"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.356,
+            0.463,
+            0.926,
+            0.558
+          ],
+          "content": "Dr Yoshihiro TAKASHIMA  \nTechnical Officer, Emergency and Humanitarian Action  \nWHO Regional Office for the Western Pacific  \nUnited Nations Avenue, 1000 Ermita, Manila, Philippines  \nFax: (632) 521 1036. Tel nos.: (632) 528 9810 (Direct); (632) 528 8001  \nE-mail: takashimay@wpro.who.int"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.356,
+            0.569,
+            0.904,
+            0.65
+          ],
+          "content": "Dr Cristobal TUÑON  \nProgramme Management Officer, World Health Organization  \n63 Tran Hung Dao Street, Hoan Kiem District  \nHa Noi, Viet Nam. Fax: (844) 943 3740  \nTel. (844)943 3735, (844) 943 3736. E-mail: who@vtn.wpro.who.int"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.356,
+            0.66,
+            0.836,
+            0.74
+          ],
+          "content": "Mr Steven IDDINGS  \nEnvironmental Engineer, House 120 Street 228  \nSankat Chadomuk Khan Daun Penh, Phnom Penh, Cambodia  \nFax: (855) 23-216211. Tel no.: (855) 23-215464  \nE-mail: who@cam.wpro.int"
+        }
+      ]
+    },
+    {
+      "page_idx": 23,
+      "blocks": [
+        {
+          "type": "header",
+          "bbox": [
+            0.059,
+            0.101,
+            0.297,
+            0.141
+          ],
+          "content": "WORLD HEALTH\nORGANIZATION"
+        },
+        {
+          "type": "page_number",
+          "bbox": [
+            0.451,
+            0.054,
+            0.476,
+            0.068
+          ],
+          "content": "19"
+        },
+        {
+          "type": "header",
+          "bbox": [
+            0.379,
+            0.082,
+            0.481,
+            0.147
+          ],
+          "content": ""
+        },
+        {
+          "type": "header",
+          "bbox": [
+            0.6,
+            0.069,
+            0.882,
+            0.132
+          ],
+          "content": "ANNEX 2\nORGANISATION MONDIALE\nDE LA SANTE"
+        },
+        {
+          "type": "doc_title",
+          "bbox": [
+            0.256,
+            0.174,
+            0.689,
+            0.21
+          ],
+          "level": 1,
+          "content": "REGIONAL OFFICE FOR THE WESTERN PACIFIC BUREAU REGIONAL DU PACIFIQUE OCCIDENTAL"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.041,
+            0.238,
+            0.409,
+            0.255
+          ],
+          "content": "WORKSHOP ON MEKONG FLOODS 2000"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.041,
+            0.254,
+            0.381,
+            0.27
+          ],
+          "content": "AND HEALTH: LESSONS LEARNED AND"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.042,
+            0.269,
+            0.207,
+            0.285
+          ],
+          "content": "FUTURE ACTION"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.635,
+            0.232,
+            0.845,
+            0.264
+          ],
+          "content": "WPR/ICP/EHA(2)/2001.1 15 November 2001"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.043,
+            0.299,
+            0.194,
+            0.315
+          ],
+          "content": "Ha Noi, Viet Nam"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.641,
+            0.291,
+            0.792,
+            0.309
+          ],
+          "content": "ENGLISH ONLY"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.043,
+            0.314,
+            0.224,
+            0.331
+          ],
+          "content": "19-22 November 2001"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.351,
+            0.369,
+            0.574,
+            0.388
+          ],
+          "level": 2,
+          "content": "PROVISIONAL AGENDA"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.123,
+            0.433,
+            0.306,
+            0.451
+          ],
+          "content": "1. Opening ceremony"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.122,
+            0.454,
+            0.476,
+            0.473
+          ],
+          "content": "2. Background and concept of the workshop"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.124,
+            0.484,
+            0.659,
+            0.534
+          ],
+          "content": "3. Review of the meeting evaluation of preparedness and response to Hurricanes Georges and Mitch"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.126,
+            0.545,
+            0.499,
+            0.564
+          ],
+          "content": "4. Report on the study on poverty and disasters"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.127,
+            0.572,
+            0.803,
+            0.624
+          ],
+          "content": "5. Country presentations on the impact of the Mekong floods in 2000 on people's health and health services"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.129,
+            0.637,
+            0.261,
+            0.655
+          ],
+          "content": "6. Group work"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.13,
+            0.663,
+            0.848,
+            0.684
+          ],
+          "content": "7. Conclusions and recommendations on public health interventions for future flood disasters"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.131,
+            0.695,
+            0.602,
+            0.714
+          ],
+          "content": "8. Promotion of inter-agency and inter-country coordination"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.133,
+            0.728,
+            0.309,
+            0.745
+          ],
+          "content": "9. Closing ceremony"
+        }
+      ]
+    },
+    {
+      "page_idx": 24,
+      "blocks": [
+        {
+          "type": "page_number",
+          "bbox": [
+            0.526,
+            0.055,
+            0.552,
+            0.069
+          ],
+          "content": "20"
+        }
+      ]
+    },
+    {
+      "page_idx": 25,
+      "blocks": [
+        {
+          "type": "page_number",
+          "bbox": [
+            0.507,
+            0.059,
+            0.532,
+            0.074
+          ],
+          "content": "2.1"
+        },
+        {
+          "type": "header",
+          "bbox": [
+            0.751,
+            0.103,
+            0.839,
+            0.118
+          ],
+          "content": "ANNEX 3"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.139,
+            0.132,
+            0.81,
+            0.227
+          ],
+          "content": "Speech at the opening of the Workshop on Mekong Floods 2000 and Health: Lessons Learned and Future Action Ha Noi, 19-22 November 2001 by Dr Cristobal Tuñon Acting WHO Representative in the Socialist Republic of Viet Nam on behalf of Dr Shigeru Omi, Regional Director, WPRO"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.107,
+            0.238,
+            0.741,
+            0.301
+          ],
+          "content": "PROFESSOR DO NGUYEN PHUONG, MINISTER, MINISTRY OF HEALTH DR TRAN CHI LIEM, VICE MINISTER, MINISTRY OF HEALTH DISTINGUISHED COLLEAGUES,\nLADIES AND GENTLEMEN,"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.107,
+            0.315,
+            0.838,
+            0.364
+          ],
+          "content": "On behalf of Dr Shigeru Omi, Regional Director for the WHO Western Pacific Region, it gives me great pleasure to welcome you to this workshop and to convey to all of you Dr Omi's best wishes for four productive days."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.107,
+            0.376,
+            0.841,
+            0.545
+          ],
+          "content": "Last year, early, prolonged and heavy monsoons in the Indochina Peninsular from July to December caused extensive flooding in most of the Mekong River Basin. It was described as the worst flooding in 60 years for Viet Nam, 40 years for Cambodia and 35 years for Lao People's Democratic Republic. This Mekong flood killed over 350 people, affected approximately 3.5 million people and damaged 132 health centres and some referral hospitals in Cambodia. In Viet Nam, the floods resulted in over 420 deaths, 5 million people affected and severe damage to 15 district health centres and 280 commune health clinics. In Lao People's Democratic Republic, the floods affected more than 1000 villages and approximately 400 000 people. This year, the countries in the Indochina Peninsular have again been hit by the Mekong floods. A recent tropical storm killed more than 200 people in the Philippines in one night before moving on to Viet Nam."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.109,
+            0.557,
+            0.825,
+            0.606
+          ],
+          "content": "Natural hazards have recurrently hit this sub-region. We can clearly see that these incidents affect people's health and also seriously damage existing health infrastructure, which in turn impedes delivery of health services, giving rise to additional health problems."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.109,
+            0.618,
+            0.832,
+            0.712
+          ],
+          "content": "Health emergencies due to common natural hazards such as floods and typhoons in the Indochina Peninsular should be considered one of the most important issues affecting the health sector. Yet we need consolidated and concerted efforts which go beyond just the health sector. We need to collaborate with other sectors within the country and between countries, so we can effectively and efficiently mobilize resources to mitigate the impact of natural hazards on people's health and health services in this sub-region."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.109,
+            0.724,
+            0.842,
+            0.835
+          ],
+          "content": "This inter-country workshop will provide a forum for the Ministries of Health from Cambodia, Lao People's Democratic Republic and Viet Nam and other health partners to review public health interventions taken in response to the Mekong floods in 2000. Based on this review, we can then identify relevant issues and be better prepared to respond to future flood disasters. Preparations for the future should include provision for more effective health interventions. I am convinced that this workshop will mark an important milestone for better-coordination and consolidation of health emergency management in the peninsular."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.111,
+            0.846,
+            0.834,
+            0.895
+          ],
+          "content": "I hope this collaborative effort in the next four days will represent a substantial and significant step forward to strengthening both national and sub-regional health emergency management."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.111,
+            0.908,
+            0.83,
+            0.942
+          ],
+          "content": "Before I close, I would like to express my gratitude and sincere appreciation to the Ministry of Health of Viet Nam for having worked so hard to prepare for this important"
+        }
+      ]
+    },
+    {
+      "page_idx": 26,
+      "blocks": [
+        {
+          "type": "page_number",
+          "bbox": [
+            0.534,
+            0.057,
+            0.56,
+            0.071
+          ],
+          "content": "22"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.136,
+            0.099,
+            0.819,
+            0.132
+          ],
+          "content": "workshop. You have demonstrated your country's commitment to addressing one of the region's key public health issues."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.135,
+            0.144,
+            0.858,
+            0.193
+          ],
+          "content": "Finally, I would like to thank the representatives from the Asian Disaster Preparedness Centre, the International Federation of Red Cross and Red Crescent Societies, the Red Cross of Viet Nam and the United Nations Children's Fund for joining."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.184,
+            0.204,
+            0.43,
+            0.223
+          ],
+          "content": "Let's get the job done together."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.186,
+            0.234,
+            0.367,
+            0.252
+          ],
+          "content": "Thank you very much."
+        }
+      ]
+    },
+    {
+      "page_idx": 27,
+      "blocks": [
+        {
+          "type": "page_number",
+          "bbox": [
+            0.507,
+            0.049,
+            0.532,
+            0.063
+          ],
+          "content": "23"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.117,
+            0.089,
+            0.842,
+            0.179
+          ],
+          "content": "Speech at the closing of the Workshop on Mekong Floods 2000 and Health: Lessons Learned and Future Action  \nHa Noi, 19-22 November 2001  \nby Mrs P. Brudon  \nWHO Representative in the Socialist Republic of Viet Nam on behalf of Dr Shigeru Omi, Regional Director, WPRO"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.116,
+            0.212,
+            0.311,
+            0.228
+          ],
+          "content": "DEAR COLLEAGUES,"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.116,
+            0.234,
+            0.364,
+            0.252
+          ],
+          "content": "LADIES AND GENTLEMEN,"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.116,
+            0.269,
+            0.832,
+            0.429
+          ],
+          "content": "For the last four days, you have been working hard reviewing the impact on the Mekong floods in 2000 on health and health services. You have also discussed the importance of the essential components of health emergency management in your respective countries. The participants from the different areas of ministries of health shared specific health interventions undertaken by each country and identified problems that they have encountered."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.116,
+            0.444,
+            0.843,
+            0.484
+          ],
+          "content": "We appreciate all the hard work you have put in during group discussions and wrap-up sessions."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.117,
+            0.49,
+            0.838,
+            0.552
+          ],
+          "content": "This intercountry workshop has highlighted the urgency of identifying relevant issues and being better prepared to respond to future flood disasters. I cannot overemphasize the need to collaborate with other sectors within the country and between countries."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.117,
+            0.558,
+            0.843,
+            0.622
+          ],
+          "content": "I am convinced that this workshop will provide a blueprint of subregional solidarity in terms of emergency management. I hope that similar workshops on lessons learned will be conducted in your countries, in collaboration with WHO and other partner agencies."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.117,
+            0.637,
+            0.845,
+            0.684
+          ],
+          "content": "Finally, let me congratulate you for a job well done. I would like to express our thanks, again, to the Ministry of Health, Viet Nam, for all their support in conducting this workshop."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.117,
+            0.709,
+            0.842,
+            0.755
+          ],
+          "content": "I trust that your short stay in Ha Noi has been a pleasant one. Thank you all and I wish you a safe journey home."
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "file_suffix": "pdf",
+    "producer": {
+      "name": "mineru",
+      "version": "4.4.3"
+    },
+    "document": {
+      "created_at": "2014-02-05T08:41:37+08:00",
+      "modified_at": "2014-05-29T09:04:21+08:00",
+      "creator_application": "Canon iR2525",
+      "producer_application": "Adobe Acrobat Pro 11.0.0 Paper Capture Plug-in",
+      "page_count": 28,
+      "page_count_kind": "physical"
+    }
+  },
+  "extensions": {
+    "mineru": {
+      "tier": "standard",
+      "parse_mode": "ocr"
+    },
+    "docvortex_layout": {
+      "version": 1,
+      "pages": [
+        {
+          "page_idx": 0,
+          "width_pt": 576,
+          "height_pt": 827
+        },
+        {
+          "page_idx": 1,
+          "width_pt": 576,
+          "height_pt": 837
+        },
+        {
+          "page_idx": 2,
+          "width_pt": 576,
+          "height_pt": 837
+        },
+        {
+          "page_idx": 3,
+          "width_pt": 576,
+          "height_pt": 837
+        },
+        {
+          "page_idx": 4,
+          "width_pt": 576,
+          "height_pt": 837
+        },
+        {
+          "page_idx": 5,
+          "width_pt": 576,
+          "height_pt": 837
+        },
+        {
+          "page_idx": 6,
+          "width_pt": 576,
+          "height_pt": 837
+        },
+        {
+          "page_idx": 7,
+          "width_pt": 576,
+          "height_pt": 837
+        },
+        {
+          "page_idx": 8,
+          "width_pt": 576,
+          "height_pt": 837
+        },
+        {
+          "page_idx": 9,
+          "width_pt": 576,
+          "height_pt": 837
+        },
+        {
+          "page_idx": 10,
+          "width_pt": 576,
+          "height_pt": 837
+        },
+        {
+          "page_idx": 11,
+          "width_pt": 576,
+          "height_pt": 837
+        },
+        {
+          "page_idx": 12,
+          "width_pt": 576,
+          "height_pt": 837
+        },
+        {
+          "page_idx": 13,
+          "width_pt": 576,
+          "height_pt": 837
+        },
+        {
+          "page_idx": 14,
+          "width_pt": 576,
+          "height_pt": 837
+        },
+        {
+          "page_idx": 15,
+          "width_pt": 576,
+          "height_pt": 837
+        },
+        {
+          "page_idx": 16,
+          "width_pt": 576,
+          "height_pt": 837
+        },
+        {
+          "page_idx": 17,
+          "width_pt": 576,
+          "height_pt": 837
+        },
+        {
+          "page_idx": 18,
+          "width_pt": 576,
+          "height_pt": 837
+        },
+        {
+          "page_idx": 19,
+          "width_pt": 576,
+          "height_pt": 837
+        },
+        {
+          "page_idx": 20,
+          "width_pt": 576,
+          "height_pt": 837
+        },
+        {
+          "page_idx": 21,
+          "width_pt": 576,
+          "height_pt": 837
+        },
+        {
+          "page_idx": 22,
+          "width_pt": 576,
+          "height_pt": 837
+        },
+        {
+          "page_idx": 23,
+          "width_pt": 576,
+          "height_pt": 837
+        },
+        {
+          "page_idx": 24,
+          "width_pt": 576,
+          "height_pt": 837
+        },
+        {
+          "page_idx": 25,
+          "width_pt": 576,
+          "height_pt": 837
+        },
+        {
+          "page_idx": 26,
+          "width_pt": 576,
+          "height_pt": 837
+        },
+        {
+          "page_idx": 27,
+          "width_pt": 576,
+          "height_pt": 837
+        }
+      ]
+    }
+  },
+  "is_full_document": true
+}

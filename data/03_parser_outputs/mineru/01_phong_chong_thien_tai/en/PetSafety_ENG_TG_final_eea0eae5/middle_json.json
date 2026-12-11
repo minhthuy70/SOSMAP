@@ -1,0 +1,921 @@
+{
+  "metadata": {
+    "file_suffix": "pdf",
+    "producer": {
+      "name": "mineru",
+      "version": "4.4.3"
+    },
+    "document": {
+      "created_at": "2017-08-29T03:39:59+01:00",
+      "modified_at": "2017-08-29T03:39:59+01:00",
+      "page_count": 1,
+      "page_count_kind": "physical"
+    }
+  },
+  "extensions": {
+    "mineru": {
+      "tier": "standard",
+      "parse_mode": "txt"
+    },
+    "docvortex_layout": {
+      "version": 1,
+      "pages": [
+        {
+          "page_idx": 0,
+          "width_pt": 618,
+          "height_pt": 1014
+        }
+      ]
+    }
+  },
+  "pages": [
+    {
+      "page_idx": 0,
+      "blocks": [
+        {
+          "type": "doc_title",
+          "index": 0,
+          "bbox": [
+            0.052,
+            0.029,
+            0.604,
+            0.058
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Maging Handang RedCross"
+            }
+          ],
+          "level": 1
+        },
+        {
+          "type": "doc_title",
+          "index": 1,
+          "bbox": [
+            0.056,
+            0.064,
+            0.939,
+            0.087
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Checklist para sa Kaligtasan ng mga Alagang Hayop at Sakuna"
+            }
+          ],
+          "level": 1
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.052,
+            0.1,
+            0.369,
+            0.205
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Pinayayaman ng mga alagang hayop ang ating mga buhay higit pa sa ating mabibilang. Bilang ganti, nakadepende sila sa atin para sa kanilang kaligtasan at kabutihan. Ang pinakamahusay na paraan upang siguruhin ang kaligtasan ng inyong pamilya ay maging handa gamit ang plano sa sakuna.",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 3,
+          "bbox": [
+            0.376,
+            0.1,
+            0.884,
+            0.111
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Matuto ng Paunang Lunas para sa Iyong mga Alagang Hayop"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.374,
+            0.11,
+            0.949,
+            0.175
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Ang mga aso at pusa ay higit pas sa alagang hayop—sila ay kapamilya. At tulad ng ibang miyembro ng pamilya, karapad-dapat silang alagaan at protektahan. Kaya’t ang American Red Cross ay bumuo ng Paunang Lunas sa Aso at Paunang Lunas sa Pusa, mga komprehensibong gabay upang panatiliing malusog at ligtas ang mga alagang hayop. Mula sa basic na mga responsibilidad, katulad ng spaying/neutering at pagbibigay ng gamot, hanggang sa pamamahala ng emerhensiya sa puso at paghahanda sa mga sakuna, ang mga gabay na ito ay nagbibigay ng impormasyong mapagkakatiwalaan ng mga may-ari ng alagang-hayop."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.374,
+            0.181,
+            0.932,
+            0.21
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Makipag-ugnay sa inyong lokal na tanggapan upang bumili ng mga librong gabay at mga kit sa paunang lunas o mag-log on sa Tindahan ng Red Cross upang makita lahat ng mga makukuhang produkto."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 7,
+          "bbox": [
+            0.07,
+            0.245,
+            0.315,
+            0.338
+          ],
+          "content": [
+            {
+              "type": "image_caption",
+              "index": 6,
+              "bbox": [
+                0.085,
+                0.23,
+                0.298,
+                0.242
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Paano ako maghahanda?"
+                }
+              ]
+            },
+            {
+              "type": "image_body",
+              "index": 7,
+              "bbox": [
+                0.07,
+                0.245,
+                0.315,
+                0.338
+              ],
+              "image_path": "images/page_0_image_7.jpg",
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 8,
+          "bbox": [
+            0.048,
+            0.341,
+            0.32,
+            0.379
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Planuhing isama ang iyong mga alagang hayop kapag lumisan. Kung hindi ligtas para sa iyo na manatili, hindi din ligtas para sa kanila."
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.048,
+            0.382,
+            0.337,
+            0.456
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "❐ Alamin kung aling mga hotel at mga motel sa iyong ruta ng paglisan ang tatanggap sa iyong mga alagang hayop sa panahon ng emerhensiya. Tumawag agad para sa reserbasyon kung alam mong maaari mong kailanganing lumisan. Tanungin kung ang pagbabawal sa alagang-hayp ay maaaring hindi ipatupad sa panahon ng emerhensiya."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.048,
+            0.459,
+            0.324,
+            0.532
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "❐ Karamihan ng mga silungan ng Red Cross ay hindi maaaring tumanggap ng mga alagang hayop dahil sa pagsasaalang-alang sa kalusugan at kaligtasan at iba pang konsiderasyon. Ang mga hayop na pangserbisyo na tumutulong sa mga taong may kapansanan ay pinahihintulutan sa mga silungan ng Red Cross."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.048,
+            0.536,
+            0.333,
+            0.592
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "❐ Alamin kung sinong mga kaibigan, mga kamag-anak, mga pasilidad na tirahan, mga silungan ng mga hayop o mga beterinaryo ang maaaring mag-alaga sa iyong mga alagang hayop sa panahon ng emerhensiya. Maghanda ng listahan na may numero ng telepono."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.048,
+            0.595,
+            0.311,
+            0.624
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "❐ Kahit na mas komportable ang iyong mga hayop na magkakasama, maging handa na ibahay silang magkakahiwalay."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 13,
+          "bbox": [
+            0.048,
+            0.628,
+            0.33,
+            0.657
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "❐ Isama ang inyong mga alagang hayop sa mga pagsasanay sa paglisan upang masanay sila sa pagpasok at pagbibiyahe nang kalmado."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 14,
+          "bbox": [
+            0.048,
+            0.66,
+            0.328,
+            0.734
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "❐ Siguruhin na ang mga bakuna ng iyong mga alagang hayop ay nasasapanahon at lahat ng aso’t pusa ay may suot na kuwelyo na maayos ang pagkakalagay at may nasasapanahong pagpapakilanlan. Karamihan sa mga silungan ng mga alagang hayop ay humihingi ng katibayan ng nasasapanahong bakuna upang maiwasan ang pagkalat ng sakit."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 15,
+          "bbox": [
+            0.048,
+            0.737,
+            0.319,
+            0.766
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "❐ Isaalang-alang ang pagpapalagay ng “microchip” sa inyong alaga mula sa inyong beterinaryo."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 16,
+          "bbox": [
+            0.364,
+            0.23,
+            0.601,
+            0.243
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Ano ang aking dapat gawin?"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "image",
+          "index": 17,
+          "bbox": [
+            0.395,
+            0.247,
+            0.563,
+            0.339
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 17,
+              "bbox": [
+                0.395,
+                0.247,
+                0.563,
+                0.339
+              ],
+              "image_path": "images/page_0_image_17.jpg",
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 18,
+          "bbox": [
+            0.354,
+            0.34,
+            0.606,
+            0.369
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Magbuo ng madaling dalhin na kit na may mga pang-emerhensiyan supply para sa iyong mga alagang hayop."
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 19,
+          "bbox": [
+            0.354,
+            0.372,
+            0.628,
+            0.408
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "❐ Ilagay ang mga bagay sa lugar na madaling kunin at iimbak sila sa mga matitibay na lalagyan para madli itong madala. Ang iyong kit ay dapat may—"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 20,
+          "bbox": [
+            0.379,
+            0.411,
+            0.624,
+            0.448
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• Matitibay na mga tali, mga harnes at/o pangkarga upang ligtas na mailipat ang mga alagang hayop at masiguro na hindi sila makawala."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 21,
+          "bbox": [
+            0.38,
+            0.452,
+            0.627,
+            0.48
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• Pagkain, inuming tubig, mga mangkok, cat litter/sisidlan at isang mano-manong pambukas ng lata."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 22,
+          "bbox": [
+            0.38,
+            0.483,
+            0.628,
+            0.511
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• Mga gamot at mga kopya ng mga medikal na tala na nakalagay sa lalagyang hindi nababasa."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 23,
+          "bbox": [
+            0.38,
+            0.515,
+            0.543,
+            0.526
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• Kit para sa paunang lunas."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 24,
+          "bbox": [
+            0.38,
+            0.53,
+            0.603,
+            0.584
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• Kasalukuyang litrato mo kasama ang iyong (mga) alagang hayop sakaling mawala sila. Dahil sa maraming mga alagang hayop ang magkakamukha, makakatulong ito na maiwasan ang maling pagkakakilala at pagkalito."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 25,
+          "bbox": [
+            0.38,
+            0.588,
+            0.632,
+            0.633
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• Impormasyon sa oras ng pagkain, mga medikal na kundisyon, problema sa asal at ang pangalan at numero ng inyong beterinaryo sakali mang kailangang ipaalaga o ipatira ang iyong mga alagang hayop."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 26,
+          "bbox": [
+            0.38,
+            0.636,
+            0.612,
+            0.655
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• Mga kama at laruan ng alagang hayop, kung madadala."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 27,
+          "bbox": [
+            0.354,
+            0.659,
+            0.613,
+            0.679
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Alamin kung ano ang gagawin habang papalapit ang sakuna."
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 28,
+          "bbox": [
+            0.355,
+            0.682,
+            0.605,
+            0.719
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "❐ Kadalasan ang mga babala ay pinaaalam nang maaga ilang oras o araw. Sa unang pahiwatig ng sakuna, kumilos upang protektahan ang inyong alagang hayop."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 29,
+          "bbox": [
+            0.355,
+            0.722,
+            0.627,
+            0.759
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "❐ Siguruhin na lahat ng mga alagang hayop ay may suot na mga kuwelyo na na maayos ang pagkakakabit na nasasapanahong pagkikilanlan."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 30,
+          "bbox": [
+            0.355,
+            0.762,
+            0.617,
+            0.791
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "❐ Suriin na ang mga supply mo pang sakuna para sa mga alagang-hayop ay madaling dalhin sa biglaang abiso."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 31,
+          "bbox": [
+            0.354,
+            0.794,
+            0.63,
+            0.823
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "❐ Ipasok ang mga alagang-hayop para hindi ka na kailangang maghanap kung kailangan kang umalis nang mabilisan."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 32,
+          "bbox": [
+            0.354,
+            0.825,
+            0.622,
+            0.854
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "❐ Ipasok ang mga alagang hayop upang hindi mo na sila kailangang hanapin kung kailangan niyong umalis agad."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 34,
+          "bbox": [
+            0.67,
+            0.247,
+            0.91,
+            0.338
+          ],
+          "content": [
+            {
+              "type": "image_caption",
+              "index": 33,
+              "bbox": [
+                0.709,
+                0.233,
+                0.885,
+                0.244
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Matapos ang sakuna…"
+                }
+              ]
+            },
+            {
+              "type": "image_body",
+              "index": 34,
+              "bbox": [
+                0.67,
+                0.247,
+                0.91,
+                0.338
+              ],
+              "image_path": "images/page_0_image_34.jpg",
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 35,
+          "bbox": [
+            0.66,
+            0.341,
+            0.95,
+            0.397
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "❐ Ang asal ng mga alagang hayop ay maaaring malubhang magbago matapos ang sakuna, nagiging matapang o nagtatanggol, kaya’t alamin ang kanilang kapakanan at protektahan sila mula sa mga peligro upang masiguro ang kaligtasan ng ibang tao at mga hayop."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 36,
+          "bbox": [
+            0.661,
+            0.4,
+            0.953,
+            0.437
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "❐ Bantayan nang malapitan ang inyong mga hayop at panatiliin sila sa ilalim ng iyong kirektang pamamahala dahil maaaring ang mga bakod at mga gate ay nasira."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 37,
+          "bbox": [
+            0.661,
+            0.441,
+            0.939,
+            0.479
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "❐ Maaaring malito ang mga alagang hayop partikular kung ang sakuna ay nakaapekto sa mga markang pang-amoy na karaniwang ginagamit nila upang makauwi."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 38,
+          "bbox": [
+            0.66,
+            0.482,
+            0.953,
+            0.529
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "❐ Alamin ang mga peligro sa lebel ng ilong at mga paa o hoof, partikular ang mga sukal, natapong mga kemikal, mga patabang lupa at ibang mga sangkap na maaaring tilang hindi delikado sa mga tao."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 39,
+          "bbox": [
+            0.66,
+            0.532,
+            0.935,
+            0.553
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "❐ Konsultahin ang inyong beterinaryo kung ay umiiral na problema sa asal."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 40,
+          "bbox": [
+            0.66,
+            0.572,
+            0.941,
+            0.622
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Ang mga planong aksiyon sa emerhensiya ay dapat kasama ang inyong mga hayop—lahat ng iyong mga hayop."
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 41,
+          "bbox": [
+            0.659,
+            0.624,
+            0.949,
+            0.689
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Para sa impormasyon tungkol sa pagpaplano sa sakuna at mga pang-emerhensiyang aksiyon para sa mga alagang pangkabuhayan, mga kabayo, ibon, mga reptile o ibang mga maliliit na hayop, katulad ng mga gerbil o hamster, pakibisita ang "
+            },
+            {
+              "type": "hyperlink",
+              "url": "http://www.redcross.org/en/",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "RedCross.org",
+                  "styles": [
+                    "bold"
+                  ]
+                },
+                {
+                  "type": "text",
+                  "content": ","
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": " ang Humane Society of the United States ("
+            },
+            {
+              "type": "hyperlink",
+              "url": "http://www.hsus.org/",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "www.HSUS.org",
+                  "styles": [
+                    "bold"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": ") o "
+            },
+            {
+              "type": "hyperlink",
+              "url": "http://www.ready.gov/",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Ready.gov",
+                  "styles": [
+                    "bold"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": "."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 42,
+          "bbox": [
+            0.062,
+            0.867,
+            0.539,
+            0.881
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Ipaalam sa Iyong Pamilya na Ikaw ay Ligtas"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 43,
+          "bbox": [
+            0.062,
+            0.882,
+            0.593,
+            0.922
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Kung ang inyong komunidad ay nakaranas ng sakuna, magrehistro sa American Red Cross Safe and Well na Web site makukuha sa pamamagitan ng "
+            },
+            {
+              "type": "hyperlink",
+              "url": "https://disastersafe.redcross.org/",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "RedCross.org/SafeandWell",
+                  "styles": [
+                    "bold"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": " upang ipaalam sa iyong mga pamilya at mga kaibigan ang iyong kapakanan. Kung wala kang access sa Internet, tumawag sa "
+            },
+            {
+              "type": "text",
+              "content": "1-866-GET-INFO",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " upang irehistro ang iyong sarili at ang pamilya mo."
+            }
+          ]
+        },
+        {
+          "type": "footer",
+          "index": 44,
+          "bbox": [
+            0.066,
+            0.949,
+            0.125,
+            0.985
+          ],
+          "content": []
+        },
+        {
+          "type": "footer",
+          "index": 45,
+          "bbox": [
+            0.138,
+            0.952,
+            0.238,
+            0.976
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "American Red Cross"
+            }
+          ]
+        },
+        {
+          "type": "footer",
+          "index": 46,
+          "bbox": [
+            0.25,
+            0.959,
+            0.958,
+            0.985
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Para sa higit pang impormasyon sa sakuna at pagkahanda sa emerhensiya, bumisita sa "
+            },
+            {
+              "type": "hyperlink",
+              "url": "http://www.redcross.org/en/",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "RedCross.org"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": ". Karapatang-ari © 2009 ng American National Red Cross"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "is_full_document": true,
+  "schema": "docvortex.middle",
+  "schema_version": "2.0"
+}

@@ -1,0 +1,123 @@
+{
+  "pages": [
+    {
+      "page_idx": 0,
+      "blocks": [
+        {
+          "type": "header",
+          "bbox": [
+            0.375,
+            0.044,
+            0.628,
+            0.106
+          ],
+          "content": "\\+ American Red Cross"
+        },
+        {
+          "type": "doc_title",
+          "bbox": [
+            0.297,
+            0.165,
+            0.702,
+            0.208
+          ],
+          "level": 1,
+          "content": "How to Use the American Red Cross Family Disaster Plan PDF Template"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.142,
+            0.249,
+            0.857,
+            0.29
+          ],
+          "content": "Download the American Red Cross Family Disaster Plan PDF template. If you do not already have Adobe Reader X, you can download it at [http://get.adobe.com/reader/.](http://get.adobe.com/reader/)"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.141,
+            0.312,
+            0.877,
+            0.375
+          ],
+          "content": "Open the Family Disaster Plan template on your computer, and fill in the fields of the template with the appropriate information from your disaster plan. You can use the ‘Tab’ key to continue on to the next field as you enter your family’s information."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.141,
+            0.396,
+            0.885,
+            0.437
+          ],
+          "content": "Save your plan on your computer under your own filename. Your Family Disaster Plan can be edited and resaved at any time."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.141,
+            0.458,
+            0.886,
+            0.522
+          ],
+          "content": "Email the file of your completed Family Disaster Plan to relatives and close friends. Make sure to print a few paper copies for you and your family and store them in places that will be easily accessible in an emergency."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.142,
+            0.543,
+            0.885,
+            0.583
+          ],
+          "content": "Tell family, friends, and neighbors that you made a plan and encourage them to make one as well."
+        },
+        {
+          "type": "footer",
+          "bbox": [
+            0.312,
+            0.938,
+            0.686,
+            0.955
+          ],
+          "content": "ARC Family Disaster Plan Instructions 082312.docx"
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "file_suffix": "pdf",
+    "producer": {
+      "name": "mineru",
+      "version": "4.4.3"
+    },
+    "document": {
+      "languages": [
+        "en-US"
+      ],
+      "created_at": "2017-08-29T03:46:00+01:00",
+      "modified_at": "2017-08-29T03:46:00+01:00",
+      "page_count": 1,
+      "page_count_kind": "physical"
+    }
+  },
+  "extensions": {
+    "mineru": {
+      "tier": "standard",
+      "parse_mode": "txt"
+    },
+    "docvortex_layout": {
+      "version": 1,
+      "pages": [
+        {
+          "page_idx": 0,
+          "width_pt": 612,
+          "height_pt": 792
+        }
+      ]
+    }
+  },
+  "is_full_document": true
+}

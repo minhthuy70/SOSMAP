@@ -1,0 +1,440 @@
+{
+  "pages": [
+    {
+      "page_idx": 0,
+      "blocks": [
+        {
+          "type": "header",
+          "bbox": [
+            0.116,
+            0.041,
+            0.324,
+            0.09
+          ],
+          "content": "\\+ American Red Cross"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.399,
+            0.1,
+            0.597,
+            0.12
+          ],
+          "level": 2,
+          "content": "Family Disaster Plan"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.112,
+            0.155,
+            0.445,
+            0.172
+          ],
+          "content": "**Family Last Name(s) or Household Address:**"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.702,
+            0.155,
+            0.749,
+            0.171
+          ],
+          "content": "**Date:**"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.112,
+            0.218,
+            0.83,
+            0.237
+          ],
+          "content": "**Family Member/Household Contact Info (If needed, additional space is provided in #10 below)     :**"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.114,
+            0.251,
+            0.165,
+            0.268
+          ],
+          "content": "<u>Name</u>"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.348,
+            0.251,
+            0.451,
+            0.269
+          ],
+          "content": "<u>Home Phone</u>"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.525,
+            0.25,
+            0.611,
+            0.268
+          ],
+          "content": "<u>Cell Phone</u>"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.701,
+            0.25,
+            0.754,
+            0.269
+          ],
+          "content": "<u>Email</u>:"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.113,
+            0.443,
+            0.203,
+            0.461
+          ],
+          "content": "**Pet(s) Info:**"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.114,
+            0.476,
+            0.169,
+            0.493
+          ],
+          "content": "<u>Name:</u>"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.348,
+            0.476,
+            0.396,
+            0.494
+          ],
+          "content": "<u>Type:</u>"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.525,
+            0.475,
+            0.577,
+            0.494
+          ],
+          "content": "<u>Color:</u>"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.702,
+            0.476,
+            0.815,
+            0.493
+          ],
+          "content": "<u>Registration #:</u>"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.113,
+            0.604,
+            0.226,
+            0.621
+          ],
+          "level": 2,
+          "content": "Plan of Action"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.112,
+            0.636,
+            0.526,
+            0.654
+          ],
+          "content": "1. The disasters most likely to affect our household are:"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.113,
+            0.772,
+            0.464,
+            0.789
+          ],
+          "content": "2. What are the escape routes from our home?"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.112,
+            0.868,
+            0.707,
+            0.886
+          ],
+          "content": "3.  If separated during an emergency, what is our meeting place near our home?"
+        },
+        {
+          "type": "page_number",
+          "bbox": [
+            0.871,
+            0.925,
+            0.884,
+            0.938
+          ],
+          "content": "1"
+        }
+      ]
+    },
+    {
+      "page_idx": 1,
+      "blocks": [
+        {
+          "type": "text",
+          "bbox": [
+            0.112,
+            0.084,
+            0.817,
+            0.12
+          ],
+          "content": "4.  If we cannot return home or are asked to evacuate, what is our meeting place outside of our neighborhood?"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.113,
+            0.168,
+            0.737,
+            0.185
+          ],
+          "content": "What is our route to get there and an alternate route, if the first route is impassible?"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.112,
+            0.296,
+            0.868,
+            0.332
+          ],
+          "content": "5.  In the event our household is separated or unable to communicate with each other, our emergency contact outside of our immediate area is:"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.114,
+            0.348,
+            0.754,
+            0.365
+          ],
+          "content": "<u>Name Home Phone Cell Phone Email</u>:"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.129,
+            0.419,
+            0.868,
+            0.475
+          ],
+          "content": "After a disaster, let your friends and family know you are okay by registering at “Safe and Well” at [https://safeandwell.communityos.org/cms//](https://safeandwell.communityos.org/cms//) or by calling 1‐800‐733‐2767.  You can also give them a call, send a quick text or update your status on social networking sites."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.114,
+            0.497,
+            0.546,
+            0.514
+          ],
+          "content": "6. If at school/daycare, our child(ren) will be evacuated to:"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.114,
+            0.529,
+            0.667,
+            0.546
+          ],
+          "content": "<u>Child’s Name: Evacuation Site (address and contact info):</u>"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.113,
+            0.69,
+            0.666,
+            0.707
+          ],
+          "content": "7.  Our plan for people in our household with a disability or special need is:"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.114,
+            0.722,
+            0.393,
+            0.739
+          ],
+          "content": "<u>Person’s Name: Plan:</u>"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.112,
+            0.818,
+            0.842,
+            0.874
+          ],
+          "content": "8.  During certain emergencies local authorities may direct us to “shelter in place” in our home.  An accessible, safe room where we can go, seal windows, vents and doors and listen to emergency broadcasts for instructions, is:"
+        },
+        {
+          "type": "page_number",
+          "bbox": [
+            0.871,
+            0.924,
+            0.885,
+            0.938
+          ],
+          "content": "2"
+        }
+      ]
+    },
+    {
+      "page_idx": 2,
+      "blocks": [
+        {
+          "type": "table",
+          "bbox": [
+            0.115,
+            0.1,
+            0.891,
+            0.545
+          ],
+          "content": "| Task | Description | Family Member Responsible |\n| --- | --- | --- |\n| Disaster Kit* | Stock the disaster kit and take it if evacuation is necessary. Include items you might want to take to an evacuation shelter. Remember to include medications and eye glasses. |  |\n| Be informed | Maintain access to NOAA or local radio, TV, email or text alerts for important and current information about disasters. |  |\n| Family Medical Information | Make sure the household medical information is taken with us if evacuation is necessary. |  |\n| Financial Information | Obtain copies of bank statements and cash in the event ATMs and credit cards do not work due to power outages. Bring copies of utility bills as proof of residence in applying for assistance. |  |\n| Pet Information | Evacuate our pet(s), keep a phone list of pet-friendly motels and animal shelters, and assemble and take the pet disaster kit. |  |\n| Sharing and Maintaining the Plan | Share the completed plan with those who need to know. Meet with household members every 6 months or as needs change to update household plan. |  |",
+          "captions": [
+            {
+              "bbox": [
+                0.114,
+                0.071,
+                0.561,
+                0.088
+              ],
+              "content": "9.  Family Member Responsibilities in the Event of a Disaster"
+            }
+          ],
+          "footnotes": [
+            {
+              "bbox": [
+                0.224,
+                0.548,
+                0.776,
+                0.564
+              ],
+              "content": "\\*What supplies and records should go in your disaster kit?  Visit [www.redcross.org](http://www.redcross.org/)"
+            }
+          ],
+          "image_source": "images/page_2_table_1.jpg"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.114,
+            0.579,
+            0.528,
+            0.596
+          ],
+          "content": "10.  Other information, if not able to be included above."
+        },
+        {
+          "type": "footer",
+          "bbox": [
+            0.125,
+            0.793,
+            0.874,
+            0.826
+          ],
+          "content": "Congratulations on completing your family disaster plan!  Please tell others:  “We’ve made a family disaster plan and you can, too, with help from the American Red Cross.”"
+        },
+        {
+          "type": "footer",
+          "bbox": [
+            0.178,
+            0.841,
+            0.821,
+            0.857
+          ],
+          "content": "Get the facts about what you should do if an emergency or disaster occurs at [www.redcross.org](http://www.redcross.org/)"
+        },
+        {
+          "type": "page_number",
+          "bbox": [
+            0.871,
+            0.925,
+            0.884,
+            0.937
+          ],
+          "content": "3"
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "file_suffix": "pdf",
+    "producer": {
+      "name": "mineru",
+      "version": "4.4.3"
+    },
+    "document": {
+      "title": "January 20, 2012",
+      "authors": [
+        "Mark Lynn Ferguson"
+      ],
+      "created_at": "2012-08-23T16:19:53-04:00",
+      "modified_at": "2018-02-27T11:41:30Z",
+      "creator_application": "Acrobat PDFMaker 9.0 for Word",
+      "producer_application": "Acrobat Distiller 9.0.0 (Windows)",
+      "page_count": 3,
+      "page_count_kind": "physical"
+    }
+  },
+  "extensions": {
+    "mineru": {
+      "tier": "standard",
+      "parse_mode": "txt"
+    },
+    "docvortex_layout": {
+      "version": 1,
+      "pages": [
+        {
+          "page_idx": 0,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 1,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 2,
+          "width_pt": 612,
+          "height_pt": 792
+        }
+      ]
+    }
+  },
+  "is_full_document": true
+}

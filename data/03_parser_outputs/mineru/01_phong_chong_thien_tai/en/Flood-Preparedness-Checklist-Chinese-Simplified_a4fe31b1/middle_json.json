@@ -1,0 +1,1023 @@
+{
+  "metadata": {
+    "file_suffix": "pdf",
+    "producer": {
+      "name": "mineru",
+      "version": "4.4.3"
+    },
+    "document": {
+      "title": "Flood-Preparedness-Checklist-Chinese-Simplified",
+      "languages": [
+        "Chinese-Simplified"
+      ],
+      "created_at": "2023-05-22T15:18:43-07:00",
+      "modified_at": "2023-08-08T12:28:53-04:00",
+      "creator_application": "Adobe InDesign 18.2 (Windows)",
+      "producer_application": "Adobe PDF Library 17.0",
+      "page_count": 2,
+      "page_count_kind": "physical"
+    }
+  },
+  "extensions": {
+    "mineru": {
+      "tier": "standard",
+      "parse_mode": "txt"
+    },
+    "docvortex_layout": {
+      "version": 1,
+      "pages": [
+        {
+          "page_idx": 0,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 1,
+          "width_pt": 612,
+          "height_pt": 792
+        }
+      ]
+    }
+  },
+  "pages": [
+    {
+      "page_idx": 0,
+      "blocks": [
+        {
+          "type": "header",
+          "index": 0,
+          "bbox": [
+            0.044,
+            0.035,
+            0.224,
+            0.079
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "+ American Red Cross"
+            }
+          ]
+        },
+        {
+          "type": "header",
+          "index": 1,
+          "bbox": [
+            0.765,
+            0.034,
+            0.946,
+            0.078
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "做好红十字会准备Prepare so you can protect."
+            }
+          ]
+        },
+        {
+          "type": "doc_title",
+          "index": 2,
+          "bbox": [
+            0.041,
+            0.101,
+            0.203,
+            0.183
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "洪水做好准备清单"
+            }
+          ],
+          "level": 1
+        },
+        {
+          "type": "image",
+          "index": 3,
+          "bbox": [
+            0.042,
+            0.101,
+            0.182,
+            0.157
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 3,
+              "bbox": [
+                0.042,
+                0.101,
+                0.182,
+                0.157
+              ],
+              "image_path": "images/page_0_image_3.jpg",
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.038,
+            0.194,
+            0.71,
+            0.318
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "洪水是暂时溢出的水流到通常是干燥的土地上。洪水可能来自雨水、雪、沿海风暴、风暴潮、河流泛滥和溃坝。洪水可能很危险。人们会在未在洪水到来之前或在进入洪水中时溺水死亡。洪水可损坏建筑物和道路，导致停电，引发山体滑坡。洪水可冲走废物，污染饮用水。洪水可缓慢或快速形成。突发性洪水可能来得突然且猛烈。气候变化增加了我们遭遇多种洪水的风险。但我们可以采取做好准备的措施。现在就做好准备，以保护您自己和您的亲人。"
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 5,
+          "bbox": [
+            0.751,
+            0.139,
+            0.938,
+            0.306
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 5,
+              "bbox": [
+                0.751,
+                0.139,
+                0.938,
+                0.306
+              ],
+              "image_path": "images/page_0_image_5.jpg",
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 6,
+          "bbox": [
+            0.395,
+            0.355,
+            0.61,
+            0.382
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "应该做什么:之前"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "image",
+          "index": 7,
+          "bbox": [
+            0.041,
+            0.411,
+            0.103,
+            0.46
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 7,
+              "bbox": [
+                0.041,
+                0.411,
+                0.103,
+                0.46
+              ],
+              "image_path": "images/page_0_image_7.jpg",
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 8,
+          "bbox": [
+            0.116,
+            0.416,
+            0.318,
+            0.44
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "了解您的洪水风险"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.116,
+            0.445,
+            0.468,
+            0.559
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• 了解可能影响您的家和社区的洪水类型。洪水的类型包括突发性洪水、河流洪水、风暴潮、沿海洪水、烧毁区域洪水、泥石流、冰块/碎屑堵塞、融雪、暴雨冲刷干旱区域、溃坝和溃堤。"
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 10,
+          "bbox": [
+            0.526,
+            0.411,
+            0.586,
+            0.457
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 10,
+              "bbox": [
+                0.526,
+                0.411,
+                0.586,
+                0.457
+              ],
+              "image_path": "images/page_0_image_10.jpg",
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.116,
+            0.561,
+            0.451,
+            0.604
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• 主动联系您当地应急管理办公室获得建议。"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.116,
+            0.607,
+            0.451,
+            0.673
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• 知道您的家和社区的洪水风险。访问FEMA 洪水地图服务中心，使用您的地址搜索您的家。"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 13,
+          "bbox": [
+            0.602,
+            0.416,
+            0.829,
+            0.441
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "制定确保安全的计划"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 14,
+          "bbox": [
+            0.603,
+            0.445,
+            0.936,
+            0.534
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• 突发性洪水可能来得突然且猛烈。您可能几乎没有警告。指定一个地势较高、您可以快速到达的地方。计划在洪水开始前转移到高地。"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 15,
+          "bbox": [
+            0.602,
+            0.536,
+            0.939,
+            0.625
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• 河流洪水:知道您所在区域是否容易遭遇河流洪水。审阅您的疏散计划，以使您可以在 官员建议您疏散时快速离开。"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 16,
+          "bbox": [
+            0.602,
+            0.627,
+            0.937,
+            0.715
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• 风暴潮:做好在当地官员提出建议时立即疏散的准备。风暴潮可导致水位快速上涨，几分钟内便可淹没大面积区域。"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 17,
+          "bbox": [
+            0.602,
+            0.718,
+            0.935,
+            0.785
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• 沿海洪水:做好在当地官员提出建议时立即疏散的准备。在洪水开始前转移到内陆。"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 18,
+          "bbox": [
+            0.381,
+            0.795,
+            0.596,
+            0.822
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "应该做什么:期间"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "image",
+          "index": 19,
+          "bbox": [
+            0.348,
+            0.849,
+            0.408,
+            0.895
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 19,
+              "bbox": [
+                0.348,
+                0.849,
+                0.408,
+                0.895
+              ],
+              "image_path": "images/page_0_image_19.jpg",
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 20,
+          "bbox": [
+            0.427,
+            0.847,
+            0.616,
+            0.87
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "掉头！不要溺水！"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 21,
+          "bbox": [
+            0.429,
+            0.871,
+            0.775,
+            0.961
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• 永远不要在洪水中行走、游泳或开车。6英寸（15厘米）快速流动的洪水便可把您击倒，而12英寸（30厘米）的洪水可冲走车辆。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 1,
+      "blocks": [
+        {
+          "type": "header",
+          "index": 0,
+          "bbox": [
+            0.795,
+            0.031,
+            0.958,
+            0.05
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "洪水做好准备清单"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 1,
+          "bbox": [
+            0.394,
+            0.084,
+            0.609,
+            0.11
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "应该做什么:之后"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "image",
+          "index": 2,
+          "bbox": [
+            0.042,
+            0.165,
+            0.104,
+            0.212
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 2,
+              "bbox": [
+                0.042,
+                0.165,
+                0.104,
+                0.212
+              ],
+              "image_path": "images/page_1_image_2.jpg",
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 3,
+          "bbox": [
+            0.115,
+            0.165,
+            0.22,
+            0.189
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "预防伤害"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.116,
+            0.194,
+            0.468,
+            0.239
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• 理解您可能面临的危险，确保您的亲人安全。"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.116,
+            0.243,
+            0.468,
+            0.285
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• 如果您有疏散，等到官员表示可安全回家时再回家。"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.116,
+            0.288,
+            0.468,
+            0.33
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• 远离掉落的电线、电线杆和电线。它们可以导致您触电。"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.116,
+            0.334,
+            0.378,
+            0.353
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• 当心倒下的树木和其他碎屑。"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.116,
+            0.356,
+            0.468,
+            0.398
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• 使用手电筒或装电池的提灯，不要使用蜡烛，以减少火灾风险。"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.116,
+            0.401,
+            0.468,
+            0.49
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• 很多伤害发生在清扫期间。穿戴防护设备，比如靴子、长裤、工作手套、护眼设备，并使用 N95 呼吸器来保护您的肺。遵从当地公共卫生官员的建议。"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.116,
+            0.493,
+            0.468,
+            0.558
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• 学习如何安全使用设备。不要触摸湿的电气设备，也不要在您站在水中时触摸设备，因为您可能触电。"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.115,
+            0.56,
+            0.468,
+            0.604
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• 清扫是一项大工程。照顾好您自己。与伙伴合作，经常休息。"
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 12,
+          "bbox": [
+            0.041,
+            0.639,
+            0.104,
+            0.686
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 12,
+              "bbox": [
+                0.041,
+                0.639,
+                0.104,
+                0.686
+              ],
+              "image_path": "images/page_1_image_12.jpg",
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 13,
+          "bbox": [
+            0.115,
+            0.641,
+            0.269,
+            0.665
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "保护您的健康"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 14,
+          "bbox": [
+            0.116,
+            0.67,
+            0.468,
+            0.715
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• 洪水可能污染饮用水。联系您当地的公共卫生部门，了解饮用水的安全性。"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 15,
+          "bbox": [
+            0.116,
+            0.717,
+            0.468,
+            0.758
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• 不要因吃变质的食物生病。丢弃浸湿或不凉的食物。当不确定时，不要保留！"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 16,
+          "bbox": [
+            0.116,
+            0.76,
+            0.468,
+            0.801
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• 远离洪水。洪水中有可能会使您生病的污水、尖锐物品和化学品。"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 17,
+          "bbox": [
+            0.572,
+            0.159,
+            0.795,
+            0.178
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• 如果您的家被洪水淹没:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 18,
+          "bbox": [
+            0.594,
+            0.18,
+            0.952,
+            0.221
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "◦ 如果可能，在24到48小时内尽您的全力快速擦干您的家和家中的所有东西。"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 19,
+          "bbox": [
+            0.593,
+            0.223,
+            0.948,
+            0.328
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "◦ 如果您无法在24到48小时内返回您的家，擦干所有东西，您应该认为家中有霉菌生长。在可以安全返回家中时彻底擦干所有东西，去除霉菌，确保您不再有潮湿问题。"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 20,
+          "bbox": [
+            0.572,
+            0.33,
+            0.964,
+            0.371
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• 保持湿润的地方有良好的通风。丢掉无法修复或干燥的被浸湿的材料。"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 21,
+          "bbox": [
+            0.573,
+            0.374,
+            0.963,
+            0.527
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• 预防一氧化碳中毒。永远都不应该在家中、地下室、车库、帐篷或露营车内使用汽油、丙烷、天然气或烧炭设备 — 甚至不要在室外敞开的窗户附近使用这些设备。一氧化碳看不见、闻不着，但它可以很快导致您死亡。如果您开始感觉不舒服、晕眩或虚弱，立即呼吸新鲜空气 — 不要延迟。"
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 22,
+          "bbox": [
+            0.504,
+            0.551,
+            0.567,
+            0.599
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 22,
+              "bbox": [
+                0.504,
+                0.551,
+                0.567,
+                0.599
+              ],
+              "image_path": "images/page_1_image_22.jpg",
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 23,
+          "bbox": [
+            0.572,
+            0.553,
+            0.724,
+            0.576
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "照顾好您自己"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 24,
+          "bbox": [
+            0.572,
+            0.581,
+            0.932,
+            0.6
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• 经常感觉糟糕、压力大或焦虑是正常的。"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 25,
+          "bbox": [
+            0.572,
+            0.604,
+            0.95,
+            0.623
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• 健康饮食、充足睡眠，以帮助您应对压力。"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 26,
+          "bbox": [
+            0.573,
+            0.625,
+            0.949,
+            0.691
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• 您可以在需要与他人交谈时 联系免费的灾害困扰帮助热线。拨打或发送短信至"
+            },
+            {
+              "type": "text",
+              "content": "1-800-985-5990",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": "。"
+            }
+          ]
+        },
+        {
+          "type": "footer",
+          "index": 27,
+          "bbox": [
+            0.076,
+            0.883,
+            0.873,
+            0.904
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "如需更多信息，访问 "
+            },
+            {
+              "type": "hyperlink",
+              "url": "https://www.redcross.org/get-help/how-to-prepare-for-emergencies.html",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "redcross.org/prepare"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": " "
+            },
+            {
+              "type": "hyperlink",
+              "url": "https://www.redcross.org/get-help/how-to-prepare-for-emergencies/mobile-apps.html",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "下载 Emergency App"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "footer",
+          "index": 28,
+          "bbox": [
+            0.891,
+            0.879,
+            0.928,
+            0.908
+          ],
+          "content": []
+        },
+        {
+          "type": "footer",
+          "index": 29,
+          "bbox": [
+            0.295,
+            0.928,
+            0.694,
+            0.943
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "美国国家红十字会版权所有 © 2022。版本1。出版于2022年9月1日。"
+            }
+          ]
+        },
+        {
+          "type": "footer",
+          "index": 30,
+          "bbox": [
+            0.138,
+            0.95,
+            0.861,
+            0.966
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "用到的危害和保护措施图标由 FEMA 提供，可在 "
+            },
+            {
+              "type": "hyperlink",
+              "url": "https://community.fema.gov/ProtectiveActions/s/protective-actions-icons",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "community.fema.gov/ProtectiveActions/s/protective-actions-icons"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": " 获取"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "is_full_document": true,
+  "schema": "docvortex.middle",
+  "schema_version": "2.0"
+}

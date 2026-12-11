@@ -1,0 +1,309 @@
+{
+  "metadata": {
+    "file_suffix": "pdf",
+    "producer": {
+      "name": "mineru",
+      "version": "4.4.3"
+    },
+    "document": {
+      "created_at": "2019-05-30T14:04:44+02:00",
+      "modified_at": "2019-05-30T14:04:59+02:00",
+      "creator_application": "Canon",
+      "producer_application": "Adobe Acrobat Pro 11.0.0 Paper Capture Plug-in",
+      "page_count": 1,
+      "page_count_kind": "physical"
+    }
+  },
+  "extensions": {
+    "mineru": {
+      "tier": "standard",
+      "parse_mode": "ocr"
+    },
+    "docvortex_layout": {
+      "version": 1,
+      "pages": [
+        {
+          "page_idx": 0,
+          "width_pt": 581,
+          "height_pt": 829
+        }
+      ]
+    }
+  },
+  "pages": [
+    {
+      "page_idx": 0,
+      "blocks": [
+        {
+          "type": "header",
+          "index": 0,
+          "bbox": [
+            0.079,
+            0.032,
+            0.36,
+            0.046
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "World Health ■ 46th Year, No. 5, September—October 1993"
+            }
+          ]
+        },
+        {
+          "type": "page_number",
+          "index": 1,
+          "bbox": [
+            0.914,
+            0.033,
+            0.932,
+            0.046
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "11"
+            }
+          ]
+        },
+        {
+          "type": "doc_title",
+          "index": 2,
+          "bbox": [
+            0.077,
+            0.068,
+            0.884,
+            0.134
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "When chemical disasters strike Peter J. Baxter"
+            }
+          ],
+          "level": 1
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.077,
+            0.226,
+            0.351,
+            0.513
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Following incidents like the explosion at a cyclohexane plant at Flixborough, England, in 1974 and the release of dioxin at Seveso, Italy, in 1976, great efforts have been made by governments and industry to prevent major chemical accidents involving large vapour or flammable gas explosions, fires or toxic releases into the air, food or water. However, despite legislative and engineering measures aimed at reducing the risks, the possibility of a disaster can never be ruled out. Emergency response measures should therefore be an integral part of planning for accidents at hazardous installations, and during the distribution and transport of chemicals."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.077,
+            0.513,
+            0.351,
+            0.69
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Health professionals in such specialties as occupational health, public health, primary care and emergency medicine urgently need to be involved with the emergency services – and involved in the planning, preparedness and rehabilitation phases, not just as part of the emergency response to a disaster. Thus the health sector should participate in disaster management rather than having simply a limited “therapeutic” role."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.077,
+            0.69,
+            0.354,
+            0.87
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "The essential feature of chemical disasters which distinguishes them from other types of disaster is the need to be able to define very quickly the health hazard posed by a toxic release (for example, a dense chemical cloud) which means rapidly identifying the chemical or chemicals concerned, obtaining knowledge of their acute and long-term effects, and determining who, if anyone, in the general population has been exposed."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.077,
+            0.869,
+            0.355,
+            0.945
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Unfortunately it may be difficult or impossible to determine the chemicals involved in the event of a runaway reaction or chemical fire, and even if the identity of the chemical is avail-"
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 7,
+          "bbox": [
+            0.37,
+            0.187,
+            0.64,
+            0.441
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 7,
+              "bbox": [
+                0.37,
+                0.187,
+                0.64,
+                0.441
+              ],
+              "image_path": "images/page_0_image_7.jpg",
+              "content": ""
+            },
+            {
+              "type": "image_footnote",
+              "index": 8,
+              "bbox": [
+                0.368,
+                0.448,
+                0.643,
+                0.484
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Explosion in Flixborough, England, in 1974. Rapid identification of the chemicals involved is vital in order to treat casualties."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.366,
+            0.527,
+            0.642,
+            0.722
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "able, knowledge of its toxicology in humans, particularly with regard to its chronic health effects, may be sparse or non-existent. This was the case following the release of methyl isocyanate at Bhopal, India, in 1984, which killed 2500 people living nearby. Yet without such information on the health hazards, the medical management of casualties and of the exposed population, who may need to be urgently evacuated from a contaminated area, will be severely hampered."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 10,
+          "bbox": [
+            0.368,
+            0.749,
+            0.583,
+            0.771
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "A multidisciplinary team"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.366,
+            0.78,
+            0.636,
+            0.903
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Information-gathering by a multi-disciplinary team in order to make a rapid health-risk assessment should therefore be an essential part of pre-planning for chemical accidents, both at the local and national level. The toxicological databases held by poisons centres, chemical response"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.655,
+            0.228,
+            0.934,
+            0.378
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "centres or chemical companies may be inadequate for decision-making in a major disaster, or even in a more modest incident where a community believes it has suffered serious exposure. The team should have the expertise to confirm the nature of the chemical release, and to investigate its likely health effects on the casualties and on the exposed “well” population."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 13,
+          "bbox": [
+            0.655,
+            0.378,
+            0.934,
+            0.617
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Certain aspects of the management of casualties, whether at the scene or in the hospital, namely the sorting of casualties, decontamination and the treatment of acute symptoms (such as the pulmonary effects of irritant gases) may proceed along standardized lines regardless of the chemical agent concerned, but the treatment of systemic effects and the administration of antidotes involves knowing precisely the chemicals involved and their toxic effects. Unfortunately, hospitals are generally poorly prepared for undertaking even ordinary routine measures for treating chemical casualties."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 14,
+          "bbox": [
+            0.655,
+            0.617,
+            0.932,
+            0.766
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Since medical treatment is likely to be only supportive in most serious chemical incidents, it follows that preventing exposure must be the main aim of the emergency services. Psychological or stress reactions may prove to be more important than the toxic hazard, and preventing these must also be an essential part of disaster management. ■"
+            }
+          ]
+        },
+        {
+          "type": "page_footnote",
+          "index": 15,
+          "bbox": [
+            0.656,
+            0.899,
+            0.919,
+            0.946
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Dr Peter J. Baxter is Consultant Occupational Physician at the University of Cambridge Clinical School, Addenbrooke's Hospital, Cambridge CB2 2QQ, England."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "is_full_document": true,
+  "schema": "docvortex.middle",
+  "schema_version": "2.0"
+}

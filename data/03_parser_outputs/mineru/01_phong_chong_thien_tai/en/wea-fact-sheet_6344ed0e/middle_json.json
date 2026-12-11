@@ -1,0 +1,473 @@
+{
+  "metadata": {
+    "file_suffix": "pdf",
+    "producer": {
+      "name": "mineru",
+      "version": "4.4.3"
+    },
+    "document": {
+      "title": "WEA Fact Sheet 2020",
+      "authors": [
+        "Kobb, Bennett (CTR)"
+      ],
+      "languages": [
+        "EN-US"
+      ],
+      "created_at": "2020-06-30T14:03:35-04:00",
+      "modified_at": "2020-08-19T10:57:30-07:00",
+      "creator_application": "Acrobat PDFMaker 20 for Word",
+      "producer_application": "Adobe PDF Library 20.9.95",
+      "page_count": 1,
+      "page_count_kind": "physical"
+    }
+  },
+  "extensions": {
+    "mineru": {
+      "tier": "standard",
+      "parse_mode": "txt"
+    },
+    "docvortex_layout": {
+      "version": 1,
+      "pages": [
+        {
+          "page_idx": 0,
+          "width_pt": 612,
+          "height_pt": 792
+        }
+      ]
+    }
+  },
+  "pages": [
+    {
+      "page_idx": 0,
+      "blocks": [
+        {
+          "type": "header",
+          "index": 0,
+          "bbox": [
+            0.055,
+            0.065,
+            0.265,
+            0.086
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "FEMA FACT SHEET"
+            }
+          ]
+        },
+        {
+          "type": "doc_title",
+          "index": 1,
+          "bbox": [
+            0.054,
+            0.1,
+            0.772,
+            0.14
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Wireless Emergency Alerts (WEA)"
+            }
+          ],
+          "level": 1
+        },
+        {
+          "type": "paragraph_title",
+          "index": 2,
+          "bbox": [
+            0.054,
+            0.169,
+            0.482,
+            0.191
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "What are Wireless Emergency Alerts?"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.083,
+            0.2,
+            0.905,
+            0.233
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Wireless Emergency Alerts, or WEAs, are free messages sent directly to your cellular phone, warning you about severe weather, AMBER Alerts and threats to safety in your area."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.083,
+            0.24,
+            0.883,
+            0.274
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "WEAs are sent to you by your state and local public safety officials, the National Weather Service, the National Center for Missing and Exploited Children, the U.S. Geological Survey, and the President."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.084,
+            0.28,
+            0.814,
+            0.298
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "WEAs began in 2012 and should already be on your cellular phone or other wireless device."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.084,
+            0.305,
+            0.896,
+            0.338
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "WEAs are no more than 360 characters and will provide brief critical information about a threat in your location or an AMBER emergency."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.084,
+            0.345,
+            0.893,
+            0.363
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "The WEA notification is designed to get your attention and alert you with a unique sound and vibration."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.084,
+            0.37,
+            0.882,
+            0.387
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "WEAs resemble a text message on your cellular phone – but WEAs will not interrupt calls in progress."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.083,
+            0.394,
+            0.872,
+            0.411
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "WEA messages allow alerts to be sent to cellular phones in a geographically targeted affected area."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.084,
+            0.418,
+            0.936,
+            0.452
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "WEAs are one‐way alerts to any cell phones in range of the cell tower, which ensures that authorities cannot collect any data from an individual."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.084,
+            0.459,
+            0.468,
+            0.476
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "WEAs are not affected by network congestion."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.083,
+            0.483,
+            0.676,
+            0.5
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Wireless customers will not be charged for the delivery of WEA messages."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 13,
+          "bbox": [
+            0.055,
+            0.509,
+            0.349,
+            0.53
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Unique Sound & Vibration"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 14,
+          "bbox": [
+            0.083,
+            0.539,
+            0.931,
+            0.573
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "The unique sound and vibration (Common Audio Attention Signal and Vibration Pattern) you receive when a WEA is sent are prescribed in Part 10 of the Code of Federal Regulations for use in Alert messaging only."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 15,
+          "bbox": [
+            0.084,
+            0.58,
+            0.933,
+            0.597
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "The unique sound and vibration cadence are particularly helpful to people with visual or hearing disabilities."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 16,
+          "bbox": [
+            0.054,
+            0.605,
+            0.496,
+            0.627
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Will I Receive WEAs on My Cell Phone?"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 17,
+          "bbox": [
+            0.084,
+            0.635,
+            0.944,
+            0.686
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "To find out if your phone can receive WEA alerts, contact your wireless provider. All the major providers participate in WEA on a voluntary basis. It will take time for upgrades in infrastructure, coverage and handset technology to allow WEA enhancements to reach all cellular customers."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 18,
+          "bbox": [
+            0.084,
+            0.693,
+            0.927,
+            0.727
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Wireless providers are selling devices with WEA capability included but not all handsets now on the market can receive WEAs. To learn how yours is configured, contact your wireless provider or phone manufacturer."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 19,
+          "bbox": [
+            0.084,
+            0.733,
+            0.902,
+            0.767
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "WEA messages can save lives. Do not ignore these messages! WEAs contain basic information so if you receive a WEA, seek additional information from other sources such as radio or TV."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 20,
+          "bbox": [
+            0.054,
+            0.773,
+            0.875,
+            0.809
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "For more information visit "
+            },
+            {
+              "type": "hyperlink",
+              "url": "https://www.fema.gov/ipaws",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "https://www.fema.gov/ipaws."
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": " Contact the IPAWS Program Management Office at "
+            },
+            {
+              "type": "hyperlink",
+              "url": "mailto:ipaws@fema.dhs.gov",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "ipaws@fema.dhs.gov."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 21,
+          "bbox": [
+            0.053,
+            0.822,
+            0.902,
+            0.872
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "IPAWS is a national system for local alerting that provides authenticated emergency alert and information messaging to the public through cell phones and internet applications using Wireless Emergency Alerts, and to radio and television via the Emergency Alert System."
+            }
+          ]
+        },
+        {
+          "type": "footer",
+          "index": 22,
+          "bbox": [
+            0.056,
+            0.88,
+            0.163,
+            0.96
+          ],
+          "content": []
+        },
+        {
+          "type": "footer",
+          "index": 23,
+          "bbox": [
+            0.176,
+            0.9,
+            0.356,
+            0.943
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "FEMA"
+            }
+          ]
+        },
+        {
+          "type": "footer",
+          "index": 24,
+          "bbox": [
+            0.772,
+            0.95,
+            0.943,
+            0.965
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "June 26, 2020 1 of 1"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "is_full_document": true,
+  "schema": "docvortex.middle",
+  "schema_version": "2.0"
+}

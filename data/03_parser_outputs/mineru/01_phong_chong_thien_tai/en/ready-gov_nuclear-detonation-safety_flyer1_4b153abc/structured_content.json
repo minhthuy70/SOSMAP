@@ -1,0 +1,351 @@
+{
+  "pages": [
+    {
+      "page_idx": 0,
+      "blocks": [
+        {
+          "type": "doc_title",
+          "bbox": [
+            0.062,
+            0.025,
+            0.937,
+            0.13
+          ],
+          "level": 1,
+          "content": "Nuclear Detonation Safety: Food, Drinking Water and Medicine"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.219,
+            0.158,
+            0.851,
+            0.199
+          ],
+          "content": "Food already indoors or food in containers from the outside that have been wiped off is safe to eat. Do not eat fresh food from a garden."
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.04,
+            0.179,
+            0.161,
+            0.273
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [
+            {
+              "bbox": [
+                0.041,
+                0.274,
+                0.158,
+                0.293
+              ],
+              "content": "Food Safety"
+            }
+          ],
+          "image_source": "images/page_0_image_2.jpg"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.234,
+            0.203,
+            0.368,
+            0.316
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_0_image_4.jpg"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.48,
+            0.215,
+            0.636,
+            0.319
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_0_image_5.jpg"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.727,
+            0.2,
+            0.88,
+            0.318
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_0_image_6.jpg"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.036,
+            0.345,
+            0.165,
+            0.442
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [
+            {
+              "bbox": [
+                0.035,
+                0.451,
+                0.164,
+                0.491
+              ],
+              "content": "Drinking Water Safety"
+            }
+          ],
+          "image_source": "images/page_0_image_7.jpg"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.219,
+            0.333,
+            0.947,
+            0.393
+          ],
+          "content": "Stay hydrated. Bottled water or sealed beverages are best. Water from your toilet tank (not bowl) and water heater is also safe. If those are not available, then tap water should be used to stay hydrated."
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.271,
+            0.395,
+            0.33,
+            0.505
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_0_image_10.jpg"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.471,
+            0.395,
+            0.632,
+            0.507
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_0_image_11.jpg"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.714,
+            0.377,
+            0.891,
+            0.505
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_0_image_12.jpg"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.219,
+            0.521,
+            0.875,
+            0.562
+          ],
+          "content": "Continue taking your medication. Medicine already inside or medicine in containers from the outside that has been wiped off is safe to consume."
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.049,
+            0.551,
+            0.151,
+            0.65
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [
+            {
+              "bbox": [
+                0.052,
+                0.656,
+                0.147,
+                0.697
+              ],
+              "content": "Medicine Safety"
+            }
+          ],
+          "image_source": "images/page_0_image_14.jpg"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.368,
+            0.567,
+            0.509,
+            0.699
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_0_image_16.jpg"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.624,
+            0.567,
+            0.781,
+            0.698
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_0_image_17.jpg"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.048,
+            0.761,
+            0.153,
+            0.872
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [
+            {
+              "bbox": [
+                0.041,
+                0.875,
+                0.161,
+                0.913
+              ],
+              "content": "Cleaning Instructions"
+            }
+          ],
+          "image_source": "images/page_0_image_18.jpg"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.219,
+            0.733,
+            0.916,
+            0.794
+          ],
+          "content": "Use a damp towel or cloth to clean all containers, utensils and surfaces. Seal these cleaning cloths and place them away from pets and people. Wash your hands after cleaning."
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.246,
+            0.805,
+            0.654,
+            0.891
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_0_image_21.jpg"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.724,
+            0.791,
+            0.885,
+            0.9
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_0_image_22.jpg"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.899,
+            0.901,
+            0.969,
+            0.937
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_0_image_23.jpg"
+        },
+        {
+          "type": "footer",
+          "bbox": [
+            0.242,
+            0.94,
+            0.756,
+            0.969
+          ],
+          "content": "Get Inside. Stay Inside. Stay Tuned."
+        },
+        {
+          "type": "footer",
+          "bbox": [
+            0.802,
+            0.936,
+            0.936,
+            0.973
+          ],
+          "content": "Ready R"
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "file_suffix": "pdf",
+    "producer": {
+      "name": "mineru",
+      "version": "4.4.3"
+    },
+    "document": {
+      "title": "Nuclear Detonation Safety Flyer v2",
+      "languages": [
+        "en"
+      ],
+      "created_at": "2022-12-06T10:05:28-04:00",
+      "modified_at": "2023-01-13T09:52:42-05:00",
+      "creator_application": "Adobe Illustrator 27.0 (Windows)",
+      "producer_application": "Adobe PDF library 16.07",
+      "page_count": 1,
+      "page_count_kind": "physical"
+    }
+  },
+  "extensions": {
+    "mineru": {
+      "tier": "standard",
+      "parse_mode": "txt"
+    },
+    "docvortex_layout": {
+      "version": 1,
+      "pages": [
+        {
+          "page_idx": 0,
+          "width_pt": 612,
+          "height_pt": 792
+        }
+      ]
+    }
+  },
+  "is_full_document": true
+}

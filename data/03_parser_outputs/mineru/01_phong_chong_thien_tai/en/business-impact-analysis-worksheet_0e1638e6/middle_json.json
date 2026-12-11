@@ -1,0 +1,500 @@
+{
+  "metadata": {
+    "file_suffix": "pdf",
+    "producer": {
+      "name": "mineru",
+      "version": "4.4.3"
+    },
+    "document": {
+      "title": "Business Impact Analysis Worksheet",
+      "authors": [
+        "Ready/Ad Council"
+      ],
+      "subject": "Business Impact Analysis Worksheet",
+      "description": "Business Impact Analysis Worksheet",
+      "languages": [
+        "en"
+      ],
+      "created_at": "2014-01-02T13:11:06-05:00",
+      "modified_at": "2020-07-28T16:22:45-07:00",
+      "creator_application": "Adobe InDesign CS6 (Macintosh)",
+      "producer_application": "Adobe Acrobat Pro DC 20 Paper Capture Plug-in",
+      "page_count": 1,
+      "page_count_kind": "physical"
+    }
+  },
+  "extensions": {
+    "mineru": {
+      "tier": "standard",
+      "parse_mode": "txt"
+    },
+    "docvortex_layout": {
+      "version": 1,
+      "pages": [
+        {
+          "page_idx": 0,
+          "width_pt": 792,
+          "height_pt": 612
+        }
+      ]
+    }
+  },
+  "pages": [
+    {
+      "page_idx": 0,
+      "blocks": [
+        {
+          "type": "header",
+          "index": 0,
+          "bbox": [
+            0.04,
+            0.031,
+            0.222,
+            0.106
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Ready Business"
+            }
+          ]
+        },
+        {
+          "type": "header",
+          "index": 1,
+          "bbox": [
+            0.625,
+            0.073,
+            0.958,
+            0.104
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Business Impact Analysis Worksheet"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.407,
+            0.146,
+            0.955,
+            0.168
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Department / Function / Process"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 3,
+          "bbox": [
+            0.386,
+            0.176,
+            0.606,
+            0.202
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Operational & Financial Impacts"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "table",
+          "index": 4,
+          "bbox": [
+            0.044,
+            0.218,
+            0.955,
+            0.646
+          ],
+          "content": [
+            {
+              "type": "table_body",
+              "index": 4,
+              "bbox": [
+                0.044,
+                0.218,
+                0.955,
+                0.646
+              ],
+              "image_path": "images/page_0_table_4.jpg",
+              "content": "<table><tbody><tr><td>Timing / Duration</td><td>Operation Impacts</td><td>Financial Impact</td></tr><tr><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td></tr></tbody></table>"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.04,
+            0.682,
+            0.303,
+            0.744
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Timing:",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " Identify point in time when interruption would have greater impact (e.g., season, end of month/quarter, etc.)"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.376,
+            0.659,
+            0.622,
+            0.681
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Considerations (customize for your business)"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.04,
+            0.761,
+            0.315,
+            0.821
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Duration:",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " Identify the duration of the interruption or point in time when the operational and or fnancial impact(s) will occur."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.665,
+            0.684,
+            0.764,
+            0.705
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Financial Impact",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.361,
+            0.684,
+            0.483,
+            0.705
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Operational Impacts",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.362,
+            0.704,
+            0.495,
+            0.723
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• Lost sales and income"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.665,
+            0.704,
+            0.92,
+            0.726
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Quantify operational impacts in fnancial terms."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.362,
+            0.724,
+            0.631,
+            0.762
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• Negative cash fow resulting from delayed sales or income"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 13,
+          "bbox": [
+            0.043,
+            0.821,
+            0.112,
+            0.839
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• < 1 hour"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 14,
+          "bbox": [
+            0.362,
+            0.762,
+            0.598,
+            0.803
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• Increased expenses (e.g., overtime labor, outsourcing, expediting costs, etc.)"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 15,
+          "bbox": [
+            0.043,
+            0.84,
+            0.15,
+            0.859
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• >1 hr. < 8 hours"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 16,
+          "bbox": [
+            0.363,
+            0.803,
+            0.467,
+            0.822
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• Regulatory fnes"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 17,
+          "bbox": [
+            0.363,
+            0.821,
+            0.606,
+            0.86
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• Contractual penalties or loss of contractual bonuses"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 18,
+          "bbox": [
+            0.043,
+            0.86,
+            0.162,
+            0.878
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• > 8 hrs. <24 hours"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 19,
+          "bbox": [
+            0.362,
+            0.861,
+            0.578,
+            0.88
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• Customer dissatisfaction or defection"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 20,
+          "bbox": [
+            0.044,
+            0.879,
+            0.162,
+            0.898
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• > 24 hrs. < 72 hrs."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 21,
+          "bbox": [
+            0.362,
+            0.881,
+            0.65,
+            0.902
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• Delay executing business plan or strategic initiative"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 22,
+          "bbox": [
+            0.044,
+            0.899,
+            0.113,
+            0.917
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• > 72 hrs."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 23,
+          "bbox": [
+            0.043,
+            0.919,
+            0.115,
+            0.937
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• > 1 week"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 24,
+          "bbox": [
+            0.043,
+            0.939,
+            0.12,
+            0.957
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• > 1 month"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 25,
+          "bbox": [
+            0.431,
+            0.938,
+            0.568,
+            0.962
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "ready.gov/business",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "is_full_document": true,
+  "schema": "docvortex.middle",
+  "schema_version": "2.0"
+}

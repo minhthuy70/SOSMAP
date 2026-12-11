@@ -1,0 +1,926 @@
+{
+  "pages": [
+    {
+      "page_idx": 0,
+      "blocks": [
+        {
+          "type": "header",
+          "bbox": [
+            0.042,
+            0.025,
+            0.224,
+            0.069
+          ],
+          "content": "\\+ American Red Cross"
+        },
+        {
+          "type": "header",
+          "bbox": [
+            0.756,
+            0.027,
+            0.955,
+            0.068
+          ],
+          "content": "Be Red Cross Ready Prepare so you can protect."
+        },
+        {
+          "type": "doc_title",
+          "bbox": [
+            0.041,
+            0.086,
+            0.858,
+            0.145
+          ],
+          "level": 1,
+          "content": "People With Access and Functional Needs-Planning With a Team"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.039,
+            0.155,
+            0.645,
+            0.192
+          ],
+          "content": "Disasters affect everyone. Each of us should have a plan based on our own needs."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.038,
+            0.198,
+            0.674,
+            0.271
+          ],
+          "content": "We can all benefit from working with a group of people to identify and plan for our needs. Team planning is even more important for people who may need more help. This includes older adults, people with disabilities, or those with limited resources."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.038,
+            0.276,
+            0.651,
+            0.313
+          ],
+          "content": "Think about your personal situation. Plan with a team to stay safe in a disaster."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.038,
+            0.319,
+            0.634,
+            0.375
+          ],
+          "content": "It’s more important than ever to be prepared. The climate crisis is causing more frequent and extreme weather events. Prepare now to protect yourself and your loved ones."
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.652,
+            0.215,
+            0.971,
+            0.369
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_0_image_7.jpg"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.038,
+            0.399,
+            0.099,
+            0.446
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_0_image_8.jpg"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.106,
+            0.41,
+            0.429,
+            0.428
+          ],
+          "level": 2,
+          "content": "Understand Your Disaster Risks"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.107,
+            0.429,
+            0.418,
+            0.462
+          ],
+          "content": "• Learn about the disasters that may happen in your community."
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.476,
+            0.399,
+            0.537,
+            0.446
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_0_image_11.jpg"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.107,
+            0.461,
+            0.454,
+            0.51
+          ],
+          "content": "• Find out how your community plans to respond and communicate. Sign up for local alerts."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.107,
+            0.51,
+            0.448,
+            0.561
+          ],
+          "content": "• Download the free Red Cross Emergency App to stay alert and learn how to be prepared."
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.038,
+            0.56,
+            0.099,
+            0.607
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_0_image_14.jpg"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.107,
+            0.573,
+            0.305,
+            0.59
+          ],
+          "level": 2,
+          "content": "Assess Your Needs"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.108,
+            0.59,
+            0.467,
+            0.672
+          ],
+          "content": "• Consider the disasters that are likely and how they could impact you. Think about what you can do on your own and what you will need help with. Imagine yourself in these situations:"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.129,
+            0.672,
+            0.391,
+            0.689
+          ],
+          "content": "○ Your home may be damaged."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.129,
+            0.69,
+            0.452,
+            0.739
+          ],
+          "content": "○ You may not have power for your medical devices, elevators, cooking, or keeping food and medicines cold."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.13,
+            0.739,
+            0.425,
+            0.771
+          ],
+          "content": "○ Your home may not have heat, or air conditioning."
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.476,
+            0.716,
+            0.537,
+            0.764
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_0_image_20.jpg"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.13,
+            0.771,
+            0.426,
+            0.805
+          ],
+          "content": "○ You may not have clean water for drinking, cooking, and cleaning."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.13,
+            0.805,
+            0.465,
+            0.853
+          ],
+          "content": "○ Stores, pharmacies, and healthcare facilities may close, or you may not be able to get to them."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.129,
+            0.853,
+            0.455,
+            0.902
+          ],
+          "content": "○ Caregivers may not be able to get to you. There may not be deliveries of medicines and supplies."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.129,
+            0.902,
+            0.451,
+            0.972
+          ],
+          "content": "○ Some disasters may impact specific health conditions. For example, smoke from wildfires may increase breathing problems."
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.547,
+            0.41,
+            0.769,
+            0.428
+          ],
+          "level": 2,
+          "content": "Build a Support Team"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.548,
+            0.428,
+            0.928,
+            0.478
+          ],
+          "content": "• Based on your needs, you may need others to help you during a disaster. This is your support “team”."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.561,
+            0.478,
+            0.921,
+            0.527
+          ],
+          "content": "○ Consider including family members, neighbors, friends, health care providers, colleagues, and an out-of-town contact."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.548,
+            0.527,
+            0.928,
+            0.56
+          ],
+          "content": "• Plan ahead with each member of your team and create a plan together."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.562,
+            0.56,
+            0.952,
+            0.576
+          ],
+          "content": "○ Create a contact list for your team members."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.562,
+            0.576,
+            0.928,
+            0.625
+          ],
+          "content": "○ Discuss your medical, physical, cognitive, and mental health needs. How may they affect you during a disaster?"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.562,
+            0.625,
+            0.966,
+            0.691
+          ],
+          "content": "○ Write down how each person can help you, and any information they will need. This will be your “plan”. Make sure each member of your team has a copy and keep it up to date."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.562,
+            0.691,
+            0.932,
+            0.725
+          ],
+          "content": "○ Situations change during a disaster. Make plans flexible and include back-ups."
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.554,
+            0.732,
+            0.806,
+            0.75
+          ],
+          "level": 2,
+          "content": "Make Plans to Stay Safe"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.552,
+            0.75,
+            0.944,
+            0.784
+          ],
+          "content": "Depending on the emergency, you may need to shelter at home, shelter nearby or evacuate."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.552,
+            0.785,
+            0.958,
+            0.835
+          ],
+          "content": "**Evacuate** - If your home won’t be safe or if you won’t be able to get the services you need, plan to evacuate well before the disaster happens."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.553,
+            0.835,
+            0.959,
+            0.917
+          ],
+          "content": "• Think about where you will go and how you will get there. Plan for the help you may need and what to bring with you. If you have pets or assistance animals, plan to take them with you to a location they can stay safe."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.552,
+            0.917,
+            0.936,
+            0.967
+          ],
+          "content": "• If you plan to go to a disaster shelter, know what to expect. Visit [redcross.org/shelter](http://redcross.org/shelter) to learn more about Red Cross shelters."
+        }
+      ]
+    },
+    {
+      "page_idx": 1,
+      "blocks": [
+        {
+          "type": "header",
+          "bbox": [
+            0.594,
+            0.02,
+            0.958,
+            0.037
+          ],
+          "content": "People With Access and Functional Needs"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.102,
+            0.049,
+            0.469,
+            0.099
+          ],
+          "content": "**Stay Home** - If you decide it will be safe to stay at home, plan how you will meet the needs you have identified."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.102,
+            0.099,
+            0.445,
+            0.149
+          ],
+          "content": "**Shelter Nearby** - For disasters with no notice, identify safe shelters near places you frequent."
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.032,
+            0.147,
+            0.094,
+            0.194
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_1_image_3.jpg"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.104,
+            0.16,
+            0.347,
+            0.178
+          ],
+          "level": 2,
+          "content": "Plan to Stay Connected"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.103,
+            0.177,
+            0.478,
+            0.194
+          ],
+          "content": "• Listen to guidance from your local officials."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.104,
+            0.194,
+            0.415,
+            0.211
+          ],
+          "content": "• Sign up for local emergency alerts."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.104,
+            0.211,
+            0.471,
+            0.276
+          ],
+          "content": "• Keep copies of your team contact list and know how to text and set up group texts. Texting may work when phone calls don’t get through."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.104,
+            0.276,
+            0.378,
+            0.292
+          ],
+          "content": "• Have a battery-powered radio."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.104,
+            0.293,
+            0.444,
+            0.327
+          ],
+          "content": "• Continue to monitor the situation. Conditions and guidance may change."
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.032,
+            0.33,
+            0.093,
+            0.377
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_1_image_10.jpg"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.104,
+            0.342,
+            0.388,
+            0.36
+          ],
+          "level": 2,
+          "content": "Gather Emergency Supplies"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.102,
+            0.36,
+            0.434,
+            0.41
+          ],
+          "content": "Gather food, water, medicine, seasonal clothing, and personal items. Organize supplies into kits:"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.103,
+            0.411,
+            0.491,
+            0.494
+          ],
+          "content": "**• Go-Kit** with at least three days of essential supplies if you need to leave quickly. Include backup batteries and chargers for your electronic and medical devices (cell phone, CPAP, wheelchair, etc.)."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.104,
+            0.494,
+            0.488,
+            0.526
+          ],
+          "content": "**• Stay-at-Home Kit** with at least two weeks of supplies."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.104,
+            0.526,
+            0.484,
+            0.56
+          ],
+          "content": "**• Medical Supplies** - Plan with your doctor for your health and medical needs."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.118,
+            0.56,
+            0.494,
+            0.609
+          ],
+          "content": "○ Ask for a back-up supply of at least one month of medicines, assistive devices, and medical supplies."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.119,
+            0.609,
+            0.482,
+            0.658
+          ],
+          "content": "○ Disasters can be stressful. Discuss potential changes in medicines and other medical needs"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.104,
+            0.658,
+            0.441,
+            0.691
+          ],
+          "content": "• If you have pets or assistance animals include their needed supplies."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.104,
+            0.691,
+            0.459,
+            0.725
+          ],
+          "content": "• For a list of more items that should be in your kits visit [redcross.org/kit](http://redcross.org/kit)"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.032,
+            0.729,
+            0.093,
+            0.776
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_1_image_20.jpg"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.104,
+            0.74,
+            0.547,
+            0.759
+          ],
+          "level": 2,
+          "content": "Key Documents for Response and Recovery"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.102,
+            0.759,
+            0.515,
+            0.859
+          ],
+          "content": "Organize records for safe and easy access (hard copies or securely backed up). These are important for support during and after a disaster. Keep a paper copy in your emergency kits in case of a power outage. Make sure someone on your team has a copy too."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.554,
+            0.05,
+            0.839,
+            0.067
+          ],
+          "content": "Include contacts and records for:"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.554,
+            0.07,
+            0.954,
+            0.12
+          ],
+          "content": "**• Household** - Contact information and identification for household members. Include contact information for your support team."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.554,
+            0.119,
+            0.924,
+            0.184
+          ],
+          "content": "**• Medical and Care Providers** - Contact information for providers and records of insurance, conditions, prescriptions, and medical devices."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.554,
+            0.184,
+            0.954,
+            0.266
+          ],
+          "content": "**• Financial and Legal** - Contact information for your income, bills, insurance, and home maintenance. Records of property ownership, bank and investment accounts, rentals, attorneys, wills."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.555,
+            0.267,
+            0.945,
+            0.317
+          ],
+          "content": "**• Pets and Assistance Animals** - Contacts for vets and providers, medical records, and registration documents."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.56,
+            0.325,
+            0.943,
+            0.393
+          ],
+          "content": "For a complete checklist, download and work with your team to fill out the Emergency Financial First Aid Kit (EFFAK) at [https://community.fema.gov/EFFAK](https://community.fema.gov/EFFAK)"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.508,
+            0.406,
+            0.571,
+            0.453
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_1_image_29.jpg"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.574,
+            0.417,
+            0.795,
+            0.435
+          ],
+          "level": 2,
+          "content": "Take Care of Yourself"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.575,
+            0.435,
+            0.922,
+            0.452
+          ],
+          "content": "• Eat healthy food and get enough sleep."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.575,
+            0.452,
+            0.927,
+            0.484
+          ],
+          "content": "• Work with your support team and follow basic safety practices:"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.589,
+            0.484,
+            0.959,
+            0.517
+          ],
+          "content": "○ If you evacuated, don’t return until officials say it is safe."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.589,
+            0.517,
+            0.913,
+            0.55
+          ],
+          "content": "○ Seek help from experts to inspect damaged buildings before you enter."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.589,
+            0.55,
+            0.935,
+            0.582
+          ],
+          "content": "○ Avoid unsafe food and water. **When in doubt, throw it out.**"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.589,
+            0.582,
+            0.955,
+            0.615
+          ],
+          "content": "○ Wear protective clothing and do not work alone on debris removal."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.589,
+            0.615,
+            0.942,
+            0.68
+          ],
+          "content": "○ Prevent carbon monoxide poisoning. Only use gasoline, propane, natural gas, or charcoal devices outside and away from windows."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.574,
+            0.681,
+            0.954,
+            0.747
+          ],
+          "content": "• Work with trusted sources. Safeguard your personal and financial information. Identity thieves and other scammers target people following a disaster."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.575,
+            0.747,
+            0.96,
+            0.78
+          ],
+          "content": "• If you have any health impacts related to the disaster, check with your doctor."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.574,
+            0.78,
+            0.949,
+            0.846
+          ],
+          "content": "• It’s normal to have stress or anxiety after a disaster. You can contact the free Disaster Distress Helpline if you need to talk to someone. Call or text **1-800-985-5990**."
+        },
+        {
+          "type": "footer",
+          "bbox": [
+            0.075,
+            0.89,
+            0.874,
+            0.912
+          ],
+          "content": "For more information, visit [redcross.org/prepare](http://redcross.org/prepare) Download the Emergency App"
+        },
+        {
+          "type": "footer",
+          "bbox": [
+            0.883,
+            0.886,
+            0.919,
+            0.915
+          ],
+          "content": ""
+        },
+        {
+          "type": "footer",
+          "bbox": [
+            0.189,
+            0.962,
+            0.808,
+            0.974
+          ],
+          "content": "Hazard and Protective Actions Icons are used courtesy of FEMA and are available at [community.fema.gov/ProtectiveActions/s/protective-actions-icons](http://community.fema.gov/ProtectiveActions/s/protective-actions-icons)"
+        },
+        {
+          "type": "footer",
+          "bbox": [
+            0.249,
+            0.935,
+            0.749,
+            0.95
+          ],
+          "content": "Copyright © 2024 by the American National Red Cross. Version 1. Published May 1, 2024"
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "file_suffix": "pdf",
+    "producer": {
+      "name": "mineru",
+      "version": "4.4.3"
+    },
+    "document": {
+      "title": "People With Access and Functional Needs-Planning With a Team",
+      "authors": [
+        "American Red Cross"
+      ],
+      "subject": "People-with-Access-and-Functional-Needs - R3",
+      "description": "People-with-Access-and-Functional-Needs - R3",
+      "languages": [
+        "en-US"
+      ],
+      "created_at": "2024-04-30T11:22:25-07:00",
+      "modified_at": "2024-10-07T23:33:37+05:30",
+      "creator_application": "Adobe InDesign 19.4 (Windows)",
+      "producer_application": "Adobe PDF Library 17.0",
+      "page_count": 2,
+      "page_count_kind": "physical"
+    }
+  },
+  "extensions": {
+    "mineru": {
+      "tier": "standard",
+      "parse_mode": "txt"
+    },
+    "docvortex_layout": {
+      "version": 1,
+      "pages": [
+        {
+          "page_idx": 0,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 1,
+          "width_pt": 612,
+          "height_pt": 792
+        }
+      ]
+    }
+  },
+  "is_full_document": true
+}

@@ -1,0 +1,241 @@
+{
+  "metadata": {
+    "file_suffix": "pdf",
+    "producer": {
+      "name": "mineru",
+      "version": "4.4.3"
+    },
+    "document": {
+      "title": "Page 14",
+      "authors": [
+        "EMRO"
+      ],
+      "modified_at": "2008-06-03T09:18:27+03:00",
+      "creator_application": "Adobe Acrobat 7.05",
+      "producer_application": "Adobe Acrobat 7.05 Paper Capture Plug-in",
+      "page_count": 1,
+      "page_count_kind": "physical"
+    }
+  },
+  "extensions": {
+    "mineru": {
+      "tier": "standard",
+      "parse_mode": "ocr"
+    },
+    "docvortex_layout": {
+      "version": 1,
+      "pages": [
+        {
+          "page_idx": 0,
+          "width_pt": 597,
+          "height_pt": 840
+        }
+      ]
+    }
+  },
+  "pages": [
+    {
+      "page_idx": 0,
+      "blocks": [
+        {
+          "type": "header",
+          "index": 0,
+          "bbox": [
+            0.116,
+            0.033,
+            0.24,
+            0.047
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "EM/RC37/R.14"
+            }
+          ]
+        },
+        {
+          "type": "doc_title",
+          "index": 1,
+          "bbox": [
+            0.282,
+            0.032,
+            0.724,
+            0.061
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "EMERGENCY PREPAREDNESS AND RELIEF OPERATIONS IN THE CASE OF NATURAL DISASTERS"
+            }
+          ],
+          "level": 1
+        },
+        {
+          "type": "paragraph_title",
+          "index": 2,
+          "bbox": [
+            0.163,
+            0.088,
+            0.394,
+            0.103
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "The Regional Committee,"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.112,
+            0.116,
+            0.893,
+            0.174
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Having considered the report provided by the delegation of the Islamic Republic of Iran on their country's experience in coping with serious natural disasters, the latest of which was the June earthquake, which took a huge toll in lives as well as in physical damages,"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.112,
+            0.185,
+            0.893,
+            0.243
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "1. Admires the effective efforts made by the Government in prompt disaster management according to contingency plans already available and adequate relief supplies and equipment that could be mobilized rapidly and conveyed to the disaster area;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.112,
+            0.255,
+            0.894,
+            0.327
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2. Appreciates the efforts made by WHO and other agencies in the international community to support the Islamic Republic of Iran in coping with the disaster, and calls upon them to continue their assistance effectively until the effects of the earthquake have been overcome (emanating problems are settled down) to an acceptable extent;"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 6,
+          "bbox": [
+            0.113,
+            0.339,
+            0.522,
+            0.354
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "3. RECOMMENDS to the Regional Director:"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.159,
+            0.366,
+            0.853,
+            0.424
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "(1) to assist in the documentation of the Iranian experience in disaster management, and to make such information available to countries in the Region, particularly those which are potential victims of disaster;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.16,
+            0.435,
+            0.851,
+            0.479
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "(2) to develop a regional system for exchanging information about disasters among countries in the Region and with disaster-prone areas elsewhere;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.16,
+            0.491,
+            0.851,
+            0.521
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "(3) to study the possibility of designating collaborating centres of excellence in the field of disaster management;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.16,
+            0.533,
+            0.851,
+            0.577
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "(4) to develop teaching materials and relevant courses on responding to disasters at all levels of health and medical education, as appropriate, and"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.16,
+            0.589,
+            0.851,
+            0.633
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "(5) to utilize the Iranian experience and expertise in promoting technical cooperation among countries in the Region in the area of emergency preparedness and emergency management."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "is_full_document": true,
+  "schema": "docvortex.middle",
+  "schema_version": "2.0"
+}

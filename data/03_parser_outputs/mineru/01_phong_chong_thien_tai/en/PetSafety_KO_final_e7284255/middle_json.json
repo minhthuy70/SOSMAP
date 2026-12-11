@@ -1,0 +1,937 @@
+{
+  "metadata": {
+    "file_suffix": "pdf",
+    "producer": {
+      "name": "mineru",
+      "version": "4.4.3"
+    },
+    "document": {
+      "created_at": "2017-08-29T03:39:37+01:00",
+      "modified_at": "2017-08-29T03:39:37+01:00",
+      "page_count": 1,
+      "page_count_kind": "physical"
+    }
+  },
+  "extensions": {
+    "mineru": {
+      "tier": "standard",
+      "parse_mode": "txt"
+    },
+    "docvortex_layout": {
+      "version": 1,
+      "pages": [
+        {
+          "page_idx": 0,
+          "width_pt": 618,
+          "height_pt": 1014
+        }
+      ]
+    }
+  },
+  "pages": [
+    {
+      "page_idx": 0,
+      "blocks": [
+        {
+          "type": "doc_title",
+          "index": 0,
+          "bbox": [
+            0.054,
+            0.026,
+            0.464,
+            0.055
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Ⳬ⟗ⱺ Ⲗᖆ ៪⌮ ⭾ᴣ"
+            }
+          ],
+          "level": 1
+        },
+        {
+          "type": "doc_title",
+          "index": 1,
+          "bbox": [
+            0.206,
+            0.063,
+            0.8,
+            0.088
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "애완동물 및 재난 관련 안전 점검 사항"
+            }
+          ],
+          "level": 1
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.052,
+            0.1,
+            0.36,
+            0.205
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "애완동물들은 사람들이 생각하는 것보다 다양한 방법으로 삶의 희망을 줍니다. 대신 사람들은 애완동물에게 안전과 안락함을 제공합니다. 가족의 안전을 확보하는 가장 좋은 방법은 재난에 대비하여 계획하는 것 입니다. 여기에는 애완동물도 포함됩니다. 미리 대비하면 안전을 유지하는데 도움이 됩니다."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 4,
+          "bbox": [
+            0.07,
+            0.245,
+            0.315,
+            0.338
+          ],
+          "content": [
+            {
+              "type": "image_caption",
+              "index": 3,
+              "bbox": [
+                0.132,
+                0.229,
+                0.249,
+                0.244
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "지진 대비 방법"
+                }
+              ]
+            },
+            {
+              "type": "image_body",
+              "index": 4,
+              "bbox": [
+                0.07,
+                0.245,
+                0.315,
+                0.338
+              ],
+              "image_path": "images/page_0_image_4.jpg",
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 5,
+          "bbox": [
+            0.048,
+            0.34,
+            0.337,
+            0.377
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "대피 시 애완동물을 데리고 가도록 하십시오. 자신에게 위험한 상황은 애완동물에게도 위 험합니다."
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "image",
+          "index": 6,
+          "bbox": [
+            0.395,
+            0.247,
+            0.562,
+            0.338
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 6,
+              "bbox": [
+                0.395,
+                0.247,
+                0.562,
+                0.338
+              ],
+              "image_path": "images/page_0_image_6.jpg",
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 7,
+          "bbox": [
+            0.376,
+            0.099,
+            0.629,
+            0.113
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "애완동물을 위한 응급조치 학습"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.047,
+            0.381,
+            0.339,
+            0.454
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "❐ 대피 경로에 있는 호텔이나 모텔 중에서 긴 급 상황 시 애완동물을 허용하는 곳이 어느 곳인지 알아둔다. 대피 상황이 되면 미리 전 화하여 예약한다. 긴급 상황 발생 시 애완동 물 출입금지 규정이 면제될 수 있는지 확인 한다."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 11,
+          "bbox": [
+            0.67,
+            0.246,
+            0.911,
+            0.337
+          ],
+          "content": [
+            {
+              "type": "image_caption",
+              "index": 9,
+              "bbox": [
+                0.445,
+                0.23,
+                0.522,
+                0.244
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "대처 요령"
+                }
+              ]
+            },
+            {
+              "type": "image_caption",
+              "index": 10,
+              "bbox": [
+                0.743,
+                0.232,
+                0.854,
+                0.246
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "재난 발생 후…"
+                }
+              ]
+            },
+            {
+              "type": "image_body",
+              "index": 11,
+              "bbox": [
+                0.67,
+                0.246,
+                0.911,
+                0.337
+              ],
+              "image_path": "images/page_0_image_11.jpg",
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.373,
+            0.183,
+            0.952,
+            0.209
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "지침서나 구급상자를 구입하려면 지역 분회에 연락하시고 모든 판매 제품을 보려면 Red Cross Store에 로그인하십시오."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 13,
+          "bbox": [
+            0.047,
+            0.458,
+            0.339,
+            0.496
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "❐ 대부분의 적십자 대피소에서는 건강과 안전, 기타 문제로 애완동물을 수용할 수 없다. 단, 장애인을도와주는도우미동물은허용된다."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 14,
+          "bbox": [
+            0.047,
+            0.5,
+            0.339,
+            0.549
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "❐ 비상 시 애완동물을 돌봐줄 친구, 친척, 급 식 시설, 동물 보호소, 동물병원 중에서 비 상시 애완동물을 맡아줄 수 있는 곳을 알아 둔다. 전화번호를 포함한 목록을 준비한다."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 15,
+          "bbox": [
+            0.373,
+            0.113,
+            0.952,
+            0.174
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "개와 고양이는 단순한 애완동물이 아닌 가족입니다. 다른 가족과 마찬가지로 애완동물도 관 심과 보호를 받을 권리가 있습니다. 이에 따라 미국 적십자가 애완동물의 건강과 안전을 유 지하기 위해 Dog First Aid와 Cat First Aid를 마련하였습니다. 여기에는 난소 제거/거세 및 약주기 등과 같은 기본적 책임에서 심장 응급상황 관리와 재난 대비에 이르기까지 애완동 물의 주인이 신뢰할 수 있는 정보가 포함되어 있습니다."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 16,
+          "bbox": [
+            0.047,
+            0.554,
+            0.338,
+            0.579
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "❐ 애완동물이 함께 있으면 편하겠지만 따로 수용할 준비를 한다."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 17,
+          "bbox": [
+            0.047,
+            0.583,
+            0.339,
+            0.62
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "❐ 대피 연습을 할때 애완동물을 포함시켜 캐 리어에 들어가 조용히 이동하는 것에 익숙 해지도록 한다."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 18,
+          "bbox": [
+            0.047,
+            0.624,
+            0.339,
+            0.685
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "❐ 애완동물이 예방주사를 제 때 맞았는지 확 인하고 개나 고양이가 최신 연락처가 잘부 착된 목걸이를 착용하고 있는지 확인한다. 질병 확산을 방지하기 위해 최신 예방주사 접종 증거물을 요구하는 보호소가 많다."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 19,
+          "bbox": [
+            0.047,
+            0.689,
+            0.339,
+            0.715
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "❐ 수의사를 통해 애완동물에게 “마이크로칩” 을 부착하는 것을 고려해본다."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 20,
+          "bbox": [
+            0.354,
+            0.339,
+            0.635,
+            0.364
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "애완동물용 비상 용품이 포함된 휴대용 키 트를 설치한다."
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 21,
+          "bbox": [
+            0.353,
+            0.369,
+            0.636,
+            0.406
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "❐ 접근 가능한 곳에 보관하고 쉽게 운반할 수 있도록 견고한 용기에 보관한다. 키트에 포 함될 내용:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 22,
+          "bbox": [
+            0.383,
+            0.41,
+            0.635,
+            0.447
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• 애완동물을 안전하게 이동시키고 도 망가지 못하도록 해주는 견고한 끈, 끄 는 장비 및/또는 캐리어."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 23,
+          "bbox": [
+            0.383,
+            0.452,
+            0.635,
+            0.477
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• 사료, 식수, 그릇, 고양이 변기/팬, 수 동식 캔오프너"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 24,
+          "bbox": [
+            0.383,
+            0.481,
+            0.635,
+            0.506
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• 방수 용기에 들어 있는 의약품 및 의료 기록 사본."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 25,
+          "bbox": [
+            0.384,
+            0.511,
+            0.464,
+            0.524
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• 구급 상자."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 26,
+          "bbox": [
+            0.383,
+            0.528,
+            0.635,
+            0.589
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• 애완동물을 잃어버렸을 경우를 대비 한 최근 촬영 사진. 비슷해 보이는 애 완동물이 많으므로 사진이 있으면 잘 못 알아보는 일이나 혼란을 없애는데 도움이 된다."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 27,
+          "bbox": [
+            0.383,
+            0.594,
+            0.635,
+            0.631
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• 애완동물을 맡기는 경우 먹이 주는 일 정, 건강 상태, 행동적 문제, 수의사의 이름과 전화번호 등에 대한 정보."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 28,
+          "bbox": [
+            0.383,
+            0.635,
+            0.635,
+            0.66
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• 이동이 간편할 경우 애완동물 침대와 장난감."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 29,
+          "bbox": [
+            0.355,
+            0.664,
+            0.636,
+            0.69
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "재난이 가까워질 경우 대처 사항에 대해 알 아두십시오."
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 30,
+          "bbox": [
+            0.354,
+            0.694,
+            0.635,
+            0.732
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "❐ 몇 시간 또는 며칠 먼저 경고가 발생하는 경우도 있다. 재난 경보가 처음 내려질 때 애완동물에 대한 보호 조치를 취한다."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 31,
+          "bbox": [
+            0.353,
+            0.736,
+            0.635,
+            0.761
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "❐ 자신과 애완동물을 위해 비상 보호소에 미리 연락하여 예약해둔다."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 32,
+          "bbox": [
+            0.354,
+            0.765,
+            0.635,
+            0.79
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "❐ 모든 애완동물이 최신 연락처가 포함된 목걸이를 잘 착용하고 있는지 확인한다."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 33,
+          "bbox": [
+            0.353,
+            0.795,
+            0.636,
+            0.82
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "❐ 애완동물 재난 대비 용품을 즉시 가져갈 수 있는지 확인한다."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 34,
+          "bbox": [
+            0.353,
+            0.825,
+            0.636,
+            0.849
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "❐ 신속하게 떠나야 할 경우 애완동물을 찾 지 않아도 되도록 집안에 두도록 한다."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 35,
+          "bbox": [
+            0.66,
+            0.339,
+            0.96,
+            0.4
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "❐ 재난이 발생한 후 애완동물이 공격적이거나 방어적으로 되는 등 행동이 극적으로 바뀔 수 있으므로 애완동물의 안전에 신경 쓰고 위험 요소로부터 보호하여 다른 사람과 동물 도 안전하도록 한다."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 36,
+          "bbox": [
+            0.66,
+            0.404,
+            0.959,
+            0.43
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "❐ 담이나 문이 손상되었을 수 있으므로 애완동 물을 가까이에서 관찰하며 직접 관리한다."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 37,
+          "bbox": [
+            0.66,
+            0.434,
+            0.96,
+            0.471
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "❐ 애완동물이 집을 찾을 수 있는 냄새 표시가 재난으로 없어진 경우 특히 애완동물이 불안 해할 수 있다."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 38,
+          "bbox": [
+            0.66,
+            0.475,
+            0.96,
+            0.512
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "❐ 작은 입자, 엎질러진 화학물질, 거름, 인체에 해로울 수 있는 기타 물질 등 코와 발 또는 발 굽의 위험 물질에 주의한다."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 39,
+          "bbox": [
+            0.66,
+            0.516,
+            0.959,
+            0.542
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "❐ 행동적인 문제가 지속될 경우 담당 수의사와 상담한다."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 40,
+          "bbox": [
+            0.66,
+            0.564,
+            0.96,
+            0.595
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "가족을 위한 비상 대책 계획에는 모 든 애완동물이 포함되어야 합니다."
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 41,
+          "bbox": [
+            0.659,
+            0.599,
+            0.959,
+            0.66
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "가축,말,조류,파충류,저빌쥐및햄스터와같은기 타 작은 동물들을 위한 재난 대비 계획 및 조치에 대한 정보는 "
+            },
+            {
+              "type": "hyperlink",
+              "url": "http://www.redcross.org/en/",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "RedCross.org",
+                  "styles": [
+                    "bold"
+                  ]
+                },
+                {
+                  "type": "text",
+                  "content": ","
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": " 미국동물애호협회 ("
+            },
+            {
+              "type": "hyperlink",
+              "url": "http://www.hsus.org/",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "www.HSUS.org",
+                  "styles": [
+                    "bold"
+                  ]
+                },
+                {
+                  "type": "text",
+                  "content": ")"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": "또는"
+            },
+            {
+              "type": "hyperlink",
+              "url": "http://www.ready.gov/",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Ready.gov",
+                  "styles": [
+                    "bold"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": "를방문하십 시오."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 42,
+          "bbox": [
+            0.062,
+            0.865,
+            0.426,
+            0.882
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "가족에게 자신의 안전을 알리십시오"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 43,
+          "bbox": [
+            0.061,
+            0.882,
+            0.586,
+            0.93
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "지역사회에 재난이 발생한 경우 "
+            },
+            {
+              "type": "hyperlink",
+              "url": "https://disastersafe.redcross.org/",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "RedCross.org/SafeandWell",
+                  "styles": [
+                    "bold"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": "를 통해 이용 가능한 American Red Cross Safe and Well 웹사이트에 등록하여 가족과 친지들에게 안전함을 알 리십시오. 인터넷 접속이 어려운 경우 "
+            },
+            {
+              "type": "text",
+              "content": "1-866-GET-INFO",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": "로 연락하여 자신과 가족을 등록 하십시오."
+            }
+          ]
+        },
+        {
+          "type": "footer",
+          "index": 44,
+          "bbox": [
+            0.065,
+            0.95,
+            0.125,
+            0.986
+          ],
+          "content": []
+        },
+        {
+          "type": "footer",
+          "index": 45,
+          "bbox": [
+            0.138,
+            0.952,
+            0.239,
+            0.976
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "American Red Cross"
+            }
+          ]
+        },
+        {
+          "type": "footer",
+          "index": 46,
+          "bbox": [
+            0.323,
+            0.96,
+            0.885,
+            0.973
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "재난 및 비상 사태 대책에 대한 자세한 정보는 "
+            },
+            {
+              "type": "hyperlink",
+              "url": "http://www.redcross.org/en/",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "RedCross.org"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": "를 방문하십시오."
+            }
+          ]
+        },
+        {
+          "type": "footer",
+          "index": 47,
+          "bbox": [
+            0.794,
+            0.976,
+            0.957,
+            0.987
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Copyright © 2009 미국적십자사"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "is_full_document": true,
+  "schema": "docvortex.middle",
+  "schema_version": "2.0"
+}

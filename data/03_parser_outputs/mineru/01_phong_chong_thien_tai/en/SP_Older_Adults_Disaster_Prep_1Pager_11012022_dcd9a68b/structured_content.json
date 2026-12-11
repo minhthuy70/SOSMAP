@@ -1,0 +1,620 @@
+{
+  "pages": [
+    {
+      "page_idx": 0,
+      "blocks": [
+        {
+          "type": "header",
+          "bbox": [
+            0.042,
+            0.033,
+            0.236,
+            0.079
+          ],
+          "content": "\\+ Cruz Roja Americana"
+        },
+        {
+          "type": "header",
+          "bbox": [
+            0.697,
+            0.036,
+            0.955,
+            0.077
+          ],
+          "content": "Prepárese con la Cruz Roja Prepárese ante desastres."
+        },
+        {
+          "type": "doc_title",
+          "bbox": [
+            0.039,
+            0.104,
+            0.521,
+            0.145
+          ],
+          "level": 1,
+          "content": "Adultos mayores"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.039,
+            0.15,
+            0.571,
+            0.176
+          ],
+          "level": 2,
+          "content": "Lista de verificación para la preparación"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.037,
+            0.187,
+            0.655,
+            0.314
+          ],
+          "content": "Si bien los desastres afectan a todos, los adultos mayores pueden estar en mayor riesgo por discapacidades, aislamiento y trastornos en la atención médica. El cambio climático está causando eventos climáticos más frecuentes y extremos. Pero podemos actuar para prepararnos. Prepárese ahora para protegerse usted, a sus seres queridos y a su hogar."
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.041,
+            0.366,
+            0.104,
+            0.415
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_0_image_5.jpg"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.11,
+            0.366,
+            0.404,
+            0.389
+          ],
+          "level": 2,
+          "content": "Planifique con su equipo"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.11,
+            0.393,
+            0.483,
+            0.475
+          ],
+          "content": "• Planifique con un equipo de personas de confianza a las que pueda ayudar y que puedan asistirlo durante un desastre."
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.519,
+            0.367,
+            0.582,
+            0.414
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_0_image_8.jpg"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.11,
+            0.477,
+            0.466,
+            0.518
+          ],
+          "content": "• Tenga una reunión de equipo para planificar juntos."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.139,
+            0.518,
+            0.484,
+            0.58
+          ],
+          "content": "○ Planifique cómo se comunicarán entre sí antes, durante y después de un desastre."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.139,
+            0.581,
+            0.466,
+            0.683
+          ],
+          "content": "○ Hable sobre cómo sus necesidades médicas, físicas y cognitivas pueden afectar su capacidad de responder ante un desastre."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.14,
+            0.685,
+            0.459,
+            0.767
+          ],
+          "content": "○ Anime a todos a compartir cualquier necesidad, pero también las formas en las que pueden ayudar."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.14,
+            0.769,
+            0.421,
+            0.81
+          ],
+          "content": "○ Asigne responsabilidades con anticipación."
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.042,
+            0.825,
+            0.104,
+            0.873
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_0_image_14.jpg"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.111,
+            0.826,
+            0.363,
+            0.848
+          ],
+          "level": 2,
+          "content": "Entienda sus riesgos"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.11,
+            0.853,
+            0.455,
+            0.894
+          ],
+          "content": "• Aprenda sobre los desastres que pueden ocurrir en su comunidad."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.111,
+            0.895,
+            0.433,
+            0.957
+          ],
+          "content": "• Comprenda cómo responderá su comunidad local para saber qué esperar."
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.589,
+            0.366,
+            0.832,
+            0.409
+          ],
+          "level": 2,
+          "content": "Elabore planes para mantenerse seguro"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.589,
+            0.414,
+            0.929,
+            0.475
+          ],
+          "content": "• Haga planes con su equipo para protegerse de los desastres que pueden afectar a su comunidad."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.589,
+            0.476,
+            0.932,
+            0.537
+          ],
+          "content": "• Hable con su médico sobre las formas de planificar necesidades médicas durante un desastre."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.589,
+            0.539,
+            0.953,
+            0.621
+          ],
+          "content": "• Según el desastre, puede que necesite refugiarse en donde está o evacuar para mantenerse a salvo. Piense en estas preguntas:"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.618,
+            0.622,
+            0.932,
+            0.746
+          ],
+          "content": "○ ¿Puedo quedarme en casa de forma segura sin electricidad? ¿Necesitaré electricidad para operar equipos médicos o mantener fríos los medicamentos?"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.619,
+            0.747,
+            0.948,
+            0.829
+          ],
+          "content": "○ Si tengo que evacuar, ¿a dónde iré? ¿Cómo llegaré allí? ¿Dónde me quedaré? ¿Qué llevaré conmigo?"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.619,
+            0.83,
+            0.931,
+            0.956
+          ],
+          "content": "○ ¿Cómo cuidaré a mis mascotas? ¿Se permiten mascotas en el lugar de la evacuación? ¿Tendré el alimento y los medicamentos que necesitan?"
+        }
+      ]
+    },
+    {
+      "page_idx": 1,
+      "blocks": [
+        {
+          "type": "header",
+          "bbox": [
+            0.334,
+            0.032,
+            0.958,
+            0.052
+          ],
+          "content": "Lista de verificación para la preparación de los adultos mayores"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.039,
+            0.065,
+            0.102,
+            0.112
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_1_image_1.jpg"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.114,
+            0.064,
+            0.341,
+            0.106
+          ],
+          "level": 2,
+          "content": "Reúna suministros de emergencia"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.114,
+            0.111,
+            0.47,
+            0.194
+          ],
+          "content": "• Reúna comida, agua y medicamentos. Organice sus suministros en un kit de salida y en un kit para quedarse en casa."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.134,
+            0.195,
+            0.487,
+            0.319
+          ],
+          "content": "○Kit de salida: al menos tres días de suministros esenciales si necesita irse de inmediato. Incluya baterías de respaldo y cargadores para sus dispositivos (teléfono celular, CPAP, silla de ruedas, etc.)"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.136,
+            0.32,
+            0.473,
+            0.402
+          ],
+          "content": "○Kit para quedarse en casa: al menos dos semanas de suministros. Las tiendas y las farmacias pueden estar cerradas."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.113,
+            0.403,
+            0.466,
+            0.505
+          ],
+          "content": "• El acceso a los medicamentos puede verse interrumpido durante un desastre. Hable con su médico sobre cómo garantizar el acceso a sus medicamentos esenciales."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.114,
+            0.508,
+            0.455,
+            0.591
+          ],
+          "content": "• Incluya suministros como comida, medicamentos, bolsas de basura, una jaula y una correa para sus mascotas y perros de servicio."
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.041,
+            0.602,
+            0.103,
+            0.65
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_1_image_8.jpg"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.112,
+            0.603,
+            0.333,
+            0.645
+          ],
+          "level": 2,
+          "content": "Prepare y proteja documentos clave"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.113,
+            0.651,
+            0.445,
+            0.734
+          ],
+          "content": "• Guarde los registros personales, financieros y médicos en un lugar seguro y de fácil acceso (copias impresas o de seguridad)."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.113,
+            0.735,
+            0.482,
+            0.862
+          ],
+          "content": "• Conserve una lista actualizada de información médica: condiciones, alergias, medicamentos, registros de recetas, médicos y tarjetas de seguro. Incluya una lista similar para sus mascotas y perros de servicio."
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.512,
+            0.065,
+            0.574,
+            0.112
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_1_image_12.jpg"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.582,
+            0.064,
+            0.856,
+            0.105
+          ],
+          "level": 2,
+          "content": "Planifique mantenerse conectado"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.583,
+            0.111,
+            0.894,
+            0.151
+          ],
+          "content": "• Escuche las directrices de sus autoridades locales."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.583,
+            0.153,
+            0.864,
+            0.193
+          ],
+          "content": "• Inscríbase en las alertas de emergencia locales."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.583,
+            0.195,
+            0.921,
+            0.277
+          ],
+          "content": "• Tenga un plan de energía de respaldo para poder satisfacer sus necesidades básicas durante un apagón."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.583,
+            0.278,
+            0.847,
+            0.298
+          ],
+          "content": "• Tenga una radio a batería."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.584,
+            0.299,
+            0.838,
+            0.34
+          ],
+          "content": "• Planifique monitorear las condiciones climáticas."
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.512,
+            0.356,
+            0.574,
+            0.404
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_1_image_19.jpg"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.584,
+            0.355,
+            0.69,
+            0.376
+          ],
+          "level": 2,
+          "content": "Cuídese."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.583,
+            0.381,
+            0.932,
+            0.506
+          ],
+          "content": "• Es normal tener sentimientos malos, estrés o ansiedad luego de un desastre u otra emergencia. Coma alimentos saludables y duerma suficiente para ayudarlo a lidiar con el estrés."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.583,
+            0.507,
+            0.927,
+            0.652
+          ],
+          "content": "• Luego de un desastre, los estafadores, ladrones de identidad y otros delincuentes pueden aprovecharse de algunas personas. Trabaje con fuentes de confianza e investigadas y proteja su información personal y financiera."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.582,
+            0.654,
+            0.935,
+            0.779
+          ],
+          "content": "• Tenga en cuenta que puede comunicarse con la Línea de Ayuda de Angustia por Desastres de forma gratuita si necesita hablar con alguien. Llame o envíe un mensaje de texto al **1-800-985-5990.**"
+        },
+        {
+          "type": "footer",
+          "bbox": [
+            0.068,
+            0.883,
+            0.881,
+            0.903
+          ],
+          "content": "Para obtener más información, visite [redcross.org/prepare](http://redcross.org/prepare) Descargue la Aplicación de Emergencias"
+        },
+        {
+          "type": "footer",
+          "bbox": [
+            0.891,
+            0.879,
+            0.928,
+            0.908
+          ],
+          "content": ""
+        },
+        {
+          "type": "footer",
+          "bbox": [
+            0.136,
+            0.955,
+            0.861,
+            0.968
+          ],
+          "content": "Los iconos de peligro y acciones de protección se utilizan por cortesía de la FEMA y están disponibles en [community.fema.gov/ProtectiveActions/s/protective-actions-icons](http://community.fema.gov/ProtectiveActions/s/protective-actions-icons)"
+        },
+        {
+          "type": "footer",
+          "bbox": [
+            0.18,
+            0.928,
+            0.818,
+            0.942
+          ],
+          "content": "Derechos de Autor © 2022 de la American National Red Cross. Versión 1. Publicado el 1 de noviembre de 2022"
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "file_suffix": "pdf",
+    "producer": {
+      "name": "mineru",
+      "version": "4.4.3"
+    },
+    "document": {
+      "title": "Adultos mayores",
+      "authors": [
+        "Cruz Roja Americana"
+      ],
+      "subject": "Adultos-mayores-Lista-de-verificación - R2",
+      "description": "Adultos-mayores-Lista-de-verificación - R2",
+      "languages": [
+        "es"
+      ],
+      "created_at": "2022-11-10T12:10:12-08:00",
+      "modified_at": "2022-12-05T10:37:45-05:00",
+      "creator_application": "Adobe InDesign 18.0 (Windows)",
+      "producer_application": "Adobe PDF Library 17.0",
+      "page_count": 2,
+      "page_count_kind": "physical"
+    }
+  },
+  "extensions": {
+    "mineru": {
+      "tier": "standard",
+      "parse_mode": "txt"
+    },
+    "docvortex_layout": {
+      "version": 1,
+      "pages": [
+        {
+          "page_idx": 0,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 1,
+          "width_pt": 612,
+          "height_pt": 792
+        }
+      ]
+    }
+  },
+  "is_full_document": true
+}

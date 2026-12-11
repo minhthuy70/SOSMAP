@@ -1,0 +1,2004 @@
+{
+  "pages": [
+    {
+      "page_idx": 0,
+      "blocks": [
+        {
+          "type": "header",
+          "bbox": [
+            0.055,
+            0.011,
+            0.275,
+            0.078
+          ],
+          "content": "USGS science for a changing world"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.055,
+            0.131,
+            0.329,
+            0.154
+          ],
+          "content": "**Earthquake Hazards Program**"
+        },
+        {
+          "type": "doc_title",
+          "bbox": [
+            0.054,
+            0.183,
+            0.829,
+            0.248
+          ],
+          "level": 1,
+          "content": "Estimating Aftershock Risk for Entry into Earthquake-Damaged Buildings"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.055,
+            0.795,
+            0.395,
+            0.825
+          ],
+          "content": "Open-File Report 2026–1029"
+        },
+        {
+          "type": "footer",
+          "bbox": [
+            0.055,
+            0.905,
+            0.302,
+            0.943
+          ],
+          "content": "U.S. Department of the Interior U.S. Geological Survey"
+        }
+      ]
+    },
+    {
+      "page_idx": 1,
+      "blocks": []
+    },
+    {
+      "page_idx": 2,
+      "blocks": [
+        {
+          "type": "doc_title",
+          "bbox": [
+            0.085,
+            0.13,
+            0.675,
+            0.195
+          ],
+          "level": 1,
+          "content": "Estimating Aftershock Risk for Entry into Earthquake-Damaged Buildings"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.084,
+            0.227,
+            0.412,
+            0.248
+          ],
+          "content": "By Jeanne L. Hardebeck and Alan Poulos"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.084,
+            0.668,
+            0.319,
+            0.69
+          ],
+          "content": "Earthquake Hazards Program"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.084,
+            0.813,
+            0.362,
+            0.838
+          ],
+          "content": "Open-File Report 2026–1029"
+        },
+        {
+          "type": "footer",
+          "bbox": [
+            0.083,
+            0.905,
+            0.332,
+            0.944
+          ],
+          "content": "U.S. Department of the Interior U.S. Geological Survey"
+        }
+      ]
+    },
+    {
+      "page_idx": 3,
+      "blocks": [
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.281,
+            0.132,
+            0.635,
+            0.153
+          ],
+          "level": 2,
+          "content": "U.S. Geological Survey, Reston, Virginia: 2026"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.279,
+            0.25,
+            0.901,
+            0.28
+          ],
+          "content": "For more information on the USGS—the Federal source for science about the Earth, its natural and living resources, natural hazards, and the environment—visit [https://www.usgs.gov](https://www.usgs.gov)."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.279,
+            0.285,
+            0.91,
+            0.315
+          ],
+          "content": "For an overview of USGS information products, including maps, imagery, and publications, visit [https://store.usgs.gov](https://store.usgs.gov)or contact the store at 1–888–275–8747."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.28,
+            0.335,
+            0.882,
+            0.364
+          ],
+          "content": "Any use of trade, firm, or product names is for descriptive purposes only and does not imply endorsement by the U.S. Government."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.28,
+            0.37,
+            0.913,
+            0.4
+          ],
+          "content": "Although this information product, for the most part, is in the public domain, it also may contain copyrighted materials as noted in the text. Permission to reproduce [copyrighted items](https://www.usgs.gov/survey-manual/11006-use-copyrighted-material-usgs-information-products) must be secured from the copyright owner."
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.281,
+            0.412,
+            0.39,
+            0.426
+          ],
+          "level": 2,
+          "content": "Suggested citation:"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.28,
+            0.426,
+            0.87,
+            0.456
+          ],
+          "content": "Hardebeck, J.L., and Poulos, A., 2026, Estimating aftershock risk for entry into earthquake-damaged buildings: U.S. Geological Survey Open-File Report 2026–1029, 10 p., [https://doi.org/10.3133/ofr20261029](https://doi.org/10.3133/ofr20261029)."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.281,
+            0.475,
+            0.379,
+            0.487
+          ],
+          "content": "ISSN 2331-1258 (online)"
+        }
+      ]
+    },
+    {
+      "page_idx": 4,
+      "blocks": [
+        {
+          "type": "page_number",
+          "bbox": [
+            0.915,
+            0.052,
+            0.934,
+            0.067
+          ],
+          "content": "iii"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.084,
+            0.132,
+            0.185,
+            0.156
+          ],
+          "level": 2,
+          "content": "Contents"
+        },
+        {
+          "type": "index",
+          "bbox": [
+            0.084,
+            0.166,
+            0.719,
+            0.364
+          ],
+          "content": "- Abstract....1\n- Introduction....1\n- Methods....2\n- Expected Number of Aftershocks....2\n- Area Experiencing Strong Shaking....3\n- Uncertainty....4\n- Calculated Wait Times and Threshold Aftershock Probabilities....4\n- Discussion....7\n- Summary....8\n- Acknowledgments....8\n- References Cited....8"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.084,
+            0.393,
+            0.148,
+            0.415
+          ],
+          "level": 2,
+          "content": "Tables"
+        },
+        {
+          "type": "index",
+          "bbox": [
+            0.118,
+            0.425,
+            0.72,
+            0.59
+          ],
+          "content": "- 1. Wait time until probability of Modified Mercalli Intensity 7 or greater shaking from aftershocks is at or below 0.4 percent during the entry period, for crustal mainshocks....5\n- 2. Wait time until probability of Modified Mercalli Intensity 7 or greater shaking from aftershocks is at or below 0.4 percent during the entry period, for subduction zone mainshocks....5\n- 3. Threshold probability of a magnitude ≥5 aftershock within the next day, for crustal mainshocks....6\n- 4. Threshold probability of a magnitude ≥6 aftershock within the next day, for subduction zone mainshocks....7"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.085,
+            0.623,
+            0.292,
+            0.645
+          ],
+          "level": 2,
+          "content": "Conversion Factors"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.085,
+            0.657,
+            0.372,
+            0.674
+          ],
+          "content": "International System of Units to U.S. customary units"
+        },
+        {
+          "type": "table",
+          "bbox": [
+            0.086,
+            0.678,
+            0.716,
+            0.774
+          ],
+          "content": "| Multiply | By | To obtain |\n| --- | --- | --- |\n|  | Length |  |\n| kilometer (km) | 0.6214 | mile (mi) |\n|  | Velocity |  |\n| meter per second (m/s) | 3.281 | foot per second (ft/s) |",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_4_table_7.jpg"
+        }
+      ]
+    },
+    {
+      "page_idx": 5,
+      "blocks": [
+        {
+          "type": "page_number",
+          "bbox": [
+            0.066,
+            0.053,
+            0.082,
+            0.066
+          ],
+          "content": "iv"
+        },
+        {
+          "type": "table",
+          "bbox": [
+            0.28,
+            0.165,
+            0.746,
+            0.347
+          ],
+          "content": "| GMM | Ground Motion Model |\n| --- | --- |\n| M | magnitude |\n| $M_{W}$ | moment magnitude |\n| MMI | Modified Mercalli Intensity |\n| NGA | Next Generation Attenuation |\n| PGV | Peak Ground Velocity |\n| USGS | U.S. Geological Survey |\n| $V_{s30}$ | time-averaged shear-wave velocity to a depth of 30 meters |",
+          "captions": [
+            {
+              "bbox": [
+                0.281,
+                0.132,
+                0.434,
+                0.155
+              ],
+              "content": "Abbreviations"
+            }
+          ],
+          "footnotes": [],
+          "image_source": "images/page_5_table_2.jpg"
+        }
+      ]
+    },
+    {
+      "page_idx": 6,
+      "blocks": [
+        {
+          "type": "doc_title",
+          "bbox": [
+            0.085,
+            0.131,
+            0.674,
+            0.194
+          ],
+          "level": 1,
+          "content": "Estimating Aftershock Risk for Entry into Earthquake-Damaged Buildings"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.084,
+            0.228,
+            0.431,
+            0.246
+          ],
+          "content": "By Jeanne L. Hardebeck<sup>1</sup> and Alan Poulos<sup>1,2</sup>"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.084,
+            0.264,
+            0.182,
+            0.285
+          ],
+          "level": 2,
+          "content": "Abstract"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.082,
+            0.295,
+            0.935,
+            0.418
+          ],
+          "content": "We present a simple method to estimate the risk of experiencing strong shaking from aftershocks during entry into earthquake-damaged buildings. We compute wait times until the probability of strong ground shaking from aftershocks reaches a predefined risk threshold; for example, a 0.4 percent probability of experiencing Modified Mercalli Intensity 7 or greater shaking during the planned building entry. We also develop a relation between aftershock probability and the probability of strong shaking, so that users can reference the U.S. Geological Survey aftershock forecast during an ongoing aftershock sequence to determine if the risk threshold has been met. We apply our method to active continental regions (for example, the Western United States), stable continental regions (for example, the Central and Eastern United States), and subduction zones (for example, Cascadia or Alaska)."
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.084,
+            0.435,
+            0.219,
+            0.455
+          ],
+          "level": 2,
+          "content": "Introduction"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.082,
+            0.466,
+            0.935,
+            0.557
+          ],
+          "content": "After a major earthquake, entry into damaged buildings may be necessary for response, recovery, and rebuilding activities. However, aftershocks may further damage or collapse these already-damaged structures, posing a risk to the people entering these buildings. Aftershock forecasts can support decision making around if and when people can enter damaged buildings or the surrounding areas (Becker and others, 2015). Ideally, decision makers would have access to sequence-specific aftershock hazard models that could be used to quantitatively determine the likelihood of strong ground shaking at a given location (for example, Gerstenberger and others, 2024). Unfortunately, this type of information is rarely available in real time."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.082,
+            0.557,
+            0.929,
+            0.709
+          ],
+          "content": "Therefore, simple methods are needed to estimate the risk of strong ground shaking from aftershocks, so that users need to access only publicly available information such as the magnitude of the mainshock. Gallagher and others (1999) presented a table of wait times for entry into damaged buildings as a function of mainshock magnitude. The wait time is defined as the time after the mainshock when the probability of strong ground shaking from aftershocks has decreased to a specified risk threshold. However, the method used to compute the table in Gallagher and others (1999) is not described in their report. Since that publication, there have been significant advances in modeling both aftershock probabilities and earthquake ground motions, as well as their regional variations (for example, Page and others, 2016; Goulet and others, 2021; Bozorgnia and others, 2022). Additionally, the U.S. Geological Survey (USGS) now issues public forecasts of the probability and expected number of aftershocks following all magnitude [M]≥5 mainshocks in the United States and its territories (excluding earthquakes related to volcanic activity, such as those in Hawaiʻi), as well as for some destructive international earthquakes."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.082,
+            0.708,
+            0.935,
+            0.847
+          ],
+          "content": "Here we present a method for estimating the risk of strong shaking due to an aftershock, improving upon the single table given by Gallagher and others (1999). We expand the analysis to multiple tectonic regimes: active continental zones (such as the Western United States), stable continental zones (such as the Central and Eastern United States), and subduction zones (such as Cascadia or Alaska). We also develop a relation between aftershock probability and the probability of strong shaking, so that users can reference the USGS aftershock forecast to obtain risk estimates for a specific ongoing aftershock sequence. In our examples, we will use the risk threshold chosen by Gallagher and others (1999), specifically a 0.4 percent probability of experiencing Modified Mercalli Intensity (MMI) 7 or greater shaking during the timeframe of planned building entry. Note that the intended audience of Gallagher and others (1999) was mainly engineers involved in post-earthquake building inspection; other groups such as search and rescue may have much higher risk tolerance. Our methods are easily applicable to different risk thresholds."
+        },
+        {
+          "type": "page_footnote",
+          "bbox": [
+            0.097,
+            0.909,
+            0.235,
+            0.924
+          ],
+          "content": "1<sub>U</sub>.S. Geological Survey."
+        },
+        {
+          "type": "page_footnote",
+          "bbox": [
+            0.096,
+            0.929,
+            0.365,
+            0.944
+          ],
+          "content": "<sup>2</sup>now at: Pontificia Universidad Católica de Chile."
+        }
+      ]
+    },
+    {
+      "page_idx": 7,
+      "blocks": [
+        {
+          "type": "page_number",
+          "bbox": [
+            0.065,
+            0.053,
+            0.078,
+            0.066
+          ],
+          "content": "2"
+        },
+        {
+          "type": "header",
+          "bbox": [
+            0.105,
+            0.052,
+            0.586,
+            0.069
+          ],
+          "content": "Estimating Aftershock Risk for Entry into Earthquake-Damaged Buildings"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.065,
+            0.088,
+            0.164,
+            0.109
+          ],
+          "level": 2,
+          "content": "Methods"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.062,
+            0.119,
+            0.911,
+            0.21
+          ],
+          "content": "To estimate the risk of strong shaking from aftershocks, we compute the probability that the location of a damaged building will experience MMI 7 or greater shaking from aftershocks as a function of the mainshock magnitude $M_{\\mathrm{main}}$ entry duration $t_{\\mathrm{e}}$ and candidate wait time $t_0$ We then search across candidate wait times to find the time at which the probability matches the chosen risk threshold. Additionally, we compute the probability of MMI 7 or greater shaking as a function of mainshock magnitude and the probability of aftershocks. Users can reference the USGS aftershock forecast for a specific ongoing sequence to see if the threshold aftershock probability has been reached."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.062,
+            0.21,
+            0.914,
+            0.318
+          ],
+          "content": "We start by computing the expected number of occurrences of MMI 7 or greater shaking from aftershocks at a location. To do this, we compute the expected number of aftershocks of magnitude $M_{\\mathrm{aft}}$ multiplied by the probability that any single building location will be within the MMI 7 or greater shaking area of an earthquake of magnitude $M_{\\mathrm{aft}}$ and sum over the range of aftershock magnitudes. We do not attempt to model the exact locations of the damaged buildings or their spatial relation to the aftershocks. If we assume only that a damaged building is within the MMI 7 footprint of the mainshock, the probability of that building also being within the MMI 7 footprint of an aftershock is given by the ratio of the MMI 7 area of the aftershock to that of the mainshock. Therefore, the expected number of occurrences of MMI 7 or greater shaking from aftershocks is written as:"
+        },
+        {
+          "type": "equation",
+          "bbox": [
+            0.224,
+            0.332,
+            0.912,
+            0.352
+          ],
+          "content": "N _ {\\mathrm{MMI7}} (M _ {\\text {main}}, t _ {0}, t _ {e}) = \\sum_ {M _ {a f} \\in M} \\left[ N _ {\\text {aft}} (M _ {\\text {aft}}, t _ {0}, t _ {e}) \\min \\left[ 1, \\left(A _ {\\mathrm{MMI7}} (M _ {\\text {aft}}) / A _ {\\mathrm{MMI7}} (M _ {\\text {main}})\\right) \\right] \\right],\\tag{1}",
+          "image_source": "images/page_7_equation_5.jpg"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.064,
+            0.366,
+            0.112,
+            0.38
+          ],
+          "content": "where"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.103,
+            0.381,
+            0.652,
+            0.397
+          ],
+          "content": "$N_{\\mathrm{MMI7}}$ is the expected number of instances of MMI 7 or greater ground motion,"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.106,
+            0.397,
+            0.366,
+            0.412
+          ],
+          "content": "$M_{main}$ is the mainshock magnitude,"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.132,
+            0.413,
+            0.351,
+            0.426
+          ],
+          "content": "$t_{0}$ is the candidate wait time,"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.13,
+            0.426,
+            0.559,
+            0.442
+          ],
+          "content": "$t_{e}$ is the planned duration of time inside a damaged building,"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.118,
+            0.442,
+            0.364,
+            0.457
+          ],
+          "content": "$M_{\\mathrm{aft}}$ is the aftershock magnitude,"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.127,
+            0.457,
+            0.492,
+            0.474
+          ],
+          "content": "M is the set of magnitudes $[5, 5 + \\Delta M, \\dots M_{main}]$,"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.121,
+            0.474,
+            0.459,
+            0.489
+          ],
+          "content": "$N_{\\mathrm{aft}}$ is the expected number of aftershocks, and"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.105,
+            0.49,
+            0.547,
+            0.505
+          ],
+          "content": "$A_{\\mathrm{MMI7}}$ is the area of expected MMI 7 or greater ground motion."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.064,
+            0.517,
+            0.457,
+            0.533
+          ],
+          "content": "The expected number can then be converted to probability:"
+        },
+        {
+          "type": "equation",
+          "bbox": [
+            0.322,
+            0.548,
+            0.913,
+            0.566
+          ],
+          "content": "P _ {\\mathrm{MMI7}} (M _ {\\mathrm{main}}, t _ {0}, t _ {e}) = 1 - \\exp (- N _ {\\mathrm{MMI7}} (M _ {\\mathrm{main}}, t _ {0}, t _ {e}))\\tag{2}",
+          "image_source": "images/page_7_equation_16.jpg"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.064,
+            0.577,
+            0.112,
+            0.59
+          ],
+          "content": "where"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.104,
+            0.591,
+            0.53,
+            0.608
+          ],
+          "content": "$P_{MMI7}$ is the probability of MMI 7 or greater ground motion,"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.107,
+            0.607,
+            0.366,
+            0.622
+          ],
+          "content": "$M_{main}$ is the mainshock magnitude,"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.132,
+            0.623,
+            0.35,
+            0.637
+          ],
+          "content": "$t_{0}$ is the candidate wait time,"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.132,
+            0.637,
+            0.588,
+            0.652
+          ],
+          "content": "$t_{e}$ is the planned duration of time inside a damaged building, and"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.104,
+            0.652,
+            0.651,
+            0.668
+          ],
+          "content": "$N_{\\mathrm{MMI7}}$ is the expected number of instances of MMI 7 or greater ground motion."
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.064,
+            0.694,
+            0.351,
+            0.713
+          ],
+          "level": 2,
+          "content": "Expected Number of Aftershocks"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.062,
+            0.721,
+            0.903,
+            0.831
+          ],
+          "content": "The expected number of aftershocks of a given magnitude is calculated using the model by Reasenberg and Jones (1989). We compute the number of aftershocks in magnitude bins with a step size of ΔM, which requires a factor of $(1 - 10^{-b\\Delta M})$ to translate the cumulative number of events to the number within a bin. We model aftershocks of magnitude 5 through $M_{\\mathrm{main}}$ . The largest bin also contains all aftershocks larger than the mainshock, as the MMI 7 footprint of these aftershocks all cover the entire MMI 7 footprint of the mainshock. No maximum magnitude needs to be estimated because the details of the magnitude distribution above $M_{\\mathrm{main}}$ are not used. The expected number of aftershocks of magnitude $M_{\\mathrm{aft}} \\pm 0.5 \\Delta M$ (or all events larger than $M_{\\mathrm{aft}} - 0.5 \\Delta M$ for $M_{\\mathrm{aft}} = M_{\\mathrm{main}}$ is:"
+        },
+        {
+          "type": "equation",
+          "bbox": [
+            0.244,
+            0.842,
+            0.912,
+            0.912
+          ],
+          "content": "N _ {\\mathrm{aft}} (M _ {\\mathrm{aft}}, t _ {0}, t _ {e}) = \\left\\{ \\begin{array}{c} 1 0 ^ {a + b (M _ {\\mathrm{main}} - (M _ {\\mathrm{aft}} - 0. 5 \\Delta M))} (1 - 1 0 ^ {- b \\Delta M}) \\int_ {t _ {0}} ^ {t _ {0} + t _ {e}} (t + c) ^ {- p} d t, M _ {\\mathrm{aft}} <   M _ {\\mathrm{main}} \\\\ 1 0 ^ {a + 0. 5 b \\Delta M} \\int_ {t _ {0}} ^ {t _ {0} + t _ {e}} (t + c) ^ {- p} d t, M _ {\\mathrm{aft}} = M _ {\\mathrm{main}} \\end{array} \\right.\\tag{3}",
+          "image_source": "images/page_7_equation_25.jpg"
+        }
+      ]
+    },
+    {
+      "page_idx": 8,
+      "blocks": [
+        {
+          "type": "header",
+          "bbox": [
+            0.831,
+            0.052,
+            0.894,
+            0.067
+          ],
+          "content": "Methods"
+        },
+        {
+          "type": "page_number",
+          "bbox": [
+            0.921,
+            0.053,
+            0.934,
+            0.066
+          ],
+          "content": "3"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.084,
+            0.088,
+            0.131,
+            0.102
+          ],
+          "content": "where"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.139,
+            0.103,
+            0.451,
+            0.119
+          ],
+          "content": "$N_{aft}$ is the expected number of aftershocks,"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.138,
+            0.119,
+            0.384,
+            0.134
+          ],
+          "content": "$M_{\\mathrm{aft}}$ is the aftershock magnitude,"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.152,
+            0.135,
+            0.371,
+            0.149
+          ],
+          "content": "$t_{0}$ is the candidate wait time,"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.152,
+            0.149,
+            0.579,
+            0.165
+          ],
+          "content": "$t_{e}$ is the planned duration of time inside a damaged building,"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.153,
+            0.165,
+            0.394,
+            0.179
+          ],
+          "content": "a is the aftershock productivity,"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.154,
+            0.179,
+            0.368,
+            0.194
+          ],
+          "content": "b is the earthquake b-value,"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.128,
+            0.195,
+            0.387,
+            0.21
+          ],
+          "content": "$M_{\\mathrm{main}}$ is the mainshock magnitude,"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.138,
+            0.21,
+            0.404,
+            0.225
+          ],
+          "content": "$\\Delta M$ is the magnitude discretization,"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.154,
+            0.225,
+            0.441,
+            0.24
+          ],
+          "content": "c is the aftershock time parameter, and"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.152,
+            0.24,
+            0.421,
+            0.256
+          ],
+          "content": "p is the aftershock decay parameter."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.082,
+            0.267,
+            0.925,
+            0.359
+          ],
+          "content": "The values of the aftershock parameters (a, c, and p) for active continental, stable continental, and subduction zone interface earthquakes are taken from Page and others (2016), using their ANSR-SHALCON, SCR-GENERIC, and SZ-GENERIC parameter values, respectively. We also adopt the corresponding uncertainty in the a-value, which represents the aftershock productivity, to model the uncertainty in the forecast. For subduction zone intraslab earthquakes, we use the parameter values found by Michael and others (2020) for the 2018 $M_{\\mathrm{W}}7$ .1 Anchorage, Alaska, earthquake, and assign uncertainty corresponding to the largest uncertainties reported by Page and others (2016). The assumed b-value for all cases is 1.0±0.05."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.082,
+            0.359,
+            0.922,
+            0.419
+          ],
+          "content": "Alternatively, the expected number of aftershocks for a specific ongoing aftershock sequence is available from the USGS aftershock forecast. These forecasts appear on the mainshock “event page,” which can be found either through the USGS latest earthquake map ([https://earthquake.usgs.gov/earthquakes/map/](https://earthquake.usgs.gov/earthquakes/map/)) or through the USGS aftershock forecast information page ([https://earthquake.usgs.gov/data/oaf/](https://earthquake.usgs.gov/data/oaf/))."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.082,
+            0.419,
+            0.914,
+            0.498
+          ],
+          "content": "We developed a relation between aftershock probability and the probability of strong shaking, so that users can reference the aftershock forecast to estimate risk. A simple relation between the aftershock forecast and the probability of MMI 7 or greater shaking is possible only for building entry durations equal to the duration of the forecast, otherwise the solution also depends on the wait time $t_{0}$ We use a duration of 1 day, as this is available in the public USGS forecast. We can rewrite equation 3 in terms of $P_{\\mathrm{forecast}}$ which is the probability of a magnitude $M_{\\mathrm{forecast}}$ or larger earthquake within the next day:"
+        },
+        {
+          "type": "equation",
+          "bbox": [
+            0.244,
+            0.511,
+            0.932,
+            0.55
+          ],
+          "content": "N _ {a f t} (M _ {\\text {aft}}, P _ {\\text {forecast}}) = \\left\\{ \\begin{array}{c} - l n (1 - P _ {\\text {forecast}}) 1 0 ^ {b (M _ {\\text {forecast}} - (M _ {\\text {aft}} - 0. 5 \\Delta M))} (1 - 1 0 ^ {- b \\Delta M}), M _ {\\text {aft}} <   M _ {\\text {main}} \\\\ - l n (1 - P _ {\\text {forecast}}) 1 0 ^ {b (M _ {\\text {forecast}} - (M _ {\\text {aft}} - 0. 5 \\Delta M))}, M _ {\\text {aft}} = M _ {\\text {main}} \\end{array} \\right.\\tag{4}",
+          "image_source": "images/page_8_equation_16.jpg"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.084,
+            0.566,
+            0.131,
+            0.58
+          ],
+          "content": "where"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.139,
+            0.58,
+            0.45,
+            0.596
+          ],
+          "content": "$N_{\\mathrm{aft}}$ is the expected number of aftershocks,"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.138,
+            0.596,
+            0.382,
+            0.611
+          ],
+          "content": "$M_{\\mathrm{aft}}$ is the aftershock magnitude,"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.118,
+            0.611,
+            0.641,
+            0.629
+          ],
+          "content": "$P_{\\mathrm{forecast}}$ is the probability of a $M\\geq M_{forecast}$ aftershock within the next day,"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.154,
+            0.629,
+            0.361,
+            0.644
+          ],
+          "content": "b is the seismicity b-value,"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.115,
+            0.644,
+            0.467,
+            0.66
+          ],
+          "content": "$M_{\\mathrm{forecast}}$ is the forecast aftershock magnitude, and"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.138,
+            0.66,
+            0.403,
+            0.675
+          ],
+          "content": "ΔM​ is the magnitude discretization."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.082,
+            0.687,
+            0.875,
+            0.735
+          ],
+          "content": "The probability of experiencing MMI 7 or greater shaking can then be computed as in equations 1 and 2, with the dependencies on times $t_{0}$ and $t_{e}$ replaced by a dependency on the aftershock probability $P_{\\mathrm{forecast}}$ . We then search across candidate values of $P_{\\mathrm{forecast}}$ to find the aftershock probability that matches the chosen risk threshold."
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.084,
+            0.747,
+            0.385,
+            0.767
+          ],
+          "level": 2,
+          "content": "Area Experiencing Strong Shaking"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.082,
+            0.774,
+            0.926,
+            0.898
+          ],
+          "content": "The area of MMI 7 or greater shaking as a function of magnitude is determined using existing Ground Motion Models (GMMs) and simple assumptions about the earthquake rupture geometry and site conditions. For active continental regions, we sample ground motions from the Next Generation Attenuation (NGA)-West2 models of Boore and others (2014), Campbell and Bozorgnia (2014), Abrahamson and others (2014), and Chiou and Youngs (2014). For stable continental regions, we sample the NGA-East model (Goulet and others, 2021), which combines 17 GMMs (for example, Yenier and Atkinson, 2015; Hassani and Atkinson, 2015). We use this model together with the linear and nonlinear site amplification models developed by Stewart and others (2020) and Hashash and others (2020), respectively. For subduction zones, we sample the NGA-Subduction models of Parker and others (2022) and Kuehn and others (2023). These models return Peak Ground Velocity (PGV), rather than MMI, so"
+        }
+      ]
+    },
+    {
+      "page_idx": 9,
+      "blocks": [
+        {
+          "type": "page_number",
+          "bbox": [
+            0.066,
+            0.053,
+            0.078,
+            0.065
+          ],
+          "content": "4"
+        },
+        {
+          "type": "header",
+          "bbox": [
+            0.104,
+            0.052,
+            0.586,
+            0.069
+          ],
+          "content": "Estimating Aftershock Risk for Entry into Earthquake-Damaged Buildings"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.063,
+            0.088,
+            0.908,
+            0.134
+          ],
+          "continues_prev": true,
+          "content": "we use the magnitude and distance dependent relations of Worden and others (2012) to convert PGV to MMI. We use the model by Atkinson and Kaka (2007) to convert PGV to MMI for stable continental regions. We then find the source-to-site distance corresponding to MMI 7 shaking as a function of magnitude."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.062,
+            0.134,
+            0.908,
+            0.181
+          ],
+          "content": "The area experiencing MMI 7 or greater shaking from a magnitude M earthquake corresponds to the region where the source-to-site distance is less than the computed threshold. For crustal earthquakes in both active and stable regions, we assume a vertical planar rupture. Consequently, the area is given by:"
+        },
+        {
+          "type": "equation",
+          "bbox": [
+            0.357,
+            0.194,
+            0.913,
+            0.212
+          ],
+          "content": "A _ {M M I 7} (M) = 2 R _ {J B} L + \\pi R _ {J B} ^ {2},\\tag{5}",
+          "image_source": "images/page_9_equation_4.jpg"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.064,
+            0.226,
+            0.112,
+            0.24
+          ],
+          "content": "where"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.104,
+            0.24,
+            0.548,
+            0.256
+          ],
+          "content": "$A_{\\mathrm{MMI7}}$ is the area of expected MMI 7 or greater ground motion,"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.128,
+            0.256,
+            0.366,
+            0.27
+          ],
+          "content": "M is the earthquake magnitude,"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.121,
+            0.27,
+            0.579,
+            0.286
+          ],
+          "content": "$R_{JB}$ is the Joyner-Boore distance to MMI 7 for magnitude M, and"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.131,
+            0.286,
+            0.649,
+            0.301
+          ],
+          "content": "L is the fault length for magnitude M from Wells and Coppersmith (1994)."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.063,
+            0.313,
+            0.905,
+            0.405
+          ],
+          "content": "For subduction zone earthquakes, we assume a dipping planar rupture, with the geometry defined by the dip and the depth of the top of the rupture, as well as the horizontal location relative to the coastline. The length and width of the rupture are a function of magnitude and are taken from Strasser and others (2010). Because the subduction GMMs use rupture distance instead of Joyner-Boore distance, we compute the area experiencing MMI 7 or greater shaking as the region on the land surface that has a minimum distance to the rupture plane shorter than the computed distance threshold. The dipping subduction zone geometry does not allow a simple solution like in equation 5."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.062,
+            0.404,
+            0.912,
+            0.543
+          ],
+          "content": "In our subduction examples, we use a geometry representative of the Cascadia subduction zone and the Alaska subduction zone near Anchorage. The subduction interface is modeled to be at 20±5 kilometers (km) depth beneath the coastline; in Alaska, it is defined as the outer coastlines of the Kenai Peninsula and Kodiak Island (McCrory and others, 2012; Hayes and others, 2018). The interface dip and its uncertainty are $12\\pm8.5^{\\circ}$ (Hayes and others, 2018). Subduction interface mainshocks are modeled to occur anywhere along this fault as long as the finite rupture is fully contained between the surface and 55 km depth (Lay and others, 2012). Subduction intraslab mainshocks are modeled to occur at depths from 40 to 140 km, with a dip uniformly distributed between $5^{\\circ}$ and $85^{\\circ}$ . Aftershock depths are limited by assuming the aftershock rate decays with distance from the mainshock as described in Zhang and others (2018). For interface mainshocks, 15±10 percent of aftershocks are assumed to occur in the upper plate and are modeled as active continental earthquakes."
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.065,
+            0.555,
+            0.171,
+            0.574
+          ],
+          "level": 2,
+          "content": "Uncertainty"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.062,
+            0.582,
+            0.904,
+            0.707
+          ],
+          "content": "The models for the expected number of aftershocks and the area of MMI 7 or greater shaking both include uncertainty. We propagate this into uncertainty in the wait time $t_{0}$ and threshold aftershock probability $P_{\\mathrm{forecast}}$ by calculating 10,000 Monte Carlo realizations. For each realization, we resample the aftershock productivity a-value, the seismicity b-value, the choice of GMM, the event term from the GMM, the choice of $V_{\\mathrm{s30}}$ (average shear wave velocity in the upper 30 m, sampled uniformly between 150 meters per second [m/s] and 1,000 m/s), and the fault geometry and rate of upper plate aftershocks for subduction zone events. For each candidate wait time $t_{0}$ or candidate aftershock probability $P_{\\mathrm{forecast}}$ we find the median and the 84th percentile of the probability of strong shaking $P_{\\mathrm{MMI7}}$ over all realizations with $A_{\\mathrm{MMI7}}(M_{\\mathrm{main}}) > 0$ . We report the values of $t_{0}$ and $P_{\\mathrm{forecast}}$ for which the median and 84th percentile probability of strong shaking match the chosen risk threshold of 0.4 percent."
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.065,
+            0.722,
+            0.725,
+            0.744
+          ],
+          "level": 2,
+          "content": "Calculated Wait Times and Threshold Aftershock Probabilities"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.063,
+            0.753,
+            0.886,
+            0.86
+          ],
+          "content": "The median and 84th percentile wait times until the probability of MMI 7 or greater shaking at a single location reaches the threshold of 0.4 percent are shown in table 1 for continental mainshocks. The wait times increase for larger magnitude mainshocks, reflecting the increase in aftershock rate with mainshock magnitude which outpaces the increase in the MMI 7 footprint of the mainshock. The wait times for active continental regions tend to be longer than the wait times for stable continental regions, reflecting higher aftershock productivity. The NGA-East models have substantially larger MMI 7 areas than the NGA-West2 models, but the area ratios between mainshocks and aftershocks are similar, so this has only a small effect on the results."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.063,
+            0.86,
+            0.912,
+            0.906
+          ],
+          "content": "The median and 84th percentile wait times until the probability of MMI 7 or greater shaking at a single location reaches the threshold of 0.4 percent are shown in table 2 for subduction zone mainshocks. Note that the considered mainshock magnitudes for subduction zones are larger than the considered mainshock magnitudes for continental earthquakes. The wait times increase"
+        }
+      ]
+    },
+    {
+      "page_idx": 10,
+      "blocks": [
+        {
+          "type": "header",
+          "bbox": [
+            0.48,
+            0.052,
+            0.895,
+            0.068
+          ],
+          "content": "Calculated Wait Times and Threshold Aftershock Probabilities"
+        },
+        {
+          "type": "page_number",
+          "bbox": [
+            0.921,
+            0.052,
+            0.935,
+            0.066
+          ],
+          "content": "5"
+        },
+        {
+          "type": "table",
+          "bbox": [
+            0.085,
+            0.13,
+            0.932,
+            0.472
+          ],
+          "content": "<table><tr><td rowspan=\"2\">Mainshock Magnitude</td><td colspan=\"2\">Wait time (days) for 2-hour entry duration</td><td colspan=\"2\">Wait time (days) for 8-hour entry duration</td><td colspan=\"2\">Wait time (days) for 24-hour entry duration</td></tr><tr><td>Median</td><td>84th percentile</td><td>Median</td><td>84th percentile</td><td>Median</td><td>84th percentile</td></tr><tr><td colspan=\"7\">Active Continental (Western United States)</td></tr><tr><td>5.0–5.4</td><td>1</td><td>1</td><td>1</td><td>2</td><td>1</td><td>5</td></tr><tr><td>5.5–5.9</td><td>1</td><td>1</td><td>1</td><td>3</td><td>2</td><td>9</td></tr><tr><td>6.0–6.4</td><td>1</td><td>1</td><td>1</td><td>5</td><td>3</td><td>15</td></tr><tr><td>6.5–6.9</td><td>1</td><td>2</td><td>2</td><td>9</td><td>5</td><td>25</td></tr><tr><td>7.0–7.4</td><td>1</td><td>3</td><td>3</td><td>13</td><td>8</td><td>38</td></tr><tr><td>7.5–7.9</td><td>1</td><td>4</td><td>3</td><td>16</td><td>9</td><td>50</td></tr><tr><td>8.0 and greater</td><td>1</td><td>5</td><td>4</td><td>19</td><td>11</td><td>54</td></tr><tr><td colspan=\"7\">Stable Continental (Central and Eastern United States)</td></tr><tr><td>5.0–5.4</td><td>1</td><td>1</td><td>1</td><td>1</td><td>1</td><td>5</td></tr><tr><td>5.5–5.9</td><td>1</td><td>1</td><td>1</td><td>3</td><td>1</td><td>13</td></tr><tr><td>6.0–6.4</td><td>1</td><td>1</td><td>1</td><td>5</td><td>1</td><td>22</td></tr><tr><td>6.5–6.9</td><td>1</td><td>1</td><td>1</td><td>7</td><td>2</td><td>32</td></tr><tr><td>7.0–7.4</td><td>1</td><td>1</td><td>1</td><td>8</td><td>2</td><td>34</td></tr><tr><td>7.5–7.9</td><td>1</td><td>1</td><td>1</td><td>8</td><td>2</td><td>36</td></tr><tr><td>8.0 and greater</td><td>1</td><td>1</td><td>1</td><td>8</td><td>2</td><td>37</td></tr></table>",
+          "captions": [
+            {
+              "bbox": [
+                0.084,
+                0.087,
+                0.881,
+                0.12
+              ],
+              "content": "Table 1. Wait time (rounded to the nearest day) until probability of Modified Mercalli Intensity (MMI) 7 or greater shaking from aftershocks is at or below 0.4 percent during the entry period, for crustal mainshocks."
+            }
+          ],
+          "footnotes": [],
+          "image_source": "images/page_10_table_3.jpg"
+        },
+        {
+          "type": "table",
+          "bbox": [
+            0.085,
+            0.578,
+            0.932,
+            0.901
+          ],
+          "content": "<table><tr><td rowspan=\"2\">Mainshock Magnitude</td><td colspan=\"2\">Wait time (days) for 2-hour entry duration</td><td colspan=\"2\">Wait time (days) for 8-hour entry duration</td><td colspan=\"2\">Wait time (days) for 24-hour entry duration</td></tr><tr><td>Median</td><td>84th percentile</td><td>Median</td><td>84th percentile</td><td>Median</td><td>84th percentile</td></tr><tr><td colspan=\"7\">Subduction Interface (Cascadia, Alaska)</td></tr><tr><td>6.5–6.9</td><td>1</td><td>1</td><td>1</td><td>2</td><td>1</td><td>6</td></tr><tr><td>7.0–7.4</td><td>1</td><td>1</td><td>1</td><td>3</td><td>1</td><td>10</td></tr><tr><td>7.5–7.9</td><td>1</td><td>1</td><td>1</td><td>5</td><td>2</td><td>15</td></tr><tr><td>8.0–8.4</td><td>1</td><td>2</td><td>1</td><td>8</td><td>4</td><td>26</td></tr><tr><td>8.5–8.9</td><td>1</td><td>2</td><td>2</td><td>11</td><td>6</td><td>39</td></tr><tr><td>9.0–9.4</td><td>1</td><td>3</td><td>2</td><td>15</td><td>9</td><td>53</td></tr><tr><td>9.5 and greater</td><td>1</td><td>3</td><td>3</td><td>16</td><td>10</td><td>58</td></tr><tr><td colspan=\"7\">Subduction Intraslab</td></tr><tr><td>6.0–6.4</td><td>1</td><td>1</td><td>1</td><td>1</td><td>1</td><td>2</td></tr><tr><td>6.5–6.9</td><td>1</td><td>1</td><td>1</td><td>1</td><td>1</td><td>4</td></tr><tr><td>7.0–7.4</td><td>1</td><td>1</td><td>1</td><td>3</td><td>1</td><td>7</td></tr><tr><td>7.5–7.9</td><td>1</td><td>1</td><td>1</td><td>4</td><td>2</td><td>12</td></tr><tr><td>8.0–8.4</td><td>1</td><td>2</td><td>1</td><td>7</td><td>3</td><td>21</td></tr><tr><td>8.5 and greater</td><td>1</td><td>2</td><td>1</td><td>8</td><td>3</td><td>23</td></tr></table>",
+          "captions": [
+            {
+              "bbox": [
+                0.083,
+                0.535,
+                0.88,
+                0.568
+              ],
+              "content": "Table 2. Wait time (rounded to the nearest day) until probability of Modified Mercalli Intensity (MMI) 7 or greater shaking from aftershocks is at or below 0.4 percent during the entry period, for subduction zone mainshocks."
+            }
+          ],
+          "footnotes": [],
+          "image_source": "images/page_10_table_5.jpg"
+        }
+      ]
+    },
+    {
+      "page_idx": 11,
+      "blocks": [
+        {
+          "type": "page_number",
+          "bbox": [
+            0.066,
+            0.053,
+            0.078,
+            0.065
+          ],
+          "content": "6"
+        },
+        {
+          "type": "header",
+          "bbox": [
+            0.105,
+            0.052,
+            0.586,
+            0.069
+          ],
+          "content": "Estimating Aftershock Risk for Entry into Earthquake-Damaged Buildings"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.063,
+            0.088,
+            0.901,
+            0.134
+          ],
+          "content": "for larger magnitude mainshocks, similar to the continental earthquakes. Wait times for subduction interface events are longer than the wait times for subduction intraslab events, although the aftershock productivities are similar. The intraslab events tend to be deeper, with fewer aftershocks producing MMI 7 shaking at the earth’s surface."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.063,
+            0.134,
+            0.904,
+            0.24
+          ],
+          "content": "The median and 84th percentile aftershock probabilities $P_{\\mathrm{forecast}}$ corresponding to a 0.4 percent probability of MMI 7 or greater shaking at a single location are shown in table 3 for continental mainshocks. We use the forecast for a reference magnitude of $M_{\\mathrm{forecast}} = 5$ . Instead of waiting a prescribed time, as in table 1, a user can wait until the forecast probability is at or below the level in table 3. The threshold $P_{\\mathrm{forecast}}$ probabilities increase for larger magnitude mainshocks, because larger mainshocks affect a larger area, so it is less likely that any one $M \\geq M_{\\text{forecast}}$ aftershock would be felt at a given location. Because the probabilities do not depend on the aftershock productivity, the probabilities for active continental and stable continental regions are similar."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.063,
+            0.24,
+            0.909,
+            0.333
+          ],
+          "content": "The median and 84th percentile aftershock probabilities $P_{\\mathrm{forecast}}$ corresponding to a 0.4 percent probability of MMI 7 or greater shaking at a single location are shown in table 4 for subduction mainshocks. For subduction mainshocks, we use the forecast for a reference magnitude of $M_{\\mathrm{forecast}} = 6$ , because the considered mainshock magnitudes are larger than the considered mainshock magnitudes for continental earthquakes and the probabilities of M5 aftershocks start saturating near 100 percent. Instead of waiting a prescribed time, as in table 2, a user can wait until the forecast probability is at or below the level in table 4. Again, the threshold probabilities $P_{\\mathrm{forecast}}$ increase for larger magnitude mainshocks."
+        },
+        {
+          "type": "table",
+          "bbox": [
+            0.066,
+            0.45,
+            0.913,
+            0.777
+          ],
+          "content": "<table><tr><td rowspan=\"2\">Mainshock Magnitude</td><td colspan=\"2\">Threshold probability of  $M \\geq 5$  aftershock in the next day</td></tr><tr><td>Median</td><td>84th percentile</td></tr><tr><td colspan=\"3\">Active Continental (Western United States)</td></tr><tr><td>5.0–5.4</td><td>1%</td><td>1%</td></tr><tr><td>5.5–5.9</td><td>2%</td><td>1%</td></tr><tr><td>6.0–6.4</td><td>3%</td><td>2%</td></tr><tr><td>6.5–6.9</td><td>6%</td><td>3%</td></tr><tr><td>7.0–7.4</td><td>12%</td><td>7%</td></tr><tr><td>7.5–7.9</td><td>27%</td><td>17%</td></tr><tr><td>8.0 and greater</td><td>52%</td><td>34%</td></tr><tr><td colspan=\"3\">Stable Continental (Central and Eastern United States)</td></tr><tr><td>5.0–5.4</td><td>1%</td><td>1%</td></tr><tr><td>5.5–5.9</td><td>1%</td><td>1%</td></tr><tr><td>6.0–6.4</td><td>3%</td><td>1%</td></tr><tr><td>6.5–6.9</td><td>6%</td><td>3%</td></tr><tr><td>7.0–7.4</td><td>17%</td><td>8%</td></tr><tr><td>7.5–7.9</td><td>50%</td><td>21%</td></tr><tr><td>8.0 and greater</td><td>50%</td><td>25%</td></tr></table>",
+          "captions": [
+            {
+              "bbox": [
+                0.064,
+                0.374,
+                0.904,
+                0.421
+              ],
+              "content": "Table 3. Threshold probability of a magnitude [M]≥5 aftershock within the next day, for crustal mainshocks. Waiting until the forecast probability is at or below this threshold achieves a 0.4 percent or lower probability of Modified Mercalli Intensity (MMI) 7 or greater shaking from aftershocks during the next day."
+            },
+            {
+              "bbox": [
+                0.065,
+                0.428,
+                0.137,
+                0.444
+              ],
+              "content": "[%, percent]"
+            }
+          ],
+          "footnotes": [],
+          "image_source": "images/page_11_table_7.jpg"
+        }
+      ]
+    },
+    {
+      "page_idx": 12,
+      "blocks": [
+        {
+          "type": "header",
+          "bbox": [
+            0.816,
+            0.052,
+            0.894,
+            0.067
+          ],
+          "content": "Discussion"
+        },
+        {
+          "type": "page_number",
+          "bbox": [
+            0.921,
+            0.053,
+            0.934,
+            0.066
+          ],
+          "content": "7"
+        },
+        {
+          "type": "table",
+          "bbox": [
+            0.086,
+            0.157,
+            0.932,
+            0.466
+          ],
+          "content": "<table><tr><td rowspan=\"2\">Mainshock Magnitude</td><td colspan=\"2\">Threshold probability of  $M \\geq 6$  aftershock in the next day</td></tr><tr><td>Median</td><td>84th percentile</td></tr><tr><td colspan=\"3\">Subduction Interface (Cascadia, Alaska)</td></tr><tr><td>6.5–6.9</td><td>3%</td><td>1%</td></tr><tr><td>7.0–7.4</td><td>6%</td><td>3%</td></tr><tr><td>7.5–7.9</td><td>12%</td><td>6%</td></tr><tr><td>8.0–8.4</td><td>22%</td><td>12%</td></tr><tr><td>8.5–8.9</td><td>42%</td><td>27%</td></tr><tr><td>9.0–9.4</td><td>72%</td><td>55%</td></tr><tr><td>9.5 and greater</td><td>78%</td><td>62%</td></tr><tr><td colspan=\"3\">Subduction Intraslab</td></tr><tr><td>6.0–6.4</td><td>3%</td><td>2%</td></tr><tr><td>6.5–6.9</td><td>5%</td><td>2%</td></tr><tr><td>7.0–7.4</td><td>7%</td><td>4%</td></tr><tr><td>7.5–7.9</td><td>12%</td><td>7%</td></tr><tr><td>8.0–8.4</td><td>20%</td><td>12%</td></tr><tr><td>8.5 and greater</td><td>23%</td><td>13%</td></tr></table>",
+          "captions": [
+            {
+              "bbox": [
+                0.082,
+                0.086,
+                0.926,
+                0.151
+              ],
+              "content": "Table 4. Threshold probability of a magnitude [M]≥6 aftershock within the next day, for subduction zone mainshocks. Waiting until the forecast probability is at or below this threshold achieves a 0.4 percent or lower probability of Modified Mercalli Intensity (MMI) 7 or greater shaking from aftershocks during the next day. [%, percent]"
+            }
+          ],
+          "footnotes": [],
+          "image_source": "images/page_12_table_3.jpg"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.085,
+            0.49,
+            0.208,
+            0.511
+          ],
+          "level": 2,
+          "content": "Discussion"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.082,
+            0.52,
+            0.926,
+            0.688
+          ],
+          "content": "Our method to calculate the risk of strong ground shaking from aftershocks is not specific to a particular aftershock sequence and contains a number of generalizations and simplifications. If an aftershock hazard model specific to an ongoing sequence were available, that information would likely be more accurate. The main simplifications in our method are the assumptions about the mainshock and aftershock geometry. Crustal earthquakes are modeled as vertical planar faults, whereas subduction zone earthquakes are modeled as dipping planar faults. We do not model any spatial relation between aftershocks and damaged buildings, other than that both are located inside the MMI 7 shaking footprint of the mainshock. Aftershock rates are known to decay with distance from the mainshock (for example, Ogata and Zhuang, 2006), however no similar models are available for the locations of damaged buildings. As a further simplification, we use the aftershock rate model by Reasenberg and Jones (1989), which neglects the secondary triggering of aftershocks by prior aftershocks. Some site parameters, such as basin depth, were assigned default values to represent average conditions. In site-specific applications, incorporating actual data would better capture site-to-site variability."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.082,
+            0.688,
+            0.931,
+            0.781
+          ],
+          "content": "The tables presented in this report apply to active continental, stable continental, and subduction zone settings, which cover most but not all of the seismically active regions of the United States and the world. In the United States, the aftershock risk in Hawaiʻi requires special consideration because many earthquake sequences there are related to volcanic processes and are not well-approximated by the model by Reasenberg and Jones (1989). Petersen and others (2022) determined that the NGA-West2 GMMs are appropriate for shallow (depth ≤ 20 km) earthquakes in Hawaiʻi, implying that the Active Continental probability thresholds in table 3 are applicable for non-volcanic shallow earthquakes. The Active Continental wait times in table 1 could be"
+        }
+      ]
+    },
+    {
+      "page_idx": 13,
+      "blocks": [
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.065,
+            0.052,
+            0.586,
+            0.068
+          ],
+          "level": 2,
+          "content": "8 Estimating Aftershock Risk for Entry into Earthquake-Damaged Buildings"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.062,
+            0.088,
+            0.908,
+            0.166
+          ],
+          "content": "used as conservative estimates, because the aftershock productivity for hotspots like Hawaiʻi is lower than for active continental regions (Page and others, 2016). Puerto Rico and other islands in subduction settings are not exactly analogous to the Cascadia/ Alaska model used here, as their land areas sample less of the potential shaking area. The aftershock risk for each island would vary with its proximity to the subduction interface. Location-specific tables could be developed following our methodology for any location where the geometry can be modeled and Reasenberg and Jones (1989) parameter values and GMMs are available."
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.065,
+            0.182,
+            0.17,
+            0.205
+          ],
+          "level": 2,
+          "content": "Summary"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.062,
+            0.213,
+            0.915,
+            0.366
+          ],
+          "content": "We have introduced a method to estimate the risk of strong ground shaking from aftershocks during entry into earthquake-damaged buildings. We have applied this method to three tectonic regimes: active continental (Western United States), stable continental (Central and Eastern United States), and subduction zone (Cascadia or Alaska). The results are posed as a wait time until the risk reaches a given threshold, or alternatively as the aftershock probability corresponding to the given risk threshold. In our examples, we use the risk threshold of a 0.4 percent probability of experiencing Modified Mercalli Intensity (MMI) 7 or greater shaking, as proposed by Gallagher and others (1999). Our method is easily applicable to other risk thresholds. The resulting tables can be used to assess risk using only publicly available information, namely the magnitude of the mainshock or the U.S. Geological Survey aftershock forecast. Because our method is general and relies on some simplifications, a sequence-specific aftershock hazard model for an ongoing sequence, if available, would likely contain more accurate information about aftershock risk during that sequence."
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.064,
+            0.383,
+            0.268,
+            0.405
+          ],
+          "level": 2,
+          "content": "Acknowledgments"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.063,
+            0.414,
+            0.894,
+            0.446
+          ],
+          "content": "We are grateful to Grace Parker and Andy Michael for constructive reviews of this manuscript. Any use of trade, firm, or product names is for descriptive purposes only and does not imply endorsement by the U.S. Government."
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.065,
+            0.462,
+            0.251,
+            0.484
+          ],
+          "level": 2,
+          "content": "References Cited"
+        },
+        {
+          "type": "ref_text",
+          "bbox": [
+            0.065,
+            0.498,
+            0.868,
+            0.53
+          ],
+          "content": "Abrahamson, N.A., Silva, W.J., and Kamai, R., 2014, Summary of the ASK14 Ground Motion Relation for Active Crustal Regions: Earthquake Spectra, v. 30, no. 3, p. 1025–1055, [https://doi.org/10.1193/070913EQS198M](https://doi.org/10.1193/070913EQS198M)."
+        },
+        {
+          "type": "ref_text",
+          "bbox": [
+            0.066,
+            0.539,
+            0.823,
+            0.584
+          ],
+          "content": "Atkinson, G.M., and Kaka, S.I., 2007, Relationships between Felt Intensity and Instrumental Ground Motion in the Central United States and California: Bulletin of the Seismological Society of America, v. 97, no. 2, p. 497–510, [https://doi.org/10.1785/0120060154](https://doi.org/10.1785/0120060154)."
+        },
+        {
+          "type": "ref_text",
+          "bbox": [
+            0.066,
+            0.594,
+            0.89,
+            0.655
+          ],
+          "content": "Becker, J.S., Potter, S.H., Wein, A., Doyle, E.E.H., and Ratliff, J., 2015, Aftershock communication during the Canterbury earthquakes, New Zealand—Implications for response and recovery in the built environment, in New Zealand Society of Earthquake Engineering, April 10–12, 2015, proceedings: Wellington, New Zealand, paper no. O-52, p. 480–487, accessed March 24, 2026, [https://www.nzsee.org.nz/db/2015/Papers/O-52\\_Becker.pdf](https://www.nzsee.org.nz/db/2015/Papers/O-52_Becker.pdf)."
+        },
+        {
+          "type": "ref_text",
+          "bbox": [
+            0.066,
+            0.665,
+            0.804,
+            0.71
+          ],
+          "content": "Boore, D.M., Stewart, J.P., Seyhan, E., and Atkinson, G.M., 2014, NGA-West2 Equations for Predicting PGA, PGV, and 5% Damped PSA for Shallow Crustal Earthquakes: Earthquake Spectra, v. 30, no. 3, p. 1057–1085, [https://doi.org/10.1193/070113EQS184M](https://doi.org/10.1193/070113EQS184M)."
+        },
+        {
+          "type": "ref_text",
+          "bbox": [
+            0.066,
+            0.72,
+            0.852,
+            0.811
+          ],
+          "content": "Bozorgnia, Y., Abrahamson, N.A., Ahdi, S.K., Ancheta, T.D., Atik, L.A., Archuleta, R.J., Atkinson, G.M., Boore, D.M., Campbell, K.W., S-J Chiou, B., Contreras, V., Darragh, R.B., Derakhshan, S., Donahue, J.L., Gregor, N., Gulerce, Z., Idriss, I.M., Ji, C., Kishida, T., Kottke, A.R., Kuehn, N., Kwak, D.Y., O-L Kwok, A., Lin, P., Macedo, J., Mazzoni, S., Midorikawa, S., Muin, S., Parker, G.A., Rezaeian, S., Si, H., Silva, W.J., Stewart, J.P., Walling, M., Wooddell, K., and Youngs, R.R., 2022, NGA-Subduction research program: Earthquake Spectra, v. 38, no. 2, p. 783–798, [https://doi.org/10.1177/87552930211056081](https://doi.org/10.1177/87552930211056081)."
+        },
+        {
+          "type": "ref_text",
+          "bbox": [
+            0.066,
+            0.821,
+            0.863,
+            0.867
+          ],
+          "content": "Campbell, K.W., and Bozorgnia, Y., 2014, NGA-West2 Ground Motion Model for the Average Horizontal Components of PGA, PGV, and 5% Damped Linear Acceleration Response Spectra: Earthquake Spectra, v. 30, no. 3, p. 1087–1115, [https://doi.org/10.1193/062913EQS175M](https://doi.org/10.1193/062913EQS175M)."
+        },
+        {
+          "type": "ref_text",
+          "bbox": [
+            0.066,
+            0.876,
+            0.811,
+            0.922
+          ],
+          "content": "Chiou, B.S.-J., and Youngs, R.R., 2014, Update of the Chiou and Youngs NGA Model for the Average Horizontal Component of Peak Ground Motion and Response Spectra: Earthquake Spectra, v. 30, no. 3, p. 1117–1153, [https://doi.org/10.1193/072813EQS219M](https://doi.org/10.1193/072813EQS219M)."
+        }
+      ]
+    },
+    {
+      "page_idx": 14,
+      "blocks": [
+        {
+          "type": "header",
+          "bbox": [
+            0.776,
+            0.052,
+            0.895,
+            0.067
+          ],
+          "content": "References Cited"
+        },
+        {
+          "type": "page_number",
+          "bbox": [
+            0.92,
+            0.053,
+            0.935,
+            0.066
+          ],
+          "content": "9"
+        },
+        {
+          "type": "ref_text",
+          "bbox": [
+            0.084,
+            0.087,
+            0.848,
+            0.135
+          ],
+          "content": "Gallagher, R.P., Reasenberg, P.A., and Poland, C.D., 1999, Earthquake Aftershocks—Entering Damaged Buildings: Redwood City, Calif., Applied Technology Council, 12 p. [Available at [https://store.atcouncil.org/index.php?dispatch=products.view&product\\_id=231](https://store.atcouncil.org/index.php?dispatch=products.view&product_id=231).]"
+        },
+        {
+          "type": "ref_text",
+          "bbox": [
+            0.084,
+            0.143,
+            0.918,
+            0.175
+          ],
+          "content": "Gerstenberger, M.C., Christophersen, A., and Rhoades, D.A., 2024, A Review of 15 Years of Public Earthquake Forecasting in Aotearoa New Zealand: Seismological Research Letters, v. 95, no. 6, p. 3416–3432, [https://doi.org/10.1785/0220240207](https://doi.org/10.1785/0220240207)."
+        },
+        {
+          "type": "ref_text",
+          "bbox": [
+            0.084,
+            0.185,
+            0.907,
+            0.232
+          ],
+          "content": "Goulet, C.A., Bozorgnia, Y., Kuehn, N., Al Atik, L., Youngs, R.R., Graves, R.W., and Atkinson, G.M., 2021, NGA-East Ground-Motion Characterization model part I—Summary of products and model development: Earthquake Spectra, v. 37, p. 1231–1282, [https://doi.org/10.1177/87552930211018723](https://doi.org/10.1177/87552930211018723)."
+        },
+        {
+          "type": "ref_text",
+          "bbox": [
+            0.085,
+            0.241,
+            0.904,
+            0.289
+          ],
+          "content": "Hashash, Y.M.A., Ilhan, O., Harmon, J.A., Parker, G.A., Stewart, J.P., Rathje, E.M., Campbell, K.W., and Silva, W.J., 2020, Nonlinear site amplification model for ergodic seismic hazard analysis in Central and Eastern North America: Earthquake Spectra, v. 36, no. 1, p. 69–86, [https://doi.org/10.1177/8755293019878193](https://doi.org/10.1177/8755293019878193)."
+        },
+        {
+          "type": "ref_text",
+          "bbox": [
+            0.084,
+            0.298,
+            0.93,
+            0.33
+          ],
+          "content": "Hassani, B., and Atkinson, G.M., 2015, Referenced Empirical Ground-Motion Model for Eastern North America: Seismological Research Letters, v. 86, no. 2A, p. 477–491, [https://doi.org/10.1785/0220140156](https://doi.org/10.1785/0220140156)."
+        },
+        {
+          "type": "ref_text",
+          "bbox": [
+            0.085,
+            0.34,
+            0.934,
+            0.373
+          ],
+          "content": "Hayes, G.P., Moore, G.L., Portner, D.E., Hearne, M., Flamme, H., Furtney, M., and Smoczyk, G.M., 2018, Slab2, a comprehensive subduction zone geometry model: Science, v. 362, no. 6410, p. 58–61, [https://doi.org/10.1126/science.aat4723](https://doi.org/10.1126/science.aat4723)."
+        },
+        {
+          "type": "ref_text",
+          "bbox": [
+            0.084,
+            0.382,
+            0.877,
+            0.43
+          ],
+          "content": "Kuehn, N.M., Bozorgnia, Y., Campbell, K.W., and Gregor, N., 2023, A regionalized partially nonergodic ground-motion model for subduction earthquakes using the NGA-Sub database: Earthquake Spectra, v. 39, no. 3, p. 1625–1657, [https://doi.org/10.1177/87552930231180906](https://doi.org/10.1177/87552930231180906)."
+        },
+        {
+          "type": "ref_text",
+          "bbox": [
+            0.084,
+            0.439,
+            0.883,
+            0.487
+          ],
+          "content": "Lay, T., Kanamori, H., Ammon, C.J., Koper, K.D., Hutko, A.R., Ye, L., Yue, H., and Rushing, T.M., 2012, Depth-varying rupture properties of subduction zone megathrust faults: Journal of Geophysical Research, v. 117, p. B04311, [https://doi.org/10.1029/2011JB009133](https://doi.org/10.1029/2011JB009133)."
+        },
+        {
+          "type": "ref_text",
+          "bbox": [
+            0.084,
+            0.498,
+            0.926,
+            0.53
+          ],
+          "content": "McCrory, P.A., Blair, J.L., Waldhauser, F., and Oppenheimer, D.H., 2012, Juan de Fuca slab geometry and its relation to Wadati-Benioff zone seismicity: Journal of Geophysical Research, v. 117, p. B09306, [https://doi.org/10.1029/2012JB009407](https://doi.org/10.1029/2012JB009407)."
+        },
+        {
+          "type": "ref_text",
+          "bbox": [
+            0.084,
+            0.54,
+            0.918,
+            0.603
+          ],
+          "content": "Michael, A.J., McBride, S.K., Hardebeck, J.L., Barall, M., Martinez, E., Page, M.T., van der Elst, N., Field, E.H., Milner, K.R., and Wein, A.M., 2020, Statistical Seismology and Communication of the USGS Operational Aftershock Forecasts for the 30 November 2018 Mw 7.1 Anchorage, Alaska, Earthquake: Seismological Research Letters, v. 91, no. 1, p. 153–173, [https://doi.org/10.1785/0220190196](https://doi.org/10.1785/0220190196)."
+        },
+        {
+          "type": "ref_text",
+          "bbox": [
+            0.084,
+            0.614,
+            0.875,
+            0.647
+          ],
+          "content": "Ogata, Y., and Zhuang, J., 2006, Space–time ETAS models and an improved extension: Tectonophysics, v. 413, no. 1-2, p. 13–23, [https://doi.org/10.1016/j.tecto.2005.10.016](https://doi.org/10.1016/j.tecto.2005.10.016)."
+        },
+        {
+          "type": "ref_text",
+          "bbox": [
+            0.084,
+            0.656,
+            0.929,
+            0.705
+          ],
+          "content": "Page, M.T., van der Elst, N., Hardebeck, J., Felzer, K., and Michael, A.J., 2016, Three Ingredients for Improved Global Aftershock Forecasts—Tectonic Region, Time-Dependent Catalog Incompleteness, and Intersequence Variability: Bulletin of the Seismological Society of America, v. 106, no. 5, p. 2290–2301, [https://doi.org/10.1785/0120160073](https://doi.org/10.1785/0120160073)."
+        },
+        {
+          "type": "ref_text",
+          "bbox": [
+            0.084,
+            0.715,
+            0.932,
+            0.747
+          ],
+          "content": "Parker, G.A., Stewart, J.P., Boore, D.M., Atkinson, G.M., and Hassani, B., 2022, NGA-subduction global ground motion models with regional adjustment factors: Earthquake Spectra, v. 38, no. 1, p. 456–493, [https://doi.org/10.1177/87552930211034889](https://doi.org/10.1177/87552930211034889)."
+        },
+        {
+          "type": "ref_text",
+          "bbox": [
+            0.085,
+            0.758,
+            0.924,
+            0.82
+          ],
+          "content": "Petersen, M.D., Shumway, A.M., Powers, P.M., Moschetti, M.P., Llenos, A.L., Michael, A.J., Mueller, C.S., Frankel, A.D., Rezaeian, S., Rukstales, K.S., McNamara, D.E., Okubo, P.G., Zeng, Y., Jaiswal, K.S., Ahdi, S.K., Altekruse, J.M., and Shiro, B.R., 2022, 2021 US National Seismic Hazard Model for the State of Hawaii: Earthquake Spectra, v. 38, no. 2, p. 865–916, [https://doi.org/10.1177/87552930211052061](https://doi.org/10.1177/87552930211052061)."
+        },
+        {
+          "type": "ref_text",
+          "bbox": [
+            0.084,
+            0.83,
+            0.881,
+            0.864
+          ],
+          "content": "Reasenberg, P.A., and Jones, L.M., 1989, Earthquake Hazard After a Mainshock in California: Science, v. 243, no. 4895, p. 1173–1176, [https://doi.org/10.1126/science.243.4895.1173](https://doi.org/10.1126/science.243.4895.1173)."
+        },
+        {
+          "type": "ref_text",
+          "bbox": [
+            0.084,
+            0.874,
+            0.805,
+            0.92
+          ],
+          "content": "Stewart, J.P., Parker, G.A., Atkinson, G.M., Boore, D.M., Hashash, Y.M.A., and Silva, W.J., 2020, Ergodic site amplification model for central and eastern North America: Earthquake Spectra, v. 36, no. 1, p. 42–68, [https://doi.org/10.1177/8755293019878185](https://doi.org/10.1177/8755293019878185)."
+        }
+      ]
+    },
+    {
+      "page_idx": 15,
+      "blocks": [
+        {
+          "type": "page_number",
+          "bbox": [
+            0.066,
+            0.053,
+            0.085,
+            0.065
+          ],
+          "content": "10"
+        },
+        {
+          "type": "header",
+          "bbox": [
+            0.088,
+            0.052,
+            0.593,
+            0.069
+          ],
+          "content": "Estimating Aftershock Risk for Entry into Earthquake-Damaged Buildings"
+        },
+        {
+          "type": "ref_text",
+          "bbox": [
+            0.066,
+            0.088,
+            0.832,
+            0.134
+          ],
+          "content": "Strasser, F.O., Arango, M.C., and Bommer, J.J., 2010, Scaling of the Source Dimensions of Interface and Intraslab Subduction-zone Earthquakes with Moment Magnitude: Seismological Research Letters, v. 81, no. 6, p. 941–950, [https://doi.org/10.1785/gssrl.81.6.941](https://doi.org/10.1785/gssrl.81.6.941)."
+        },
+        {
+          "type": "ref_text",
+          "bbox": [
+            0.066,
+            0.143,
+            0.855,
+            0.189
+          ],
+          "content": "Wells, D.L., and Coppersmith, K.J., 1994, New empirical relationships among magnitude, rupture length, rupture width, rupture area, and surface displacement: Bulletin of the Seismological Society of America, v. 84, no. 4, p. 974–1002, [https://doi.org/10.1785/BSSA0840040974](https://doi.org/10.1785/BSSA0840040974)."
+        },
+        {
+          "type": "ref_text",
+          "bbox": [
+            0.067,
+            0.199,
+            0.9,
+            0.245
+          ],
+          "content": "Worden, C.B., Gerstenberger, M.C., Rhoades, D.A., and Wald, D.J., 2012, Probabilistic Relationships between Ground-Motion Parameters and Modified Mercalli Intensity in California: Bulletin of the Seismological Society of America, v. 102, no. 1, p. 204–221, [https://doi.org/10.1785/0120110156](https://doi.org/10.1785/0120110156)."
+        },
+        {
+          "type": "ref_text",
+          "bbox": [
+            0.066,
+            0.254,
+            0.904,
+            0.301
+          ],
+          "content": "Yenier, E., and Atkinson, G.M., 2015, Regionally Adjustable Generic Ground-Motion Prediction Equation Based on Equivalent Point-Source Simulations—Application to Central and Eastern North America: Bulletin of the Seismological Society of America, v. 105, no. 4, p. 1989–2009, [https://doi.org/10.1785/0120140332](https://doi.org/10.1785/0120140332)."
+        },
+        {
+          "type": "ref_text",
+          "bbox": [
+            0.066,
+            0.31,
+            0.821,
+            0.355
+          ],
+          "content": "Zhang, L., Werner, M.J., and Goda, K., 2018, Spatiotemporal Seismic Hazard and Risk Assessment of Aftershocks of M 9 Megathrust Earthquakes: Bulletin of the Seismological Society of America, v. 108, no. 6, p. 3313–3335, [https://doi.org/10.1785/0120180126](https://doi.org/10.1785/0120180126)."
+        }
+      ]
+    },
+    {
+      "page_idx": 16,
+      "blocks": []
+    },
+    {
+      "page_idx": 17,
+      "blocks": [
+        {
+          "type": "footer",
+          "bbox": [
+            0.515,
+            0.896,
+            0.858,
+            0.945
+          ],
+          "content": "Moffett Field Publishing Service Center, California Approved for publication on August 26, 2026 Edited by Hayden Chaisson"
+        }
+      ]
+    },
+    {
+      "page_idx": 18,
+      "blocks": [
+        {
+          "type": "aside_text",
+          "bbox": [
+            0.963,
+            0.012,
+            0.989,
+            0.075
+          ],
+          "content": "USGS"
+        },
+        {
+          "type": "footer",
+          "bbox": [
+            0.538,
+            0.915,
+            0.677,
+            0.937
+          ],
+          "content": "ISSN 2331-1258 (online) [https://doi.org/10.3133/ofr20261029](https://doi.org/10.3133/ofr20261029)"
+        },
+        {
+          "type": "aside_text",
+          "bbox": [
+            0.965,
+            0.132,
+            0.989,
+            0.723
+          ],
+          "content": "Hardebeck and Poulos—Estimating Aftershock Risk for Entry into Earthquake-Damaged Buildings—OFR 2026-1029"
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "file_suffix": "pdf",
+    "producer": {
+      "name": "mineru",
+      "version": "4.4.3"
+    },
+    "document": {
+      "title": "ofr20261029.pdf - Estimating Aftershock Risk for Entry into Earthquake-Damaged Buildings",
+      "authors": [
+        "Jeanne L. Hardebeck"
+      ],
+      "subject": "Open-File Report 2026–1029",
+      "keywords": [
+        "Earthquake Hazards Program"
+      ],
+      "description": "Open-File Report 2026–1029",
+      "languages": [
+        "en-US"
+      ],
+      "created_at": "2026-08-31T15:10:42-06:00",
+      "modified_at": "2026-09-03T14:28:28-07:00",
+      "creator_application": "Adobe InDesign 21.5 (Macintosh)",
+      "producer_application": "Adobe PDF Library 18.0",
+      "page_count": 19,
+      "page_count_kind": "physical"
+    }
+  },
+  "extensions": {
+    "mineru": {
+      "tier": "standard",
+      "parse_mode": "txt"
+    },
+    "docvortex_layout": {
+      "version": 1,
+      "pages": [
+        {
+          "page_idx": 0,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 1,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 2,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 3,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 4,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 5,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 6,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 7,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 8,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 9,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 10,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 11,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 12,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 13,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 14,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 15,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 16,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 17,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 18,
+          "width_pt": 612,
+          "height_pt": 792
+        }
+      ]
+    }
+  },
+  "is_full_document": true
+}

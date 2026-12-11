@@ -1,0 +1,589 @@
+{
+  "pages": [
+    {
+      "page_idx": 0,
+      "blocks": [
+        {
+          "type": "image",
+          "bbox": [
+            0.0,
+            0.001,
+            0.424,
+            0.394
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_0_image_0.jpg"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.122,
+            0.335,
+            0.225,
+            0.363
+          ],
+          "content": "FEMA"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.121,
+            0.376,
+            0.301,
+            0.391
+          ],
+          "content": "FEMA V-1000/March 2018"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.434,
+            0.044,
+            0.878,
+            0.185
+          ],
+          "content": "**BE PREPARED FOR AN ACTIVE SHOOTER**"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.441,
+            0.24,
+            0.869,
+            0.39
+          ],
+          "content": "**Recent national tragedies remind us that the risk is real. Taking a few steps now can help you react quickly when every second counts.**"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.122,
+            0.437,
+            0.435,
+            0.505
+          ],
+          "content": "**An active shooter is an individual engaged in attempting to kill people in a confined space or populated area. Active shooters typically use firearms and have no pattern to their selection of victims.**"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.526,
+            0.419,
+            0.713,
+            0.489
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [
+            {
+              "bbox": [
+                0.536,
+                0.494,
+                0.704,
+                0.51
+              ],
+              "content": "Can happen anywhere"
+            }
+          ],
+          "image_source": "images/page_0_image_6.jpg"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.782,
+            0.418,
+            0.878,
+            0.489
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [
+            {
+              "bbox": [
+                0.754,
+                0.494,
+                0.909,
+                0.51
+              ],
+              "content": "Can happen anytime"
+            }
+          ],
+          "image_source": "images/page_0_image_8.jpg"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.244,
+            0.54,
+            0.756,
+            0.602
+          ],
+          "level": 2,
+          "content": "IF YOU ARE INVOLVED IN AN ACTIVE SHOOTER INCIDENT"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.162,
+            0.642,
+            0.372,
+            0.68
+          ],
+          "content": "**If you see something, say something.®**"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.385,
+            0.624,
+            0.474,
+            0.691
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_0_image_12.jpg"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.525,
+            0.624,
+            0.615,
+            0.691
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_0_image_13.jpg"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.627,
+            0.642,
+            0.847,
+            0.68
+          ],
+          "content": "**Learn first aid skills so you can help others.**"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.074,
+            0.73,
+            0.371,
+            0.75
+          ],
+          "content": "**Before you run, know the exits.**"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.385,
+            0.703,
+            0.474,
+            0.77
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_0_image_16.jpg"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.526,
+            0.703,
+            0.614,
+            0.77
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_0_image_17.jpg"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.629,
+            0.73,
+            0.845,
+            0.75
+          ],
+          "content": "**Help law enforcement.**"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.174,
+            0.811,
+            0.371,
+            0.83
+          ],
+          "content": "**Find a place to hide.**"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.385,
+            0.782,
+            0.474,
+            0.85
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_0_image_20.jpg"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.525,
+            0.783,
+            0.614,
+            0.85
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_0_image_21.jpg"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.628,
+            0.81,
+            0.925,
+            0.83
+          ],
+          "content": "**Seek help to cope with trauma.**"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.335,
+            0.874,
+            0.431,
+            0.932
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [
+            {
+              "bbox": [
+                0.365,
+                0.935,
+                0.4,
+                0.949
+              ],
+              "content": "Run"
+            }
+          ],
+          "image_source": "images/page_0_image_23.jpg"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.466,
+            0.873,
+            0.533,
+            0.93
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [
+            {
+              "bbox": [
+                0.48,
+                0.935,
+                0.519,
+                0.949
+              ],
+              "content": "Hide"
+            }
+          ],
+          "image_source": "images/page_0_image_25.jpg"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.574,
+            0.87,
+            0.651,
+            0.933
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [
+            {
+              "bbox": [
+                0.596,
+                0.935,
+                0.639,
+                0.95
+              ],
+              "content": "Fight"
+            }
+          ],
+          "image_source": "images/page_0_image_27.jpg"
+        }
+      ]
+    },
+    {
+      "page_idx": 1,
+      "blocks": [
+        {
+          "type": "doc_title",
+          "bbox": [
+            0.091,
+            0.067,
+            0.909,
+            0.164
+          ],
+          "level": 1,
+          "content": "HOW TO STAY SAFE WHEN AN ACTIVE SHOOTER THREATENS"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.088,
+            0.19,
+            0.304,
+            0.373
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_1_image_1.jpg"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.054,
+            0.395,
+            0.325,
+            0.425
+          ],
+          "content": "**If you see suspicious activity**, let an authority know right away."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.053,
+            0.434,
+            0.336,
+            0.561
+          ],
+          "content": "**Different places, such as your school, workplace, or house of worship may have plans in place to help you respond safely.** Ask about these plans and get familiar with them. If you participate in an active shooter drill, talk with your family about what you learned and how to apply it to other locations."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.054,
+            0.57,
+            0.337,
+            0.629
+          ],
+          "content": "**When you visit a building** such as a shopping mall or healthcare facility, take time to identify two nearby exits. Get in the habit of doing this."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.054,
+            0.637,
+            0.322,
+            0.723
+          ],
+          "content": "**Map out places to hide.** In rooms without windows, behind solid doors with locks, under desks, or behind heavy furniture such as large filing cabinets can make good hiding places."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.053,
+            0.731,
+            0.341,
+            0.818
+          ],
+          "content": "**Sign up for active shooter, first aid, and tourniquet training.** Learn how to help others by taking FEMA’s You Are the Help Until Help Arrives course. Learn more at [ready.gov/until-help-arrives](http://ready.gov/until-help-arrives)."
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.391,
+            0.19,
+            0.608,
+            0.373
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_1_image_7.jpg"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.355,
+            0.395,
+            0.631,
+            0.495
+          ],
+          "content": "**RUN.** Getting away from the shooter or shooters is the top priority. Leave your things behind and run away. If safe to do so, warn others nearby. Call 911 when you are safe. Describe each shooter, their locations, and weapons."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.355,
+            0.503,
+            0.634,
+            0.728
+          ],
+          "content": "**HIDE.** If you cannot get away safely, find a place to hide. Get out of the shooter’s view and stay very quiet. Silence your electronic devices and make sure they won’t vibrate. Lock and block doors, close blinds, and turn off the lights. Do not hide in groups—spread out along walls or hide separately to make it more difficult for the shooter. Try to communicate with police silently— such as through text messages or by putting a sign in an exterior window. Stay in place until law enforcement gives you notice that all immediate danger is clear."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.355,
+            0.737,
+            0.635,
+            0.863
+          ],
+          "content": "**FIGHT.** Your last resort when you are in immediate danger is to defend yourself. Commit to your actions and act aggressively to stop the shooter. Ambushing the shooter together with makeshift weapons such as chairs, fire extinguishers, scissors, and books can distract and disarm the shooter."
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.452,
+            0.859,
+            0.548,
+            0.955
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_1_image_11.jpg"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.694,
+            0.19,
+            0.909,
+            0.374
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_1_image_12.jpg"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.658,
+            0.395,
+            0.892,
+            0.41
+          ],
+          "content": "**Keep hands visible and empty.**"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.657,
+            0.42,
+            0.933,
+            0.478
+          ],
+          "content": "**Know that law enforcement’s first task** is to end the incident. They may have to pass injured persons along the way."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.658,
+            0.487,
+            0.901,
+            0.531
+          ],
+          "content": "**Follow law enforcement’s instructions** and evacuate in the direction they tell you to."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.658,
+            0.54,
+            0.931,
+            0.585
+          ],
+          "content": "**Consider seeking professional help** for you and your family to cope with the long-term effects of trauma."
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.682,
+            0.803,
+            0.921,
+            0.844
+          ],
+          "level": 2,
+          "content": "Take an Active Role in Your Safety"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.692,
+            0.85,
+            0.91,
+            0.943
+          ],
+          "content": "Go to [**ready.gov**](https://www.ready.gov/) and search for **active shooter.** Download the **FEMA app** to get more information about preparing for an **active shooter.**"
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "file_suffix": "pdf",
+    "producer": {
+      "name": "mineru",
+      "version": "4.4.3"
+    },
+    "document": {
+      "title": "BE PREPARED FOR AN ACTIVE SHOOTER",
+      "authors": [
+        "FEMA ICPD"
+      ],
+      "languages": [
+        "en-US"
+      ],
+      "created_at": "2022-08-15T13:20:57-04:00",
+      "modified_at": "2022-08-15T13:21:55-04:00",
+      "creator_application": "Adobe InDesign 17.3 (Macintosh)",
+      "producer_application": "Adobe PDF Library 16.0.7",
+      "page_count": 2,
+      "page_count_kind": "physical"
+    }
+  },
+  "extensions": {
+    "mineru": {
+      "tier": "standard",
+      "parse_mode": "txt"
+    },
+    "docvortex_layout": {
+      "version": 1,
+      "pages": [
+        {
+          "page_idx": 0,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 1,
+          "width_pt": 612,
+          "height_pt": 792
+        }
+      ]
+    }
+  },
+  "is_full_document": true
+}

@@ -1,0 +1,2934 @@
+{
+  "pages": [
+    {
+      "page_idx": 0,
+      "blocks": [
+        {
+          "type": "header",
+          "bbox": [
+            0.054,
+            0.011,
+            0.275,
+            0.079
+          ],
+          "content": "USGS science for a changing world"
+        },
+        {
+          "type": "doc_title",
+          "bbox": [
+            0.054,
+            0.134,
+            0.788,
+            0.194
+          ],
+          "level": 1,
+          "content": "Natural Hazards Mission Area Coastal/Marine Hazards and Resources Program Prepared in cooperation with the National Fish and Wildlife Foundation"
+        },
+        {
+          "type": "doc_title",
+          "bbox": [
+            0.054,
+            0.222,
+            0.943,
+            0.285
+          ],
+          "level": 1,
+          "content": "Assessment of Active Sand Volumes at Rockaway Beach and Fire Island in New York and Seven Mile Island in New Jersey"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.057,
+            0.305,
+            0.942,
+            0.783
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_0_image_3.jpg"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.056,
+            0.812,
+            0.259,
+            0.841
+          ],
+          "content": "Data Report 1211"
+        },
+        {
+          "type": "footer",
+          "bbox": [
+            0.054,
+            0.905,
+            0.302,
+            0.943
+          ],
+          "content": "U.S. Department of the Interior U.S. Geological Survey"
+        }
+      ]
+    },
+    {
+      "page_idx": 1,
+      "blocks": [
+        {
+          "type": "page_footnote",
+          "bbox": [
+            0.278,
+            0.864,
+            0.91,
+            0.911
+          ],
+          "content": "Top right, Nearshore geophysical mapping with sub-bottom sled (foreground), personal watercraft equipped with echosounders (background, water) and beach-based personnel (background, beach), June 7, 2018. Photograph by Jennifer Miselis, USGS."
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.279,
+            0.815,
+            0.328,
+            0.831
+          ],
+          "level": 2,
+          "content": "Cover."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.278,
+            0.83,
+            0.861,
+            0.863
+          ],
+          "content": "**Top left,** U.S. Geological Survey (USGS) vessels and staff acquiring geophysical data in the nearshore, June 2, 2018. Photograph by BJ Reynolds, USGS."
+        },
+        {
+          "type": "page_footnote",
+          "bbox": [
+            0.279,
+            0.911,
+            0.9,
+            0.945
+          ],
+          "content": "Bottom, Fire Island, New York, showing back barrier, dunes, beach, and nearshore environments, September 15, 2019. Photograph by Jennifer Miselis, USGS."
+        }
+      ]
+    },
+    {
+      "page_idx": 2,
+      "blocks": [
+        {
+          "type": "doc_title",
+          "bbox": [
+            0.083,
+            0.13,
+            0.701,
+            0.225
+          ],
+          "level": 1,
+          "content": "Assessment of Active Sand Volumes at Rockaway Beach and Fire Island in New York and Seven Mile Island in New Jersey"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.083,
+            0.258,
+            0.661,
+            0.279
+          ],
+          "content": "By Noreen A. Buster, Jennifer L. Miselis, Emily A. Wei, and Arnell S. Forde"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.082,
+            0.668,
+            0.709,
+            0.718
+          ],
+          "content": "Natural Hazards Mission Area Coastal/Marine Hazards and Resources Program Prepared in cooperation with the National Fish and Wildlife Foundation"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.084,
+            0.813,
+            0.255,
+            0.838
+          ],
+          "content": "Data Report 1211"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.083,
+            0.905,
+            0.332,
+            0.945
+          ],
+          "content": "**U.S. Department of the Interior U.S. Geological Survey**"
+        }
+      ]
+    },
+    {
+      "page_idx": 3,
+      "blocks": [
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.28,
+            0.132,
+            0.636,
+            0.153
+          ],
+          "level": 2,
+          "content": "U.S. Geological Survey, Reston, Virginia: 2025"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.279,
+            0.249,
+            0.901,
+            0.281
+          ],
+          "content": "For more information on the USGS—the Federal source for science about the Earth, its natural and living resources, natural hazards, and the environment—visit https://www.usgs.gov or call 1–888–392–8545."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.279,
+            0.299,
+            0.915,
+            0.329
+          ],
+          "content": "For an overview of USGS information products, including maps, imagery, and publications, visit https://store.usgs.gov/or contact the store at 1–888–275–8747."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.279,
+            0.348,
+            0.882,
+            0.379
+          ],
+          "content": "Any use of trade, firm, or product names is for descriptive purposes only and does not imply endorsement by the U.S. Government."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.279,
+            0.397,
+            0.914,
+            0.429
+          ],
+          "content": "Although this information product, for the most part, is in the public domain, it also may contain copyrighted materials as noted in the text. Permission to reproduce copyrighted items must be secured from the copyright owner."
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.281,
+            0.439,
+            0.391,
+            0.455
+          ],
+          "level": 2,
+          "content": "Suggested citation:"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.279,
+            0.453,
+            0.901,
+            0.498
+          ],
+          "content": "Buster, N.A., Miselis, J.L., Wei, E.A., and Forde, A.S., 2025, Assessment of active sand volumes at Rockaway Beach and Fire Island in New York and Seven Mile Island in New Jersey: U.S. Geological Survey Data Report 1211, 19 p., [https://doi.org/10.3133/dr1211](https://doi.org/10.3133/dr1211)."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.279,
+            0.516,
+            0.891,
+            0.561
+          ],
+          "content": "Associated data for this publication are available in Farmer and others (2019); Forde and others (2019, 2021, 2023, 2024); Locker and others (2017); Lyons and others (2023); Nelson and others (2016, 2017); Stalk and others (2018, 2020, 2022a, b, 2024); Wei and others (2021, 2025); Wei and Miselis (2022)."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.281,
+            0.579,
+            0.379,
+            0.593
+          ],
+          "content": "ISSN 2771-9448 (online)"
+        }
+      ]
+    },
+    {
+      "page_idx": 4,
+      "blocks": [
+        {
+          "type": "page_number",
+          "bbox": [
+            0.915,
+            0.052,
+            0.934,
+            0.067
+          ],
+          "content": "iii"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.084,
+            0.133,
+            0.289,
+            0.156
+          ],
+          "level": 2,
+          "content": "Acknowledgments"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.082,
+            0.169,
+            0.719,
+            0.255
+          ],
+          "content": "This work was funded by the National Fish and Wildlife Foundation. The authors thank all the U.S. Geological Survey marine operations and research personnel who participated in the nine surveys over 9 years and processed single-beam bathymetry, multibeam bathymetry, and seismic chirp data that made this comparison report possible. We would also like to thank Julie Bernier and Christine Kranenburg for their thorough and insightful reviews."
+        }
+      ]
+    },
+    {
+      "page_idx": 5,
+      "blocks": []
+    },
+    {
+      "page_idx": 6,
+      "blocks": [
+        {
+          "type": "page_number",
+          "bbox": [
+            0.921,
+            0.055,
+            0.934,
+            0.066
+          ],
+          "content": "v"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.085,
+            0.132,
+            0.184,
+            0.155
+          ],
+          "level": 2,
+          "content": "Contents"
+        },
+        {
+          "type": "index",
+          "bbox": [
+            0.083,
+            0.167,
+            0.719,
+            0.381
+          ],
+          "content": "- Acknowledgments....1\n- Abstract....1\n- Introduction....1\n- Setting....3\n- Methods....5\n- Interpreted Geologic Boundaries....5\n- Bathymetry....9\n- Defining the Active Sand Volume Polygon....9\n- Volume Calculations and Uncertainty....9\n- Results....15\n- Summary....16\n- References Cited....17"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.084,
+            0.411,
+            0.155,
+            0.433
+          ],
+          "level": 2,
+          "content": "Figures"
+        },
+        {
+          "type": "index",
+          "bbox": [
+            0.118,
+            0.443,
+            0.72,
+            0.905
+          ],
+          "content": "- 1. Maps showing the three survey sites discussed in this report, including chirp profile tracklines. Regional index map indicating locations of study sites; Seven Mile Island, New Jersey; Rockaway Beach peninsula, New York; and Fire Island, N.Y., study sites ....2\n- 2. Graph showing generalized cross-shore profile of the shoreface depicting seafloor fluctuations and the associated shift in locations of the depth of closure, where the depth contour intersects the fluctuating seafloor depth profile over time. Also depicted are example geologic boundaries and the possible scenarios for what type of boundary can serve as the base boundary used to calculate the active sand volume depending on the geologic framework of the shoreface ....3\n- 3. Graphs and map showing Seven Mile Island uninterpreted seismic chirp profile; interpreted profile with base of active sand boundary and depth of closure (DoC) locations shown; and base of active sand surface clipped to survey extent and seaward to the DoC....6\n- 4. Graphs and map showing Rockaway Beach peninsula uninterpreted seismic chirp profile; interpreted profile with base of active sand boundary and depth of closure (DoC) locations labeled; and base of active sand surface clipped to survey extent and seaward to the DoC....7\n- 5. Graphs and map showing Fire Island uninterpreted seismic chirp profile; interpreted profile with base of active sand boundary and depth of closure (DoC) locations shown; and base of active sand surface clipped to survey extent and seaward to the DoC....8\n- 6. Maps showing Seven Mile Island bathymetry digital elevation model surfaces of data collected in 2018, 2021, and 2023 with the active sand volume polygon bound by survey extents and seaward by the depth of closure....10\n- 7. Maps showing Rockaway Beach peninsula bathymetry digital elevation model surfaces of data collected in 2019, 2021, and 2023 with the active sand volume polygon bound by survey extents and seaward by the depth of closure....11"
+        }
+      ]
+    },
+    {
+      "page_idx": 7,
+      "blocks": [
+        {
+          "type": "page_number",
+          "bbox": [
+            0.066,
+            0.053,
+            0.083,
+            0.067
+          ],
+          "content": "vi"
+        },
+        {
+          "type": "index",
+          "bbox": [
+            0.315,
+            0.131,
+            0.916,
+            0.23
+          ],
+          "content": "- 8. Maps showing Fire Island bathymetry digital elevation model surfaces of data collected in 2014, 2015, and 2018 with the active sand volume polygon bound by survey extents and seaward by the depth of closure .....12\n- 9. Standard deviation maps of the three bathymetry surveys showing temporal and spatial variability in sediment distribution at the Seven Mile Island, Rockaway Beach peninsula, and Fire Island study sites.....13"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.281,
+            0.26,
+            0.344,
+            0.28
+          ],
+          "level": 2,
+          "content": "Tables"
+        },
+        {
+          "type": "index",
+          "bbox": [
+            0.314,
+            0.291,
+            0.915,
+            0.443
+          ],
+          "content": "- 1. Data sources used at study sites in this analysis, including multibeam echo sounder, single-beam echo sounder, seismic chirp, and interpretive products....4\n- 2. Depth of closure values and boundaries used at each study site and the U.S. Army Corps of Engineers Wave Information Study stations used in this study....4\n- 3. Error variables, survey uncertainties, and normalized survey and uncertainties for individual surfaces....14\n- 4. Volumetric uncertainties of bathymetry and surface pairs....15\n- 5. Summary of active sand volumes, associated uncertainties, and volume change uncertainty exceedance values....16"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.281,
+            0.476,
+            0.489,
+            0.499
+          ],
+          "level": 2,
+          "content": "Conversion Factors"
+        },
+        {
+          "type": "table",
+          "bbox": [
+            0.282,
+            0.532,
+            0.912,
+            0.77
+          ],
+          "content": "<table><tbody><tr><td>Multiply</td><td>By</td><td>To obtain</td></tr><tr><td colspan=\"3\">Length</td></tr><tr><td>meter (m)</td><td>3.281</td><td>foot (ft)</td></tr><tr><td>meter (m)</td><td>1.094</td><td>yard (yd)</td></tr><tr><td>kilometer (km)</td><td>0.6214</td><td>mile (mi)</td></tr><tr><td>kilometer (km)</td><td>0.5400</td><td>nautical mile (nmi)</td></tr><tr><td colspan=\"3\">Area</td></tr><tr><td>square meter (m<sup>2</sup>)</td><td>0.0002471</td><td>acre</td></tr><tr><td>square meter (m<sup>2</sup>)</td><td>10.76</td><td>square foot (ft<sup>2</sup>)</td></tr><tr><td colspan=\"3\">Volume</td></tr><tr><td>cubic meter (m<sup>3</sup>)</td><td>35.31</td><td>cubic foot (ft<sup>3</sup>)</td></tr><tr><td>cubic meter (m<sup>3</sup>)</td><td>1.308</td><td>cubic yard (yd<sup>3</sup>)</td></tr><tr><td>cubic meter (m<sup>3</sup>)</td><td>0.0008107</td><td>acre-foot (acre-ft)</td></tr></tbody></table>",
+          "captions": [
+            {
+              "bbox": [
+                0.281,
+                0.511,
+                0.568,
+                0.526
+              ],
+              "content": "U.S. customary units to International System of Units"
+            }
+          ],
+          "footnotes": [],
+          "image_source": "images/page_7_table_6.jpg"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.281,
+            0.806,
+            0.355,
+            0.827
+          ],
+          "level": 2,
+          "content": "Datum"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.279,
+            0.841,
+            0.879,
+            0.874
+          ],
+          "content": "Vertical coordinate information is referenced to the North American Vertical Datum of 1988 (NAVD 88) geoid 12A and B (same other than for Puerto Rico)."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.279,
+            0.879,
+            0.905,
+            0.897
+          ],
+          "content": "Horizontal coordinate information is referenced to the North American Datum of 1983 (NAD 83)."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.28,
+            0.902,
+            0.809,
+            0.92
+          ],
+          "content": "Elevation, as used in this report, refers to distance relative to the vertical datum."
+        }
+      ]
+    },
+    {
+      "page_idx": 8,
+      "blocks": [
+        {
+          "type": "page_number",
+          "bbox": [
+            0.912,
+            0.052,
+            0.934,
+            0.067
+          ],
+          "content": "vii"
+        },
+        {
+          "type": "table",
+          "bbox": [
+            0.082,
+            0.165,
+            0.496,
+            0.529
+          ],
+          "content": "| ASV | active sand volume |\n| --- | --- |\n| DEM | digital elevation model |\n| DoC | depth of closure |\n| GeoTIFF | georeferenced tagged image file format |\n| GM | Global Mapper |\n| GPS | Global Positioning System |\n| H-P | Holocene-Pleistocene |\n| MBES | multibeam echo sounder |\n| NFWF | National Fish and Wildlife Foundation |\n| NOAA | National Oceanic and Atmospheric Administration |\n| SBES | single-beam echo sounder |\n| TASV | total active sand volume |\n| TIN | Triangular Irregular Network |\n| USACE | U.S. Army Corps of Engineers |\n| USGS | U.S. Geological Survey |\n| VCUE | volume change uncertainty exceedance |",
+          "captions": [
+            {
+              "bbox": [
+                0.084,
+                0.132,
+                0.238,
+                0.155
+              ],
+              "content": "Abbreviations"
+            }
+          ],
+          "footnotes": [],
+          "image_source": "images/page_8_table_2.jpg"
+        }
+      ]
+    },
+    {
+      "page_idx": 9,
+      "blocks": []
+    },
+    {
+      "page_idx": 10,
+      "blocks": [
+        {
+          "type": "doc_title",
+          "bbox": [
+            0.084,
+            0.13,
+            0.909,
+            0.224
+          ],
+          "level": 1,
+          "content": "Assessment of Active Sand Volumes at Rockaway Beach and Fire Island in New York and Seven Mile Island in New Jersey"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.084,
+            0.258,
+            0.682,
+            0.277
+          ],
+          "content": "By Noreen A. Buster,<sup>1</sup> Jennifer L. Miselis,<sup>1</sup> Emily A. Wei,<sup>2</sup> and Arnell S. Forde<sup>1</sup>"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.084,
+            0.308,
+            0.182,
+            0.331
+          ],
+          "level": 2,
+          "content": "Abstract"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.083,
+            0.344,
+            0.5,
+            0.636
+          ],
+          "content": "Between 2018 and 2023, the U.S. Geological Survey assessed shoreface sediment availability at three Atlantic Coast barrier island study sites in support of a National Fish and Wildlife Foundation project entitled, “Monitoring Hurricane Sandy Beach and Marsh Resilience in New York and New Jersey.” The three study sites are Seven Mile Island, New Jersey, Rockaway Beach peninsula, New York, and Fire Island, N.Y. Previously interpreted geologic boundaries from shoreface geophysical surveys and data from repeat bathymetric surveys at each of the study sites were integrated to quantify the active sediment volume, or the volume of sediment that could contribute to beach and shoreline behavior over annual to decadal time scales. This report describes the methods used to calculate these volumes and the variability of active sediment volume for each survey at the three study sites. Our data show that when shoreface volumes account for varying alongshore extent of each study site, Seven Mile Island and Rockaway Beach peninsula have about 1.5 times the active sediment volume measured at Fire Island."
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.084,
+            0.666,
+            0.218,
+            0.688
+          ],
+          "level": 2,
+          "content": "Introduction"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.082,
+            0.702,
+            0.494,
+            0.871
+          ],
+          "content": "Quantifying the amount of shoreface sediment available to barrier islands is important for understanding how shorelines will respond to sea-level rise and storms (Kinsela and others, 2020). Further, understanding spatial variations in shoreface sediment availability may guide the development of sediment management priorities used by coastal managers. In October 2012, the Atlantic coastline from North Carolina to Connecticut was impacted by Hurricane Sandy (Blake and others, 2013). As a result of these impacts, many coastal communities pursued coastal restoration projects that sought to improve the condition of beaches and marshes (U.S. Army"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.514,
+            0.306,
+            0.924,
+            0.64
+          ],
+          "continues_prev": true,
+          "content": "Corps of Engineers [USACE], 2016, 2019). To support a National Fish and Wildlife Foundation (NFWF)-led effort to evaluate the effectiveness of those restoration projects, the U.S. Geological Survey (USGS) received funding to conduct a remote sensing and in situ monitoring campaign of the shorelines, beaches, and marshes along the New York and New Jersey coastlines at three sites: Seven Mile Island, New York; Rockaway Beach, N.Y., alternatively called Rockaway Peninsula by Wei and others (2021), and Wei and Miselis (2022); and Fire Island, N.Y. Seven Mile Island, New Jersey (NFWF project no. 41991) and Rockaway Beach peninsula, N.Y. (NFWF project no. NPS-1A) sites (fig. 1B–C) were included within the NFWF project entitled, “Monitoring Hurricane Sandy Beach and Marsh Resilience in New York and New Jersey.” Fire Island, N.Y. (fig. 1D; Hurricane Sandy Supplemental Task USGS-GS2-2B) was added as a control, because it is less developed than the other two sites and the USGS had an existing monitoring project at this location. Remote sensing monitoring spanned the coastlines of New York and New Jersey, whereas in situ monitoring activities occurred at Seven Mile Island, N.J., and Rockaway Beach peninsula, N.Y."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.514,
+            0.64,
+            0.932,
+            0.915
+          ],
+          "content": "One of the metrics that NFWF will use to evaluate restoration effectiveness is the active sand volume (ASV), defined here as the volume of sediment that could contribute to beach and shoreline behavior over short (annual to decadal) time scales. Barrier islands are composed of terrestrial (above-water) and submerged (below-water) environments (fig. 2). These environments contain sediment that is available for reworking and redistribution during fair weather and stormy conditions. However, the quantities and distribution of sediment volumes in submerged environments, particularly on the shoreface (fig. 2, inset), are poorly quantified relative to terrestrial environments. Over thousands of years, shoreface sediment availability is controlled by the geologic framework and often coincides with the Holocene-Pleistocene (H-P) boundary (Riggs and others, 1995; Belknap and Kraft, 1985; Schwab and others, 2014). However, other studies have identified boundaries above the H-P boundary that indicate not all of that shoreface sediment is available over annual to"
+        },
+        {
+          "type": "page_footnote",
+          "bbox": [
+            0.098,
+            0.889,
+            0.233,
+            0.904
+          ],
+          "content": "1<sub>U</sub>.S. Geological Survey"
+        },
+        {
+          "type": "page_footnote",
+          "bbox": [
+            0.096,
+            0.909,
+            0.465,
+            0.925
+          ],
+          "content": "<sup>2</sup>Louisiana State University, Department of Geology and Geophysics"
+        }
+      ]
+    },
+    {
+      "page_idx": 11,
+      "blocks": [
+        {
+          "type": "page_number",
+          "bbox": [
+            0.065,
+            0.053,
+            0.079,
+            0.066
+          ],
+          "content": "2"
+        },
+        {
+          "type": "header",
+          "bbox": [
+            0.104,
+            0.051,
+            0.801,
+            0.069
+          ],
+          "content": "Assessment of Active Sand Volumes at Rockaway Beach and Fire Island, N.Y., and Seven Mile Island, N.J."
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.115,
+            0.087,
+            0.856,
+            0.879
+          ],
+          "content": "",
+          "captions": [
+            {
+              "bbox": [
+                0.069,
+                0.896,
+                0.879,
+                0.944
+              ],
+              "content": "Figure 1. Maps showing the three survey sites discussed in this report, including chirp profile tracklines. A, Regional index map indicating locations of study sites; B, Seven Mile Island, New Jersey; C, Rockaway Beach peninsula, New York; and D, Fire Island, N.Y., study sites."
+            }
+          ],
+          "footnotes": [],
+          "image_source": "images/page_11_image_2.jpg"
+        }
+      ]
+    },
+    {
+      "page_idx": 12,
+      "blocks": [
+        {
+          "type": "header",
+          "bbox": [
+            0.842,
+            0.052,
+            0.894,
+            0.068
+          ],
+          "content": "Setting"
+        },
+        {
+          "type": "page_number",
+          "bbox": [
+            0.921,
+            0.053,
+            0.934,
+            0.066
+          ],
+          "content": "3"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.263,
+            0.09,
+            0.754,
+            0.346
+          ],
+          "content": "",
+          "captions": [
+            {
+              "bbox": [
+                0.262,
+                0.347,
+                0.336,
+                0.36
+              ],
+              "content": "NOT TO SCALE"
+            },
+            {
+              "bbox": [
+                0.255,
+                0.372,
+                0.763,
+                0.495
+              ],
+              "content": "Figure 2. Generalized cross-shore profile illustration of the shoreface depicting seafloor fluctuations and the associated shift in locations of the depth of closure (DoC), where the depth contour intersects the fluctuating seafloor depth profile over time (t1, t2, t3). Also depicted are example geologic boundaries and the possible scenarios for what type of boundary can serve as the base boundary used to calculate the active sand volume depending on the geologic framework of the shoreface. Geologic boundary colors correspond to the boundaries shown in seismic profiles later in the report."
+            }
+          ],
+          "footnotes": [],
+          "image_source": "images/page_12_image_2.jpg"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.082,
+            0.522,
+            0.491,
+            0.629
+          ],
+          "content": "decadal time scales (Miselis and McNinch, 2006; Locker and others, 2017; Wei and Miselis, 2022; fig. 2). In contrast, ASV depends not only on the geologic framework, but also on the redistribution of sediment during and after storms (Harley and others, 2022) and on the wave conditions that define the offshore boundary of sediment transport, also known as the depth of closure (DoC) (Hallermeier, 1981)."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.083,
+            0.629,
+            0.491,
+            0.768
+          ],
+          "content": "To quantify the ASV at the three study sites, this report uses (1) previously interpreted geologic surfaces from chirp seismic surveys that define the geometry of shoreface sand units (Locker and others, 2017; Wei and others, 2021, 2025; Wei and Miselis, 2022; table 1); (2) repeat bathymetry surveys (multibeam echo sounder [MBES] or single-beam echo sounder [SBES]) (table 1) to assess interannual changes in seafloor elevation; and (3) estimates of the DoC for each survey year at each site (table 2)."
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.516,
+            0.522,
+            0.597,
+            0.546
+          ],
+          "level": 2,
+          "content": "Setting"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.514,
+            0.558,
+            0.931,
+            0.834
+          ],
+          "content": "The study sites discussed in this report are barrier environments along the mid-Atlantic shoreline and differ in wave and tidal influences, population density, coastal engineering activities, and island extent. The southernmost study site, Seven Mile Island, N.J. (fig. 1B), is a mixed-energy barrier island centered in a littoral cell with longshore transport from north to south (Wei and others, 2025). The area is heavily populated except for Stone Harbor Point Natural Conservation Area at its southern end, which is highly dynamic, uninhabited, and is the littoral endpoint of the barrier (Nordstrom and others, 2002; Barone, 2016). The island has undergone moderate coastal engineering, including repeat beach renourishment, dune building, and emplacement of a stabilizing hard structure at the northern end of the island, adjacent to Townsends Inlet (Nordstrom and others, 2002; Barone, 2016). Seven Mile Island has the shortest alongshore extent of the three sites, with a shoreline length of 11.39 kilometers (km)."
+        }
+      ]
+    },
+    {
+      "page_idx": 13,
+      "blocks": [
+        {
+          "type": "page_number",
+          "bbox": [
+            0.065,
+            0.053,
+            0.079,
+            0.066
+          ],
+          "content": "4"
+        },
+        {
+          "type": "header",
+          "bbox": [
+            0.104,
+            0.051,
+            0.801,
+            0.069
+          ],
+          "content": "Assessment of Active Sand Volumes at Rockaway Beach and Fire Island, N.Y., and Seven Mile Island, N.J."
+        },
+        {
+          "type": "table",
+          "bbox": [
+            0.282,
+            0.145,
+            0.697,
+            0.563
+          ],
+          "content": "<table><tbody><tr><td>Data type</td><td>Year</td><td>Publication</td></tr><tr><td colspan=\"3\">Seven Mile Island</td></tr><tr><td>MBES</td><td>2018</td><td>Farmer and others (2019)</td></tr><tr><td>MBES</td><td>2021</td><td>Stalk and others (2022a)</td></tr><tr><td>Seismic chirp</td><td>2022</td><td>Forde and others (2023)</td></tr><tr><td>SBES chirp<sup>1</sup></td><td>2022</td><td>Lyons and others (2023)</td></tr><tr><td>MBES</td><td>2023</td><td>Stalk and others (2024)</td></tr><tr><td>Interpretive</td><td>2024</td><td>Wei and others (2025)</td></tr><tr><td colspan=\"3\">Rockaway Beach peninsula</td></tr><tr><td>MBES</td><td>2019</td><td>Stalk and others (2020)</td></tr><tr><td>Seismic chirp</td><td>2019</td><td>Forde and others (2021)</td></tr><tr><td>SBES</td><td>2019</td><td>Stalk and others (2020)</td></tr><tr><td>MBES</td><td>2021</td><td>Stalk and others (2022b)</td></tr><tr><td>MBES</td><td>2023</td><td>Stalk and others (2024)</td></tr><tr><td>Interpretive</td><td>2021</td><td>Wei and others (2021)</td></tr><tr><td>Interpretive</td><td>2022</td><td>Wei and Miselis (2022)</td></tr><tr><td colspan=\"3\">Fire Island</td></tr><tr><td>SBES</td><td>2014</td><td>Nelson and others (2016)</td></tr><tr><td>Seismic chirp</td><td>2014</td><td>Forde and others (2024)</td></tr><tr><td>SBES</td><td>2015</td><td>Nelson and others (2017)</td></tr><tr><td>Interpretive</td><td>2017</td><td>Locker and others (2017)</td></tr><tr><td>Seismic chirp</td><td>2018</td><td>Forde and others (2019)</td></tr><tr><td>SBES</td><td>2018</td><td>Stalk and others (2018)</td></tr></tbody></table>",
+          "captions": [
+            {
+              "bbox": [
+                0.279,
+                0.087,
+                0.67,
+                0.135
+              ],
+              "content": "Table 1. Data sources used at study sites in this analysis, including multibeam echo sounder (MBES), single-beam echo sounder (SBES), seismic chirp, and interpretive products."
+            }
+          ],
+          "footnotes": [
+            {
+              "bbox": [
+                0.281,
+                0.57,
+                0.668,
+                0.598
+              ],
+              "content": "<sup>1</sup>SBES chirp refers to the SBES data collected concurrently with chirp profile data and is only used during processing of the chirp data."
+            }
+          ],
+          "image_source": "images/page_13_table_3.jpg"
+        },
+        {
+          "type": "table",
+          "bbox": [
+            0.174,
+            0.712,
+            0.804,
+            0.815
+          ],
+          "content": "| Site | DoC (m) | WIS station | Inner boundary year | Downdrift boundary year | Updrift boundary year |\n| --- | --- | --- | --- | --- | --- |\n| Seven Mile Island | -9.73 | 63148 | 2023 | 2023 | 2023 |\n| Rockaway Beach peninsula | -8.77 | 63125 | 2023 | 2019 | 2023 |\n| Fire Island (West) | -9.25 | 63119 | 2015 | 2015 | 2014 |",
+          "captions": [
+            {
+              "bbox": [
+                0.172,
+                0.631,
+                0.804,
+                0.679
+              ],
+              "content": "Table 2. Depth of closure (DoC) values and boundaries used at each study site and the U.S. Army Corps of Engineers Wave Information Study (WIS) stations used in this study (Kraus and others, 1998; Brutsché and others, 2016)."
+            },
+            {
+              "bbox": [
+                0.174,
+                0.686,
+                0.235,
+                0.701
+              ],
+              "content": "[m, meter]"
+            }
+          ],
+          "footnotes": [],
+          "image_source": "images/page_13_table_7.jpg"
+        }
+      ]
+    },
+    {
+      "page_idx": 14,
+      "blocks": [
+        {
+          "type": "header",
+          "bbox": [
+            0.831,
+            0.052,
+            0.894,
+            0.067
+          ],
+          "content": "Methods"
+        },
+        {
+          "type": "page_number",
+          "bbox": [
+            0.921,
+            0.053,
+            0.934,
+            0.065
+          ],
+          "content": "5"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.082,
+            0.088,
+            0.496,
+            0.27
+          ],
+          "content": "Rockaway Beach peninsula, the westernmost barrier spit in New York (fig. 1C), is a sediment-starved, wave-dominated barrier island at the end of the New York Bight littoral cell (Wei and others, 2021; Wei and Miselis, 2022). The peninsula is heavily populated and has been heavily modified with beach renourishment, jetties, groins, and a large jetty at Rockaway Inlet, the western terminus and littoral endpoint of the peninsula (USACE, 2016, 2019). On its eastern end, the peninsula is separated from the Long Beach barrier island by East Rockaway Inlet, which is adjacent to the peninsula’s mainland attachment point. The peninsula has an alongshore extent of 15.79 km."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.082,
+            0.27,
+            0.496,
+            0.666
+          ],
+          "content": "The northeasternmost study site is Fire Island, N.Y. (fig. 1D), a wave-dominated barrier island updrift from Rockaway Beach peninsula with longshore transport from east to west. The island is centrally located within the New York Bight littoral cell. Fire Island is lightly to moderately inhabited, with communities intermittently distributed along the length of the shoreline. Unlike the other two sites, large portions of Fire Island are uninhabited and part of the Fire Island National Seashore, including the Otis Pike High Dunes Wilderness area, which spans approximately 11 km of the island. Several beach nourishment projects have occurred within the communities, but there are few emplaced groins or jetties along the island to impede longshore transport. The study area at Fire Island does not include the littoral end of the island and does not cover the length of the entire island (\\~50 km) between Fire Island Inlet and Moriches Inlet, but instead spans 31 km of the shoreline from east of the Fire Island Lighthouse to west of the boundary of Smith Point County Park (fig. 1D). For more comprehensive information about the wave climate, geomorphic setting, and geologic framework of these islands, consult the following publications and references included therein: Wei and others (2025) (Seven Mile Island); Wei and others (2021) and Wei and Miselis (2022) (Rockaway Beach peninsula); Leatherman (1985), Schwab and others (2000, 2013, 2014), Locker and others (2017); and Ciarletta and others (2024) (Fire Island)."
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.084,
+            0.697,
+            0.184,
+            0.718
+          ],
+          "level": 2,
+          "content": "Methods"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.082,
+            0.733,
+            0.488,
+            0.917
+          ],
+          "content": "Previous studies at Seven Mile Island (Wei and others, 2025), Rockaway Beach peninsula (Wei and others, 2021; Wei and Miselis, 2022), and Fire Island (Locker and others, 2017; Schwab and others, 2013, 2014) interpreted the geologic framework and identified the distribution of sandy shoreface sediments, thereby providing the geologic context for ASV. From a hydrodynamic perspective, available sediment is defined as deposits that can be mobilized in the nearshore environment by waves and currents (Stive and deVriend, 1995); however, measuring sediment transport using in situ instruments on timescales of years to decades is difficult (Anthony and Aagaard, 2020). To account for these"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.514,
+            0.088,
+            0.928,
+            0.272
+          ],
+          "continues_prev": true,
+          "content": "shorter-term changes, this report refines the estimate of ASV beyond a geologic definition by using interannual bathymetry surveys and an estimate of DoC (Hallermeier, 1981) as the upper and offshore volume boundaries, respectively. To do this, the approach used was (1) identify interpreted geologic boundaries that represent the basal boundary of sandy shoreface sediments; (2) subtract the base surface from time-varying seafloor surfaces derived from repeat seafloor high-resolution MBES or SBES surveys; (3) identify the DoC, for each seafloor survey; and (4) calculate the volume of sediment between the base geologic boundary, the seafloor, and the DoC for each time period at each study site."
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.515,
+            0.292,
+            0.801,
+            0.311
+          ],
+          "level": 2,
+          "content": "Interpreted Geologic Boundaries"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.514,
+            0.323,
+            0.933,
+            0.55
+          ],
+          "content": "Depending on the distinct geology at each of the sites, the lower geologic boundary of shoreface sediment availability as interpreted in previous publications represents different features (fig. 2). At Seven Mile Island, the H-P boundary was identified below several other geologic boundaries (Wei and others, 2025) (fig. 3). The H-P boundary can be both the lower boundary of sandy sediment availability and the base of the ASV package when no spatially consistent geologic boundaries can be identified above it, as is the case with the boundary at the Rockaway Beach peninsula shown in figure 4 (Wei and Miselis, 2022). Fire Island, similar to Seven Mile Island, includes other geologic boundaries identified above the H-P boundary (Locker and others, 2017) and represent both the lower boundary of sediment availability and the ASV (fig. 5)."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.514,
+            0.55,
+            0.933,
+            0.916
+          ],
+          "content": "At Seven Mile Island, the lower ASV boundary (fig. 3) coincides with the base of unit C, which is the uppermost Holocene unit composed predominantly of sand (Wei and others, 2025). At Rockaway Beach peninsula, the basal boundary used in this study (fig. 4) corresponds to the interpreted H-P boundary (Wei and others, 2021; Wei and Miselis, 2022). At Fire Island, the basal boundary used for the ASV (fig. 5) calculations is an interpreted composite boundary (R0 and R2) that separates reworked shoreface sediments from undisturbed sediments (Locker and others, 2017). The Rockaway Beach peninsula and Seven Mile Island boundaries interpreted from chirp profile data were exported as x,y,z data points from the seismic software Kingdom version 2021 (S&P Global, 2021), and the composite boundary at Fire Island x,y,z data points were exported from Chesapeake Technology’s SonarWiz version 10.7.4 software (Chesapeake Technologies, 2024). Each dataset was transformed from the acquisition datum to the North American Datum of 1983 (NAD 83) horizontal datum and North American Vertical Datum of 1988 (NAVD 88) GEIOD 12A (Fire Island) or 12B (Seven Mile Island and Rockaway Beach peninsula) using the National Oceanic and Atmospheric Administration’s (NOAA’s) VDatum software version 4.4.2 software (National Oceanic and Atmospheric Administration, 2025). In Global Mapper"
+        }
+      ]
+    },
+    {
+      "page_idx": 15,
+      "blocks": [
+        {
+          "type": "page_number",
+          "bbox": [
+            0.065,
+            0.053,
+            0.079,
+            0.065
+          ],
+          "content": "6"
+        },
+        {
+          "type": "header",
+          "bbox": [
+            0.104,
+            0.051,
+            0.802,
+            0.069
+          ],
+          "content": "Assessment of Active Sand Volumes at Rockaway Beach and Fire Island, N.Y., and Seven Mile Island, N.J."
+        },
+        {
+          "type": "chart",
+          "bbox": [
+            0.085,
+            0.087,
+            0.849,
+            0.285
+          ],
+          "content": "",
+          "captions": [
+            {
+              "bbox": [
+                0.315,
+                0.284,
+                0.654,
+                0.3
+              ],
+              "content": "Distance from shoreline (2017 MHW baseline), in meters"
+            }
+          ],
+          "footnotes": [],
+          "image_source": "images/page_15_chart_2.jpg"
+        },
+        {
+          "type": "chart",
+          "bbox": [
+            0.085,
+            0.303,
+            0.851,
+            0.507
+          ],
+          "content": "",
+          "captions": [
+            {
+              "bbox": [
+                0.315,
+                0.498,
+                0.653,
+                0.514
+              ],
+              "content": "Distance from shoreline (2017 MHW baseline), in meters"
+            }
+          ],
+          "footnotes": [],
+          "image_source": "images/page_15_chart_4.jpg"
+        },
+        {
+          "type": "chart",
+          "bbox": [
+            0.095,
+            0.522,
+            0.884,
+            0.876
+          ],
+          "content": "",
+          "captions": [
+            {
+              "bbox": [
+                0.069,
+                0.891,
+                0.904,
+                0.953
+              ],
+              "content": "Figure 3. Seven Mile Island A, uninterpreted seismic chirp profile; B, interpreted profile with base of active sand boundary and depth of closure (DoC) locations shown; and C, base of active sand surface clipped to survey extent and seaward to the DoC. Dataset credit for 2022 original interpreted surface is Wei and others (2025). MHW, mean high water; NAVD 88, North American Vertical Datum of 1988."
+            }
+          ],
+          "footnotes": [],
+          "image_source": "images/page_15_chart_6.jpg"
+        }
+      ]
+    },
+    {
+      "page_idx": 16,
+      "blocks": [
+        {
+          "type": "header",
+          "bbox": [
+            0.831,
+            0.052,
+            0.895,
+            0.067
+          ],
+          "content": "Methods"
+        },
+        {
+          "type": "page_number",
+          "bbox": [
+            0.92,
+            0.052,
+            0.935,
+            0.066
+          ],
+          "content": "7"
+        },
+        {
+          "type": "chart",
+          "bbox": [
+            0.121,
+            0.086,
+            0.881,
+            0.299
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_16_chart_2.jpg"
+        },
+        {
+          "type": "chart",
+          "bbox": [
+            0.121,
+            0.306,
+            0.881,
+            0.517
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_16_chart_3.jpg"
+        },
+        {
+          "type": "chart",
+          "bbox": [
+            0.134,
+            0.523,
+            0.898,
+            0.866
+          ],
+          "content": "",
+          "captions": [
+            {
+              "bbox": [
+                0.088,
+                0.886,
+                0.924,
+                0.95
+              ],
+              "content": "Figure 4. Rockaway Beach peninsula A, uninterpreted seismic chirp profile; B, interpreted profile with base of active sand boundary and depth of closure (DoC) locations labeled; and C, base of active sand surface clipped to survey extent and seaward to the DoC. Dataset credit for 2019 original interpreted surface (Wei and others, 2021; Wei and Miselis, 2022). MHW, mean high water; NAVD 88, North American Vertical Datum of 1988."
+            }
+          ],
+          "footnotes": [],
+          "image_source": "images/page_16_chart_4.jpg"
+        }
+      ]
+    },
+    {
+      "page_idx": 17,
+      "blocks": [
+        {
+          "type": "page_number",
+          "bbox": [
+            0.065,
+            0.053,
+            0.078,
+            0.065
+          ],
+          "content": "8"
+        },
+        {
+          "type": "header",
+          "bbox": [
+            0.104,
+            0.051,
+            0.802,
+            0.069
+          ],
+          "content": "Assessment of Active Sand Volumes at Rockaway Beach and Fire Island, N.Y., and Seven Mile Island, N.J."
+        },
+        {
+          "type": "chart",
+          "bbox": [
+            0.079,
+            0.085,
+            0.898,
+            0.303
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_17_chart_2.jpg"
+        },
+        {
+          "type": "chart",
+          "bbox": [
+            0.079,
+            0.312,
+            0.898,
+            0.525
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_17_chart_3.jpg"
+        },
+        {
+          "type": "chart",
+          "bbox": [
+            0.116,
+            0.532,
+            0.881,
+            0.876
+          ],
+          "content": "",
+          "captions": [
+            {
+              "bbox": [
+                0.062,
+                0.904,
+                0.906,
+                0.952
+              ],
+              "content": "Figure 5. Fire Island A, uninterpreted seismic chirp profile; B, interpreted profile with base of active sand boundary and depth of closure (DoC) locations shown; and C, base of active sand surface clipped to survey extent and seaward to the DoC. Dataset credit for 2014 original interpreted surface is Locker and others (2017). MHW, mean high water; NAVD 88, North American Vertical Datum of 1988"
+            }
+          ],
+          "footnotes": [],
+          "image_source": "images/page_17_chart_4.jpg"
+        }
+      ]
+    },
+    {
+      "page_idx": 18,
+      "blocks": [
+        {
+          "type": "header",
+          "bbox": [
+            0.831,
+            0.052,
+            0.894,
+            0.067
+          ],
+          "content": "Methods"
+        },
+        {
+          "type": "page_number",
+          "bbox": [
+            0.921,
+            0.053,
+            0.934,
+            0.065
+          ],
+          "content": "9"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.082,
+            0.087,
+            0.499,
+            0.165
+          ],
+          "content": "(GM) version 25.0 software (Blue Marble Geographics, 2024), each geologic basal boundary x,y,z dataset was gridded at a 50-m cell size following the same methodology used to create bathymetry digital elevation models (DEMs), discussed in the next section."
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.084,
+            0.186,
+            0.188,
+            0.205
+          ],
+          "level": 2,
+          "content": "Bathymetry"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.082,
+            0.217,
+            0.501,
+            0.429
+          ],
+          "content": "Between 2014 and 2023, the shoreface elevations at each of the three study sites were surveyed three times. At Seven Mile Island, MBES bathymetry data were collected in 2018, 2021, and 2023. The 2018 MBES coverage at Seven Mile Island is incomplete in the southernmost part of the survey area closest to shore because of acquisition/weather difficulties encountered during the survey. At Rockaway Beach peninsula, MBES bathymetry were collected in 2019, 2021, and 2023. In 2019, SBES data were collected simultaneously with MBES and used to fill in shallower areas. At Fire Island, only SBES bathymetry data were collected in 2014, 2015, and 2018. The timing of each survey, data acquisition and processing details, and resulting geomorphologic interpretations can be found in the data releases, reports, and manuscripts cited in table 1."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.082,
+            0.43,
+            0.5,
+            0.626
+          ],
+          "content": "Bathymetry x,y,z data were gridded to create DEMs in GM v.25.0 using the Create Elevation Grid tool with the Triangular Irregular Network algorithm at a 1-m cell size (MBES) and 50-m cell size (SBES) and a grid “no data” buffer distance set at 2 m for MBES data and at “full loose” 1 km for SBES data (figs. 6–8). Upon saving as a georeferenced tagged image file format (GeoTIFF) file from GM, all DEMs were aligned to either a 1- or 50-m blank “snap” raster using the “layer bounds” option to maintain consistency in cell center locations between surveys. Standard deviation raster maps of the three surveys at each site were created in Esri ArcGIS Pro v.3.2.1 using the StdDev tool to show the spatial and temporal variability in seafloor elevations (fig. 9)."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.082,
+            0.626,
+            0.496,
+            0.9
+          ],
+          "content": "The USGS collected SBES data concurrently with chirp subbottom profile data at Seven Mile Island and Rockaway Beach peninsula. However, because of issues with SBES collection at the Fire Island study site during the 2014 seismic survey, bathymetry data were not collected concurrently at that location. Because the USACE and USGS seismic surveys occurred over two legs in June and July (Forde and others, 2024), higher resolution USGS SBES data only overlapped with the first leg of the chirp survey. During this time, significant migration of nearshore bars occurred that would have affected chirp stratigraphy when the profiles were adjusted to the seafloor. As a result, the chirp profile data were not adjusted to the USGS SBES bathymetry, and instead, the chirp profile data were adjusted to a DEM created from tide-corrected, digitized chirp profile seafloor x,y,z data (Locker and others, 2017). The 2014 SBES data were used in volume calculations for consistency when using the SBES from the other two surveys."
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.515,
+            0.088,
+            0.875,
+            0.107
+          ],
+          "level": 2,
+          "content": "Defining the Active Sand Volume Polygon"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.514,
+            0.119,
+            0.934,
+            0.425
+          ],
+          "content": "As stated earlier, the DoC is the shoreface depth beyond which sediment transport is minimal (Hallermeier, 1978, 1981; Brutsché and others, 2016). The DoC is dependent upon several variables including sediment grain size and wave parameters such as wave height and period (Hallermeier, 1978; Brutsché and others, 2016). This study used the DoC values published by Brutsché and others (2016) based on Hallermeier (1978, 1981) with the entire record of USACE Wave Information Study wave hindcast data available (Kraus and others, 1998) (table 2). To determine the seaward extent of sediment mobility, the elevation contour corresponding to each study site’s DoC was extracted from each survey’s bathymetry DEM using ArcGIS Pro v. 3.2.1. The DoC contour was used as the offshore boundary of the ASV polygon whereas the smallest bathymetry survey extent constrains the inshore, updrift and downdrift polygon boundaries (table 2; figs. 2–8). At Rockaway Beach peninsula, the DoC contour, and therefore the ASV polygon, included parts of the large shoal across the deep channel in the southwest corner of the survey area (figs. 4 and 7)."
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.515,
+            0.444,
+            0.838,
+            0.463
+          ],
+          "level": 2,
+          "content": "Volume Calculations and Uncertainty"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.514,
+            0.475,
+            0.932,
+            0.611
+          ],
+          "content": "ASVs at each of the three study sites were computed within GM v.25.0 using the Measure Volume Between Two Surfaces tool. The surface of the base of the active sand boundary was compared with each of the three bathymetric DEM surfaces at each site, totaling nine volume calculations. The tool ingests the two surfaces, clips them to the appropriate ASV polygon, and calculates volume, in cubic meters, as well as the spatial area, in square meters, within which the volume change occurred."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.514,
+            0.612,
+            0.935,
+            0.931
+          ],
+          "content": "To determine the extent to which measurement uncertainties contributed to volume changes, acquisition $(U_{acq})$ and surface $(U_{surface})$ uncertainties were quantified. Acquisition uncertainties include inherent instrument errors and Global Positioning System (GPS) excursions, and these errors are reported in each of the bathymetry survey publications listed in table 1. To determine uncertainties associated with gridding $(U_{surface})$ we use a method modified from Danielson and others (2016) in which we withhold a percentage of the point data used in the gridded surface to determine the surface uncertainty. $U_{surface}$ was calculated by using the Esri ArcGIS Pro Subset Features tool, which randomly removes a percentage of the data points $(P_{i}$ in equation 1) from each bathymetric x,y,z or chirp boundary x,y,z dataset and creates a shapefile (.shp). A subset value of 10 percent was selected. A separate shapefile was created with the remaining 90 percent of the points and was imported into GM for gridding following the same methodology and parameters in GM as described in the bathymetry section for creating surfaces. The surface was then imported back into Esri ArcGIS Pro where the Extract Values to Points tool was used to extract points from the"
+        }
+      ]
+    },
+    {
+      "page_idx": 19,
+      "blocks": [
+        {
+          "type": "page_number",
+          "bbox": [
+            0.066,
+            0.053,
+            0.086,
+            0.066
+          ],
+          "content": "10"
+        },
+        {
+          "type": "header",
+          "bbox": [
+            0.111,
+            0.051,
+            0.809,
+            0.069
+          ],
+          "content": "Assessment of Active Sand Volumes at Rockaway Beach and Fire Island, N.Y., and Seven Mile Island, N.J."
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.115,
+            0.086,
+            0.861,
+            0.32
+          ],
+          "content": "",
+          "captions": [
+            {
+              "bbox": [
+                0.146,
+                0.552,
+                0.161,
+                0.564
+              ],
+              "content": "C"
+            }
+          ],
+          "footnotes": [],
+          "image_source": "images/page_19_image_3.jpg"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.115,
+            0.335,
+            0.862,
+            0.547
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_19_image_4.jpg"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.114,
+            0.56,
+            0.864,
+            0.871
+          ],
+          "content": "",
+          "captions": [
+            {
+              "bbox": [
+                0.069,
+                0.883,
+                0.882,
+                0.961
+              ],
+              "content": "Figure 6. Seven Mile Island bathymetry digital elevation model (DEM) surfaces of data collected in A, 2018; B, 2021; and C, 2023 with the active sand volume (ASV) polygon bound by survey extents and seaward by the depth of closure. The elevation color ramp is the same for all three study sites (figs. 6–8) to show consistent and comparable depths. Dataset credits for 2018, 2021, and 2023 bathymetry are Farmer and others (2019) and Stalk and others (2022a, 2024), respectively. NAVD 88, North American Vertical Datum of 1988."
+            }
+          ],
+          "footnotes": [],
+          "image_source": "images/page_19_image_5.jpg"
+        }
+      ]
+    },
+    {
+      "page_idx": 20,
+      "blocks": [
+        {
+          "type": "header",
+          "bbox": [
+            0.824,
+            0.052,
+            0.888,
+            0.067
+          ],
+          "content": "Methods"
+        },
+        {
+          "type": "page_number",
+          "bbox": [
+            0.914,
+            0.052,
+            0.934,
+            0.066
+          ],
+          "content": "11"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.131,
+            0.085,
+            0.884,
+            0.321
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_20_image_2.jpg"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.131,
+            0.332,
+            0.885,
+            0.55
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_20_image_3.jpg"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.132,
+            0.557,
+            0.885,
+            0.872
+          ],
+          "content": "",
+          "captions": [
+            {
+              "bbox": [
+                0.088,
+                0.883,
+                0.921,
+                0.946
+              ],
+              "content": "Figure 7. Rockaway Beach peninsula bathymetry digital elevation model (DEM) surfaces of data collected in A, 2019; B, 2021; and C, 2023 with the active sand volume (ASV) polygon bound by survey extents and seaward by the depth of closure. The elevation color ramp is the same for all three study sites (figs. 6–8) to show consistent and comparable depths. Dataset credits for 2019, 2021, and 2023 bathymetry are Stalk and others (2020, 2022b, 2024), respectively. NAVD 88, North American Vertical Datum of 1988."
+            }
+          ],
+          "footnotes": [],
+          "image_source": "images/page_20_image_4.jpg"
+        }
+      ]
+    },
+    {
+      "page_idx": 21,
+      "blocks": [
+        {
+          "type": "page_number",
+          "bbox": [
+            0.066,
+            0.053,
+            0.086,
+            0.066
+          ],
+          "content": "12"
+        },
+        {
+          "type": "header",
+          "bbox": [
+            0.111,
+            0.051,
+            0.809,
+            0.069
+          ],
+          "content": "Assessment of Active Sand Volumes at Rockaway Beach and Fire Island, N.Y., and Seven Mile Island, N.J."
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.117,
+            0.085,
+            0.859,
+            0.319
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_21_image_2.jpg"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.116,
+            0.332,
+            0.86,
+            0.541
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_21_image_3.jpg"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.117,
+            0.555,
+            0.861,
+            0.865
+          ],
+          "content": "",
+          "captions": [
+            {
+              "bbox": [
+                0.069,
+                0.878,
+                0.867,
+                0.956
+              ],
+              "content": "Figure 8. Fire Island bathymetry digital elevation model (DEM) surfaces of data collected in A, 2014; B, 2015; and C, 2018 with the active sand volume (ASV) polygon bound by survey extents and seaward by the depth of closure. The elevation color ramp is the same for all three study sites (figs. 6–8) to show consistent and comparable depths. Dataset credits for 2018, 2021, and 2023 bathymetry are Nelson and others (2016, 2017) and Stalk and others (2018), respectively. NAVD 88, North American Vertical Datum of 1988."
+            }
+          ],
+          "footnotes": [],
+          "image_source": "images/page_21_image_4.jpg"
+        }
+      ]
+    },
+    {
+      "page_idx": 22,
+      "blocks": [
+        {
+          "type": "image",
+          "bbox": [
+            0.129,
+            0.095,
+            0.891,
+            0.89
+          ],
+          "content": "",
+          "captions": [
+            {
+              "bbox": [
+                0.124,
+                0.901,
+                0.882,
+                0.934
+              ],
+              "content": "Figure 9. Standard deviation maps of the three bathymetry surveys showing temporal and spatial variability in sediment distribution at the A, Seven Mile Island; B, Rockaway Beach peninsula; and C, Fire Island study sites."
+            }
+          ],
+          "footnotes": [],
+          "image_source": "images/page_22_image_0.jpg"
+        },
+        {
+          "type": "header",
+          "bbox": [
+            0.824,
+            0.052,
+            0.888,
+            0.067
+          ],
+          "content": "Methods"
+        },
+        {
+          "type": "page_number",
+          "bbox": [
+            0.914,
+            0.052,
+            0.935,
+            0.066
+          ],
+          "content": "13"
+        }
+      ]
+    },
+    {
+      "page_idx": 23,
+      "blocks": [
+        {
+          "type": "page_number",
+          "bbox": [
+            0.066,
+            0.053,
+            0.085,
+            0.066
+          ],
+          "content": "14"
+        },
+        {
+          "type": "header",
+          "bbox": [
+            0.111,
+            0.051,
+            0.809,
+            0.068
+          ],
+          "content": "Assessment of Active Sand Volumes at Rockaway Beach and Fire Island, N.Y., and Seven Mile Island, N.J."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.063,
+            0.087,
+            0.463,
+            0.15
+          ],
+          "content": "locations at which the random points had been removed $(O_{i}$ in equation 1). These points were used to calculate the Root Mean Square Error (RMSE) $(U_{surface})$ using the following equation:"
+        },
+        {
+          "type": "equation",
+          "bbox": [
+            0.14,
+            0.165,
+            0.482,
+            0.197
+          ],
+          "content": "U _ {s u r f a c e} = R M S E = \\sqrt {\\left(\\frac {\\sum_ {n} ^ {i = 1} (P _ {i} - O _ {i}) ^ {2}}{n}\\right)},\\tag{1}",
+          "image_source": "images/page_23_equation_3.jpg"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.064,
+            0.211,
+            0.112,
+            0.226
+          ],
+          "content": "where"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.128,
+            0.225,
+            0.464,
+            0.258
+          ],
+          "content": "$P_{i}$ are the predicted or known values of subset data points,"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.126,
+            0.269,
+            0.475,
+            0.286
+          ],
+          "content": "$O_{i}$ are the points extracted from the surface, and"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.132,
+            0.297,
+            0.413,
+            0.313
+          ],
+          "content": "n is the total number of subset points."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.063,
+            0.324,
+            0.477,
+            0.417
+          ],
+          "content": "For a given surface (for example, bathymetry DEM or geologic surface), survey uncertainty $(SU_{surface})$ was calculated by using equations modified from Maloney and others (2018), where the total uncertainty of the acquisition $(U_{acq})$ and surface errors $(U_{surface})$ was found by using the following equation:"
+        },
+        {
+          "type": "equation",
+          "bbox": [
+            0.604,
+            0.087,
+            0.913,
+            0.108
+          ],
+          "content": "S U _ {s u r f a c e} = \\sqrt {\\sum \\left(U _ {a c q} ^ {2} + U _ {s u r f a c e} ^ {2}\\right)} ,\\tag{2}",
+          "image_source": "images/page_23_equation_9.jpg"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.494,
+            0.121,
+            0.914,
+            0.153
+          ],
+          "content": "and the normalized survey uncertainty $(NSU_{surface})$ as a fraction of the depth range that is accounted for by uncertainty:"
+        },
+        {
+          "type": "equation",
+          "bbox": [
+            0.626,
+            0.167,
+            0.913,
+            0.204
+          ],
+          "content": "N S U _ {s u r f a c e} = \\frac {S U _ {s u r f a c e}}{\\left(Z _ {m a x} - Z _ {m i n}\\right)},\\tag{3}",
+          "image_source": "images/page_23_equation_11.jpg"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.495,
+            0.217,
+            0.543,
+            0.232
+          ],
+          "content": "where"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.545,
+            0.232,
+            0.861,
+            0.25
+          ],
+          "content": "$Z_{max}$ is the maximum value of the data, and"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.548,
+            0.26,
+            0.83,
+            0.278
+          ],
+          "content": "$Z_{min}$  is the minimum value of the data."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.495,
+            0.288,
+            0.903,
+            0.319
+          ],
+          "content": "The variable values and results of calculations shown in equations 1–3 are provided in table 3."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.494,
+            0.319,
+            0.913,
+            0.365
+          ],
+          "content": "Additionally, we calculate the uncertainty associated with our volume calculations (when two surfaces are differenced) as the square root of the sum of squares of those two surfaces:"
+        },
+        {
+          "type": "equation",
+          "bbox": [
+            0.565,
+            0.38,
+            0.913,
+            0.401
+          ],
+          "content": "N S U _ {v o l u m e} = \\sqrt {\\sum \\left(N S U _ {s u r f a c e 1} ^ {2} + N S U _ {s u r f a c e 2} ^ {2}\\right)}.\\tag{4}",
+          "image_source": "images/page_23_equation_17.jpg"
+        },
+        {
+          "type": "table",
+          "bbox": [
+            0.066,
+            0.512,
+            0.912,
+            0.905
+          ],
+          "content": "<table><tr><td>Site survey type</td><td>Acquisition error ( $U_{acq}$ ) (m)</td><td>Surface error ( $U_{surface}$ ) (m)</td><td>Elevation maximum ( $Z_{max}$ ) (m)</td><td>Elevation minimum ( $Z_{min}$ ) (m)</td><td>Survey uncertainty ( $SU_{surface}$ ) (m)</td><td>Normalized survey uncertainty ( $NSU_{surface}$ )</td></tr><tr><td colspan=\"7\">Seven Mile Island</td></tr><tr><td>2018 MBES</td><td>0.09</td><td>0.01</td><td>-3.26</td><td>-14.18</td><td>0.09</td><td>0.01</td></tr><tr><td>2021 MBES</td><td>0.07</td><td>0.00</td><td>-2.49</td><td>-14.34</td><td>0.07</td><td>0.01</td></tr><tr><td>2023 MBES</td><td>0.05</td><td>0.01</td><td>-1.50</td><td>-14.16</td><td>0.06</td><td>0.00</td></tr><tr><td> $2022 SBES chirp^1$ </td><td>0.05</td><td>0.02</td><td>-0.05</td><td>-14.40</td><td>0.06</td><td>0.00</td></tr><tr><td>Base of unit C surface</td><td>0.11</td><td>0.21</td><td>-5.45</td><td>-17.24</td><td>0.23</td><td>0.02</td></tr><tr><td colspan=\"7\">Rockaway Beach peninsula</td></tr><tr><td> $2019 MBES/SBES^2$ </td><td>0.10</td><td>0.03</td><td>0.07</td><td>-16.26</td><td>0.11</td><td>0.01</td></tr><tr><td>2019 MBES</td><td>0.07</td><td>0.00</td><td>-1.27</td><td>-16.26</td><td>0.07</td><td>0.00</td></tr><tr><td>2021 MBES</td><td>0.12</td><td>0.01</td><td>-2.13</td><td>-16.25</td><td>0.12</td><td>0.01</td></tr><tr><td>2023 MBES</td><td>0.06</td><td>0.01</td><td>-1.61</td><td>-15.58</td><td>0.06</td><td>0.00</td></tr><tr><td> $2019 SBES chirp^1$ </td><td>0.08</td><td>0.04</td><td>0.07</td><td>-15.06</td><td>0.09</td><td>0.01</td></tr><tr><td>Holocene/Pleistocene surface</td><td>0.16</td><td>0.10</td><td>-2.72</td><td>-16.58</td><td>0.19</td><td>0.01</td></tr><tr><td colspan=\"7\">Fire Island</td></tr><tr><td>2014</td><td>0.12</td><td>0.14</td><td>-0.35</td><td>-18.83</td><td>0.19</td><td>0.01</td></tr><tr><td>2015</td><td>0.18</td><td>0.09</td><td>-0.31</td><td>-18.83</td><td>0.19</td><td>0.01</td></tr><tr><td>2018</td><td>0.15</td><td>0.19</td><td>-0.08</td><td>-19.39</td><td>0.24</td><td>0.01</td></tr><tr><td>R2R0 surface</td><td>0.24</td><td>0.14</td><td>-2.81</td><td>-20.29</td><td>0.28</td><td>0.02</td></tr></table>",
+          "captions": [
+            {
+              "bbox": [
+                0.063,
+                0.462,
+                0.764,
+                0.479
+              ],
+              "content": "Table 3. Error variables, survey uncertainties, and normalized survey and uncertainties for individual surfaces."
+            },
+            {
+              "bbox": [
+                0.064,
+                0.486,
+                0.895,
+                0.501
+              ],
+              "content": "[Elevations are are in meters (m) relative to the North American Vertical Datum of 1988. MBES, multibeam echo sounder; SBES, single-beam echo sounder]"
+            }
+          ],
+          "footnotes": [
+            {
+              "bbox": [
+                0.076,
+                0.911,
+                0.539,
+                0.926
+              ],
+              "content": "<sup>1</sup>SBES chirp refers to the SBES data collected concurrently with the chirp profile data."
+            },
+            {
+              "bbox": [
+                0.076,
+                0.928,
+                0.642,
+                0.945
+              ],
+              "content": "<sup>2</sup>Gridded surface uses MBES and only the nearshore SBES data to fill gaps in the MBES survey coverage."
+            }
+          ],
+          "image_source": "images/page_23_table_20.jpg"
+        }
+      ]
+    },
+    {
+      "page_idx": 24,
+      "blocks": [
+        {
+          "type": "header",
+          "bbox": [
+            0.832,
+            0.052,
+            0.888,
+            0.067
+          ],
+          "content": "Results"
+        },
+        {
+          "type": "page_number",
+          "bbox": [
+            0.914,
+            0.052,
+            0.935,
+            0.066
+          ],
+          "content": "15"
+        },
+        {
+          "type": "table",
+          "bbox": [
+            0.192,
+            0.138,
+            0.825,
+            0.556
+          ],
+          "content": "<table><tbody><tr><td rowspan=\"2\">Site survey pair</td><td colspan=\"2\">Volumetric uncertainty</td></tr><tr><td>(NSU<sub>volume</sub>)</td><td>(%)</td></tr><tr><td colspan=\"3\">Seven Mile Island</td></tr><tr><td>2018 - 2021 MBES</td><td>0.01</td><td>1.04</td></tr><tr><td>2021 - 2023 MBES</td><td>0.01</td><td>0.74</td></tr><tr><td>2018 - 2023 MBES</td><td>0.01</td><td>0.96</td></tr><tr><td>2018 - Base of unit C</td><td>0.02</td><td>2.15</td></tr><tr><td>2021 - Base of unit C</td><td>0.02</td><td>2.06</td></tr><tr><td>2023 - Base of unit C</td><td>0.02</td><td>2.02</td></tr><tr><td colspan=\"3\">Rockaway Beach peninsula</td></tr><tr><td>2019 MBES/SBES - 2021</td><td>0.01</td><td>1.05</td></tr><tr><td>2021 - 2023 MBES</td><td>0.01</td><td>0.91</td></tr><tr><td>2019 MBES/SBES - 2023</td><td>0.01</td><td>0.78</td></tr><tr><td>2019 MBES/SBES - Holocene/Pleistocene surface</td><td>0.02</td><td>1.53</td></tr><tr><td>2021 - Holocene/Pleistocene surface</td><td>0.02</td><td>1.60</td></tr><tr><td>2023 - Holocene/Pleistocene surface</td><td>0.01</td><td>1.44</td></tr><tr><td colspan=\"3\">Fire Island</td></tr><tr><td>2014 - 2015 SBES</td><td>0.02</td><td>1.50</td></tr><tr><td>2015 - 2018 SBES</td><td>0.02</td><td>1.66</td></tr><tr><td>2014 - 2018 SBES</td><td>0.02</td><td>1.60</td></tr><tr><td>2014 - R2R0 surface</td><td>0.02</td><td>1.90</td></tr><tr><td>2015 - R2R0 surface</td><td>0.02</td><td>1.95</td></tr><tr><td>2018 - R2R0 surface</td><td>0.02</td><td>2.03</td></tr></tbody></table>",
+          "captions": [
+            {
+              "bbox": [
+                0.191,
+                0.087,
+                0.619,
+                0.104
+              ],
+              "content": "Table 4. Volumetric uncertainties of bathymetry and surface pairs."
+            },
+            {
+              "bbox": [
+                0.191,
+                0.111,
+                0.822,
+                0.127
+              ],
+              "content": "[NSU, normalized surface uncertainty; MBES, multibeam echo sounder; SBES, single-beam echo sounder, %, percent]"
+            }
+          ],
+          "footnotes": [],
+          "image_source": "images/page_24_table_4.jpg"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.082,
+            0.598,
+            0.472,
+            0.659
+          ],
+          "content": "The $NSU_{volume}$ value is the volumetric uncertainty that, when multiplied by 100, provides the percentage of the calculated volume that can be attributed to uncertainty (table 4)."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.082,
+            0.659,
+            0.502,
+            0.706
+          ],
+          "content": "For each surface pair at each site, the portion of total active sand volume (TASV) accounted for by uncertainty is shown in table 5 and is calculated as volume uncertainty (VU):"
+        },
+        {
+          "type": "equation",
+          "bbox": [
+            0.218,
+            0.718,
+            0.501,
+            0.737
+          ],
+          "content": "V U = N S U _ {v o l u m e} + T A S V.\\tag{5}",
+          "image_source": "images/page_24_equation_7.jpg"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.082,
+            0.749,
+            0.5,
+            0.812
+          ],
+          "content": "Finally, to determine if measured volume changes exceed VU, the absolute value of the TASV change between surveys was divided by the average volume uncertainty of the surveys being compared (table 5):"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.142,
+            0.817,
+            0.432,
+            0.834
+          ],
+          "content": "Volume Change Uncertainty Exceedance ="
+        },
+        {
+          "type": "equation",
+          "bbox": [
+            0.22,
+            0.835,
+            0.501,
+            0.891
+          ],
+          "content": "\\frac {\\left| T A S V _ {y e a r 1} - T A S V _ {y e a r 2} \\right|}{\\frac {\\left(V U _ {y e a r 1} + V U _ {y e a r 2}\\right)}{2}}.\\tag{6}",
+          "image_source": "images/page_24_equation_10.jpg"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.515,
+            0.597,
+            0.601,
+            0.62
+          ],
+          "level": 2,
+          "content": "Results"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.514,
+            0.634,
+            0.933,
+            0.786
+          ],
+          "content": "Seafloor elevations and associated DoC contours fluctuate spatially over time. While these variables and boundaries are constantly changing because of nearshore processes, the geologic interpreted base boundaries at each site are assumed to remain at a constant depth over years to decades, and this is supported by our finding that seafloor variability (fig. 9) does not exceed sediment thicknesses (figs. 3–5). Using a lower boundary from interpreted stratigraphy instead of extending the DoC depth boundary landward ensures that the ASVs account for geologic processes (Miselis and McNinch, 2006)."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.514,
+            0.786,
+            0.924,
+            0.924
+          ],
+          "content": "The volume change uncertainty exceedance (VCUE) indicates how effectively the methods capture true volume changes rather than noise associated with acquisition and gridding errors (table 5). For example, if the average volume uncertainty between years is less than measured volume change over that same time period (VCUE > 1), then volume changes can be resolved. On the other hand, if the average volume uncertainty between years is greater than measured volume change (VCUE < 1), then volume changes cannot be"
+        }
+      ]
+    },
+    {
+      "page_idx": 25,
+      "blocks": [
+        {
+          "type": "page_number",
+          "bbox": [
+            0.066,
+            0.053,
+            0.086,
+            0.066
+          ],
+          "content": "16"
+        },
+        {
+          "type": "header",
+          "bbox": [
+            0.111,
+            0.051,
+            0.809,
+            0.069
+          ],
+          "content": "Assessment of Active Sand Volumes at Rockaway Beach and Fire Island, N.Y., and Seven Mile Island, N.J."
+        },
+        {
+          "type": "table",
+          "bbox": [
+            0.066,
+            0.138,
+            0.916,
+            0.513
+          ],
+          "content": "<table><tr><td>Year</td><td>Total active sand volume (TASV) (m3)</td><td>Change area (m2)</td><td>Normalized volume (m3/m2)</td><td>Volumetric uncertainty (NSUvolume) (%)</td><td>Volume uncertainty (VU) (m3)</td><td>Volume change uncertainty exceedance</td></tr><tr><td colspan=\"7\">Seven Mile Island</td></tr><tr><td>2018</td><td>36,123,467</td><td>11,317,000</td><td>3.19</td><td>2.15</td><td>776,655</td><td>NA</td></tr><tr><td>2021</td><td>34,207,816</td><td>11,084,000</td><td>3.09</td><td>2.06</td><td>704,681</td><td>2.6</td></tr><tr><td>2023</td><td>35,322,956</td><td>11,209,000</td><td>3.15</td><td>2.02</td><td>713,524</td><td>1.6</td></tr><tr><td>Average</td><td>35,218,080(± 962,122)</td><td>11,203,333</td><td>3.14</td><td>2.08</td><td>731,620</td><td>NA</td></tr><tr><td colspan=\"7\">Rockaway Beach peninsula</td></tr><tr><td>2019</td><td>40,511,732</td><td>12,935,400</td><td>3.13</td><td>1.53</td><td>619,830</td><td>NA</td></tr><tr><td>2021</td><td>42,253,210</td><td>13,128,600</td><td>3.22</td><td>1.60</td><td>676,051</td><td>2.7</td></tr><tr><td>2023</td><td>41,909,771</td><td>13,058,100</td><td>3.21</td><td>1.44</td><td>603,501</td><td>0.5</td></tr><tr><td>Average</td><td>41,558,238(± 922,425)</td><td>13,040,700</td><td>3.19</td><td>1.52</td><td>633,127</td><td>NA</td></tr><tr><td colspan=\"7\">Fire Island</td></tr><tr><td>2014</td><td>42,348,488</td><td>19,324,000</td><td>2.19</td><td>1.90</td><td>804,621</td><td>NA</td></tr><tr><td>2015</td><td>39,762,766</td><td>19,388,000</td><td>2.05</td><td>1.95</td><td>775,374</td><td>3.3</td></tr><tr><td>2018</td><td>42,003,251</td><td>19,583,000</td><td>2.14</td><td>2.03</td><td>852,666</td><td>2.8</td></tr><tr><td>Average</td><td>41,371,502(± 1,403,859)</td><td>19,431,667</td><td>2.13</td><td>1.96</td><td>810,887</td><td>NA</td></tr></table>",
+          "captions": [
+            {
+              "bbox": [
+                0.064,
+                0.087,
+                0.831,
+                0.104
+              ],
+              "content": "Table 5. Summary of active sand volumes, associated uncertainties, and volume change uncertainty exceedance values."
+            },
+            {
+              "bbox": [
+                0.064,
+                0.112,
+                0.708,
+                0.127
+              ],
+              "content": "[m<sup>3</sup>, cubic meter; m<sup>2</sup>, square meter; NSU, normalized surface uncertainty; NA, not applicable; %, percent; ±, plus-minus]"
+            }
+          ],
+          "footnotes": [],
+          "image_source": "images/page_25_table_4.jpg"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.063,
+            0.54,
+            0.481,
+            0.798
+          ],
+          "continues_prev": true,
+          "content": "resolved. The higher the VCUE value is above one, the more likely volume changes are real and not artifacts associated with data acquisition and processing. Comparisons for the time periods at each site show that volume changes can confidently be resolved with our methodologies. One exception is at Rockaway Beach peninsula between 2021 and 2023, when changes in volume were below uncertainty thresholds. The alongshore extents and, therefore, the two-dimensional spatial areas among the three sites differ. The areas of the ASV polygons that were used to calculate volume change are shown in table 5. The difference in analysis area among the sites is substantial, especially when comparing Seven Mile Island and Rockaway Beach peninsula to the portion of Fire Island examined in this study. Normalizing the total volumes by the change areas shows that both Seven Mile Island and Rockaway Beach Peninsula have approximately 1.5 times the sediment per square meter compared to Fire Island (table 5)."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.063,
+            0.798,
+            0.482,
+            0.905
+          ],
+          "content": "The standard deviation in TASV reflects both changes in seafloor bathymetry and the cross-shore shift in the DoC contours through time (fig. 9 and table 5). Standard deviation in TASV at Fire Island exceeds those of Seven Mile Island and Rockaway Beach peninsula by approximately 4.5 × 10<sup>6</sup> m<sup>3</sup>. This variability in total volume may indicate a more dynamic environment at Fire Island relative to the other two sites."
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.496,
+            0.54,
+            0.602,
+            0.563
+          ],
+          "level": 2,
+          "content": "Summary"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.494,
+            0.575,
+            0.904,
+            0.743
+          ],
+          "content": "The active sand volumes (ASVs) in this report are defined as the amount of sediment within the shoreface that may be easily mobilized over time scales of years to decades. The calculated ASVs may represent only a portion of the geologically defined shoreface sediment described in previous publications. The ASV extents were determined from previously interpreted stratigraphic boundaries, seafloor elevations, and the depth of closure at each site. By incorporating the seaward depth of closure boundary, we arrive at a metric that accounts for shoreface geology and the hydrodynamics that mobilize shoreface sediment."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.494,
+            0.743,
+            0.915,
+            0.941
+          ],
+          "content": "The volumetric uncertainty analysis as seen with exceedance values indicates that the volume changes observed at Seven Mile Island, Rockaway Beach peninsula, and Fire Island are real and not caused by acquisition, processing, or gridding errors. Although the total active sand volumes among the sites appear similar, by accounting for the differing extents of survey area, Seven Mile Island and Rockaway Beach peninsula have similar ASVs that are about 1.5 times greater than the ASV within the study extent at Fire Island. This is the first assessment of ASV for our study sites, and it is expected that this report will help to inform potential future work refining estimates of ASVs for different time scales using different boundaries."
+        }
+      ]
+    },
+    {
+      "page_idx": 26,
+      "blocks": [
+        {
+          "type": "header",
+          "bbox": [
+            0.769,
+            0.052,
+            0.887,
+            0.067
+          ],
+          "content": "References Cited"
+        },
+        {
+          "type": "page_number",
+          "bbox": [
+            0.914,
+            0.053,
+            0.934,
+            0.066
+          ],
+          "content": "17"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.084,
+            0.087,
+            0.271,
+            0.11
+          ],
+          "level": 2,
+          "content": "References Cited"
+        },
+        {
+          "type": "ref_text",
+          "bbox": [
+            0.086,
+            0.129,
+            0.491,
+            0.205
+          ],
+          "content": "Anthony, E.J., and Aagaard, T., 2020, The lower shoreface Morphodynamics and sediment connectivity with the upper shoreface and beach: Earth-Science Reviews, v. 210, article 103334, accessed March 7, 2025, at https://doi.org[10.1016/j.earscirev.2020.103334](https://doi.org/10.1016/j.earscirev.2020.103334)."
+        },
+        {
+          "type": "ref_text",
+          "bbox": [
+            0.086,
+            0.215,
+            0.482,
+            0.276
+          ],
+          "content": "Barone, D.A., 2016, Determining human dominance thresholds for barrier islands along the New Jersey coast: New Brunswick, New Jersey, Rutgers University, Ph.D. thesis, 109 p."
+        },
+        {
+          "type": "ref_text",
+          "bbox": [
+            0.086,
+            0.285,
+            0.487,
+            0.346
+          ],
+          "content": "Belknap, D.F., and Kraft, J.C., 1985, Influence of antecedent geology on stratigraphic preservation potential and evolution of Delaware’s barrier systems: Marine Geology, v. 63, nos. 1–4, p. 235–262."
+        },
+        {
+          "type": "ref_text",
+          "bbox": [
+            0.086,
+            0.356,
+            0.495,
+            0.418
+          ],
+          "content": "Blake, E.S., Kimberlain, T.B., Berg, R.J., Cangialosi, J.P., and Beven, J.L., II, 2013, Tropical cyclone report—Hurricane Sandy (AL182102) 22–29 October 2012: National Hurricane Center, 157 p."
+        },
+        {
+          "type": "ref_text",
+          "bbox": [
+            0.086,
+            0.426,
+            0.499,
+            0.489
+          ],
+          "content": "Blue Marble Geographics, 2024, Global Mapper, version 25.0: Blue Marble Geographics web page accessed February 5, 2025, at [https://www.bluemarblegeo.com/global-mapper-pro/](https://www.bluemarblegeo.com/global-mapper-pro/)."
+        },
+        {
+          "type": "ref_text",
+          "bbox": [
+            0.086,
+            0.497,
+            0.5,
+            0.575
+          ],
+          "content": "Brutsché, K.E., Rosati, J., III, Pollock, C.E., and McFall, B.C., 2016, Calculating depth of closure using WIS hindcast data: Vicksburg, Miss., U.S. Army Corps of Engineers, ERDC/ CHL CHETN–VI–45, 9 p., accessed March 25, 2024, at [https://apps.dtic.mil/sti/citations/AD1006484](https://apps.dtic.mil/sti/citations/AD1006484)."
+        },
+        {
+          "type": "ref_text",
+          "bbox": [
+            0.085,
+            0.583,
+            0.499,
+            0.675
+          ],
+          "content": "Ciarletta, D.J., Miselis, J.L., Bernier, J.C., and Forde, A.S., 2024, Implications for the resilience of modern coastal systems derived from mesoscale barrier dynamics at Fire Island, New York: Earth Surface Dynamics, v. 12, no. 2, p. 449–475. [Also available at [https://doi.org/10.5194/esurf-12-449-2024](https://doi.org/10.5194/esurf-12-449-2024).]"
+        },
+        {
+          "type": "ref_text",
+          "bbox": [
+            0.086,
+            0.684,
+            0.482,
+            0.745
+          ],
+          "content": "Chesapeake Technologies, 2024, Sonar Wiz, version 10.7.4: Chesapeake Technologies web page accessed June 5, 2024, at [https://chesapeaketech.com/products/sonarwiz-sub-bottom/](https://chesapeaketech.com/products/sonarwiz-sub-bottom/)."
+        },
+        {
+          "type": "ref_text",
+          "bbox": [
+            0.086,
+            0.755,
+            0.495,
+            0.847
+          ],
+          "content": "Danielson, J.J., Poppenga, S.K., Brock, J.C., Evans, G.A., Tyler, D.J., Gesch, D.B., Thatcher, C.A., and Barras, J.A., 2016, Topobathymetric elevation model development using a new methodology—Coastal national elevation database: Journal of Coastal Research, v. 76, p. 75–89, accessed March 7, 2025, at [https://doi.org/10.2112/SI76-008](https://doi.org/10.2112/SI76-008)."
+        },
+        {
+          "type": "ref_text",
+          "bbox": [
+            0.086,
+            0.856,
+            0.498,
+            0.918
+          ],
+          "content": "Farmer, A.S., Fredericks, J.J., Reynolds, B.J., and Miselis, J., 2019, Coastal multibeam bathymetry data collected in 2018 offshore of Seven Mile Island, New Jersey: U.S. Geological Survey data release, [https://doi.org/10.5066/P9BSJHVL](https://doi.org/10.5066/P9BSJHVL)."
+        },
+        {
+          "type": "ref_text",
+          "bbox": [
+            0.517,
+            0.088,
+            0.918,
+            0.15
+          ],
+          "content": "Forde, A.S., DeWitt, N.T., Fredericks, J.J., and Miselis, J.L., 2019, Archive of chirp subbottom profile data collected in June 2018 from Fire Island, New York: U.S. Geological Survey data release, [https://doi.org/10.5066/P9Q8TVHH](https://doi.org/10.5066/P9Q8TVHH)."
+        },
+        {
+          "type": "ref_text",
+          "bbox": [
+            0.517,
+            0.159,
+            0.922,
+            0.22
+          ],
+          "content": "Forde, A.S., DeWitt, N.T., Wei, E.A., and Miselis, J.L., 2023, Archive of chirp subbottom profile data collected in 2022 from Seven Mile Island, New Jersey: U.S. Geological Survey [data release, https://doi.org/10.5066/](https://doi.org/10.5066/P13TMXXY)P9PY4RR0."
+        },
+        {
+          "type": "ref_text",
+          "bbox": [
+            0.517,
+            0.229,
+            0.927,
+            0.29
+          ],
+          "content": "Forde, A.S., Miselis, J.L., and Buster, N.A., 2024, Archive of chirp sub-bottom profile geophysical data collected in 2014 from Fire Island, New York: U.S. Geological Survey data release, https://doi.or[g/10.5066/P13TMXXY.](https://doi.org/10.5066/P9ZO8QKJ)"
+        },
+        {
+          "type": "ref_text",
+          "bbox": [
+            0.517,
+            0.3,
+            0.922,
+            0.361
+          ],
+          "content": "Forde, A.S., Wei, E.A., DeWitt, N.T., and Miselis, J.L., 2021, Archive of chirp subbottom profile data collected in 2019 from Rockaway Peninsula, New York: U.S. Geological [Survey data release, https://doi.org/](https://doi.org/10.5066/P9YTB22D)10.5066/P9ZO8QKJ."
+        },
+        {
+          "type": "ref_text",
+          "bbox": [
+            0.518,
+            0.37,
+            0.928,
+            0.447
+          ],
+          "content": "Hallermeier, R.J., 1978, Uses for a calculated limit depth to beach erosion, chap. 88 in Coastal Engineering Conference, 16th, Hamburg, Germany, August 27–September 3, 1978, [Proceedings]: American Society of Civil Engineers, v. 16, p. 1493–1512."
+        },
+        {
+          "type": "ref_text",
+          "bbox": [
+            0.518,
+            0.456,
+            0.917,
+            0.503
+          ],
+          "content": "Hallermeier, R.J., 1981, A profile zonation for seasonal sand beaches from wave climate: Coastal Engineering, v. 4, p. 253–277."
+        },
+        {
+          "type": "ref_text",
+          "bbox": [
+            0.518,
+            0.512,
+            0.914,
+            0.589
+          ],
+          "content": "Harley, M.D., Masselink, G., Ruiz de Alegría-Arzaburu, A., Valiente, N.G., and Scott, T., 2022, Single extreme storm sequence can offset decades of shoreline retreat projected to result from sea-level rise: Communications Earth & Environment, v. 3, no. 1, article 112."
+        },
+        {
+          "type": "ref_text",
+          "bbox": [
+            0.518,
+            0.597,
+            0.934,
+            0.705
+          ],
+          "content": "Kinsela, M.A., Hanslow, D.J., Carvalho, R.C., Linklater, M., Ingleton, T.C., Morris, B.D., Allen, K.M., Sutherland, M.D., and Woodroffe, C.D., 2020, Mapping the shoreface of coastal sediment compartments to improve shoreline change forecasts in New South Wales, Australia: Estuaries and Coasts, v. 45, no. 4, p. 1143–1169, accessed March 7, 2025, at [https://doi.org/10.1007/s12237-020-00756-7](https://doi.org/10.1007/s12237-020-00756-7)."
+        },
+        {
+          "type": "ref_text",
+          "bbox": [
+            0.518,
+            0.714,
+            0.925,
+            0.791
+          ],
+          "content": "Kraus, N.C., Larson, M., and Wise, R., 1998, Coastal engineering technical note—Depth of closure in beach fill design: Vicksburg, Miss., U.S. Army Engineer Waterways Experiment Station, Coastal Hydraulics Laboratory, CETN II–40, 13 p."
+        },
+        {
+          "type": "ref_text",
+          "bbox": [
+            0.518,
+            0.8,
+            0.933,
+            0.845
+          ],
+          "content": "Leatherman, S.P., 1985, Geomorphic and stratigraphic analysis of Fire Island, New York: Marine Geology, v. 63, nos. 1–4, p. 173–195."
+        }
+      ]
+    },
+    {
+      "page_idx": 27,
+      "blocks": [
+        {
+          "type": "page_number",
+          "bbox": [
+            0.066,
+            0.053,
+            0.085,
+            0.066
+          ],
+          "content": "18"
+        },
+        {
+          "type": "header",
+          "bbox": [
+            0.111,
+            0.052,
+            0.81,
+            0.068
+          ],
+          "content": "Assessment of Active Sand Volumes at Rockaway Beach and Fire Island, N.Y., and Seven Mile Island, N.J."
+        },
+        {
+          "type": "ref_text",
+          "bbox": [
+            0.065,
+            0.088,
+            0.482,
+            0.179
+          ],
+          "content": "Locker, S.D., Miselis, J.L., Buster, N.A., Hapke, C.J., Wadman, H.M., McNinch, J.E., Forde, A.S., and Stalk, C.A., 2017, Nearshore sediment thickness, Fire Island, New York: U.S. Geological Survey Open-File Report 2017–1024, 21 p., accessed October 26, 2023, at [https://doi.org/10.3133/ofr20171024](https://doi.org/10.3133/ofr20171024)."
+        },
+        {
+          "type": "ref_text",
+          "bbox": [
+            0.066,
+            0.188,
+            0.474,
+            0.279
+          ],
+          "content": "Lyons, E.O., DeWitt, N.T., Stalk, C.A., Reynolds, B.J., Farmer, A.S., Bernier, J.C., Galbraith, B.A., Wei, E.A., and Miselis, J.L., 2023, Coastal single-beam bathymetry data collected in 2022 off Seven Mile Island, New Jersey: U.S. Geological Survey data release, [https://doi.org/10.5066/P9P07T3W](https://doi.org/10.5066/P9P07T3W)."
+        },
+        {
+          "type": "ref_text",
+          "bbox": [
+            0.065,
+            0.29,
+            0.476,
+            0.366
+          ],
+          "content": "Maloney, J.M., Bentley, S.J., Xu, K., Obelcz, J., Georgiou, I.Y., and Miner, M.D., 2018, Mississippi River subaqueous delta is entering a stage of retrogradation: Marine Geology, v. 400, p. 12–23, accessed March 7, 2025, at https://doi.org[10.1016/j.margeo.2018.03.001](https://doi.org/10.1016/j.margeo.2018.03.001)."
+        },
+        {
+          "type": "ref_text",
+          "bbox": [
+            0.065,
+            0.375,
+            0.469,
+            0.452
+          ],
+          "content": "Miselis, J.L., and McNinch, J.E., 2006, Calculating shoreline erosion potential using nearshore stratigraphy and sediment volume—Outer Banks, North Carolina: Journal of Geophysical Research, v. 111, 15 p., accessed June 20, 2022, at [https://doi.org/10.1029/2005JF000389](https://doi.org/10.1029/2005JF000389)."
+        },
+        {
+          "type": "ref_text",
+          "bbox": [
+            0.065,
+            0.461,
+            0.452,
+            0.539
+          ],
+          "content": "National Oceanic and Atmospheric Administration, 2025, Vertical datum transformation---Interpreting America's elevation data: National Oceanic and Atmospheric Administration website, accessed February 15, 2024, at [https://vdatum.noaa.gov/welcome.html](https://vdatum.noaa.gov/welcome.html)."
+        },
+        {
+          "type": "ref_text",
+          "bbox": [
+            0.065,
+            0.547,
+            0.47,
+            0.64
+          ],
+          "content": "Nelson, T.R., Miselis, J.L., Hapke, C.J., Brenner, O.T., Henderson, R.E., Reynolds, B.J., and Wilson, K.E., 2017, Coastal bathymetry data collected in May 2015 from Fire Island, New York—Wilderness breach and shoreface: U.S. Geological Survey Data Series 1049, accessed January 13, 2024, at [https://doi.org/10.3133/ds1049](https://doi.org/10.3133/ds1049)."
+        },
+        {
+          "type": "ref_text",
+          "bbox": [
+            0.065,
+            0.648,
+            0.468,
+            0.755
+          ],
+          "content": "Nelson, T.R., Miselis, J.L., Hapke, C.J., Wilson, K.E., Henderson, R.E., Brenner, O.T., Reynolds, B.J., and Hansen, M.E., 2016, Coastal bathymetry data collected in June 2014 from Fire Island, New York—The wilderness breach and shoreface: U.S. Geological Survey Data Series 1007, accessed January 13, 2024, at https://doi.org[10.3133/ds1007](https://doi.org/10.3133/ds1007)."
+        },
+        {
+          "type": "ref_text",
+          "bbox": [
+            0.065,
+            0.764,
+            0.471,
+            0.827
+          ],
+          "content": "Nordstrom, K.F., Jackson, N.L., Bruno, M.S., and De Butts, H.A., 2002, Municipal initiatives for managing dunes in coastal residential areas—A case study of Avalon, New Jersey, USA: Geomorphology, v. 47, nos. 2–4, p. 137–152."
+        },
+        {
+          "type": "ref_text",
+          "bbox": [
+            0.066,
+            0.835,
+            0.464,
+            0.912
+          ],
+          "content": "Riggs, S.R., Cleary, W.J., and Snyder, S.W., 1995, Influence of inherited geologic framework on barrier shoreface morphology and dynamics: Marine Geology, v. 126, nos. 1–4, p. 213–234, accessed March 7, 2025, at [https://doi.org/10.1016/0025-3227(95)00079-E](https://doi.org/10.1016/0025-3227%2895%2900079-E)."
+        },
+        {
+          "type": "ref_text",
+          "bbox": [
+            0.496,
+            0.088,
+            0.909,
+            0.195
+          ],
+          "content": "Schwab, W.C., Baldwin, W.E., Denny, J.F., Hapke, C.J., Gayes, P.T., List, J.H., and Warner, J.C., 2014, Modification of the Quaternary stratigraphic framework of the inner-continental shelf by Holocene marine transgression— An example offshore of Fire Island, New York: Marine Geology, v. 355, p. 346–360, accessed October 11, 2019, at [https://doi.org/10.1016/j.margeo.2014.06.011](https://doi.org/10.1016/j.margeo.2014.06.011)."
+        },
+        {
+          "type": "ref_text",
+          "bbox": [
+            0.497,
+            0.204,
+            0.892,
+            0.31
+          ],
+          "content": "Schwab, W.C., Baldwin, W.E., Hapke, C.J., Lentz, E.E., Gayes, P.T., Denny, J.F., List, J.H., and Warner, J.C., 2013, Geologic evidence for onshore sediment transport from the inner continental shelf—Fire Island, New York: Journal of Coastal Research, v. 29, no. 3, p. 526–544, accessed September 23, 2019, at [https://doi.org/10.2112/JCOASTRES-D-12-00160.1](https://doi.org/10.2112/JCOASTRES-D-12-00160.1)."
+        },
+        {
+          "type": "ref_text",
+          "bbox": [
+            0.497,
+            0.32,
+            0.901,
+            0.412
+          ],
+          "content": "Schwab, W.C., Thieler, E.R., Allen, J.R., Foster, D.S., Swift, B.A., and Denny, J.F., 2000, Influence of inner-continental shelf geologic framework on the evolution and behavior of the barrier-island system between Fire Island Inlet and Shinnecock Inlet, Long Island, New York: Journal of Coastal Research, v. 16, no. 2, p. 408–422."
+        },
+        {
+          "type": "ref_text",
+          "bbox": [
+            0.497,
+            0.421,
+            0.911,
+            0.483
+          ],
+          "content": "S&P Global, 2021, Kingdom, version 2021: S&P Global web page accessed April 16, 2025, at [https://www.spglobal.com/commodity-insights/en/products-solutions/upstream-midstream-oil-gas/geoscience-software](https://www.spglobal.com/commodity-insights/en/products-solutions/upstream-midstream-oil-gas/geoscience-software)."
+        },
+        {
+          "type": "ref_text",
+          "bbox": [
+            0.497,
+            0.492,
+            0.909,
+            0.568
+          ],
+          "content": "Stalk, C.A., DeWitt, N.T., Levinson, S.C., and Miselis, J.G., 2024, Coastal multibeam bathymetry and backscatter data collected in May 2023 from Seven Mile Island, New Jersey: U.S. Geological Survey data release, https://doi.org[10.5066/P13TUAJH](https://doi.org/10.5066/P13TUAJH)."
+        },
+        {
+          "type": "ref_text",
+          "bbox": [
+            0.497,
+            0.577,
+            0.9,
+            0.655
+          ],
+          "content": "Stalk, C.A., DeWitt, N.T., Wei, E.A., Farmer, A.S., Miselis, J.L., and Fredericks, J.J., 2020, Coastal bathymetry and backscatter data collected in September and October 2019 from Rockaway Peninsula, New York: U.S. Geological Survey data release, [https://doi.org/10.5066/P9WNJSFN](https://doi.org/10.5066/P9WNJSFN)."
+        },
+        {
+          "type": "ref_text",
+          "bbox": [
+            0.497,
+            0.664,
+            0.909,
+            0.74
+          ],
+          "content": "Stalk, C.A., Farmer, A.S., Wei, E.A., and Miselis, J.L., 2022a, Coastal multibeam bathymetry and backscatter data collected in May 2021 from Seven Mile Island, New Jersey: U.S. Geological Survey data release, https://doi.org[10.5066/P9M2EQIR](https://doi.org/10.5066/P9M2EQIR)."
+        },
+        {
+          "type": "ref_text",
+          "bbox": [
+            0.497,
+            0.749,
+            0.907,
+            0.841
+          ],
+          "content": "Stalk, C.A., Miselis, J.L., Nelson, T.R., Reynolds, B.J., Fredericks, J.J., DeWitt, N.T., Farmer, A.S., Wilcox, H.S., and Lemon, M.K., 2018, Coastal bathymetry data collected in June 2018 from Fire Island, New York—Wilderness breach and shoreface: U.S. Geological Survey data release, [https://doi.org/10.5066/F7PC30N8](https://doi.org/10.5066/F7PC30N8)."
+        },
+        {
+          "type": "ref_text",
+          "bbox": [
+            0.497,
+            0.85,
+            0.895,
+            0.925
+          ],
+          "content": "Stalk, C.A., Reynolds, B.J., Wei, E.A., and Miselis, J.L., 2022b, Coastal bathymetry and backscatter data collected in June 2021 from Rockaway Peninsula, New York: U.S. Geological Survey data release, [https://doi.org/10.5066/P9HNK9CJ](https://doi.org/10.5066/P9HNK9CJ)."
+        }
+      ]
+    },
+    {
+      "page_idx": 28,
+      "blocks": [
+        {
+          "type": "header",
+          "bbox": [
+            0.769,
+            0.053,
+            0.886,
+            0.066
+          ],
+          "content": "References Cited"
+        },
+        {
+          "type": "page_number",
+          "bbox": [
+            0.915,
+            0.053,
+            0.934,
+            0.065
+          ],
+          "content": "19"
+        },
+        {
+          "type": "ref_text",
+          "bbox": [
+            0.086,
+            0.088,
+            0.479,
+            0.134
+          ],
+          "content": "Stive, M.J., and de Vriend, H.J., 1995, Modelling shoreface profile evolution: Marine Geology, v. 126, nos. 1–4, p. 235–248."
+        },
+        {
+          "type": "ref_text",
+          "bbox": [
+            0.086,
+            0.144,
+            0.5,
+            0.294
+          ],
+          "content": "U.S. Army Corps of Engineers [USACE], 2016, Atlantic Coast of New York, East Rockaway Inlet to Rockaway Inlet and Jamaica Bay—Draft integrated Hurricane Sandy general reevaluation report and environmental impact statement: U.S. Army Corps of Engineers, New York District, 270 p., accessed March 25, 2024, at [https://www.nan.usace.army.mil/Portals/37/docs/civilworks/projects/ny/coast/Rockaway/RockFeasStudy/1\\_Rockaway%20Draft%20Integrated%20HSGRR%20and%20EIS.pdf%3Fver%3D2016-08-19-094124-930](https://www.nan.usace.army.mil/Portals/37/docs/civilworks/projects/ny/coast/Rockaway/RockFeasStudy/1_Rockaway%20Draft%20Integrated%20HSGRR%20and%20EIS.pdf%3Fver%3D2016-08-19-094124-930)."
+        },
+        {
+          "type": "ref_text",
+          "bbox": [
+            0.086,
+            0.305,
+            0.499,
+            0.442
+          ],
+          "content": "U.S. Army Corps of Engineers [USACE], 2019, Final report— Integrated Hurricane Sandy general reevaluation report and environmental impact statement, Atlantic Coast of New York, East Rockaway Inlet to Rockaway Inlet and Jamaica Bay: U.S. Army Corps of Engineers, New York District, 285 p., accessed March 25, 2024, at [https://www.nan.usace.army.mil/Portals/37/docs/civilworks/projects/ny/coast/Rockaway/2020%20Update%20Report/Rock%20Jam%20Bay%20Final%20Report.pdf?ver=2020-06-01-154654-773](https://www.nan.usace.army.mil/Portals/37/docs/civilworks/projects/ny/coast/Rockaway/2020%20Update%20Report/Rock%20Jam%20Bay%20Final%20Report.pdf?ver=2020-06-01-154654-773)."
+        },
+        {
+          "type": "ref_text",
+          "bbox": [
+            0.518,
+            0.088,
+            0.925,
+            0.179
+          ],
+          "content": "Wei, E., and Miselis, J., 2022, Geologic framework, anthropogenic impacts, and hydrodynamics contribute to variable sediment availability and shoreface morphology at the Rockaway Peninsula, NY: Journal of Marine Science and Engineering, v. 10, no. 7, article 989, https://doi.org[10.3390/jmse10070989](https://doi.org/10.3390/jmse10070989)."
+        },
+        {
+          "type": "ref_text",
+          "bbox": [
+            0.518,
+            0.188,
+            0.924,
+            0.265
+          ],
+          "content": "Wei, E.A., Miselis, J.L., Buster, N.A., and Forde, A.S., 2025, Geologic framework and Holocene sand thickness offshore of Seven Mile Island, New Jersey: U.S. Geological Survey Scientific Investigation Report 2024–5131, 19 p., accessed March 14, 2025, at [https://doi.org/10.3133/sir20245131](https://doi.org/10.3133/sir20245131)."
+        },
+        {
+          "type": "ref_text",
+          "bbox": [
+            0.518,
+            0.275,
+            0.921,
+            0.35
+          ],
+          "content": "Wei, E.A., Miselis, J.L., and Forde, A.S., 2021, Shoreface and Holocene sediment thickness offshore of Rockaway Peninsula, New York: U.S. Geological Survey Open-File Report 2021–1100, 14 p., accessed November 12, 2023, at [https://doi.org/10.3133/ofr20211100](https://doi.org/10.3133/ofr20211100)."
+        }
+      ]
+    },
+    {
+      "page_idx": 29,
+      "blocks": []
+    },
+    {
+      "page_idx": 30,
+      "blocks": [
+        {
+          "type": "text",
+          "bbox": [
+            0.516,
+            0.764,
+            0.886,
+            0.846
+          ],
+          "content": "For more information about this publication, contact Director, St. Petersburg Coastal and Marine Science Center U.S. Geological Survey 600 4th Street South St. Petersburg, FL 33701"
+        },
+        {
+          "type": "footer",
+          "bbox": [
+            0.515,
+            0.862,
+            0.762,
+            0.895
+          ],
+          "content": "For additional information, visit [https://www.usgs.gov/centers/spcmsc](https://www.usgs.gov/centers/spcmsc)"
+        },
+        {
+          "type": "footer",
+          "bbox": [
+            0.516,
+            0.911,
+            0.747,
+            0.945
+          ],
+          "content": "Publishing support provided by Lafayette Publishing Service Center"
+        }
+      ]
+    },
+    {
+      "page_idx": 31,
+      "blocks": [
+        {
+          "type": "aside_text",
+          "bbox": [
+            0.964,
+            0.012,
+            0.989,
+            0.075
+          ],
+          "content": "USGS"
+        },
+        {
+          "type": "footer",
+          "bbox": [
+            0.539,
+            0.915,
+            0.656,
+            0.938
+          ],
+          "content": "ISSN 2771-9448 (online) [https://doi.org/10.3133/dr1211](https://doi.org/10.3133/dr1211)"
+        },
+        {
+          "type": "aside_text",
+          "bbox": [
+            0.965,
+            0.131,
+            0.988,
+            0.833
+          ],
+          "content": "Buster and others—Assessment of Active Sand Volumes at Rockaway Beach and Fire Island, N.Y., and Seven Mile Island, N.J.—DR 1211"
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "file_suffix": "pdf",
+    "producer": {
+      "name": "mineru",
+      "version": "4.4.3"
+    },
+    "document": {
+      "title": "Assessment of Active Sand Volumes at Rockaway Beach and Fire Island in New York and Seven Mile Island in New Jersey",
+      "authors": [
+        "Noreen A. Buster; Jennifer L. Miselis; Emily A. Wei; and Arnell S. Forde"
+      ],
+      "subject": "U.S. Geological Survey Data Report 1211",
+      "keywords": [
+        "Assessment of Active Sand Volumes; Rockaway Beach and Fire Island in New York; Seven Mile Island in New Jersey; USGS -- U.S. Geological Survey; Natural Hazards Mission Area Coastal/Marine Hazards and Resources Program; the National Fish and Wildlife Foundation"
+      ],
+      "description": "U.S. Geological Survey Data Report 1211",
+      "languages": [
+        "en-US"
+      ],
+      "created_at": "2025-05-21T09:59:56-05:00",
+      "modified_at": "2025-05-28T10:41:14-05:00",
+      "creator_application": "Adobe InDesign 19.5 (Windows)",
+      "producer_application": "Adobe PDF Library 17.0",
+      "page_count": 32,
+      "page_count_kind": "physical"
+    }
+  },
+  "extensions": {
+    "mineru": {
+      "tier": "standard",
+      "parse_mode": "txt"
+    },
+    "docvortex_layout": {
+      "version": 1,
+      "pages": [
+        {
+          "page_idx": 0,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 1,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 2,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 3,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 4,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 5,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 6,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 7,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 8,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 9,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 10,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 11,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 12,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 13,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 14,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 15,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 16,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 17,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 18,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 19,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 20,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 21,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 22,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 23,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 24,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 25,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 26,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 27,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 28,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 29,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 30,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 31,
+          "width_pt": 612,
+          "height_pt": 792
+        }
+      ]
+    }
+  },
+  "is_full_document": true
+}

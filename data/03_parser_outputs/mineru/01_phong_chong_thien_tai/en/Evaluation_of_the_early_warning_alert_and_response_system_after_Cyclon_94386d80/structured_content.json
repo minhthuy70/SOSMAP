@@ -1,0 +1,2893 @@
+{
+  "pages": [
+    {
+      "page_idx": 0,
+      "blocks": [
+        {
+          "type": "header",
+          "bbox": [
+            0.093,
+            0.023,
+            0.213,
+            0.047
+          ],
+          "content": "ResearchResearch"
+        },
+        {
+          "type": "doc_title",
+          "bbox": [
+            0.09,
+            0.084,
+            0.826,
+            0.136
+          ],
+          "level": 1,
+          "content": "Evaluation of the early warning, alert and response system after Cyclone Winston, Fiji, 2016"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.089,
+            0.138,
+            0.87,
+            0.173
+          ],
+          "content": "Meru Sheel,<sup>a</sup> Julie Collins,<sup>a</sup> Mike Kama,<sup>b</sup> Devina Nand,<sup>c</sup> Daniel Faktaufon,<sup>b</sup> Josaia Samuela,<sup>c</sup> Viema Biaukula,<sup>d</sup> Christopher Haskew,<sup>e</sup> James Flint,<sup>f</sup> Katrina Roper,<sup>a</sup> Angela Merianos,<sup>d</sup> Martyn D Kirk<sup>a</sup> & Eric Nilles<sup>d</sup>"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.098,
+            0.188,
+            0.9,
+            0.23
+          ],
+          "content": "**Objective** To assess the performance of an early warning, alert and response system (EWARS) developed by the World Health Organization (WHO) – EWARS in a Box – that was used to detect and control disease outbreaks after Cyclone Winston caused destruction in Fiji on 20 February 2016."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.097,
+            0.23,
+            0.9,
+            0.3
+          ],
+          "content": "**Methods** Immediately after the cyclone, Fiji’s Ministry of Health and Medical Services, supported by WHO, started to implement EWARS in a Box, which is a smartphone-based, automated, early warning surveillance system for rapid deployment during health emergencies. Both indicator-based and event-based surveillance were employed. The performance of the system between 7 March and 29 May 2016 was evaluated. Users’ experience with the system was assessed in interviews using a semi-structured questionnaire and by a cross-sectional survey. The system’s performance was assessed using data from the EWARS database."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.098,
+            0.298,
+            0.9,
+            0.369
+          ],
+          "content": "**Findings** Indicator-based surveillance recorded 34 113 cases of the nine syndromes under surveillance among 326 861 consultations. Three confirmed outbreaks were detected, and no large outbreak was missed. Users were satisfied with the performance of EWARS and judged it useful for timely monitoring of disease trends and outbreak detection. The system was simple, stable and flexible and could be rapidly deployed during a health emergency. The automated collation, analysis and dissemination of data reduced the burden on surveillance teams, saved human resources, minimized human error and ensured teams could focus on public health responses."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.099,
+            0.366,
+            0.899,
+            0.395
+          ],
+          "content": "**Conclusion** In Fiji, EWARS in a Box was effective in strengthening disease surveillance during a national emergency and was well regarded by users."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.275,
+            0.407,
+            0.724,
+            0.422
+          ],
+          "content": "Abstracts in عربي 中文, Français, Pyccku and Español at the end of each article."
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.091,
+            0.447,
+            0.21,
+            0.463
+          ],
+          "level": 2,
+          "content": "Introduction"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.089,
+            0.469,
+            0.492,
+            0.716
+          ],
+          "content": "Humanitarian emergencies, such as conflicts and natural disasters, increase the risk of communicable disease outbreaks.<sup>1</sup> Although effective and timely surveillance and response measures can mitigate risks,<sup>1</sup> public health systems are frequently disrupted during emergencies, particularly in developing countries where existing surveillance systems are fragile.<sup>2</sup> Several early warning, alert and response systems have been developed to enhance surveillance and response capacities during health emergencies.<sup>3</sup> The World Health Organization (WHO) has produced guidelines on surveillance during health emergencies and has supported the development and implementation of surveillance systems in developing countries,<sup>4</sup> such as the Disease Early Warning System (DEWS) used in Pakistan after the 2005 earthquake and the Surveillance in Post Extreme Emergencies and Disasters (SPEED) system used in the Philippines in 2010, in the Solomon Islands after the 2013 tsunami and in Vanuatu following Cyclone Pam in 2015.<sup>3,5–7</sup>"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.089,
+            0.716,
+            0.492,
+            0.799
+          ],
+          "content": "Few low- and middle-countries have plans for enhancing surveillance systems during emergencies.<sup>4</sup> Usually these systems are established during crises and therefore lack standardized methods for data collection, management and analysis.<sup>3</sup> Moreover, the need to collect and process large volumes of data places a burden on health systems that are often strug-"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.506,
+            0.442,
+            0.909,
+            0.566
+          ],
+          "continues_prev": true,
+          "content": "gling to manage other urgent priorities.<sup>6,8–11</sup> To address these challenges, WHO developed a portable, field-ready toolkit for an early warning, alert and response system (EWARS) that can be deployed within 24 hours in a major emergency: EWARS in a Box, hereafter referred to as EWARS.<sup>12,13</sup> The toolkit includes smartphones with preinstalled, open-source EWARS applications, laptops, a mobile and locally hosted server, and solar chargers. The system was first deployed in South Sudan in 2015, but its performance was not formally assessed.<sup>12</sup>"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.505,
+            0.566,
+            0.91,
+            0.799
+          ],
+          "content": "On 20 February 2016, Cyclone Winston, one of the most powerful storms recorded in the South Pacific, made landfall in Fiji. The cyclone affected around 400 000 people, damaged or destroyed 40 000 homes and displaced 55 000 people. Immediately afterwards, Fiji’s Ministry of Health and Medical Services and WHO conducted a rapid public health risk assessment to assess health priorities.<sup>14</sup> They identified several factors that increased the risk of disease transmission and outbreaks: (i) large displaced populations; (ii) overcrowded emergency shelters; (iii) limited access to clean water; (iv) disruption of the sanitation infrastructure; and (v) increased exposure to mosquitos and other disease vectors. In addition, there was a moderate to high risk of outbreaks of several diseases prone to epidemics: (i) leptospirosis; (ii) diarrhoea (including dysentery); (iii) typhoid; (iv) dengue; (v) chikungunya; (vi) Zika virus infection; and (vii) acute respiratory infection.<sup>14</sup> Due to this increased risk, the Ministry of Health and Medical Services"
+        },
+        {
+          "type": "page_footnote",
+          "bbox": [
+            0.089,
+            0.829,
+            0.792,
+            0.843
+          ],
+          "content": "a National Centre for Epidemiology and Population Health, Australian National University, Building 62, Mills Road, Canberra, ACT 2610, Australia."
+        },
+        {
+          "type": "page_footnote",
+          "bbox": [
+            0.09,
+            0.842,
+            0.574,
+            0.856
+          ],
+          "content": "b Fiji Centre for Communicable Disease Control, Ministry of Health and Medical Services, Suva, Fiji."
+        },
+        {
+          "type": "page_footnote",
+          "bbox": [
+            0.091,
+            0.854,
+            0.348,
+            0.867
+          ],
+          "content": "c Ministry of Health and Medical Services, Suva, Fiji."
+        },
+        {
+          "type": "page_footnote",
+          "bbox": [
+            0.09,
+            0.867,
+            0.467,
+            0.88
+          ],
+          "content": "d Division of Pacific Technical Support, World Health Organization, Suva, Fiji."
+        },
+        {
+          "type": "page_footnote",
+          "bbox": [
+            0.09,
+            0.879,
+            0.504,
+            0.893
+          ],
+          "content": "e Health Emergencies Programme, World Health Organization, Geneva, Switzerland."
+        },
+        {
+          "type": "page_footnote",
+          "bbox": [
+            0.091,
+            0.891,
+            0.397,
+            0.905
+          ],
+          "content": "f Hunter New England Population Health, Wallsend, Australia."
+        },
+        {
+          "type": "page_footnote",
+          "bbox": [
+            0.09,
+            0.904,
+            0.407,
+            0.917
+          ],
+          "content": "Correspondence to Meru Sheel (email: meru.sheel@anu.edu.au"
+        },
+        {
+          "type": "page_footnote",
+          "bbox": [
+            0.09,
+            0.916,
+            0.756,
+            0.929
+          ],
+          "content": "(Submitted: 18 March 2018 – Revised version received: 9 November 2018 – Accepted: 12 November 2018 – Published online: 18 January 2019 )"
+        },
+        {
+          "type": "page_number",
+          "bbox": [
+            0.093,
+            0.947,
+            0.119,
+            0.96
+          ],
+          "content": "178"
+        },
+        {
+          "type": "footer",
+          "bbox": [
+            0.466,
+            0.946,
+            0.908,
+            0.961
+          ],
+          "content": "Bull World Health Organ 2019;97:178–189C | doi: http://dx.doi.org/10.2471/BLT.18.211409"
+        }
+      ]
+    },
+    {
+      "page_idx": 1,
+      "blocks": [
+        {
+          "type": "text",
+          "bbox": [
+            0.1,
+            0.859,
+            0.348,
+            0.872
+          ],
+          "content": "EWARS: early warning, alert and response system."
+        },
+        {
+          "type": "header",
+          "bbox": [
+            0.091,
+            0.048,
+            0.188,
+            0.062
+          ],
+          "content": "Meru Sheel et al."
+        },
+        {
+          "type": "header",
+          "bbox": [
+            0.786,
+            0.034,
+            0.899,
+            0.062
+          ],
+          "content": "Research EWARS in a Box, Fiji"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.089,
+            0.08,
+            0.351,
+            0.108
+          ],
+          "content": "implemented EWARS within 2 weeks with assistance from WHO."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.089,
+            0.107,
+            0.353,
+            0.356
+          ],
+          "content": "Prior to Cyclone Winston, the 12 sentinel health-care facilities in the Fiji Syndromic Surveillance System reported weekly on five syndromes: (i) diarrhoea; (ii) influenza-like illness; (iii) prolonged fever; (iv) acute fever and rash; and (v) dengue-like illness.<sup>15</sup> Following the cyclone, EWARS was installed at 34 health-care facilities (Fig. 1), including 11 of the 12 existing sentinel facilities, and reported weekly on nine syndromes. Surveillance sites were selected based on population density, proximity to severely affected areas, the number of displaced persons and access to transport and telecommunications. In addition to reporting cases that met specific case definitions (i.e. indicator-based surveil-"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.366,
+            0.08,
+            0.631,
+            0.299
+          ],
+          "continues_prev": true,
+          "content": "lance), EWARS included event-based surveillance, which is the reporting of events that may not meet the reporting criteria for indicator-based surveillance, but may have important public health implications.<sup>16</sup> For example, a cluster of unusual neurological disease cases that do not meet prespecified case definitions for indicator-based surveillance would not be reported and would, therefore, not trigger an alert. However, it may indicate a serious outbreak and would typically be reported through eventbased surveillance. Most early warning systems rely on only indicator-based surveillance for outbreak detection.<sup>16</sup>"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.367,
+            0.299,
+            0.631,
+            0.356
+          ],
+          "content": "We assessed the performance of EWARS during the post-disaster phase in Fiji. The primary objective was to assess the system’s functionality during"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.644,
+            0.08,
+            0.909,
+            0.136
+          ],
+          "continues_prev": true,
+          "content": "a health emergency and the secondary objective was to assess its ability to provide timely alerts for suspected disease outbreaks."
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.646,
+            0.152,
+            0.733,
+            0.169
+          ],
+          "level": 2,
+          "content": "Methods"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.644,
+            0.175,
+            0.909,
+            0.356
+          ],
+          "content": "Fiji has a population around 900 000 and is divided into four administrative divisions: Central, Western, Northern and Eastern.<sup>17</sup> We evaluated the performance of EWARS in Fiji during a national state of emergency between 7 March and 29 May 2016. Implementation of the system started immediately after the cyclone. Three teams, each comprising one staff member from the health ministry and a WHO epidemiologist with expertise in EWARS, conducted 2-hour workshops at surveillance sites"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.102,
+            0.411,
+            0.891,
+            0.849
+          ],
+          "content": "",
+          "captions": [
+            {
+              "bbox": [
+                0.097,
+                0.38,
+                0.569,
+                0.397
+              ],
+              "content": "Fig. 1. Path of Cyclone Winston and EWARS in a Box surveillance sites, Fiji, 2016"
+            }
+          ],
+          "footnotes": [
+            {
+              "bbox": [
+                0.099,
+                0.869,
+                0.897,
+                0.917
+              ],
+              "content": "Notes: Projected population figures for 2016 were estimated by Fiji’s Ministry of Health and Medical Services using data from the 2007 census conducted by the Fiji Bureau of Statistics. Fiji is divided into four administrative divisions: Central Division includes Tailevu, Naitasiri, Rewa, Serua and Namosi Provinces; Western Division includes Ra, Ba and Nadroga-Navosa Provinces; Northern Division includes Bua, Macuata and Cakaudrove Provinces; and Eastern Division includes Lomaviti Province."
+            },
+            {
+              "bbox": [
+                0.099,
+                0.916,
+                0.66,
+                0.93
+              ],
+              "content": "Source of shapefile: Paul Jaskierniak, World Health Organization Division of the Pacific Technical Support, Suva, Fiji."
+            }
+          ],
+          "image_source": "images/page_1_image_11.jpg"
+        },
+        {
+          "type": "footer",
+          "bbox": [
+            0.091,
+            0.946,
+            0.531,
+            0.961
+          ],
+          "content": "Bull World Health Organ 2019;97:178–189C| doi: http://dx.doi.org/10.2471/BLT.18.211409"
+        },
+        {
+          "type": "page_number",
+          "bbox": [
+            0.881,
+            0.947,
+            0.907,
+            0.96
+          ],
+          "content": "179"
+        }
+      ]
+    },
+    {
+      "page_idx": 2,
+      "blocks": [
+        {
+          "type": "header",
+          "bbox": [
+            0.099,
+            0.033,
+            0.212,
+            0.063
+          ],
+          "content": "Research EWARS in a Box, Fiji"
+        },
+        {
+          "type": "header",
+          "bbox": [
+            0.81,
+            0.048,
+            0.907,
+            0.062
+          ],
+          "content": "Meru Sheel et al."
+        },
+        {
+          "type": "table",
+          "bbox": [
+            0.093,
+            0.107,
+            0.626,
+            0.637
+          ],
+          "content": "<table><tr><td>EWARS attribute</td><td>Criterion</td><td>Data sources</td></tr><tr><td colspan=\"3\">Surveillance quality</td></tr><tr><td>Timelinessa</td><td>Submission of data on time (i.e. by the Monday following the week under surveillance, which lasted from Monday to Sunday)</td><td>EWARS database and cross-sectional survey of EWARS usersb</td></tr><tr><td>Completenessa,c</td><td>Submission of data by Sunday of the week following the week under surveillance</td><td>EWARS database and cross-sectional survey of EWARS usersb</td></tr><tr><td>Data validitya,c</td><td>Accuracy of the data recorded by the surveillance system</td><td>EWARS database, surveillance site visits and retrospective reviews of clinic records</td></tr><tr><td>Representativeness</td><td>Geographical appropriateness and coverage</td><td>Review of implementation protocol, EWARS database, population data from Fiji&#x27;s Ministry of Health and Medical Services and stakeholder interviews</td></tr><tr><td colspan=\"3\">System performance</td></tr><tr><td>Usefulnessa,c</td><td>EWARS&#x27; contribution to monitoring disease trends and the early detection of disease clusters and outbreaks</td><td>Cross-sectional survey of EWARS usersb</td></tr><tr><td>Flexibilitya,c</td><td>Ability to adapt rapidly to changing information needs or operating conditions without substantial demands on staff or funding</td><td>Cross-sectional survey of EWARS usersband stakeholder interviews</td></tr><tr><td>Simplicitya,c</td><td>Ease of use of surveillance system</td><td>Cross-sectional survey of EWARS usersb</td></tr><tr><td>Acceptabilitya,c</td><td>Willingness of users to participate in surveillance and data collection and analysis</td><td>Cross-sectional survey of EWARS usersb</td></tr><tr><td>Stability</td><td>Reliability and resilience of EWARS</td><td>EWARS database and cross-sectional survey of EWARS usersb</td></tr><tr><td>Cost</td><td>Expenditure on equipment and on implementing and operating the system</td><td>Fiji Ministry of Health and Medical Services, Fiji Health Sector Support Program and WHO Division of Pacific Technical Support</td></tr></table>",
+          "captions": [
+            {
+              "bbox": [
+                0.097,
+                0.085,
+                0.576,
+                0.101
+              ],
+              "content": "Table 1. Attributes of EWARS in a Box evaluated after Cyclone Winston, Fiji, 2016"
+            }
+          ],
+          "footnotes": [
+            {
+              "bbox": [
+                0.1,
+                0.64,
+                0.501,
+                0.653
+              ],
+              "content": "EWARS: early warning, alert and response system; WHO: World health Organization."
+            },
+            {
+              "bbox": [
+                0.102,
+                0.652,
+                0.429,
+                0.664
+              ],
+              "content": "a This attribute was evaluated only for indicator-based surveillance."
+            },
+            {
+              "bbox": [
+                0.102,
+                0.663,
+                0.621,
+                0.686
+              ],
+              "content": "b EWARS users were people who submitted data to the system (i.e. surveillance focal points or individuals in charge of surveillance sites)."
+            },
+            {
+              "bbox": [
+                0.102,
+                0.686,
+                0.416,
+                0.699
+              ],
+              "content": "c For reasons of confidentiality, qualitative data are not reported."
+            }
+          ],
+          "image_source": "images/page_2_table_3.jpg"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.089,
+            0.722,
+            0.353,
+            0.93
+          ],
+          "content": "for focal points (i.e. health officials in charge of surveillance at individual EWARS sites) and other doctors and nurses responsible for data collection. Training covered: (i) the importance of early outbreak detection and responses; (ii) syndromes and diseases under surveillance; (iii) case definitions; (iv) use of smartphones and the EWARS application; and (v) reporting protocols and deadlines. Focal points were given smartphones with the EWARS application and were responsible for data entry. Although a network connection was not required for data entry, it was essential"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.368,
+            0.722,
+            0.628,
+            0.75
+          ],
+          "continues_prev": true,
+          "content": "for transmitting data to the central EW-ARS database."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.367,
+            0.75,
+            0.631,
+            0.929
+          ],
+          "content": "Our quantitative and qualitative evaluations of EWARS were based on previously published methods, including the United States’ Centers for Disease Control and Prevention’s framework for evaluating public health surveillance systems,<sup>18–22</sup> existing early warning and response guidelines,<sup>16</sup> and the methods used to evaluate the Pacific Syndromic Surveillance System<sup>15,23–25</sup> and Fiji’s Syndromic Surveillance System (Fiji Ministry of Health and Medical Services, unpublished report, 2015)."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.644,
+            0.08,
+            0.91,
+            0.34
+          ],
+          "continues_prev": true,
+          "content": "The system attributes evaluated are described in Table 1. We assessed the performance of EWARS using a semi-structured questionnaire in interviews with stakeholders, including four staff members from the health ministry, four from WHO and one from Fiji’s Health Sector Support Program, a bilateral programme supported by the Australian government. These individuals represented organizations involved in the design and implementation of EWARS or in its governance and performance. Other stakeholders represented partner organizations that were not involved in surveillance, but used EWARS data for planning responses, including staff from other United Nations agencies and the Fiji Red Cross Society."
+        },
+        {
+          "type": "footer",
+          "bbox": [
+            0.468,
+            0.946,
+            0.908,
+            0.961
+          ],
+          "content": "Bull World Health Organ 2019;97:178–189C| doi: http://dx.doi.org/10.2471/BLT.18.211409"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.644,
+            0.34,
+            0.91,
+            0.711
+          ],
+          "content": "We reviewed data collection and reporting processes between 28 March and 1 May 2016 during site visits to 11 EWARS sites. These sites were chosen for ease of access to both buildings and patient registers and for other logistical considerations. Data from patient registers were compared with corresponding EWARS data. Experience with using EWARS was evaluated in a cross-sectional survey of users and surveillance officers; users were people who submitted data (i.e. focal points or individuals in charge of sites). Users and surveillance officers were emailed self-administered online surveys designed using survey development software (SurveyMonkey, San Mateo, United States of America). All five surveillance officers (100%) and 27 of 34 focal points (79%) completed the surveys. All analyses were performed in Microsoft Excel 2010 (Microsoft Corporation, Redmond, USA), unless otherwise specified. The study was approved by the Fiji’s National Health Research and Ethics Review Committee (application number 2017.86.NW)."
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.646,
+            0.726,
+            0.719,
+            0.743
+          ],
+          "level": 2,
+          "content": "Results"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.644,
+            0.749,
+            0.91,
+            0.93
+          ],
+          "content": "The operation of EWARS, including indicator-based and event-based surveillance, is illustrated in Fig. 2. Under indicator-based surveillance, surveillance sites reported weekly on individuals aged younger and older than 5 years who satisfied the definitions for nine syndromes (Table 2): (i) acute fever and rash; (ii) prolonged fever; (iii) influenzalike illness; (iv) acute watery diarrhoea; (v) acute bloody diarrhoea; (vi) acute jaundice syndrome; (vii) suspected dengue; (viii) suspected meningitis; and"
+        },
+        {
+          "type": "page_number",
+          "bbox": [
+            0.093,
+            0.947,
+            0.119,
+            0.96
+          ],
+          "content": "180"
+        }
+      ]
+    },
+    {
+      "page_idx": 3,
+      "blocks": [
+        {
+          "type": "header",
+          "bbox": [
+            0.091,
+            0.048,
+            0.189,
+            0.063
+          ],
+          "content": "Meru Sheel et al."
+        },
+        {
+          "type": "header",
+          "bbox": [
+            0.786,
+            0.034,
+            0.9,
+            0.062
+          ],
+          "content": "Research EWARS in a Box, Fiji"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.089,
+            0.08,
+            0.354,
+            0.397
+          ],
+          "continues_prev": true,
+          "content": "(ix) Zika-like illness, which was added 3 weeks after surveillance started. Proportional morbidity was calculated from the total number of consultations in the relevant week. Under event-based surveillance, sites reported unusual public health events, such as clusters of deaths, unusually severe disease or widespread animal deaths that did not meet criteria for indicator-based surveillance.<sup>16</sup> These events were immediately reported to a dedicated surveillance officer using the EWARS application, by email or on a toll-free phone number. An alert was generated if: (i) for indicator-based surveillance, the number of cases of a syndrome rose above the weekly threshold for the reporting site; or (ii) for event-based surveillance, an event occurred that EWARS site staff judged to have adverse public health implications. Designated surveillance team members were automatically notified about alerts"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.366,
+            0.08,
+            0.631,
+            0.273
+          ],
+          "continues_prev": true,
+          "content": "by email. Five surveillance officers monitored and verified alerts, collected preliminary information about them and investigated any delays in reporting. Weekly EWARS epidemiological bulletins were produced using automated algorithms that compiled and analysed data. These bulletins were disseminated by email to EWARS focal points and other stakeholders. All data collected through EWARS remained the property of the national health authorities and were stored in a secure, cloud-based database (Table 3)."
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.368,
+            0.277,
+            0.589,
+            0.292
+          ],
+          "level": 2,
+          "content": "Indicator-based surveillance"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.366,
+            0.298,
+            0.632,
+            0.398
+          ],
+          "content": "Between 7 March 2016 and 29 May 2016, 34 113 cases of the nine monitored syndromes were reported following 326 861 consultations (Table 2). Fig. 3 and Fig. 4 show the number of cases and Fig. 5 and Fig. 6 show proportional morbidity. The most frequently reported"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.644,
+            0.08,
+            0.91,
+            0.328
+          ],
+          "continues_prev": true,
+          "content": "syndrome was influenza-like illness, which accounted for 48.2% of cases. Its incidence increased from the week beginning 28 March (Fig. 5) and corresponded with an outbreak of severe acute respiratory infection that was investigated by the health ministry.<sup>26</sup> In addition, indicator-based surveillance detected several clusters of watery diarrhoea and measles. Investigations into these clusters were not fully reported through EWARS (personal communication, subdivisional medical officer, 2016). Stakeholders reported that responses to disease outbreaks at divisional and subdivisional levels were better with automated alerts than in previous national emergencies."
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.646,
+            0.332,
+            0.764,
+            0.348
+          ],
+          "level": 2,
+          "content": "Surveillance quality"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.644,
+            0.352,
+            0.909,
+            0.397
+          ],
+          "content": "The national average for the timeliness and completeness of reporting over the study period was 64% and 90%,"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.102,
+            0.459,
+            0.891,
+            0.873
+          ],
+          "content": "",
+          "captions": [
+            {
+              "bbox": [
+                0.097,
+                0.42,
+                0.434,
+                0.437
+              ],
+              "content": "Fig. 2. Operational flowchart, EWARS in a Box, Fiji, 2016"
+            }
+          ],
+          "footnotes": [
+            {
+              "bbox": [
+                0.099,
+                0.882,
+                0.487,
+                0.895
+              ],
+              "content": "EWARS: early warning, alert and response system; SMS: short message service."
+            },
+            {
+              "bbox": [
+                0.098,
+                0.893,
+                0.892,
+                0.929
+              ],
+              "content": "Note: An unexpected public health event was defined as an event that may have important public health implications, but that does not involve cases of syndromes monitored by indicator-based surveillance. For example, a cluster of unusual neurological disease cases that do not meet prespecified case definitions for indicator-based surveillance."
+            }
+          ],
+          "image_source": "images/page_3_image_10.jpg"
+        },
+        {
+          "type": "footer",
+          "bbox": [
+            0.091,
+            0.946,
+            0.531,
+            0.961
+          ],
+          "content": "Bull World Health Organ 2019;97:178–189C| doi: http://dx.doi.org/10.2471/BLT.18.211409"
+        },
+        {
+          "type": "page_number",
+          "bbox": [
+            0.881,
+            0.947,
+            0.907,
+            0.96
+          ],
+          "content": "181"
+        }
+      ]
+    },
+    {
+      "page_idx": 4,
+      "blocks": [
+        {
+          "type": "header",
+          "bbox": [
+            0.099,
+            0.034,
+            0.212,
+            0.063
+          ],
+          "content": "Research EWARS in a Box, Fiji"
+        },
+        {
+          "type": "header",
+          "bbox": [
+            0.811,
+            0.048,
+            0.907,
+            0.062
+          ],
+          "content": "Meru Sheel et al."
+        },
+        {
+          "type": "table",
+          "bbox": [
+            0.093,
+            0.107,
+            0.904,
+            0.516
+          ],
+          "content": "| Syndrome | Case definition | Reporting $threshold^a$ | No. cases | Frequency (cases per 100 cases of all syndromes)$^b$ |\n| --- | --- | --- | --- | --- |\n| Acute fever and rash | Fever (>38 °C) reported or measured plus nonblistering rash | 1 case | 672 | 2.0 |\n| Prolonged fever | Fever (>38 °C) reported or measured that lasted ≥3 days | Twice the average number of cases seen in the previous 2 weeks | 1 461 | 4.3 |\n| Influenza-like illness | Fever (>38 °C) reported or measured plus cough or sore throat or both | Twice the average number of cases seen in the previous 2 weeks | 16 426 | 48.2 |\n| Acute watery diarrhoea | Three or more loose or watery (non-bloody) stools in 24 h | Twice the average number of cases seen in the previous 2 weeks | 10 054 | 29.8 |\n| Acute bloody diarrhoea | Episode of acute bloody diarrhoea | 3 cases at one location in 1 week or twice the average number of cases seen in the previous 2 weeks | 293 | 0.7 |\n| Acute jaundice syndrome | Jaundice (i.e. yellow discoloration of the whites of the eyes or dark urine) and severe illness, with or without fever | 3 cases | 71 | 0.2 |\n| Suspected dengue | Fever for ≥2 days plus at least two of: (i) nausea or vomiting; (ii) muscle or joint pain; (iii) severe headache or pain behind the eyes; (iv) rash; or (v) bleeding | Twice the average number of cases seen in the previous 3 weeks | 4 520 | 13.3 |\n| Suspected meningitis | Sudden onset of fever, plus at least one of: (i) severe headache; (ii) neck stiffness; (iii) altered consciousness; or (iv) petechial or puerperal rash | 1 case | 33 | 0.1 |\n| Zika-like $illness^c$ | Generalized maculopapular rash plus at least two of: (i) arthralgia or myalgia; (ii) red eyes or non-purulent conjunctivitis; (iii) oedema of the hands or feet; (iv) low grade fever (&lt;38 °C); or (v) pain behind the eyes | 3 cases | 583 | 1.7 |",
+          "captions": [
+            {
+              "bbox": [
+                0.098,
+                0.085,
+                0.586,
+                0.101
+              ],
+              "content": "Table 2. Syndromes monitored by EWARS in a Box after Cyclone Winston, Fiji, 2016"
+            }
+          ],
+          "footnotes": [
+            {
+              "bbox": [
+                0.102,
+                0.518,
+                0.34,
+                0.531
+              ],
+              "content": "EWARS: early warning, alert and response system."
+            },
+            {
+              "bbox": [
+                0.102,
+                0.529,
+                0.894,
+                0.553
+              ],
+              "content": "a The initial reporting thresholds listed here were based on standard World Health Organization thresholds. They were changed using aberration detection algorithms when sufficient historical data had been collected.<sup>15</sup>"
+            },
+            {
+              "bbox": [
+                0.103,
+                0.552,
+                0.62,
+                0.565
+              ],
+              "content": "b The total number of reported cases of all syndromes between 7 March 2016 and 29 May 2016 was 34 113."
+            },
+            {
+              "bbox": [
+                0.103,
+                0.564,
+                0.406,
+                0.576
+              ],
+              "content": "c Zika-like illness was added 3 weeks after surveillance started."
+            }
+          ],
+          "image_source": "images/page_4_table_3.jpg"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.089,
+            0.6,
+            0.354,
+            0.903
+          ],
+          "content": "respectively, but variations between administrative divisions were common (Fig. 7 and Fig. 8). Overall, 88% (21/24) of sites experienced at least one delay in reporting, most frequently due to a high workload (Table 4; available at: [http://www.who.int/bulle-tin/volumes/97/3/18-211409](http://www.who.int/bulletin/volumes/97/3/18-211409)). During the evaluation period, 325 alerts were generated through indicator-based surveillance, 88% (range: 52–100) of which were verified. Three of the five surveillance officers reported delays in the verification process, most commonly due to difficulty contacting the surveillance sites. Data validity was assessed using the complete patient registers that were available for the weeks from 28 March to 1 May 2016 at 3 of the 11 sites reviewed. There was a considerable variation in data collection and reporting practices"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.368,
+            0.599,
+            0.631,
+            0.751
+          ],
+          "continues_prev": true,
+          "content": "between sites: different methods were used to record cases and case counts were totalled in different ways. This variability probably decreased data quality. The 34 EWARS surveillance sites (Fig. 1) were located in 16.2% of health-care facilities nationally (Table 5). The system was representative because it covered the cyclone’s trajectory and most of the severely affected population."
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.368,
+            0.756,
+            0.489,
+            0.771
+          ],
+          "level": 2,
+          "content": "System performance"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.367,
+            0.776,
+            0.631,
+            0.902
+          ],
+          "content": "Stakeholders and 93% (25/27) of users who completed the cross-sectional surveys regarded EWARS as an effective early warning system (Table 4). In addition, 89% (24/27) of users thought the number and types of syndromes monitored were appropriate for the setting and 77% (21/27) regarded the weekly EWARS epidemiological bul-"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.645,
+            0.599,
+            0.909,
+            0.695
+          ],
+          "continues_prev": true,
+          "content": "letins as useful. In addition, national public health staff reported that the bulletins were helpful for providing updates and for coordinating public health responses. The bulletins also provided feedback on surveillance to EWARS sites."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.644,
+            0.695,
+            0.909,
+            0.902
+          ],
+          "content": "Based on their experience with modifying surveillance to include Zika-like illness, system developers and surveillance officers reported that EWARS was flexible and could easily be modified. In addition, 93% (25/27) of users also thought the surveillance process was easy to modify. The smartphone reporting system was highly acceptable and most EWARS users found that the smartphone application was simple and very easy to use (89%; 24/27). Most preferred it to email or telephone communication (92%; 24/26). However, 58% (14/24) of users stated that the re-"
+        },
+        {
+          "type": "page_number",
+          "bbox": [
+            0.093,
+            0.947,
+            0.119,
+            0.96
+          ],
+          "content": "182"
+        },
+        {
+          "type": "footer",
+          "bbox": [
+            0.469,
+            0.946,
+            0.908,
+            0.961
+          ],
+          "content": "Bull World Health Organ 2019;97:178–189C| doi: http://dx.doi.org/10.2471/BLT.18.211409"
+        }
+      ]
+    },
+    {
+      "page_idx": 5,
+      "blocks": [
+        {
+          "type": "header",
+          "bbox": [
+            0.092,
+            0.048,
+            0.188,
+            0.062
+          ],
+          "content": "Meru Sheel et al."
+        },
+        {
+          "type": "header",
+          "bbox": [
+            0.787,
+            0.033,
+            0.9,
+            0.062
+          ],
+          "content": "Research EWARS in a Box, Fiji"
+        },
+        {
+          "type": "table",
+          "bbox": [
+            0.093,
+            0.107,
+            0.902,
+            0.388
+          ],
+          "content": "| Integration optiona | Description | Advantages | Disadvantages |\n| --- | --- | --- | --- |\n| Full cloud computingb | EWARS application and all data are stored on a secure server hosted by a public cloud service provider, but data are still owned by the country where they were collected; the cost of the EWARS application and the server are met by WHO | Automatic software updates are applied centrally and are immediately available throughout the country; the country controls access to data | There is a perception that the country does not own the data, though WHO can provide an additional layer of security and technical support, if desired |\n| Cloud computingb with a local server | EWARS application is stored on a public cloud, but data are stored on a local server; the cost of the EWARS application is met by WHO and that of the local server is met by the country | Software is updated automatically | Data may be lost if the server is not always accessible; data are safer and encryption is stronger with public cloud service providers, such as Amazon Web Services |\n| Local server only | EWARS application and data are stored on a local server; the cost of maintaining EWARS and the server are met by the country | The country has complete control of the server, software and data | Software updates are not applied automatically; software maintenance, including installing upgrades, is more difficult to carry out as WHO has limited access to the server, though regular updates can be provided if requested, but will not be installed every week as usual |",
+          "captions": [
+            {
+              "bbox": [
+                0.097,
+                0.085,
+                0.615,
+                0.101
+              ],
+              "content": "Table 3. Integrating EWARS in a Box into routine surveillance after a health emergency"
+            }
+          ],
+          "footnotes": [
+            {
+              "bbox": [
+                0.1,
+                0.39,
+                0.501,
+                0.404
+              ],
+              "content": "EWARS: early warning, alert and response system; WHO: World health Organization."
+            },
+            {
+              "bbox": [
+                0.102,
+                0.402,
+                0.507,
+                0.415
+              ],
+              "content": "a There are no licensing fees or other costs for using the EWARS in a Box application."
+            },
+            {
+              "bbox": [
+                0.102,
+                0.414,
+                0.603,
+                0.427
+              ],
+              "content": "b Cloud computing involves the sharing of computer resources at remote sites, usually over the internet."
+            }
+          ],
+          "image_source": "images/page_5_table_3.jpg"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.376,
+            0.464,
+            0.884,
+            0.493
+          ],
+          "continues_prev": true,
+          "content": "Fig. 3. Weekly cases of influenza-like illness, acute watery diarrhoea, prolonged fever and suspected dengue after Cyclone Winston, Fiji, 2016"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.09,
+            0.456,
+            0.352,
+            0.579
+          ],
+          "content": "porting process substantially increased their workload. Most users (81%; 22/27) received feedback from surveillance officers after an alert was generated by their site and 70% (19/27) received weekly epidemiological bulletins. Four of the five surveillance officers found the EWARS website simple to navigate and easy to use."
+        },
+        {
+          "type": "chart",
+          "bbox": [
+            0.372,
+            0.509,
+            0.903,
+            0.72
+          ],
+          "content": "",
+          "captions": [
+            {
+              "bbox": [
+                0.376,
+                0.727,
+                0.888,
+                0.752
+              ],
+              "content": "Notes: The figure shows the data available on 31 May 2016. Data for the last week may not be complete due to delayed reporting. The dates represent the end of epidemiological weeks."
+            }
+          ],
+          "footnotes": [],
+          "image_source": "images/page_5_chart_9.jpg"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.09,
+            0.579,
+            0.353,
+            0.704
+          ],
+          "content": "The system was stable: the EWARS server in Fiji required little maintenance and there were no outages of the whole system. Although most users (56%; 15/27) reported some difficulty accessing EWARS via the smartphone application or website, these problems occurred in the early phase and were quickly resolved by system developers."
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.091,
+            0.708,
+            0.285,
+            0.723
+          ],
+          "level": 2,
+          "content": "Event-based surveillance"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.089,
+            0.729,
+            0.354,
+            0.909
+          ],
+          "content": "All 10 alerts triggered through eventbased surveillance were verified. Four were confirmed outbreaks: (i) two were large outbreaks of viral conjunctivitis (880 cases combined); (ii) one was a typhoid outbreak (4 cases); and (iii) one was a cluster of prolonged fever (13 cases) whose etiology was not identified. The time between an event being reported and the start of the public health response ranged from 0 to 4 days. All stakeholders and users thought event-based surveillance was"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.367,
+            0.77,
+            0.631,
+            0.908
+          ],
+          "continues_prev": true,
+          "content": "useful but underused. Overall, 59% (16/27) of users indicated they would directly contact the medical officer in their administrative division (i.e. the most senior, local member of the health ministry) on encountering an unusual public health event, whereas only 11% (3/27) indicated they would report the event using the EWARS tollfree number."
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.647,
+            0.768,
+            0.693,
+            0.783
+          ],
+          "level": 2,
+          "content": "Costs"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.645,
+            0.79,
+            0.909,
+            0.902
+          ],
+          "content": "During the evaluation period, the total direct costs associated with the implementation and operation of EWARS was approximately 185 000 United States dollars (US\\$), which did not include the salaries of repurposed health ministry staff (e.g. EWARS users who performed surveillance in addition to their rou-"
+        },
+        {
+          "type": "footer",
+          "bbox": [
+            0.091,
+            0.946,
+            0.531,
+            0.961
+          ],
+          "content": "Bull World Health Organ 2019;97:178–189C| doi: http://dx.doi.org/10.2471/BLT.18.211409"
+        },
+        {
+          "type": "page_number",
+          "bbox": [
+            0.882,
+            0.947,
+            0.907,
+            0.96
+          ],
+          "content": "183"
+        }
+      ]
+    },
+    {
+      "page_idx": 6,
+      "blocks": [
+        {
+          "type": "header",
+          "bbox": [
+            0.1,
+            0.034,
+            0.212,
+            0.064
+          ],
+          "content": "Research EWARS in a Box, Fiji"
+        },
+        {
+          "type": "header",
+          "bbox": [
+            0.81,
+            0.048,
+            0.907,
+            0.062
+          ],
+          "content": "Meru Sheel et al."
+        },
+        {
+          "type": "chart",
+          "bbox": [
+            0.095,
+            0.141,
+            0.626,
+            0.358
+          ],
+          "content": "",
+          "captions": [
+            {
+              "bbox": [
+                0.098,
+                0.085,
+                0.615,
+                0.126
+              ],
+              "content": "Fig. 4. Weekly cases of acute jaundice syndrome, acute fever and rash, acute bloody diarrhoea, suspected meningitis and Zika-like illness after Cyclone Winston, Fiji, 2016"
+            }
+          ],
+          "footnotes": [
+            {
+              "bbox": [
+                0.099,
+                0.364,
+                0.62,
+                0.412
+              ],
+              "content": "Notes: The figure shows the data available on 31 May 2016. Data for the last week may not be complete due to delayed reporting. Zika-like illness started to be monitored in the week ending 3 April 2016 during deployment of the early warning, alert and response system (EWARS in a Box). The dates represent the end of epidemiological weeks."
+            }
+          ],
+          "image_source": "images/page_6_chart_3.jpg"
+        },
+        {
+          "type": "chart",
+          "bbox": [
+            0.094,
+            0.485,
+            0.626,
+            0.702
+          ],
+          "content": "",
+          "captions": [
+            {
+              "bbox": [
+                0.098,
+                0.429,
+                0.597,
+                0.47
+              ],
+              "content": "Fig. 5. Trends in proportional morbidity due to influenza-like illness, acute watery diarrhoea, prolonged fever and suspected dengue after Cyclone Winston, Fiji, 2016"
+            },
+            {
+              "bbox": [
+                0.099,
+                0.708,
+                0.608,
+                0.734
+              ],
+              "content": "Notes: The figure shows the data available on 31 May 2016. Proportional morbidity was calculated from the total number of consultations in the week. The dates represent the end of epidemiological weeks."
+            }
+          ],
+          "footnotes": [],
+          "image_source": "images/page_6_chart_6.jpg"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.089,
+            0.749,
+            0.353,
+            0.902
+          ],
+          "continues_prev": true,
+          "content": "tine activities) or repurposed WHO staff. Equipment costs were relatively small: US\\$ 7500 for smartphones and US\\$ 13 450 for laptops for surveillance officers. Approximately US\\$ 95 000 was spent on the fees and travel costs of consultants with expertise in infectious disease surveillance and response who supported the implementation and operation of the system and provided training. The consultants were located in"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.367,
+            0.749,
+            0.631,
+            0.902
+          ],
+          "continues_prev": true,
+          "content": "Western, Northern and Central Division and Eastern Division was supported by consultants based in Central Division. Other expenditure totalled US\\$ 70 400, which included US\\$ 2000 for mobile phone connection costs, US\\$ 14 000 for surveillance officers’ salaries, US\\$ 12 000 for stafftravel within Fiji and US\\$ 42 000 for contractual services. The health ministry contributed 3.5% of total expenditure, Fiji’s Health Sector Services"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.646,
+            0.079,
+            0.908,
+            0.11
+          ],
+          "continues_prev": true,
+          "content": "Program contributed 7.5% and WHO provided the remainder."
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.646,
+            0.125,
+            0.748,
+            0.142
+          ],
+          "level": 2,
+          "content": "Discussion"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.645,
+            0.148,
+            0.909,
+            0.477
+          ],
+          "content": "Our study of the implementation of EWARS in a Box in Fiji following Cyclone Winston in 2016 found that the system was well regarded across all ten quality attributes (Table 1) assessed. During the 12-week study period, data from more than 326 000 consultations (including 34 113 with patients who had a syndrome being monitored) were processed, 325 alerts were generated and three large outbreaks (i.e. influenza, conjunctivitis and typhoid) that required public health interventions were identified. No large outbreak was missed. Moreover, it was clear that the system could be rapidly deployed during a health emergency. Although mobile phones have been used during surveillance in several settings (e.g. after the 2008 Sichuan earthquake in China),<sup>27,28</sup> the use of highly automated surveillance systems during a natural disaster is relatively new and unusual.<sup>29</sup> The main lessons learnt are presented in Box 1."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.645,
+            0.476,
+            0.909,
+            0.696
+          ],
+          "content": "A unique and important feature of EWARS that could not be quantified was its automation of data analysis, alert-generation and the distribution of weekly bulletins. Most traditional systems rely on spreadsheet software, emails and telephone communication for data analysis and dissemination, which is time-consuming. Surveillance teams may have little time left for verifying alerts, making rapid risk assessments or investigating outbreaks. In Fiji, EW-ARS saved human resources, minimized human error and ensured surveillance teams could focus on data collection, management and responding to alerts.<sup>3,6</sup>"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.644,
+            0.695,
+            0.909,
+            0.901
+          ],
+          "content": "Timely data reporting is crucial for rapid outbreak detection and public health responses.<sup>22</sup> We observed few delays, most of which were associated with an increased workload at surveillance sites. Variations in reporting quality were mainly attributed to the size of the health-care facility and to staff motivation, training and supervision. On rare occasions, delays were due to a lack of mobile phone credit or to a poor connection. There is an ongoing need for technical support and feedback for everyone involved in surveillance activities.<sup>22</sup>"
+        },
+        {
+          "type": "page_number",
+          "bbox": [
+            0.093,
+            0.947,
+            0.119,
+            0.96
+          ],
+          "content": "184"
+        },
+        {
+          "type": "footer",
+          "bbox": [
+            0.469,
+            0.946,
+            0.908,
+            0.961
+          ],
+          "content": "Bull World Health Organ 2019;97:178–189C| doi: http://dx.doi.org/10.2471/BLT.18.211409"
+        }
+      ]
+    },
+    {
+      "page_idx": 7,
+      "blocks": [
+        {
+          "type": "header",
+          "bbox": [
+            0.091,
+            0.048,
+            0.188,
+            0.062
+          ],
+          "content": "Meru Sheel et al."
+        },
+        {
+          "type": "header",
+          "bbox": [
+            0.786,
+            0.034,
+            0.9,
+            0.062
+          ],
+          "content": "Research EWARS in a Box, Fiji"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.089,
+            0.08,
+            0.353,
+            0.272
+          ],
+          "content": "In Fiji, we found that event-based surveillance was important for detecting disease outbreaks: it was able to detect an outbreak of conjunctivitis that was not captured by indicator-based surveillance. Moreover, as previously reported, event-based surveillance is often simpler and faster to implement than indicator-based surveillance.<sup>30</sup> In Fiji, only health-care workers were permitted to report events, which we believe minimized the false-positive alerts that can be generated by reports from community members."
+        },
+        {
+          "type": "chart",
+          "bbox": [
+            0.371,
+            0.142,
+            0.903,
+            0.357
+          ],
+          "content": "",
+          "captions": [
+            {
+              "bbox": [
+                0.375,
+                0.085,
+                0.879,
+                0.127
+              ],
+              "content": "Fig. 6. Trends in proportional morbidity due to acute jaundice syndrome, acute fever and rash, acute bloody diarrhoea, suspected meningitis and Zika-like illness after Cyclone Winston, Fiji, 2016"
+            },
+            {
+              "bbox": [
+                0.376,
+                0.364,
+                0.898,
+                0.413
+              ],
+              "content": "Notes: The figure shows the data available on 31 May 2016. Proportional morbidity was calculated from the total number of consultations in the week. Zika-like illness started to be monitored in the week ending 3 April 2016 during deployment of the early warning, alert and response system (EWARS in a Box). The dates represent the end of epidemiological weeks."
+            }
+          ],
+          "footnotes": [],
+          "image_source": "images/page_7_chart_3.jpg"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.089,
+            0.272,
+            0.354,
+            0.859
+          ],
+          "content": "Our evaluation of EWARS in a Box had some limitations. As system implementation relied on access to affected areas and functional telecommunications, some remote locations (e.g. islands in Eastern Division) were probably missed. In addition, there were some discrepancies between EWARS data and patient registry data, these discrepancies were similar to those observed in previous evaluations of syndromic surveillance systems.<sup>3,15,24,25</sup> They could be minimized by ensuring that data are reported and case definitions are applied consistently, by classifying cases using automated symptom-based algorithms and by improving links to surveillance laboratories.<sup>25,31,32</sup> In addition, better access to point-of-care tests could improve diagnostic accuracy.<sup>1</sup> Another limitation is that surveillance officers from the health ministry helped design the cross-sectional surveys and collected responses, which may have influenced how EWARS users responded. However, as the surveys were administered using SurveyMonkey and data were anonymized, we believe there was little reporting bias.<sup>33</sup> Further, in the absence of a gold-standard method of detecting outbreaks, we had to rely on proxy measures of accuracy, such as the timeliness and completeness of reporting. We were unable to compare the effectiveness of EWARS with the pre-existing surveillance system, because EWARS was implemented throughout most of the area affected by the cyclone. Comparisons of EWARS with routine surveillance should be considered and would be feasible in large, chronic or complex emergencies in which EWARS is implemented in stages."
+        },
+        {
+          "type": "chart",
+          "bbox": [
+            0.371,
+            0.474,
+            0.903,
+            0.69
+          ],
+          "content": "",
+          "captions": [
+            {
+              "bbox": [
+                0.375,
+                0.429,
+                0.859,
+                0.458
+              ],
+              "content": "Fig. 7. Timeliness of reporting of monitored syndromes after Cyclone Winston, by geographical location, Fiji, 2016"
+            },
+            {
+              "bbox": [
+                0.376,
+                0.695,
+                0.893,
+                0.766
+              ],
+              "content": "Notes: Cases were reported using the EWARS in a Box early warning, alert and response system (EWARS in a Box) at national and divisional levels. The nine syndromes monitored were: (i) acute fever and rash; (ii) prolonged fever; (iii) influenza-like illness; (iv) acute watery diarrhoea; (v) acute bloody diarrhoea; (vi) acute jaundice syndrome; (vii) suspected dengue; (viii) suspected meningitis; and (ix) Zika-like illness. Fiji is divided into four administrative divisions: Central, Western, Northern and Eastern. Timeliness is defined in Table 1. The dates represent the end of epidemiological weeks."
+            }
+          ],
+          "footnotes": [],
+          "image_source": "images/page_7_chart_8.jpg"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.09,
+            0.859,
+            0.352,
+            0.902
+          ],
+          "content": "Since its implementation in Fiji, EWARS in a Box has been deployed in Nigeria (2016), Ethiopia (2016),"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.367,
+            0.777,
+            0.631,
+            0.902
+          ],
+          "continues_prev": true,
+          "content": "Cox’s Bazar, Bangladesh (2017) and the Democratic Republic of the Congo (2018). The system has been modified to incorporate laboratory surveillance, geospatial mapping of cases and casebased reporting during outbreaks. In Fiji, EWARS continued to operate at the 34 surveillance sites 3 years after Cyclone Winston. As a result, the country’s"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.645,
+            0.777,
+            0.908,
+            0.832
+          ],
+          "continues_prev": true,
+          "content": "epidemic surveillance system has been strengthened and tools, infrastructure and knowledge are available for emergencies in the future."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.644,
+            0.832,
+            0.909,
+            0.901
+          ],
+          "content": "The early detection of disease outbreaks is particularly important and difficult during humanitarian emergencies, especially in developing counties. Tools that facilitate and standardize ear-"
+        },
+        {
+          "type": "footer",
+          "bbox": [
+            0.091,
+            0.946,
+            0.531,
+            0.961
+          ],
+          "content": "Bull World Health Organ 2019;97:178–189C| doi: http://dx.doi.org/10.2471/BLT.18.211409"
+        },
+        {
+          "type": "page_number",
+          "bbox": [
+            0.882,
+            0.947,
+            0.907,
+            0.96
+          ],
+          "content": "185"
+        }
+      ]
+    },
+    {
+      "page_idx": 8,
+      "blocks": [
+        {
+          "type": "header",
+          "bbox": [
+            0.097,
+            0.034,
+            0.212,
+            0.063
+          ],
+          "content": "Research EWARS in a Box, Fiji"
+        },
+        {
+          "type": "header",
+          "bbox": [
+            0.81,
+            0.049,
+            0.907,
+            0.062
+          ],
+          "content": "Meru Sheel et al."
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.102,
+            0.086,
+            0.611,
+            0.102
+          ],
+          "level": 2,
+          "content": "Box 1. Lessons learnt in implementing EWARS in a Box after Cyclone Winston, Fiji, 2016"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.106,
+            0.107,
+            0.898,
+            0.134
+          ],
+          "content": "Syndromes for surveillance should be selected using rapid risk assessments before EWARS implementation and, where possible, thresholds for case numbers should be set using baseline epidemiological data."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.108,
+            0.135,
+            0.751,
+            0.149
+          ],
+          "content": "• All EWARS elements should be designed and customized to suit the needs of the country and health emergency."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.108,
+            0.15,
+            0.753,
+            0.164
+          ],
+          "content": "• Event-based surveillance compliments standard indicator-based surveillance and is useful for outbreak detection."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.107,
+            0.165,
+            0.898,
+            0.192
+          ],
+          "content": "The establishment of a local public health workforce should be prioritized and its ability to respond to future health emergencies and outbreaks should be maintained by providing ongoing technical support for surveillance site focal points<sup>a</sup> and surveillance officers."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.107,
+            0.192,
+            0.898,
+            0.219
+          ],
+          "content": "Surveillance training should follow the train-the-trainer format and should emphasize understanding surveillance data, alert verification and investigating disease outbreaks."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.106,
+            0.219,
+            0.898,
+            0.246
+          ],
+          "content": "Strong leadership is critical during a public health emergency to coordinate surveillance and outbreak responses because good surveillance depends on effective interactions between all involved."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.1,
+            0.253,
+            0.348,
+            0.265
+          ],
+          "content": "EWARS: early warning, alert and response system."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.099,
+            0.265,
+            0.484,
+            0.278
+          ],
+          "content": "a A focal point is the health official in charge of surveillance at an EWARS site."
+        },
+        {
+          "type": "chart",
+          "bbox": [
+            0.094,
+            0.349,
+            0.624,
+            0.529
+          ],
+          "content": "",
+          "captions": [
+            {
+              "bbox": [
+                0.098,
+                0.303,
+                0.6,
+                0.332
+              ],
+              "content": "Fig. 8. Completeness of reporting of monitored syndromes after Cyclone Winston, by geographical location, Fiji, 2016"
+            }
+          ],
+          "footnotes": [
+            {
+              "bbox": [
+                0.098,
+                0.536,
+                0.617,
+                0.606
+              ],
+              "content": "Notes: Cases were reported using the EWARS in a Box early warning, alert and response system (EWARS in a Box) at national and divisional levels. The nine syndromes monitored were: (i) acute fever and rash; (ii) prolonged fever; (iii) influenza-like illness; (iv) acute watery diarrhoea; (v) acute bloody diarrhoea; (vi) acute jaundice syndrome; (vii) suspected dengue; (viii) suspected meningitis; and (ix) Zika-like illness. Fiji is divided into four administrative divisions: Central, Western, Northern and Eastern. Completeness is defined in Table 1. The dates represent the end of epidemiological weeks."
+            }
+          ],
+          "image_source": "images/page_8_chart_12.jpg"
+        },
+        {
+          "type": "table",
+          "bbox": [
+            0.094,
+            0.647,
+            0.626,
+            0.791
+          ],
+          "content": "<table><tbody><tr><td rowspan=\"2\">Administrative division</td><td>Population<sup>a</sup></td><td>Health-care facilities</td><td>EWARS surveil-lance sites</td><td>Health-care facilities covered by EWARS sites</td></tr><tr><td>No. (%)</td><td>No.</td><td>No. (%)</td><td>%</td></tr><tr><td>Central</td><td>361895 (41.6)</td><td>52</td><td>12 (35.3)</td><td>23.1</td></tr><tr><td>Eastern</td><td>36870 (4.2)</td><td>52</td><td>2 (5.9)</td><td>3.8</td></tr><tr><td>Western</td><td>344663 (39.6)</td><td>61</td><td>10 (29.4)</td><td>16.4</td></tr><tr><td>Northern</td><td>127556 (14.6)</td><td>45</td><td>10 (29.4)</td><td>22.2</td></tr><tr><td>Nationally</td><td>870984 (100)</td><td>210</td><td>34 (100)</td><td>16.2</td></tr></tbody></table>",
+          "captions": [
+            {
+              "bbox": [
+                0.098,
+                0.624,
+                0.583,
+                0.639
+              ],
+              "content": "Table 5. Administrative divisions and surveillance sites, EWARS in a Box, Fiji, 2016"
+            }
+          ],
+          "footnotes": [
+            {
+              "bbox": [
+                0.102,
+                0.794,
+                0.341,
+                0.805
+              ],
+              "content": "EWARS: early warning, alert and response system."
+            },
+            {
+              "bbox": [
+                0.102,
+                0.805,
+                0.596,
+                0.83
+              ],
+              "content": "a Projected population figures for 2016 were estimated by Fiji’s Ministry of Health and Medical Services using data from the 2007 census conducted by the Fiji Bureau of Statistics."
+            }
+          ],
+          "image_source": "images/page_8_table_15.jpg"
+        },
+        {
+          "type": "footer",
+          "bbox": [
+            0.469,
+            0.946,
+            0.907,
+            0.96
+          ],
+          "content": "Bull World Health Organ 2019;97:178–189C| doi: http://dx.doi.org/10.2471/BLT.18.211409"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.645,
+            0.292,
+            0.909,
+            0.458
+          ],
+          "content": "ly warning surveillance after disasters, such as EWARS in a Box, can improve the detection of disease outbreaks while minimizing the reporting burden on the public health system. In Fiji, this system strengthened disease surveillance during a national emergency and was well regarded by users. Emergency early warning systems should be incorporated into routine national surveillance systems (Table 3) to strengthen them and expand their capabilities.<sup>6,9</sup> ■"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.647,
+            0.469,
+            0.762,
+            0.483
+          ],
+          "level": 2,
+          "content": "Acknowledgments"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.646,
+            0.483,
+            0.909,
+            0.664
+          ],
+          "content": "We thank divisional and medical officers, EWARS surveillance officers, consultant epidemiologists, EWARS focal points and staff at the Fiji Centre for Communicable Disease Control, the Ministry of Health and Medical Services, WHO Division of Pacific Technical Support in Fiji and Fiji’s Health Sector Support Services. MS, JC, JF and KR were deployed in response to Tropical Cyclone Winston through the World Health Organization’s Global Outbreak Alert and Response Network (GOARN)."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.646,
+            0.674,
+            0.909,
+            0.773
+          ],
+          "content": "**Funding:** MS and JC were supported by an Australian government Research Training Program scholarship. MS was also supported by a scholarship from the National Centre for Immunisation Research and JC, by a scholarship from Hunter New England Population Health."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.647,
+            0.784,
+            0.868,
+            0.799
+          ],
+          "content": "**Competing interests:** None declared."
+        },
+        {
+          "type": "page_number",
+          "bbox": [
+            0.093,
+            0.948,
+            0.119,
+            0.959
+          ],
+          "content": "186"
+        }
+      ]
+    },
+    {
+      "page_idx": 9,
+      "blocks": [
+        {
+          "type": "header",
+          "bbox": [
+            0.092,
+            0.048,
+            0.189,
+            0.062
+          ],
+          "content": "Meru Sheel et al."
+        },
+        {
+          "type": "header",
+          "bbox": [
+            0.787,
+            0.034,
+            0.9,
+            0.062
+          ],
+          "content": "Research EWARS in a Box, Fiji"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.841,
+            0.085,
+            0.908,
+            0.103
+          ],
+          "content": "**ملخص**"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.351,
+            0.103,
+            0.909,
+            0.121
+          ],
+          "content": "تييم نم إلنر بر وإلنر وستجب بعد إعصر وينستون، فيجي، **2016** قظااذااملكاذااالاةا"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.091,
+            0.121,
+            0.494,
+            0.289
+          ],
+          "content": "**النتائج** سجلت املراقبة املستندة إىل املؤرش 34113 حالة من املتالزمات التسع حتت املراقبة بني 326861 استشارة. تم الكشف عن ثالث حاالت تفيش مؤكدة، ومل يتم تفويت أي تفش كبري. أعرب املستخدمون عن ارتياحهم ألداء نظام EWARS واعتربوا أنه مفيد لرصد اجتاهات األمراض والكشف عن التفيش يف الوقت ً ً ا ومرنا ويمكن نرشه برسعة ً املناسب. كان النظام بسيطا ومستقر أثناء الطوارئ الصحية. وقد أدى اجلمع اآليل وحتليل البيانات ونرشها إىل تقليل العبء الواقع عىل فرق املراقبة، واملوارد البرشية املحفوظة، واحلد األدنى من األخطاء البرشية ، كام ضمنت للفرق أن تركز عىل استجابات الصحة العامة."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.091,
+            0.287,
+            0.493,
+            0.34
+          ],
+          "content": "**االستنتاج** كان نظام a Box in EWARS ً يف فيجي فعاال يف تعزيز مراقبة األمراض خالل حاالت الطوارئ الوطنية، وكان حمل تقدير من املستخدمني."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.505,
+            0.105,
+            0.909,
+            0.205
+          ],
+          "content": "**الغرض** تقييم أداء نظام اإلنـذار املبكر واإلنـذار واالستجابة)EWARS)، الذي طورته منظمة الصحة العاملية) EWARS Box a in)، والذي تم استخدامه الكتشاف ومكافحة تفيش األمراض بعد ما تسبب فيه إعصار وينستون من تدمري يف فيجي، يف 20 فرباير/شباط .2016"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.092,
+            0.397,
+            0.527,
+            0.413
+          ],
+          "content": "斐济温斯顿飓风后早期预警、警报和响应系统的评估 2016"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.091,
+            0.379,
+            0.137,
+            0.395
+          ],
+          "level": 2,
+          "content": "摘要"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.091,
+            0.413,
+            0.49,
+            0.469
+          ],
+          "content": "目的 旨在评估世界卫生组织开发的早期预警、警报和响应系统 (EWARS in a Box) 的性能，其被用于检测和控制 2016 年 2 月 20 日温斯顿飓风在斐济大规模破坏后的疾病爆发。"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.091,
+            0.469,
+            0.49,
+            0.614
+          ],
+          "content": "方法 飓风侵袭后，斐济卫生和医疗服务部在世界卫生组织的支持下，开始实施早期预警、警报和响应系统 (EWARS in a Box)，这是一个基于智能手机、自动化的早期预警监控系统，可用于卫生紧急状态下的快速部署。采用基于指标和基于事件的监测方法。对 2016 年 3 月 7 日至 5 月 29 日期间的系统性能进行了评估。在访谈中，我们使用半结构式问卷和横断面调查，评估使用该系统用户的用户体验。使用早期预警、警报和响应系统 (EWARS) 数据库的数据来评估系统性能。"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.507,
+            0.204,
+            0.91,
+            0.358
+          ],
+          "content": "**الطريقة** بعد وقـوع اإلعصار مبارشة، بـدأت وزارة الصحة واخلدمات الطبية يف فيجي، بدعم من منظمة الصحة العاملية، يف تنفيذ نظام Box a in EWARS، وهو نظام آيل للمراقبة واإلنذار املبكر يعتمد عىل اهلاتف الذكي، وذلك من أجل االنتشار الرسيع أثناء الطوارئ الصحية. تم استخدام كل من املراقبة املستندة إىل املؤرش واملستندة عىل احلدث. تم تقييم أداء النظام بني 7 مارس/ آذار و29 مايو/أيار .2016 تم تقييم جتربة املستخدمني مع النظام يف مقابالت شخصية باستخدام استبيان شبه منظم ومسح مقطعي. تم تقييم أداء النظام باستخدام بيانات من قاعدة بيانات EWARS."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.505,
+            0.412,
+            0.907,
+            0.541
+          ],
+          "content": "结果 基于指标的监测记录了在 326861 次咨询中，9 种综合症状，共 34113 个病例得以监测。已检测到三次证实的突发疾病，没有错失任何大规模的疾病爆发。用户对早期预警、警报和响应系统 (EWARS) 的性能表示满意，认为其有助于及时监测疾病趋势和疾病爆发。该系统简单、稳定、灵活，可在卫生紧急状态下快速进行部署。数据的自动整理、分析和传播能减轻监测小组的负担，节省人力资源，最大限度地减少人为错误，确保监测小组能够专注于公共卫生响应。"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.507,
+            0.54,
+            0.907,
+            0.585
+          ],
+          "content": "结论 在斐济，早期预警、警报和响应系统 (EWARS in a Box) 能有效加强国家卫生紧急状态下的疾病监测，并受到用户的好评。"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.091,
+            0.642,
+            0.152,
+            0.658
+          ],
+          "level": 2,
+          "content": "Résumé"
+        },
+        {
+          "type": "doc_title",
+          "bbox": [
+            0.091,
+            0.664,
+            0.773,
+            0.679
+          ],
+          "level": 1,
+          "content": "Évaluation du système d'alerte et d'intervention rapides après le passage du cyclone Winston – Fidji, 2016"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.09,
+            0.679,
+            0.492,
+            0.747
+          ],
+          "content": "**Objectif** Évaluer les performances du système d'alerte et d'intervention rapides conçu par l'Organisation mondiale de la Santé (OMS) baptisé « EWARS in a Box », qui a été utilisé pour détecter et contrôler les flambées épidémiques après le passage destructeur du cyclone Winston, à Fidji, le 20 février 2016."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.089,
+            0.746,
+            0.492,
+            0.926
+          ],
+          "content": "**Méthodes** Immédiatement après le passage du cyclone, le ministère de la Santé et des Services médicaux, avec l'aide de l'OMS, a déployé le système EWARS in a Box; un système automatisé de surveillance et d'alerte anticipée fonctionnant sur smartphones, conçu pour être rapidement mis en œuvre en cas d'urgence sanitaire. Les activités de surveillance ont été réalisées à la fois à partir d'indicateurs précisément définis et à partir d'événements estimés importants par le personnel de terrain. Les performances de ce système entre le 7 mars et le 29 mai 2016 ont été évaluées. L'expérience utilisateur vis-à-vis du système a été évaluée grâce à des entretiens réalisés à partir d'un questionnaire semi-directif et au moyen d'une enquête transversale. Les performances du système ont été évaluées en utilisant les informations de la base de données EWARS."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.506,
+            0.679,
+            0.909,
+            0.87
+          ],
+          "content": "**Résultats** La surveillance effectuée sur la base des indicateurs a donné lieu au signalement de 34 113 cas correspondant à la définition des neuf syndromes surveillés, sur un total de 326 861 consultations. Trois flambées épidémiques confirmées ont été détectées et aucune flambée majeure n'a échappé à la surveillance. Les utilisateurs se sont dits satisfaits des performances du système EWARS et l'ont jugé utile pour une supervision rapide des tendances épidémiques et pour la détection des flambées de maladies. Ce système s'est avéré simple, stable et souple et il a pu être déployé rapidement dans le contexte d'une urgence sanitaire. La collecte, l'analyse et la diffusion automatiques des données ont permis de réduire la charge de travail des équipes de surveillance, d'économiser des ressources humaines et de minimiser les erreurs humaines. Les équipes mobilisées ont ainsi pu se concentrer davantage sur les réponses sanitaires."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.506,
+            0.87,
+            0.909,
+            0.926
+          ],
+          "content": "**Conclusion** À Fidji, le système EWARS in a Box a été efficace pour renforcer la surveillance des flambées de maladies dans le contexte d'une urgence nationale et il a reçu un accueil favorable de la part des utilisateurs."
+        },
+        {
+          "type": "footer",
+          "bbox": [
+            0.091,
+            0.946,
+            0.531,
+            0.96
+          ],
+          "content": "Bull World Health Organ 2019;97:178–189C| doi: http://dx.doi.org/10.2471/BLT.18.211409"
+        },
+        {
+          "type": "page_number",
+          "bbox": [
+            0.882,
+            0.948,
+            0.907,
+            0.959
+          ],
+          "content": "187"
+        }
+      ]
+    },
+    {
+      "page_idx": 10,
+      "blocks": [
+        {
+          "type": "header",
+          "bbox": [
+            0.099,
+            0.034,
+            0.212,
+            0.063
+          ],
+          "content": "Research EWARS in a Box, Fiji"
+        },
+        {
+          "type": "header",
+          "bbox": [
+            0.811,
+            0.049,
+            0.906,
+            0.062
+          ],
+          "content": "Meru Sheel et al."
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.092,
+            0.086,
+            0.16,
+            0.099
+          ],
+          "level": 2,
+          "content": "Резюме"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.091,
+            0.106,
+            0.868,
+            0.134
+          ],
+          "content": "**Оценка системы раннего предупреждения, оповещения и реагирования после циклона «Уинстон», Фиджи, 2016**"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.09,
+            0.136,
+            0.491,
+            0.231
+          ],
+          "content": "**Цель** Оценка качества работы системы раннего предупреждения, оповещения и реагирования (early warning, alert and response system, EWARS), разработанной Всемирной организацией здравоохранения (ВОЗ), в пакетном варианте, которая использовалась для выявления и контроля вспышек заболеваний после разрушений, вызванных циклоном «Уинстон» на островах Фиджи 20 февраля 2016 года."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.089,
+            0.232,
+            0.492,
+            0.409
+          ],
+          "content": "**Методы** Незамедлительно после циклона Министерство здравоохранения и медицинского обслуживания Фиджи при поддержке ВОЗ стало внедрять пакетный вариант EWARS, представляющий собой автоматическую систему мониторинга раннего предупреждения на базе смартфонов, предназначенную для быстрого развертывания в ситуациях внезапной угрозы здоровью населения. Мониторинг осуществлялся на основе индикаторов и событий. Оценка работы системы проводилась в период с 7 марта по 29 мая 2016 года. Опыт эксплуатации системы оценивался в ходе собеседований с использованием частично структурированных анкет и в ходе перекрестного опроса. Качество работы системы оценивалось с использованием информации, хранимой в базе данных EWARS."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.506,
+            0.136,
+            0.909,
+            0.382
+          ],
+          "content": "**Результаты** Мониторинг на основе индикаторов позволил выявить 34 113 случаев девяти наблюдаемых синдромов в ходе 326 861 консультации. Были обнаружены и подтверждены три вспышки, и ни одна крупная вспышка не была упущена. Пользователи были довольны качеством работы системы EWARS и нашли ее полезной для своевременного мониторинга динамики распространения и выявления вспышек заболеваний. Система оказалась простой, стабильной и гибкой, и в случае чрезвычайных ситуаций в сфере здравоохранения ее можно быстро задействовать. Автоматическая сводка, анализ и распространение данных позволили разгрузить группы осуществления мониторинга, сэкономить людские ресурсы, свести к минимуму человеческие ошибки и сосредоточиться ликвидаторам на ответных мерах в системе здравоохранения. **Вывод** На островах Фиджи пакетная система EWARS позволила эффективно укрепить систему мониторинга заболеваний в ходе национального природного бедствия и получила хорошую оценку пользователей."
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.092,
+            0.434,
+            0.16,
+            0.448
+          ],
+          "level": 2,
+          "content": "Resumen"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.091,
+            0.455,
+            0.696,
+            0.47
+          ],
+          "level": 2,
+          "content": "Evaluación del sistema de alerta temprana, alerta y respuesta tras el ciclón Winston, Fiji, 2016"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.089,
+            0.47,
+            0.492,
+            0.69
+          ],
+          "content": "**Objetivo** Evaluar el funcionamiento de un sistema de alerta temprana, alerta y respuesta (EWARS, por sus siglas en inglés) desarrollado por la Organización Mundial de la Salud (OMS), EWARS in a Box, que se utilizó para detectar y controlar los brotes de enfermedades después de que el ciclón Winston causara destrucción en Fiji el 20 de febrero de 2016. **Métodos** Inmediatamente después del ciclón, el Ministerio de Salud y Servicios Médicos de Fiji, con el apoyo de la OMS, comenzó a aplicar el sistema EWARS in a Box, que es un sistema de vigilancia de alerta temprana automatizado y basado en teléfonos inteligentes para un despliegue rápido durante las emergencias sanitarias. Se recurrió tanto a la vigilancia basada en indicadores como en eventos. Se evaluó el funcionamiento del sistema entre el 7 de marzo y el 29 de mayo de 2016. La experiencia de los usuarios con el sistema se evaluó en entrevistas mediante un cuestionario semiestructurado y una encuesta transversal. El rendimiento del sistema se evaluó utilizando datos de la base de datos EWARS."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.506,
+            0.47,
+            0.908,
+            0.62
+          ],
+          "content": "**Resultados** La vigilancia basada en indicadores registró 34.113 casos de los nueve síndromes bajo vigilancia, entre 326.861 consultas. Se detectaron tres brotes confirmados y ningún brote serio fue detectado. Los usuarios se mostraron satisfechos con el rendimiento del EWARS y lo consideraron útil para el seguimiento oportuno de las tendencias de enfermedades y la detección de brotes. El sistema era sencillo, estable y flexible y podía desplegarse rápidamente durante una emergencia sanitaria. La recopilación, el análisis y la difusión automatizados de datos redujo la carga de los equipos de vigilancia, ahorró recursos humanos, minimizó los errores humanos y garantizó que los equipos pudieran centrarse en las respuestas de sanidad pública."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.507,
+            0.62,
+            0.908,
+            0.662
+          ],
+          "content": "**Conclusión** En Fiji, EWARS in a Box fue efectivo en el fortalecimiento de la vigilancia de enfermedades durante una emergencia nacional y fue bien considerado por los usuarios."
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.093,
+            0.715,
+            0.172,
+            0.729
+          ],
+          "level": 2,
+          "content": "References"
+        },
+        {
+          "type": "ref_text",
+          "bbox": [
+            0.093,
+            0.733,
+            0.479,
+            0.777
+          ],
+          "content": "1. Connolly MA, Gayer M, Ryan MJ, Salama P, Spiegel P, Heymann DL. Communicable diseases in complex emergencies: impact and challenges. Lancet. 2004 Nov 27;364(9449):1974–83. doi: [http://dx.doi.org/10.1016/S0140-6736(04)17481-3](http://dx.doi.org/10.1016/S0140-6736%2804%2917481-3) PMID: [15567014](http://www.ncbi.nlm.nih.gov/pubmed/15567014)"
+        },
+        {
+          "type": "ref_text",
+          "bbox": [
+            0.093,
+            0.778,
+            0.483,
+            0.811
+          ],
+          "content": "2. Gayer M, Legros D, Formenty P, Connolly MA. Conflict and emerging infectious diseases. Emerg Infect Dis. 2007 Nov;13(11):1625–31. doi: [http://dx.doi.org/10.3201/eid1311.061093](http://dx.doi.org/10.3201/eid1311.061093) PMID: [18217543](http://www.ncbi.nlm.nih.gov/pubmed/18217543)"
+        },
+        {
+          "type": "ref_text",
+          "bbox": [
+            0.093,
+            0.812,
+            0.481,
+            0.867
+          ],
+          "content": "3. Early warning surveillance and response in emergencies. Report of the second WHO technical workshop, 10–11 May 2011. Geneva: World Health Organization; 2011. Available from: [http://apps.who.int/iris/bitstream/handle/10665/70665/WHO\\_HSE\\_GAR\\_DCE\\_2011.2\\_eng.pdf;jsessionid=2D544C505D172CE52D893B972601E2B6?sequence=1](http://apps.who.int/iris/bitstream/handle/10665/70665/WHO_HSE_GAR_DCE_2011.2_eng.pdf;jsessionid=2D544C505D172CE52D893B972601E2B6?sequence=1) [cited 2018 Dec 11]."
+        },
+        {
+          "type": "ref_text",
+          "bbox": [
+            0.093,
+            0.868,
+            0.481,
+            0.913
+          ],
+          "content": "4. Emergency response framework. Second edition. Geneva: World Health Organization; 2017. Available from: [http://apps.who.int/iris/bitstream/handle/10665/258604/9789241512299-eng.pdf?sequence=1](http://apps.who.int/iris/bitstream/handle/10665/258604/9789241512299-eng.pdf?sequence=1) [cited 2018 Dec 11]."
+        },
+        {
+          "type": "ref_text",
+          "bbox": [
+            0.509,
+            0.732,
+            0.903,
+            0.777
+          ],
+          "content": "5. Rahim M, Kazi BM, Bile KM, Munir M, Khan AR. The impact of the disease early warning system in responding to natural disasters and conflict crises in Pakistan. East Mediterr Health J. 2010;16 Suppl:114–21. doi: [http://dx.doi.org/10.26719/2010.16.Supp.114](http://dx.doi.org/10.26719/2010.16.Supp.114) PMID: [21495597](http://www.ncbi.nlm.nih.gov/pubmed/21495597)"
+        },
+        {
+          "type": "ref_text",
+          "bbox": [
+            0.51,
+            0.778,
+            0.902,
+            0.822
+          ],
+          "content": "6. Bilve A, Nogareda F, Joshua C, Ross L, Betcha C, Durski K, et al. Establishing an early warning, alert and response network following the Solomon Islands tsunami in 2013. Bull World Health Organ. 2014 Nov 1;92(11):844–8. doi: [http://dx.doi.org/10.2471/BLT.13.133512](http://dx.doi.org/10.2471/BLT.13.133512) PMID: [25378746](http://www.ncbi.nlm.nih.gov/pubmed/25378746)"
+        },
+        {
+          "type": "ref_text",
+          "bbox": [
+            0.51,
+            0.823,
+            0.895,
+            0.867
+          ],
+          "content": "7. Worwor G, Harries AD, Merilles OE Jr, Viney K, Rory JJ, Taleo G, et al. Syndromic surveillance in Vanuatu since Cyclone Pam: a descriptive study. West Pac Surveill Response. 2011 12 19;7(4):6–11. doi: [http://dx.doi.org/10.5365/wpsar.2016.7.3.009](http://dx.doi.org/10.5365/wpsar.2016.7.3.009) PMID: [28246576](http://www.ncbi.nlm.nih.gov/pubmed/28246576)"
+        },
+        {
+          "type": "ref_text",
+          "bbox": [
+            0.51,
+            0.868,
+            0.895,
+            0.902
+          ],
+          "content": "8. Centers for Disease Control and Prevention (CDC). Early warning disease surveillance after a flood emergency–Pakistan, 2010. MMWR Morb Mortal Wkly Rep. 2012 Dec 14;61(49):1002–7. PMID: [23235297](http://www.ncbi.nlm.nih.gov/pubmed/23235297)"
+        },
+        {
+          "type": "page_number",
+          "bbox": [
+            0.093,
+            0.948,
+            0.119,
+            0.959
+          ],
+          "content": "188"
+        },
+        {
+          "type": "footer",
+          "bbox": [
+            0.469,
+            0.946,
+            0.907,
+            0.96
+          ],
+          "content": "Bull World Health Organ 2019;97:178–189C| doi: http://dx.doi.org/10.2471/BLT.18.211409"
+        }
+      ]
+    },
+    {
+      "page_idx": 11,
+      "blocks": [
+        {
+          "type": "header",
+          "bbox": [
+            0.092,
+            0.049,
+            0.187,
+            0.062
+          ],
+          "content": "Meru Sheel et al."
+        },
+        {
+          "type": "header",
+          "bbox": [
+            0.787,
+            0.035,
+            0.899,
+            0.061
+          ],
+          "content": "Research EWARS in a Box, Fiji"
+        },
+        {
+          "type": "ref_text",
+          "bbox": [
+            0.093,
+            0.079,
+            0.459,
+            0.113
+          ],
+          "content": "9. Mala P, Ghada M, Wasan A, Noor AA, Alhamadani AS, Gmach S, et al. Establishment of EWARN system for the Syrian crisis: experiences and challenges. Int J Infect Dis. 2014;21(Suppl 1):280. PMID: [29255951](http://www.ncbi.nlm.nih.gov/pubmed/29255951)"
+        },
+        {
+          "type": "ref_text",
+          "bbox": [
+            0.094,
+            0.113,
+            0.489,
+            0.157
+          ],
+          "content": "10. Pinto A, Saeed M, El Sakka H, Rashford A, Colombo A, Valenciano M, et al. Setting up an early warning system for epidemic-prone diseases in Darfur: a participative approach. Disasters. 2005 Dec;29(4):310–22. doi: [http://dx.doi.org/10.1111/j.0361-3666.2005.00294.x](http://dx.doi.org/10.1111/j.0361-3666.2005.00294.x) PMID: [16277642](http://www.ncbi.nlm.nih.gov/pubmed/16277642)"
+        },
+        {
+          "type": "ref_text",
+          "bbox": [
+            0.094,
+            0.158,
+            0.476,
+            0.214
+          ],
+          "content": "11. Valenciano M, Bergeri I, Jankovic D, Milic N, Parlic M, Coulombier D. Strengthening early warning function of surveillance in the Republic of Serbia: lessons learned after a year of implementation. Euro Surveill. 2004 May;9(5):24–6. doi: [http://dx.doi.org/10.2807/esm.09.05.00465-en](http://dx.doi.org/10.2807/esm.09.05.00465-en) PMID: [15208469](http://www.ncbi.nlm.nih.gov/pubmed/15208469)"
+        },
+        {
+          "type": "ref_text",
+          "bbox": [
+            0.094,
+            0.215,
+            0.489,
+            0.27
+          ],
+          "content": "12. WHO launches new early warning system in a box to help 500 000 people for only \\$USD 15 000. Brazzaville: World Health Organization Regional Office for Africa; 2015. Available from: [https://afro.who.int/news/who-launches-new-early-warning-system-box-help-500-000-people-only-usd-15-000](https://afro.who.int/news/who-launches-new-early-warning-system-box-help-500-000-people-only-usd-15-000)[cited 2016 Jun 15]."
+        },
+        {
+          "type": "ref_text",
+          "bbox": [
+            0.094,
+            0.271,
+            0.484,
+            0.305
+          ],
+          "content": "13. Global EWARS: disease surveillance, alert and response in emergencies [website]. Geneva: World Health Organization; 2017. Available from: [http://ewars-project.org/](http://ewars-project.org/) [cited 2018 Dec 11]."
+        },
+        {
+          "type": "ref_text",
+          "bbox": [
+            0.094,
+            0.305,
+            0.485,
+            0.372
+          ],
+          "content": "14. Rapid public health risk assessment. Tropical Cyclone Winston. Republic of Fiji. Suva: Fiji Ministry of Health and Medical Services & Division of Pacific Technical Support, World Health Organisation; 2016. Available from: [http:// www.health.gov.fj/wp-content/uploads/2016/03/20160315-Rapid-Health-Risk-Assessment-TC-Winston-Mar2016-for-editing\\_14-March-2016\\_final-2.pdf](http://www.health.gov.fj/wp-content/uploads/2016/03/20160315-Rapid-Health-Risk-Assessment-TC-Winston-Mar2016-for-editing_14-March-2016_final-2.pdf) [cited 2018 Dec 11]."
+        },
+        {
+          "type": "ref_text",
+          "bbox": [
+            0.094,
+            0.373,
+            0.485,
+            0.418
+          ],
+          "content": "15. Craig AT, Kama M, Samo M, Vaai S, Matanaicake J, Joshua C, et al. Early warning epidemic surveillance in the Pacific island nations: an evaluation of the Pacific syndromic surveillance system. Trop Med Int Health. 2016 07;21(7):917–27. doi: [http://dx.doi.org/10.1111/tmi.12711](http://dx.doi.org/10.1111/tmi.12711) PMID: [27118150](http://www.ncbi.nlm.nih.gov/pubmed/27118150)"
+        },
+        {
+          "type": "ref_text",
+          "bbox": [
+            0.094,
+            0.418,
+            0.489,
+            0.474
+          ],
+          "content": "16. Early detection, assessment and response to acute public health events: implementation of early warning and response with a focus on event-based surveillance. Interim version. Geneva: World Health Organization; 2014. Available from: [http://apps.who.int/iris/bitstream/handle/10665/112667/WHO\\_HSE\\_GCR\\_LYO\\_2014.4\\_eng.pdf?sequence=1](http://apps.who.int/iris/bitstream/handle/10665/112667/WHO_HSE_GCR_LYO_2014.4_eng.pdf?sequence=1) [cited 2018 Dec 11]."
+        },
+        {
+          "type": "ref_text",
+          "bbox": [
+            0.094,
+            0.474,
+            0.487,
+            0.518
+          ],
+          "content": "17. Mohammed J, Ashton T, North N. Wave upon wave: Fiji’s experiments in decentralizing its health care system. Asia Pac J Public Health. 2016 Apr;28(3):232–43. doi: [http://dx.doi.org/10.1177/1010539516635270](http://dx.doi.org/10.1177/1010539516635270) PMID: [26969639](http://www.ncbi.nlm.nih.gov/pubmed/26969639)"
+        },
+        {
+          "type": "ref_text",
+          "bbox": [
+            0.094,
+            0.519,
+            0.482,
+            0.552
+          ],
+          "content": "18. Buehler JW. Review of the 2003 National Syndromic Surveillance Conference–lessons learned and questions to be answered. MMWR Suppl. 2004 Sep 24;53:18–22. PMID: [15714621](http://www.ncbi.nlm.nih.gov/pubmed/15714621)"
+        },
+        {
+          "type": "ref_text",
+          "bbox": [
+            0.094,
+            0.553,
+            0.472,
+            0.598
+          ],
+          "content": "19. Buehler JW, Hopkins RS, Overhage JM, Sosin DM, Tong V; CDC Working Group. Framework for evaluating public health surveillance systems for early detection of outbreaks: recommendations from the CDC Working Group. MMWR Recomm Rep. 2004 May 7;53 RR-5:1–11. PMID: [15129191](http://www.ncbi.nlm.nih.gov/pubmed/15129191)"
+        },
+        {
+          "type": "ref_text",
+          "bbox": [
+            0.093,
+            0.598,
+            0.483,
+            0.653
+          ],
+          "content": "20. Bravata DM, McDonald KM, Smith WM, Rydzak C, Szeto H, Buckeridge DL, et al. Systematic review: surveillance systems for early detection of bioterrorism-related diseases. Ann Intern Med. 2004 Jun 1;140(11):910–22. doi: [http://dx.doi.org/10.7326/0003-4819-140-11-200406010-00013](http://dx.doi.org/10.7326/0003-4819-140-11-200406010-00013) PMID: [15172906](http://www.ncbi.nlm.nih.gov/pubmed/15172906)"
+        },
+        {
+          "type": "ref_text",
+          "bbox": [
+            0.51,
+            0.079,
+            0.906,
+            0.136
+          ],
+          "content": "21. Data quality monitoring and surveillance system evaluation – a handbook of methods and applications. Solna: European Centre for Disease Prevention and Control; 2014. Available from: [https://ecdc.europa.eu/en/publications-data/data-quality-monitoring-and-surveillance-system-evaluation-handbook-methods-and](https://ecdc.europa.eu/en/publications-data/data-quality-monitoring-and-surveillance-system-evaluation-handbook-methods-and) [cited 2018 Dec 11]."
+        },
+        {
+          "type": "ref_text",
+          "bbox": [
+            0.51,
+            0.136,
+            0.878,
+            0.18
+          ],
+          "content": "22. Communicable disease surveillance and response systems: guide to monitoring and evaluating. Geneva: World Health Organization; 2006. Available from: [http://www.who.int/csr/resources/publications/surveillance/WHO\\_CDS\\_EPR\\_LYO\\_2006\\_2.pdf](http://www.who.int/csr/resources/publications/surveillance/WHO_CDS_EPR_LYO_2006_2.pdf) [cited 2018 Dec 11]."
+        },
+        {
+          "type": "ref_text",
+          "bbox": [
+            0.51,
+            0.181,
+            0.906,
+            0.225
+          ],
+          "content": "23. Craig A, Kool J, Nilles E. The Pacific experience: supporting small island countries and territories to meet their 2012 International Health Regulations (2005) commitments. West Pac Surveill Response. 2013 07 3;4(3):14–8. doi: [http://dx.doi.org/10.5365/wpsar.2012.3.4.007](http://dx.doi.org/10.5365/wpsar.2012.3.4.007) PMID: [24319608](http://www.ncbi.nlm.nih.gov/pubmed/24319608)"
+        },
+        {
+          "type": "ref_text",
+          "bbox": [
+            0.51,
+            0.226,
+            0.903,
+            0.27
+          ],
+          "content": "24. Kool JL, Paterson B, Pavlin BI, Durrheim D, Musto J, Kolbe A. Pacific-wide simplified syndromic surveillance for early warning of outbreaks. Glob Public Health. 2012;7(7):670–81. doi: [http://dx.doi.org/10.1080/17441692.2012.699536](http://dx.doi.org/10.1080/17441692.2012.699536) PMID: [22823595](http://www.ncbi.nlm.nih.gov/pubmed/22823595)"
+        },
+        {
+          "type": "ref_text",
+          "bbox": [
+            0.51,
+            0.271,
+            0.89,
+            0.315
+          ],
+          "content": "25. Paterson BJ, Kool JL, Durrheim DN, Pavlin B. Sustaining surveillance: evaluating syndromic surveillance in the Pacific. Glob Public Health. 2012;7(7):682–94. doi: [http://dx.doi.org/10.1080/17441692.2012.699713](http://dx.doi.org/10.1080/17441692.2012.699713)PMID: [22817479](http://www.ncbi.nlm.nih.gov/pubmed/22817479)"
+        },
+        {
+          "type": "ref_text",
+          "bbox": [
+            0.51,
+            0.316,
+            0.88,
+            0.372
+          ],
+          "content": "26. Collins J, Biaukula V, Faktaufon D, Flint J, Fullman S, Jalava K, et al. An outbreak investigation of paediatric severe acute respiratory infections requiring admission to intensive care units – Fiji, May 2016. West Pac Surveill Response. 2018 06 21;9(2):4–8. doi: [http://dx.doi.org/10.5365/wpsar.2017.8.4.009](http://dx.doi.org/10.5365/wpsar.2017.8.4.009) PMID: [30057852](http://www.ncbi.nlm.nih.gov/pubmed/30057852)"
+        },
+        {
+          "type": "ref_text",
+          "bbox": [
+            0.51,
+            0.372,
+            0.889,
+            0.416
+          ],
+          "content": "27. Rosewell A, Ropa B, Randall H, Dagina R, Hurim S, Bieb S, et al. Mobile phone-based syndromic surveillance system, Papua New Guinea. Emerg Infect Dis. 2013 Nov;19(11):1811–8. doi: [http://dx.doi.org/10.3201/eid1911.121843](http://dx.doi.org/10.3201/eid1911.121843) PMID: [24188144](http://www.ncbi.nlm.nih.gov/pubmed/24188144)"
+        },
+        {
+          "type": "ref_text",
+          "bbox": [
+            0.51,
+            0.418,
+            0.9,
+            0.462
+          ],
+          "content": "28. Yang C, Yang J, Luo X, Gong P. Use of mobile phones in an emergency reporting system for infectious disease surveillance after the Sichuan earthquake in China. Bull World Health Organ. 2009 Aug;87(8):619–23. doi: [http://dx.doi.org/10.2471/BLT.08.060905](http://dx.doi.org/10.2471/BLT.08.060905) PMID: [19705013](http://www.ncbi.nlm.nih.gov/pubmed/19705013)"
+        },
+        {
+          "type": "ref_text",
+          "bbox": [
+            0.51,
+            0.463,
+            0.896,
+            0.518
+          ],
+          "content": "29. Checchi F, Warsame A, Treacy-Wong V, Polonsky J, van Ommeren M, Prudhon C. Public health information in crisis-affected populations: a review of methods and their use for advocacy and action. Lancet. 2017 11 18;390(10109):2297–2313.doi: [http://dx.doi.org/10.2471/BLT.08.060905](http://dx.doi.org/10.2471/BLT.08.060905)PMID: [19705013](http://www.ncbi.nlm.nih.gov/pubmed/19705013)"
+        },
+        {
+          "type": "ref_text",
+          "bbox": [
+            0.51,
+            0.519,
+            0.898,
+            0.563
+          ],
+          "content": "30. Hartley D, Nelson N, Walters R, Arthur R, Yangarber R, Madoff L, et al. Landscape of international event-based biosurveillance. Emerg Health Threats J. 2010;3(1):e3. doi: [http://dx.doi.org/10.3402/ehtj.v3i0.7096](http://dx.doi.org/10.3402/ehtj.v3i0.7096) PMID: [22460393](http://www.ncbi.nlm.nih.gov/pubmed/22460393)"
+        },
+        {
+          "type": "page_number",
+          "bbox": [
+            0.882,
+            0.948,
+            0.907,
+            0.959
+          ],
+          "content": "189"
+        },
+        {
+          "type": "ref_text",
+          "bbox": [
+            0.51,
+            0.564,
+            0.904,
+            0.608
+          ],
+          "content": "31. Hope K, Durrheim DN, d’Espaignet ET, Dalton C. Syndromic surveillance: is it a useful tool for local outbreak detection? J Epidemiol Community Health. 2006 May;60(5):374–5. doi: [http://dx.doi.org/10.1136/jech.2005.035337](http://dx.doi.org/10.1136/jech.2005.035337)PMID: [16680907](http://www.ncbi.nlm.nih.gov/pubmed/16680907)"
+        },
+        {
+          "type": "ref_text",
+          "bbox": [
+            0.51,
+            0.609,
+            0.89,
+            0.654
+          ],
+          "content": "32. Dagina R, Murhekar M, Rosewell A, Pavlin BI. Event-based surveillance in Papua New Guinea: strengthening an International Health Regulations (2005) core capacity. West Pac Surveill Response. 2013 07 30;4(3):19–25. doi: [http://dx.doi.org/10.5365/wpsar.2013.4.2.001](http://dx.doi.org/10.5365/wpsar.2013.4.2.001) PMID: [24319609](http://www.ncbi.nlm.nih.gov/pubmed/24319609)"
+        },
+        {
+          "type": "ref_text",
+          "bbox": [
+            0.51,
+            0.655,
+            0.897,
+            0.687
+          ],
+          "content": "33. Eysenbach G, Wyatt J. Using the Internet for surveys and health research. J Med Internet Res. 2002 Apr-Nov;4(2):e13. doi: [http://dx.doi.org/10.2196/jmir.4.2.e13](http://dx.doi.org/10.2196/jmir.4.2.e13) PMID: [12554560](http://www.ncbi.nlm.nih.gov/pubmed/12554560)"
+        },
+        {
+          "type": "footer",
+          "bbox": [
+            0.093,
+            0.947,
+            0.53,
+            0.96
+          ],
+          "content": "Bull World Health Organ 2019;97:178–189C| doi: http://dx.doi.org/10.2471/BLT.18.211409"
+        }
+      ]
+    },
+    {
+      "page_idx": 12,
+      "blocks": [
+        {
+          "type": "header",
+          "bbox": [
+            0.092,
+            0.049,
+            0.188,
+            0.062
+          ],
+          "content": "Meru Sheel et al."
+        },
+        {
+          "type": "header",
+          "bbox": [
+            0.787,
+            0.034,
+            0.9,
+            0.062
+          ],
+          "content": "Research EWARS in a Box, Fiji"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.096,
+            0.088,
+            0.378,
+            0.104
+          ],
+          "content": "Table 4. User survey, EWARS in a Box, Fiji, 2016"
+        },
+        {
+          "type": "index",
+          "bbox": [
+            0.091,
+            0.112,
+            0.623,
+            0.867
+          ],
+          "content": "- Survey question and responses$^{a}$ No. of users$^{b}$ responding (\\%)\\$^{c}$\n- **Q. In which administrative division is the EWARS site located?**\n- Central, no. (% of all surveillance sites in division) 12 (100)\n- Eastern, no. (% of all surveillance sites in division) 2 (100)\n- Northern, no. (% of all surveillance sites in division) 5 (50)\n- Western, no. (% of all surveillance sites in division) 8 (80)\n- Total, no. (% of all EWARS sites in Fiji) 27 (79)\n- Q. What do you think is the purpose of EWARS?$^{d}$\n- Theme: outbreak detection 18 (67)\n- Theme: outbreak response 9 (33)\n- Theme: general disease surveillance or monitoring 12 (44)\n- Total respondents 27 (100)\n- **Q. How well do you think EWARS is able to signal an early warning for potential disease outbreaks?**\n- Very well 18 (67)\n- Somewhat well 7 (26)\n- Not very well 2 (7)\n- Not at all well 0 (0)\n- Total respondents 27 (100)\n- **Q. Do you think EWARS has had any impact on public health in Fiji?**\n- Yes 20 (77)\n- No 0 (0)\n- Unsure 6 (23)\n- Total respondents 26 (100)\n- **Q. In your opinion, how easy is it to use EWARS on the mobile phone?**\n- Very easy 24 (89)\n- Somewhat easy 3 (11)\n- Not very easy 0 (0)\n- Very difficult 0 (0)\n- Total respondents 27 (100)\n- **Q. Have you ever had difficulty accessing EWARS on the mobile phone (e.g. application not working)?**\n- Unsure 0 (0)\n- No 12 (44)\n- Yes 15 (56)\n- Total respondents 27 (100)\n- Q. How often did you experience difficulty accessing EWARS?$^{e}$\n- Very often (most weeks) 2 (13)\n- Somewhat often (> once a month) 6 (40)\n- Not very often (≤ once a month) 3 (20)\n- Not often (≤ twice during the study period) 4 (27)\n- Total respondents 15 (100)\n- **Q. At your health facility, what is the process used to record patients who meet the case definitions?**\n- Medical officers record cases directly on the EWARS tally sheet at the time the patient is seen\n- Medical officers record cases on an EWARS line list 1 (5)\n- Weekly review of register or logbook by medical officer or nurse 13 (65)\n- Not known 0 (0)\n- Other 2 (10)\n- Total respondents 20 (100)\n- Q. How do you send/transmit the EWARS weekly reports?$^{f}$\n- EWARS mobile phone application 25 (93)\n- EWARS website (using computer) 1 (4)\n- Email 4 (15)\n- Telephone call 8 (30)\n- SMS 6 (22)\n- Other 3 (11)\n- Total respondents 27 (100)"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.534,
+            0.871,
+            0.626,
+            0.886
+          ],
+          "content": "(continues. . .)"
+        },
+        {
+          "type": "footer",
+          "bbox": [
+            0.092,
+            0.946,
+            0.53,
+            0.961
+          ],
+          "content": "Bull World Health Organ 2019;97:178–189C| doi: http://dx.doi.org/10.2471/BLT.18.211409"
+        },
+        {
+          "type": "page_number",
+          "bbox": [
+            0.874,
+            0.947,
+            0.907,
+            0.96
+          ],
+          "content": "189A"
+        }
+      ]
+    },
+    {
+      "page_idx": 13,
+      "blocks": [
+        {
+          "type": "header",
+          "bbox": [
+            0.099,
+            0.034,
+            0.212,
+            0.063
+          ],
+          "content": "Research EWARS in a Box, Fiji"
+        },
+        {
+          "type": "header",
+          "bbox": [
+            0.811,
+            0.048,
+            0.907,
+            0.062
+          ],
+          "content": "Meru Sheel et al."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.091,
+            0.081,
+            0.186,
+            0.096
+          ],
+          "content": "(. . .continued)"
+        },
+        {
+          "type": "index",
+          "bbox": [
+            0.091,
+            0.096,
+            0.622,
+            0.888
+          ],
+          "content": "- **Survey question and responses**<strong><sup>a</sup></strong>\n- **No. of users**<strong><sup>b</sup></strong>\n- **responding (%)c**\n- **Q. What is your preferred reporting method?**\n- EWARS mobile phone application\n- 24 (92)\n- EWARS website (using computer)\n- 0 (0)\n- Email\n- 0 (0)\n- Telephone call\n- 2 (8)\n- SMS\n- 0 (0)\n- Total respondents\n- 26 (100)\n- **Q. Have there been situations where you could not submit the EWARS weekly report on time (i.e. before 6 pm Monday)?**\n- Yes\n- 21 (88)\n- No\n- 3 (12)\n- Unsure\n- 0 (0)\n- Total respondents\n- 24 (100)\n- **Q. What are the most common challenges for timely reporting?**<strong><sup>f</sup></strong>\n- Tally sheet not received on time from other staff\n- 11 (46)\n- No access to internet (no credit)\n- 4 (17)\n- No access to internet (no signal)\n- 11 (46)\n- No access to phone\n- 2 (8)\n- Not enough time/workload too heavy\n- 14 (58)\n- Unsure\n- 0 (0)\n- Other\n- 4 (17)\n- Total respondents\n- 24 (100)\n- **Q. Are you aware of the EWARS case definitions?**\n- Yes\n- 27 (100)\n- No\n- 0 (0)\n- Unsure\n- 0 (0)\n- Total respondents\n- 27 (100)\n- **Q. How easy is it to classify cases into the syndrome categories?**\n- Very easy\n- 11 (41)\n- Somewhat easy\n- 16 (59)\n- Not very easy\n- 0 (0)\n- Very difficult\n- 0 (0)\n- Total respondents\n- 27 (100)\n- **Q. How easy was it to amend the reporting process when an additional syndrome (i.e. Zika-like illness) was added to EWARS?**\n- Very easy\n- 12 (44)\n- Somewhat easy\n- 13 (48)\n- Not very easy\n- 2 (7)\n- Not at all easy (very difficult)\n- 0 (0)\n- Total respondents\n- 27 (100)\n- Q. Why was it not easy?\n- Theme: similar case definitions and patient presentation\n- 2 (100)\n- Total respondents\n- 2 (100)\n- **Q. Did you receive any feedback when an EWARS alert was generated for your health facility?**\n- Yes\n- 22 (81)\n- No\n- 3 (11)\n- Unsure\n- 1 (4)\n- Not applicable\n- 1 (4)\n- Total respondents\n- 27 (100)\n- **Q. Do you receive the EWARS weekly bulletin?**\n- Yes\n- 19 (70)\n- No\n- 7 (26)\n- Unsure\n- 1 (4)\n- Total respondents\n- 27 (100)\n- **Q. How useful is the information in the EWARS weekly bulletin for your health facility?**\n- Very useful\n- 9 (33)\n- Somewhat useful\n- 12 (44)\n- Not very useful\n- 3 (11)\n- Not at all useful\n- 3 (11)\n- Total respondents\n- 27 (100)"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.534,
+            0.896,
+            0.626,
+            0.909
+          ],
+          "content": "(continues. . .)"
+        },
+        {
+          "type": "page_number",
+          "bbox": [
+            0.093,
+            0.947,
+            0.126,
+            0.959
+          ],
+          "content": "189B"
+        },
+        {
+          "type": "footer",
+          "bbox": [
+            0.469,
+            0.946,
+            0.907,
+            0.961
+          ],
+          "content": "Bull World Health Organ 2019;97:178–189C| doi: http://dx.doi.org/10.2471/BLT.18.211409"
+        }
+      ]
+    },
+    {
+      "page_idx": 14,
+      "blocks": [
+        {
+          "type": "header",
+          "bbox": [
+            0.092,
+            0.049,
+            0.187,
+            0.062
+          ],
+          "content": "Meru Sheel et al."
+        },
+        {
+          "type": "header",
+          "bbox": [
+            0.787,
+            0.034,
+            0.9,
+            0.062
+          ],
+          "content": "Research EWARS in a Box, Fiji"
+        },
+        {
+          "type": "table",
+          "bbox": [
+            0.091,
+            0.095,
+            0.624,
+            0.629
+          ],
+          "content": "<table><tr><td>Survey question and responsesa</td><td>No. of usersb responding (%)c</td></tr><tr><td colspan=\"2\">Q. How have you used the information in the EWARS weekly bulletin?</td></tr><tr><td>Theme: information sharing</td><td>6 (32)</td></tr><tr><td>Theme: to compare with other reporting areas</td><td>5 (26)</td></tr><tr><td>Theme: to initiate preventive or responsive public health actions</td><td>5 (26)</td></tr><tr><td>Total respondents</td><td>27 (100)</td></tr><tr><td colspan=\"2\">Q. How could the EWARS weekly bulletin be improved?d</td></tr><tr><td>Theme: include health facility-specific surveillance data</td><td>3 (16)</td></tr><tr><td>Theme: include outcome of the previous week&#x27;s case investigations</td><td>1 (5)</td></tr><tr><td>Theme: extend access to other staff members at the health facility</td><td>2 (11)</td></tr><tr><td>Total respondents</td><td>19 (100)</td></tr><tr><td colspan=\"2\">Q. Do you ever distribute the information in the weekly bulletin to other persons or organizations?</td></tr><tr><td>Yes</td><td>9 (35)</td></tr><tr><td>No</td><td>16 (62)</td></tr><tr><td>Unsure</td><td>1 (4)</td></tr><tr><td>Total respondents</td><td>26 (100)</td></tr><tr><td colspan=\"2\">Q. Who do you distribute the information to?f</td></tr><tr><td>Theme: health facility colleagues</td><td>8 (89)</td></tr><tr><td>Theme: community health-care workers</td><td>3 (33)</td></tr><tr><td>Theme: regional public health staff</td><td>1 (11)</td></tr><tr><td>Total respondents</td><td>9 (100)</td></tr><tr><td colspan=\"2\">Q. How satisfied do you feel with the training that you received when EWARS was implemented?</td></tr><tr><td>Very satisfied</td><td>11 (41)</td></tr><tr><td>Somewhat satisfied</td><td>12 (44)</td></tr><tr><td>Not very satisfied</td><td>3 (11)</td></tr><tr><td>Not at all satisfied</td><td>1 (4)</td></tr><tr><td>Total respondents</td><td>27 (100)</td></tr><tr><td colspan=\"2\">Q. How supported do you feel to be able to carry out your EWARS responsibilities?</td></tr><tr><td>Very supported</td><td>13 (48)</td></tr><tr><td>Somewhat supported</td><td>14 (52)</td></tr><tr><td>Not very supported</td><td>0 (0)</td></tr><tr><td>Not at all supported</td><td>0 (0)</td></tr><tr><td>Total respondents</td><td>27 (100)</td></tr><tr><td colspan=\"2\">Q. Overall, how satisfied are you with EWARS?</td></tr><tr><td>Very satisfied</td><td>16 (59)</td></tr><tr><td>Somewhat satisfied</td><td>11 (41)</td></tr><tr><td>Not very satisfied</td><td>0 (0)</td></tr><tr><td>Not at all satisfied</td><td>0 (0)</td></tr><tr><td>Total respondents</td><td>27 (100)</td></tr></table>",
+          "captions": [
+            {
+              "bbox": [
+                0.091,
+                0.082,
+                0.186,
+                0.095
+              ],
+              "content": "(. . .continued)"
+            }
+          ],
+          "footnotes": [
+            {
+              "bbox": [
+                0.097,
+                0.631,
+                0.594,
+                0.655
+              ],
+              "content": "EWARS: early warning, alert and response system; Q: question; SMS: short message service; WHO: World health Organization."
+            },
+            {
+              "bbox": [
+                0.1,
+                0.655,
+                0.394,
+                0.667
+              ],
+              "content": "a For confidentiality reasons, qualitative data is not reported."
+            },
+            {
+              "bbox": [
+                0.1,
+                0.667,
+                0.617,
+                0.689
+              ],
+              "content": "b Users were people who submitted EWARS data (i.e. site focal points or individuals in charge of surveillance sites)."
+            },
+            {
+              "bbox": [
+                0.1,
+                0.688,
+                0.617,
+                0.712
+              ],
+              "content": "c All values in the table represent the absolute number of users responding to the specific question and the percentage of the total responding to the question, unless otherwise stated."
+            },
+            {
+              "bbox": [
+                0.1,
+                0.711,
+                0.438,
+                0.723
+              ],
+              "content": "d This was an open question and answers were grouped thematically."
+            },
+            {
+              "bbox": [
+                0.1,
+                0.723,
+                0.553,
+                0.735
+              ],
+              "content": "e This question was asked to those respondents who answered yes to the preceding question."
+            },
+            {
+              "bbox": [
+                0.1,
+                0.734,
+                0.487,
+                0.747
+              ],
+              "content": "f Respondents were permitted to give more than one response to this question."
+            }
+          ],
+          "image_source": "images/page_14_table_3.jpg"
+        },
+        {
+          "type": "footer",
+          "bbox": [
+            0.093,
+            0.946,
+            0.53,
+            0.96
+          ],
+          "content": "Bull World Health Organ 2019;97:178–189C| doi: http://dx.doi.org/10.2471/BLT.18.211409"
+        },
+        {
+          "type": "page_number",
+          "bbox": [
+            0.875,
+            0.947,
+            0.907,
+            0.96
+          ],
+          "content": "189C"
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "file_suffix": "pdf",
+    "producer": {
+      "name": "mineru",
+      "version": "4.4.3"
+    },
+    "document": {
+      "title": "Bulletin of the World Health Organization",
+      "authors": [
+        "World Health Organization"
+      ],
+      "languages": [
+        "en-US"
+      ],
+      "created_at": "2019-02-15T17:27:56+01:00",
+      "modified_at": "2019-02-15T17:27:59+01:00",
+      "creator_application": "Adobe InDesign CC 14.0 (Macintosh)",
+      "producer_application": "Adobe PDF Library 15.0",
+      "page_count": 15,
+      "page_count_kind": "physical"
+    }
+  },
+  "extensions": {
+    "mineru": {
+      "tier": "standard",
+      "parse_mode": "txt"
+    },
+    "docvortex_layout": {
+      "version": 1,
+      "pages": [
+        {
+          "page_idx": 0,
+          "width_pt": 595,
+          "height_pt": 842
+        },
+        {
+          "page_idx": 1,
+          "width_pt": 595,
+          "height_pt": 842
+        },
+        {
+          "page_idx": 2,
+          "width_pt": 595,
+          "height_pt": 842
+        },
+        {
+          "page_idx": 3,
+          "width_pt": 595,
+          "height_pt": 842
+        },
+        {
+          "page_idx": 4,
+          "width_pt": 595,
+          "height_pt": 842
+        },
+        {
+          "page_idx": 5,
+          "width_pt": 595,
+          "height_pt": 842
+        },
+        {
+          "page_idx": 6,
+          "width_pt": 595,
+          "height_pt": 842
+        },
+        {
+          "page_idx": 7,
+          "width_pt": 595,
+          "height_pt": 842
+        },
+        {
+          "page_idx": 8,
+          "width_pt": 595,
+          "height_pt": 842
+        },
+        {
+          "page_idx": 9,
+          "width_pt": 595,
+          "height_pt": 842
+        },
+        {
+          "page_idx": 10,
+          "width_pt": 595,
+          "height_pt": 842
+        },
+        {
+          "page_idx": 11,
+          "width_pt": 595,
+          "height_pt": 842
+        },
+        {
+          "page_idx": 12,
+          "width_pt": 595,
+          "height_pt": 842
+        },
+        {
+          "page_idx": 13,
+          "width_pt": 595,
+          "height_pt": 842
+        },
+        {
+          "page_idx": 14,
+          "width_pt": 595,
+          "height_pt": 842
+        }
+      ]
+    }
+  },
+  "is_full_document": true
+}

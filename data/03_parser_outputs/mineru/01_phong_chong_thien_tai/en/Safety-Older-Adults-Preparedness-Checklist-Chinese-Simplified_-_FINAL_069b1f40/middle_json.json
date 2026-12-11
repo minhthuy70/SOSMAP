@@ -1,0 +1,988 @@
+{
+  "metadata": {
+    "file_suffix": "pdf",
+    "producer": {
+      "name": "mineru",
+      "version": "4.4.3"
+    },
+    "document": {
+      "title": "老年人",
+      "authors": [
+        "American Red Cross"
+      ],
+      "subject": "Safety-Older-Adults-Preparedness-Checklist-Chinese-Simplified",
+      "description": "Safety-Older-Adults-Preparedness-Checklist-Chinese-Simplified",
+      "languages": [
+        "zh-cn"
+      ],
+      "created_at": "2023-09-22T15:03:34-07:00",
+      "modified_at": "2023-12-19T05:35:29+05:30",
+      "creator_application": "Adobe InDesign 18.5 (Windows)",
+      "producer_application": "Adobe PDF Library 17.0",
+      "page_count": 2,
+      "page_count_kind": "physical"
+    }
+  },
+  "extensions": {
+    "mineru": {
+      "tier": "standard",
+      "parse_mode": "txt"
+    },
+    "docvortex_layout": {
+      "version": 1,
+      "pages": [
+        {
+          "page_idx": 0,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 1,
+          "width_pt": 612,
+          "height_pt": 792
+        }
+      ]
+    }
+  },
+  "pages": [
+    {
+      "page_idx": 0,
+      "blocks": [
+        {
+          "type": "header",
+          "index": 0,
+          "bbox": [
+            0.039,
+            0.03,
+            0.224,
+            0.079
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "American Red Cross"
+            }
+          ]
+        },
+        {
+          "type": "header",
+          "index": 1,
+          "bbox": [
+            0.756,
+            0.034,
+            0.954,
+            0.078
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "做好红十字会准备Prepare so you can protect."
+            }
+          ]
+        },
+        {
+          "type": "doc_title",
+          "index": 2,
+          "bbox": [
+            0.04,
+            0.108,
+            0.242,
+            0.186
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "老年人做好准备清单"
+            }
+          ],
+          "level": 1
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.038,
+            0.194,
+            0.612,
+            0.321
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "虽然灾害会影响每一个人，但老年人可能由于残障、隔离和医疗保健中断面临更大的风险。气候变化正导致极端天气事件越来越频繁地发生。但我们可以采取做好准备的措施。现在就做准备，保护好您自己、您的亲人和您的家。"
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 4,
+          "bbox": [
+            0.041,
+            0.378,
+            0.104,
+            0.426
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 4,
+              "bbox": [
+                0.041,
+                0.378,
+                0.104,
+                0.426
+              ],
+              "image_path": "images/page_0_image_4.jpg",
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 5,
+          "bbox": [
+            0.119,
+            0.385,
+            0.387,
+            0.412
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "与您的团队做好计划"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.119,
+            0.414,
+            0.459,
+            0.488
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "•与您可以帮助的可信任之人组成的团队做好计划，他们可以在灾害期间协助您。"
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 7,
+          "bbox": [
+            0.516,
+            0.381,
+            0.579,
+            0.429
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 7,
+              "bbox": [
+                0.516,
+                0.381,
+                0.579,
+                0.429
+              ],
+              "image_path": "images/page_0_image_7.jpg",
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.119,
+            0.489,
+            0.459,
+            0.538
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "•召开团队会议，以便你们可以一起制定计划。"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.148,
+            0.54,
+            0.456,
+            0.589
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "○ 计划好你们将在灾害之前、期间和之后如何互相交流。"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.148,
+            0.591,
+            0.471,
+            0.664
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "○ 讨论您的医疗、身体和认知需求可能如何影响您应对灾害的能力。"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.148,
+            0.666,
+            0.469,
+            0.715
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "○ 鼓励人人分享任何需求以及他们可以提供帮助的方式。"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.148,
+            0.717,
+            0.332,
+            0.741
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "○ 提前分配职责。"
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 13,
+          "bbox": [
+            0.042,
+            0.759,
+            0.103,
+            0.808
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 13,
+              "bbox": [
+                0.042,
+                0.759,
+                0.103,
+                0.808
+              ],
+              "image_path": "images/page_0_image_13.jpg",
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 14,
+          "bbox": [
+            0.121,
+            0.765,
+            0.302,
+            0.792
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "了解您的风险"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 15,
+          "bbox": [
+            0.12,
+            0.794,
+            0.458,
+            0.842
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "•了解很有可能发生在您的社区的灾害。"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 16,
+          "bbox": [
+            0.119,
+            0.845,
+            0.459,
+            0.92
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "•理解您当地的社区将如何应对，以使您知道可以有什么样的期待。"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 17,
+          "bbox": [
+            0.591,
+            0.385,
+            0.862,
+            0.412
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "制定确保安全的计划"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 18,
+          "bbox": [
+            0.592,
+            0.414,
+            0.931,
+            0.488
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "•与您的团队制定计划，以确保您在发生可能影响您社区的灾害时免受影响，一直安全。"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 19,
+          "bbox": [
+            0.592,
+            0.489,
+            0.931,
+            0.539
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "•与您的医生谈论为灾害期间的保健需求做好计划的方式。"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 20,
+          "bbox": [
+            0.592,
+            0.54,
+            0.931,
+            0.639
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "•取决于具体的灾害，您可能需要为确保安全待在您当时所处的地方避难或者疏散。认真思考以下问题:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 21,
+          "bbox": [
+            0.619,
+            0.64,
+            0.944,
+            0.74
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "○ 我是否可以在没有电的情况下安全地待在家中？我是否将需要电来操作医疗设备或冷藏药物？"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 22,
+          "bbox": [
+            0.62,
+            0.742,
+            0.944,
+            0.84
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "○ 如果需要疏散——我将去哪里？我将如何去那里？我将待在哪里？我将带些什么东西？"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 23,
+          "bbox": [
+            0.621,
+            0.843,
+            0.944,
+            0.944
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "○ 我将如何照顾我的宠物？我将疏散前往的地方是否允许带宠物？我是否将有它们需要的食物和药物？"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 1,
+      "blocks": [
+        {
+          "type": "header",
+          "index": 0,
+          "bbox": [
+            0.746,
+            0.03,
+            0.958,
+            0.053
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "老年人做好准备清单"
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 1,
+          "bbox": [
+            0.044,
+            0.094,
+            0.105,
+            0.141
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 1,
+              "bbox": [
+                0.044,
+                0.094,
+                0.105,
+                0.141
+              ],
+              "image_path": "images/page_1_image_1.jpg",
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 2,
+          "bbox": [
+            0.118,
+            0.099,
+            0.359,
+            0.124
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "做好保持联系的计划"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.119,
+            0.125,
+            0.454,
+            0.174
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• 听从您的当地权威机构提供的指南。"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.118,
+            0.176,
+            0.438,
+            0.199
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• 注册接收当地紧急情况警报。"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.119,
+            0.201,
+            0.454,
+            0.25
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• 计划好备用电源，以便您可以在停电时满足您的基本需求。"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.119,
+            0.252,
+            0.341,
+            0.275
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• 有装电池的收音机。"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.118,
+            0.277,
+            0.414,
+            0.301
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• 做好监测天气条件的计划。"
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 8,
+          "bbox": [
+            0.044,
+            0.358,
+            0.108,
+            0.407
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 8,
+              "bbox": [
+                0.044,
+                0.358,
+                0.108,
+                0.407
+              ],
+              "image_path": "images/page_1_image_8.jpg",
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 9,
+          "bbox": [
+            0.118,
+            0.362,
+            0.281,
+            0.387
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "收集应急用品"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.119,
+            0.389,
+            0.455,
+            0.462
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• 收集食物、水和药物。整理好用品，将它们装入随身带走包和待在家中包。"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.138,
+            0.465,
+            0.464,
+            0.589
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "○随身带走包:至少有三天的必要用品，在您需要立即离开时带走。包括您的设备（手机、CPAP、轮椅等）的备用电池和充电器"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.141,
+            0.591,
+            0.453,
+            0.664
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "○待在家中包:至少有两个星期的用品。商店和药店可能会关门。"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 13,
+          "bbox": [
+            0.118,
+            0.667,
+            0.455,
+            0.74
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• 灾害期间可能无法获得药物。与您的医生谈论如何确保您能够获得必要药物。"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 14,
+          "bbox": [
+            0.118,
+            0.743,
+            0.455,
+            0.818
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• 包括您的宠物和服务犬的用品，例如食物、药物、一次性袋子、宠物笼和牵绳。"
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 15,
+          "bbox": [
+            0.512,
+            0.093,
+            0.574,
+            0.141
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 15,
+              "bbox": [
+                0.512,
+                0.093,
+                0.574,
+                0.141
+              ],
+              "image_path": "images/page_1_image_15.jpg",
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 16,
+          "bbox": [
+            0.584,
+            0.099,
+            0.852,
+            0.123
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "准备和保护好关键文件"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 17,
+          "bbox": [
+            0.586,
+            0.125,
+            0.892,
+            0.2
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• 妥善保管个人、财务和医疗记录，确保它们方便获取（纸质版或有安全备份）。"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 18,
+          "bbox": [
+            0.586,
+            0.201,
+            0.894,
+            0.327
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• 总是有一份最新的医疗信息清单:健康问题、过敏、药物、处方记录、医生和保险卡。包括一份您的宠物和服务犬的类似清单。"
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 19,
+          "bbox": [
+            0.512,
+            0.359,
+            0.574,
+            0.407
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 19,
+              "bbox": [
+                0.512,
+                0.359,
+                0.574,
+                0.407
+              ],
+              "image_path": "images/page_1_image_19.jpg",
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 20,
+          "bbox": [
+            0.585,
+            0.362,
+            0.748,
+            0.387
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "照顾好您自己"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 21,
+          "bbox": [
+            0.585,
+            0.389,
+            0.917,
+            0.488
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• 灾害或其他紧急情况过后感觉糟糕、压力大或焦虑是正常的。健康饮食、充足睡眠，以帮助您应对压力。"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 22,
+          "bbox": [
+            0.585,
+            0.49,
+            0.917,
+            0.614
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• 灾害过后，骗子、身份窃贼和其他罪犯可能会乘机利用一些人。与经审查且可信任的来源合作，保护好您的个人和财务信息。"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 23,
+          "bbox": [
+            0.586,
+            0.616,
+            0.894,
+            0.716
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• 知道您可以在需要与他人交谈时联系免费的灾害困扰帮助热线。拨打或发送短信至"
+            },
+            {
+              "type": "text",
+              "content": "1-800-985-5990。",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "footer",
+          "index": 24,
+          "bbox": [
+            0.076,
+            0.883,
+            0.873,
+            0.904
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "如需更多信息，访问 "
+            },
+            {
+              "type": "hyperlink",
+              "url": "http://redcross.org/prepare",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "redcross.org/prepare"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": " 下载 Emergency App"
+            }
+          ]
+        },
+        {
+          "type": "footer",
+          "index": 25,
+          "bbox": [
+            0.891,
+            0.879,
+            0.928,
+            0.908
+          ],
+          "content": []
+        },
+        {
+          "type": "footer",
+          "index": 26,
+          "bbox": [
+            0.295,
+            0.927,
+            0.694,
+            0.943
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "美国国家红十字会版权所有 © 2022。版本1。出版于2022年9月1日。"
+            }
+          ]
+        },
+        {
+          "type": "footer",
+          "index": 27,
+          "bbox": [
+            0.138,
+            0.95,
+            0.861,
+            0.966
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "用到的危害和保护措施图标由 FEMA 提供，可在 "
+            },
+            {
+              "type": "hyperlink",
+              "url": "http://community.fema.gov/ProtectiveActions/s/protective-actions-icons",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "community.fema.gov/ProtectiveActions/s/protective-actions-icons"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": " 获取"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "is_full_document": true,
+  "schema": "docvortex.middle",
+  "schema_version": "2.0"
+}

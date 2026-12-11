@@ -1,0 +1,1022 @@
+{
+  "metadata": {
+    "file_suffix": "pdf",
+    "producer": {
+      "name": "mineru",
+      "version": "4.4.3"
+    },
+    "document": {
+      "title": "Flood-Preparedness-Checklist-Chinese-Traditional",
+      "languages": [
+        "Chinese-Traditional"
+      ],
+      "created_at": "2023-05-24T10:09:38-07:00",
+      "modified_at": "2023-08-08T12:29:10-04:00",
+      "creator_application": "Adobe InDesign 18.2 (Windows)",
+      "producer_application": "Adobe PDF Library 17.0",
+      "page_count": 2,
+      "page_count_kind": "physical"
+    }
+  },
+  "extensions": {
+    "mineru": {
+      "tier": "standard",
+      "parse_mode": "txt"
+    },
+    "docvortex_layout": {
+      "version": 1,
+      "pages": [
+        {
+          "page_idx": 0,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 1,
+          "width_pt": 612,
+          "height_pt": 792
+        }
+      ]
+    }
+  },
+  "pages": [
+    {
+      "page_idx": 0,
+      "blocks": [
+        {
+          "type": "header",
+          "index": 0,
+          "bbox": [
+            0.044,
+            0.035,
+            0.224,
+            0.079
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "+ American Red Cross"
+            }
+          ]
+        },
+        {
+          "type": "header",
+          "index": 1,
+          "bbox": [
+            0.765,
+            0.034,
+            0.946,
+            0.078
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "做好紅十字會準備Prepare so you can protect."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 2,
+          "bbox": [
+            0.042,
+            0.101,
+            0.182,
+            0.156
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 2,
+              "bbox": [
+                0.042,
+                0.101,
+                0.182,
+                0.156
+              ],
+              "image_path": "images/page_0_image_2.jpg",
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.041,
+            0.158,
+            0.202,
+            0.183
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "做好準備清單"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.038,
+            0.194,
+            0.71,
+            0.317
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "洪水是暫時溢出的水流到通常是乾燥的土地上。洪水可能來自雨水、雪、沿海風暴、風暴潮、河流氾濫和潰壩。洪水可能很危險。人們會在未在洪水到來之前或在進入洪水中時溺水死亡。洪水可損壞建築物和道路，導致停電，引發山體滑坡。洪水可沖走廢物，污染飲用水。洪水可緩慢或快速形成。突發性洪水可能來得突然且猛烈。氣候變化增加了我們遭遇多種洪水的風險。但我們可以採取做好準備的措施。現在就做好準備，以保護您自己和您的親人。"
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 5,
+          "bbox": [
+            0.751,
+            0.148,
+            0.938,
+            0.314
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 5,
+              "bbox": [
+                0.751,
+                0.148,
+                0.938,
+                0.314
+              ],
+              "image_path": "images/page_0_image_5.jpg",
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 6,
+          "bbox": [
+            0.395,
+            0.355,
+            0.609,
+            0.382
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "應該做什麼:之前"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "image",
+          "index": 7,
+          "bbox": [
+            0.042,
+            0.411,
+            0.104,
+            0.459
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 7,
+              "bbox": [
+                0.042,
+                0.411,
+                0.104,
+                0.459
+              ],
+              "image_path": "images/page_0_image_7.jpg",
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 8,
+          "bbox": [
+            0.116,
+            0.416,
+            0.318,
+            0.44
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "瞭解您的洪水風險"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.116,
+            0.445,
+            0.468,
+            0.559
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• 瞭解可能影響您的家和社區的洪水類型。洪水的類型包括突發性洪水、河流洪水、風暴潮、沿海洪水、燒毀區域洪水、泥石流、冰塊/碎屑堵塞、融雪、暴雨沖刷乾旱區域、潰壩和潰堤。"
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 10,
+          "bbox": [
+            0.527,
+            0.411,
+            0.586,
+            0.457
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 10,
+              "bbox": [
+                0.527,
+                0.411,
+                0.586,
+                0.457
+              ],
+              "image_path": "images/page_0_image_10.jpg",
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.116,
+            0.562,
+            0.451,
+            0.604
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• 主動聯繫您當地應急管理辦公室獲得建議。"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.116,
+            0.607,
+            0.469,
+            0.673
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• 知道您的家和社區的洪水風險。前往FEMA 洪水地圖服務中心，使用您的地址搜索您的家。"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 13,
+          "bbox": [
+            0.602,
+            0.416,
+            0.828,
+            0.44
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "制定確保安全的計劃"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 14,
+          "bbox": [
+            0.603,
+            0.445,
+            0.935,
+            0.534
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• 突發性洪水可能來得突然且猛烈。您可能幾乎沒有警告。指定一個地勢較高、您可以快速到達的地方。計劃在洪水開始前轉移到高地。"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 15,
+          "bbox": [
+            0.602,
+            0.536,
+            0.936,
+            0.625
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• 河流洪水:知道您所在區域是否容易遭遇河流洪水。審閱您的疏散計劃，以使您可以在官員建議您疏散時快速離開。"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 16,
+          "bbox": [
+            0.603,
+            0.627,
+            0.937,
+            0.715
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• 風暴潮:做好在當地官員提出建議時立即疏散的準備。風暴潮可導致水位快速上漲，幾分鐘內便可淹沒大面積區域。"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 17,
+          "bbox": [
+            0.603,
+            0.718,
+            0.935,
+            0.785
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• 沿海洪水:做好在當地官員提出建議時立即疏散的準備。在洪水開始前轉移到內陸。"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 18,
+          "bbox": [
+            0.381,
+            0.795,
+            0.595,
+            0.822
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "應該做什麼:期間"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "image",
+          "index": 19,
+          "bbox": [
+            0.348,
+            0.849,
+            0.408,
+            0.895
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 19,
+              "bbox": [
+                0.348,
+                0.849,
+                0.408,
+                0.895
+              ],
+              "image_path": "images/page_0_image_19.jpg",
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 20,
+          "bbox": [
+            0.428,
+            0.847,
+            0.615,
+            0.87
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "掉頭！不要溺水！"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 21,
+          "bbox": [
+            0.429,
+            0.875,
+            0.776,
+            0.965
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• 永遠不要在洪水中行走、游泳或開車。6英寸（15厘米）快速流動的洪水便可把您擊倒，而12英寸（30厘米）的洪水可沖走車輛。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 1,
+      "blocks": [
+        {
+          "type": "header",
+          "index": 0,
+          "bbox": [
+            0.795,
+            0.031,
+            0.958,
+            0.05
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "洪水做好準備清單"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 1,
+          "bbox": [
+            0.395,
+            0.084,
+            0.609,
+            0.109
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "應該做什麼:之後"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "image",
+          "index": 2,
+          "bbox": [
+            0.042,
+            0.165,
+            0.103,
+            0.212
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 2,
+              "bbox": [
+                0.042,
+                0.165,
+                0.103,
+                0.212
+              ],
+              "image_path": "images/page_1_image_2.jpg",
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 3,
+          "bbox": [
+            0.115,
+            0.165,
+            0.22,
+            0.189
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "預防傷害"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.116,
+            0.194,
+            0.468,
+            0.239
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• 理解您可能面臨的危險，確保您的親人安全。"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.116,
+            0.243,
+            0.468,
+            0.285
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• 如果您有疏散，等到官員表示可安全回家時再回家。"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.116,
+            0.288,
+            0.468,
+            0.33
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• 遠離掉落的電線、電線杆和電線。它們可以導致您觸電。"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.116,
+            0.334,
+            0.377,
+            0.353
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• 當心倒下的樹木和其他碎屑。"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.116,
+            0.356,
+            0.468,
+            0.398
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• 使用手電筒或裝電池的提燈，不要使用蠟燭，以減少火災風險。"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.116,
+            0.401,
+            0.468,
+            0.49
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• 很多傷害發生在清掃期間。穿戴防護設備，比如靴子、長褲、工作手套、護眼設備，並使用 N95 呼吸器來保護您的肺。遵從當地公共衛生官員的建議。"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.116,
+            0.493,
+            0.468,
+            0.558
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• 學習如何安全使用設備。不要觸摸濕的電氣設備，也不要在您站在水中時觸摸設備，因為您可能觸電。"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.116,
+            0.56,
+            0.468,
+            0.604
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• 清掃是一項大工程。照顧好您自己。與夥伴合作，經常休息。"
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 12,
+          "bbox": [
+            0.041,
+            0.626,
+            0.104,
+            0.674
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 12,
+              "bbox": [
+                0.041,
+                0.626,
+                0.104,
+                0.674
+              ],
+              "image_path": "images/page_1_image_12.jpg",
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 13,
+          "bbox": [
+            0.115,
+            0.632,
+            0.268,
+            0.656
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "保護您的健康"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 14,
+          "bbox": [
+            0.116,
+            0.661,
+            0.468,
+            0.706
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• 洪水可能污染飲用水。聯繫您當地的公共衛生部門，瞭解飲用水的安全性。"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 15,
+          "bbox": [
+            0.116,
+            0.708,
+            0.468,
+            0.749
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• 不要因吃變質的食物生病。丟棄浸濕或不涼的食物。當不確定時，不要保留！"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 16,
+          "bbox": [
+            0.116,
+            0.751,
+            0.468,
+            0.793
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• 遠離洪水。洪水中有可能會使您生病的污水、尖銳物品和化學品。"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 17,
+          "bbox": [
+            0.572,
+            0.159,
+            0.795,
+            0.178
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• 如果您的家被洪水淹沒:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 18,
+          "bbox": [
+            0.594,
+            0.184,
+            0.952,
+            0.226
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "◦ 如果可能，在24到48小時內盡您的全力快速擦乾您的家和家中的所有東西。"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 19,
+          "bbox": [
+            0.593,
+            0.23,
+            0.948,
+            0.34
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "◦ 如果您無法在24到48小時內返回您的家，擦乾所有東西，您應該認為家中有黴菌生長。在可以安全返回家中時徹底擦乾所有東西，去除黴菌，確保您不再有潮濕問題。"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 20,
+          "bbox": [
+            0.573,
+            0.343,
+            0.963,
+            0.385
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• 保持濕潤的地方有良好的通風。丟掉無法修復或乾燥的被浸濕的材料。"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 21,
+          "bbox": [
+            0.572,
+            0.389,
+            0.962,
+            0.546
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• 預防一氧化碳中毒。永遠都不應該在家中、地下室、車庫、帳篷或露營車內使用汽油、丙烷、天然氣或燒炭設備 — 甚至不要在室外敞開的窗戶附近使用這些設備。一氧化碳看不見、聞不著，但它可以很快導致您死亡。如果您開始感覺不舒服、暈眩或虛弱，立即呼吸新鮮空氣 — 不要延遲。"
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 22,
+          "bbox": [
+            0.505,
+            0.57,
+            0.568,
+            0.617
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 22,
+              "bbox": [
+                0.505,
+                0.57,
+                0.568,
+                0.617
+              ],
+              "image_path": "images/page_1_image_22.jpg",
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 23,
+          "bbox": [
+            0.572,
+            0.572,
+            0.724,
+            0.595
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "照顧好您自己"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 24,
+          "bbox": [
+            0.572,
+            0.6,
+            0.931,
+            0.62
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• 經常感覺糟糕、壓力大或焦慮是正常的。"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 25,
+          "bbox": [
+            0.572,
+            0.624,
+            0.95,
+            0.643
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• 健康飲食、充足睡眠，以幫助您應對壓力。"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 26,
+          "bbox": [
+            0.573,
+            0.646,
+            0.93,
+            0.711
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• 您可以在需要與他人交談時 聯繫免費的災害困擾幫助熱線。撥打或發送短信至"
+            },
+            {
+              "type": "text",
+              "content": "1-800-985-5990",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": "。"
+            }
+          ]
+        },
+        {
+          "type": "footer",
+          "index": 27,
+          "bbox": [
+            0.076,
+            0.883,
+            0.873,
+            0.904
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "如需更多資訊，訪問 "
+            },
+            {
+              "type": "hyperlink",
+              "url": "https://www.redcross.org/get-help/how-to-prepare-for-emergencies.html",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "redcross.org/prepare"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": " "
+            },
+            {
+              "type": "hyperlink",
+              "url": "https://www.redcross.org/get-help/how-to-prepare-for-emergencies/mobile-apps.html",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "下載 Emergency App"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "footer",
+          "index": 28,
+          "bbox": [
+            0.891,
+            0.879,
+            0.928,
+            0.908
+          ],
+          "content": []
+        },
+        {
+          "type": "footer",
+          "index": 29,
+          "bbox": [
+            0.138,
+            0.95,
+            0.86,
+            0.966
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "用到的危害和保護措施圖示由 FEMA 提供，可在 "
+            },
+            {
+              "type": "hyperlink",
+              "url": "https://community.fema.gov/ProtectiveActions/s/protective-actions-icons",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "community.fema.gov/ProtectiveActions/s/protective-actions-icons"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": " 獲取"
+            }
+          ]
+        },
+        {
+          "type": "footer",
+          "index": 30,
+          "bbox": [
+            0.295,
+            0.927,
+            0.694,
+            0.943
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "美國國家紅十字會版權所有 © 2022。版本1。出版於2022年9月1日。"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "is_full_document": true,
+  "schema": "docvortex.middle",
+  "schema_version": "2.0"
+}

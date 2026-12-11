@@ -1,0 +1,804 @@
+{
+  "pages": [
+    {
+      "page_idx": 0,
+      "blocks": [
+        {
+          "type": "header",
+          "bbox": [
+            0.043,
+            0.035,
+            0.224,
+            0.079
+          ],
+          "content": "\\+ American Red Cross"
+        },
+        {
+          "type": "header",
+          "bbox": [
+            0.755,
+            0.036,
+            0.956,
+            0.078
+          ],
+          "content": "Be Red Cross Ready Prepare so you can protect."
+        },
+        {
+          "type": "doc_title",
+          "bbox": [
+            0.041,
+            0.106,
+            0.915,
+            0.148
+          ],
+          "level": 1,
+          "content": "Carbon Monoxide (CO) Poisoning"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.039,
+            0.152,
+            0.314,
+            0.175
+          ],
+          "content": "Preparedness Checklist"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.037,
+            0.185,
+            0.632,
+            0.348
+          ],
+          "content": "Just like home fires, carbon monoxide (CO) poisoning can affect anyone and is dangerous. CO is an odorless, colorless gas. People are not usually aware of its’ presence and can get sick or die from breathing in the poisonous gas. Carbon monoxide poisonings occur daily across the country and can happen after any emergency. CO poisonings often increase during power outages as people depend on generators and grills. But we can take action to prepare. Prepare now to protect yourself, your loved ones and your home."
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.655,
+            0.169,
+            0.939,
+            0.324
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_0_image_5.jpg"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.042,
+            0.387,
+            0.105,
+            0.435
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_0_image_6.jpg"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.112,
+            0.398,
+            0.421,
+            0.419
+          ],
+          "level": 2,
+          "content": "What is Carbon Monoxide?"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.516,
+            0.387,
+            0.579,
+            0.436
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_0_image_8.jpg"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.114,
+            0.425,
+            0.475,
+            0.463
+          ],
+          "content": "• Carbon monoxide is a poisonous gas sometimes called “The Invisible Killer.”"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.114,
+            0.463,
+            0.465,
+            0.501
+          ],
+          "content": "• CO kills hundreds of people each year and injures thousands more."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.114,
+            0.502,
+            0.421,
+            0.519
+          ],
+          "content": "• You cannot see, smell or hear it."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.114,
+            0.52,
+            0.459,
+            0.596
+          ],
+          "content": "• You can be poisoned by a small amount of CO over a long period of time OR by a large amount of CO over a short amount of time."
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.126,
+            0.61,
+            0.292,
+            0.643
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_0_image_13.jpg"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.041,
+            0.659,
+            0.104,
+            0.706
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_0_image_14.jpg"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.112,
+            0.672,
+            0.511,
+            0.693
+          ],
+          "level": 2,
+          "content": "Where is Carbon Monoxide Found?"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.112,
+            0.695,
+            0.505,
+            0.753
+          ],
+          "content": "CO is found in fumes produced when fuel — like gasoline or propane — is burned in appliances and equipment such as:"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.114,
+            0.755,
+            0.239,
+            0.773
+          ],
+          "content": "• Generators"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.113,
+            0.774,
+            0.347,
+            0.791
+          ],
+          "content": "• Fuel-fired room heaters"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.113,
+            0.793,
+            0.428,
+            0.811
+          ],
+          "content": "• Engine powered cars and trucks"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.113,
+            0.812,
+            0.487,
+            0.831
+          ],
+          "content": "• Small engines such as lawn equipment"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.114,
+            0.831,
+            0.288,
+            0.849
+          ],
+          "content": "• Fuel-fire lanterns"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.114,
+            0.85,
+            0.259,
+            0.868
+          ],
+          "content": "• Fuel-fire grills"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.114,
+            0.869,
+            0.231,
+            0.887
+          ],
+          "content": "• Fireplaces"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.114,
+            0.888,
+            0.345,
+            0.906
+          ],
+          "content": "• Gas ranges and stoves"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.114,
+            0.907,
+            0.326,
+            0.924
+          ],
+          "content": "• Furnaces and boilers"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.114,
+            0.925,
+            0.351,
+            0.944
+          ],
+          "content": "• Fuel-fired water heaters"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.584,
+            0.398,
+            0.921,
+            0.44
+          ],
+          "level": 2,
+          "content": "What are the Symptoms of Carbon Monoxide Poisoning?"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.582,
+            0.443,
+            0.945,
+            0.635
+          ],
+          "content": "Symptoms vary based on a number of factors, including body size, breathing rate and physical condition. CO poisoning symptoms affect the most vulnerable first including children, pets, older adults, pregnant women and those with medical conditions. The initial symptoms are often described as “flu-like” and can include:"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.585,
+            0.64,
+            0.693,
+            0.658
+          ],
+          "content": "• Dizziness"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.585,
+            0.661,
+            0.701,
+            0.68
+          ],
+          "content": "• Headache"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.585,
+            0.682,
+            0.762,
+            0.701
+          ],
+          "content": "• Mental confusion"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.585,
+            0.704,
+            0.686,
+            0.724
+          ],
+          "content": "• Vomiting"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.585,
+            0.726,
+            0.745,
+            0.745
+          ],
+          "content": "• Upset stomach"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.585,
+            0.747,
+            0.764,
+            0.766
+          ],
+          "content": "• Trouble breathing"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.585,
+            0.768,
+            0.721,
+            0.789
+          ],
+          "content": "• Feeling tired"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.582,
+            0.794,
+            0.946,
+            0.924
+          ],
+          "content": "If left untreated, CO poisoning can progress into permanent organ damage and at high levels can quickly kill you. If you have been exposed to CO it is important to **get a blood test within 4 hours of the exposure.**"
+        }
+      ]
+    },
+    {
+      "page_idx": 1,
+      "blocks": [
+        {
+          "type": "header",
+          "bbox": [
+            0.504,
+            0.026,
+            0.959,
+            0.044
+          ],
+          "content": "Carbon Monoxide (CO) Poisoning Preparedness Checklist"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.049,
+            0.061,
+            0.112,
+            0.109
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_1_image_1.jpg"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.123,
+            0.071,
+            0.272,
+            0.092
+          ],
+          "level": 2,
+          "content": "Home Safety"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.122,
+            0.098,
+            0.438,
+            0.136
+          ],
+          "content": "• Make sure all gas appliances are vented properly."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.122,
+            0.136,
+            0.528,
+            0.249
+          ],
+          "content": "• Have all heating systems (including chimneys and vents) inspected and serviced annually by a professional using a portable CO detector. Inspections should check for blockages, corrosion, and disconnections."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.122,
+            0.25,
+            0.511,
+            0.306
+          ],
+          "content": "• Never use a charcoal or gas grill inside your home, garage, vehicle, tent or semi-enclosed space like a porch."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.122,
+            0.307,
+            0.521,
+            0.344
+          ],
+          "content": "• Never leave a car running inside a garage, even if the garage door is open."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.122,
+            0.345,
+            0.507,
+            0.42
+          ],
+          "content": "• Do not use portable generators inside your home, basement, garage, crawlspace, shed, or in a semi-enclosed space like a porch."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.122,
+            0.42,
+            0.535,
+            0.477
+          ],
+          "content": "• Generators, as well as any other equipment with an engine in it, should be used at least 20 feet away from your home."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.122,
+            0.478,
+            0.496,
+            0.515
+          ],
+          "content": "• Do not use a gas range or oven to heat your home."
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.269,
+            0.532,
+            0.377,
+            0.55
+          ],
+          "level": 2,
+          "content": "CO Alarms"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.14,
+            0.565,
+            0.504,
+            0.602
+          ],
+          "content": "Sense and alert you when there is a large and immediately dangerous amount of CO present."
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.268,
+            0.64,
+            0.402,
+            0.657
+          ],
+          "level": 2,
+          "content": "CO Detectors"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.135,
+            0.669,
+            0.472,
+            0.705
+          ],
+          "content": "Sense and alert when there is a small but dangerous amount of CO present."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.135,
+            0.708,
+            0.497,
+            0.8
+          ],
+          "content": "If people in your household are most vulnerable, you may want to consider getting a CO detector. Even a small amount of continuous CO exposure over time can be dangerous for them."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.135,
+            0.802,
+            0.492,
+            0.839
+          ],
+          "content": "Consider having a portable CO detector for when you travel or sleep away from home."
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.536,
+            0.062,
+            0.598,
+            0.108
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_1_image_16.jpg"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.601,
+            0.072,
+            0.725,
+            0.09
+          ],
+          "level": 2,
+          "content": "Prevention"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.601,
+            0.092,
+            0.905,
+            0.148
+          ],
+          "content": "• If you are alerted by either a CO alarm or detector, evacuate immediately."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.599,
+            0.15,
+            0.955,
+            0.261
+          ],
+          "content": "• Get everyone in the household, including pets, outside immediately to your meeting place. Call 911 once you are outside. Do not go back inside until emergency responders say it is safe."
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.537,
+            0.351,
+            0.598,
+            0.399
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_1_image_20.jpg"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.599,
+            0.262,
+            0.954,
+            0.358
+          ],
+          "content": "• Document your CO alarm and detectors expiration date. Over time, sensors and batteries expire and become less effective. Replace them following manufacturer guidelines."
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.601,
+            0.365,
+            0.832,
+            0.385
+          ],
+          "level": 2,
+          "content": "Know the Difference"
+        },
+        {
+          "type": "footer",
+          "bbox": [
+            0.189,
+            0.955,
+            0.809,
+            0.967
+          ],
+          "content": "Hazard and Protective Actions Icons are used courtesy of FEMA and are available at [community.fema.gov/ProtectiveActions/s/protective-actions-icons](http://community.fema.gov/ProtectiveActions/s/protective-actions-icons)"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.601,
+            0.386,
+            0.957,
+            0.499
+          ],
+          "content": "• Do not use a CO alarm in place of a smoke alarm. Have both. Smoke alarms warn you when there is smoke from a fire. CO alarms warn you when there is a dangerous level of carbon monoxide present."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.599,
+            0.5,
+            0.939,
+            0.575
+          ],
+          "content": "• Install battery-operated or battery back-up CO alarms on every level of your home, inside bedrooms and outside sleeping areas."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.599,
+            0.576,
+            0.939,
+            0.632
+          ],
+          "content": "• Install smoke alarms on every level of your home, inside bedrooms and outside sleeping areas."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.599,
+            0.632,
+            0.94,
+            0.688
+          ],
+          "content": "• Smoke alarms and CO alarms both make loud beeping sounds, but the sounds are different!"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.622,
+            0.689,
+            0.953,
+            0.744
+          ],
+          "content": "○Smoke alarms typically make three fast beeps when there is smoke — – **BEEP-BEEP-BEEP.**"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.623,
+            0.746,
+            0.935,
+            0.82
+          ],
+          "content": "○A carbon monoxide alarm makes four fast beeps when there is a dangerous level of carbon monoxide –"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.636,
+            0.821,
+            0.906,
+            0.839
+          ],
+          "level": 2,
+          "content": "BEEP-BEEP-BEEP-BEEP"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.076,
+            0.889,
+            0.875,
+            0.911
+          ],
+          "content": "For more information, visit [redcross.org/prepare](https://www.redcross.org/get-help/how-to-prepare-for-emergencies.html) [Download the Emergency App](https://www.redcross.org/get-help/how-to-prepare-for-emergencies/mobile-apps.html)"
+        },
+        {
+          "type": "footer",
+          "bbox": [
+            0.883,
+            0.885,
+            0.92,
+            0.914
+          ],
+          "content": ""
+        },
+        {
+          "type": "footer",
+          "bbox": [
+            0.246,
+            0.934,
+            0.752,
+            0.949
+          ],
+          "content": "Copyright © 2025 by the American National Red Cross. Version 1. Published June 1, 2025."
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "file_suffix": "pdf",
+    "producer": {
+      "name": "mineru",
+      "version": "4.4.3"
+    },
+    "document": {
+      "title": "Carbon Monoxide (CO) Poisoning",
+      "authors": [
+        "American Red Cross"
+      ],
+      "subject": "Carbon-Monoxide-Checklist-R5",
+      "description": "Carbon-Monoxide-Checklist-R5",
+      "languages": [
+        "en-US"
+      ],
+      "created_at": "2025-06-24T15:46:29-07:00",
+      "modified_at": "2025-07-07T20:47:20+05:30",
+      "creator_application": "Adobe InDesign 20.4 (Windows)",
+      "producer_application": "Adobe PDF Library 17.0",
+      "page_count": 2,
+      "page_count_kind": "physical"
+    }
+  },
+  "extensions": {
+    "mineru": {
+      "tier": "standard",
+      "parse_mode": "txt"
+    },
+    "docvortex_layout": {
+      "version": 1,
+      "pages": [
+        {
+          "page_idx": 0,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 1,
+          "width_pt": 612,
+          "height_pt": 792
+        }
+      ]
+    }
+  },
+  "is_full_document": true
+}

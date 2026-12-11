@@ -1,0 +1,744 @@
+{
+  "pages": [
+    {
+      "page_idx": 0,
+      "blocks": [
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.112,
+            0.224,
+            0.878,
+            0.285
+          ],
+          "level": 2,
+          "content": "Your disaster checklist"
+        },
+        {
+          "type": "footer",
+          "bbox": [
+            0.057,
+            0.893,
+            0.351,
+            0.946
+          ],
+          "content": "cfpb Consumer Financial Protection Bureau"
+        },
+        {
+          "type": "footer",
+          "bbox": [
+            0.529,
+            0.893,
+            0.722,
+            0.949
+          ],
+          "content": "PARTA FEMA"
+        },
+        {
+          "type": "footer",
+          "bbox": [
+            0.774,
+            0.868,
+            0.948,
+            0.945
+          ],
+          "content": "Ready"
+        }
+      ]
+    },
+    {
+      "page_idx": 1,
+      "blocks": [
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.054,
+            0.051,
+            0.398,
+            0.159
+          ],
+          "level": 2,
+          "content": "Be prepared: Protect your personal finances"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.052,
+            0.179,
+            0.475,
+            0.294
+          ],
+          "content": "If you had to leave your home in an emergency, you would have only minutes to choose what stays and what goes, and your financial records may be one of the last things on your mind."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.052,
+            0.304,
+            0.486,
+            0.445
+          ],
+          "content": "Collecting, copying, and storing your financial information now could help you avoid problems and recover faster after a disaster. This checklist can help. Use it to make sure you have the information and documents you need. Then, keep it with your important documents so you can refer to it when needed."
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.054,
+            0.479,
+            0.275,
+            0.501
+          ],
+          "level": 2,
+          "content": "Account numbers"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.053,
+            0.508,
+            0.452,
+            0.569
+          ],
+          "content": "Use the sample table on the right, or a separate piece of paper, to organize your account and customer service numbers."
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.054,
+            0.601,
+            0.265,
+            0.624
+          ],
+          "level": 2,
+          "content": "Personal records"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.054,
+            0.66,
+            0.218,
+            0.679
+          ],
+          "content": "§ Driver’s licenses"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.054,
+            0.69,
+            0.166,
+            0.708
+          ],
+          "content": "§ Passports"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.054,
+            0.631,
+            0.274,
+            0.65
+          ],
+          "content": "Make and store copies of:"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.054,
+            0.718,
+            0.255,
+            0.737
+          ],
+          "content": "§ Social Security cards"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.054,
+            0.747,
+            0.22,
+            0.765
+          ],
+          "content": "§ Birth certificates"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.054,
+            0.777,
+            0.323,
+            0.796
+          ],
+          "content": "§ Marriage and divorce papers"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.054,
+            0.806,
+            0.258,
+            0.824
+          ],
+          "content": "§ Home titles or deeds"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.054,
+            0.835,
+            0.406,
+            0.854
+          ],
+          "content": "§ Car, boat, or RV registrations and titles"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.51,
+            0.055,
+            0.724,
+            0.078
+          ],
+          "level": 2,
+          "content": "Financial records"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.054,
+            0.864,
+            0.463,
+            0.884
+          ],
+          "content": "§ A room-by-room inventory of your belongings"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.508,
+            0.085,
+            0.928,
+            0.207
+          ],
+          "content": "Most financial records can be replaced, but you need your insurance information if your property is damaged, or if you or a family member needs medical care. Keeping records safe also helps you avoid trouble if questions arise later about your investments, taxes, or workplace benefits."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.509,
+            0.218,
+            0.73,
+            0.237
+          ],
+          "content": "Make and store copies of:"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.51,
+            0.247,
+            0.689,
+            0.266
+          ],
+          "content": "§ Insurance policies"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.51,
+            0.276,
+            0.699,
+            0.294
+          ],
+          "content": "§ Investment records"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.51,
+            0.305,
+            0.731,
+            0.323
+          ],
+          "content": "§ Income tax information"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.51,
+            0.433,
+            0.698,
+            0.457
+          ],
+          "level": 2,
+          "content": "Computer files"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.51,
+            0.334,
+            0.875,
+            0.354
+          ],
+          "content": "§ Pay stubs and employer benefits records"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.51,
+            0.363,
+            0.91,
+            0.401
+          ],
+          "content": "§ Wills, living wills, trusts, financial and medical powers of attorney"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.508,
+            0.463,
+            0.936,
+            0.565
+          ],
+          "content": "If you keep financial records, passwords, family photos, and videos on your computer, consider backing the information up to a secure cloud storage service, or back up your data regularly and keep the backups somewhere safe."
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.509,
+            0.599,
+            0.908,
+            0.647
+          ],
+          "level": 2,
+          "content": "Keep important documents safe and always make copies"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.508,
+            0.653,
+            0.934,
+            0.754
+          ],
+          "content": "Be sure to secure and copy your important papers. Keep the originals in a water-tight container, fire safe, or a bank safe deposit box. If you keep your documents at home, be sure you can grab them in a hurry and go."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.509,
+            0.765,
+            0.91,
+            0.805
+          ],
+          "content": "Store your copies somewhere else – in a secure place at work or with a trusted relative or friend."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.508,
+            0.817,
+            0.916,
+            0.897
+          ],
+          "content": "If you have access to a computer, you can scan your documents and then put them on a flash drive or store the information at a secure online storage website."
+        },
+        {
+          "type": "footer",
+          "bbox": [
+            0.054,
+            0.94,
+            0.299,
+            0.959
+          ],
+          "content": "YOUR DISASTER CHECKLIST"
+        },
+        {
+          "type": "footer",
+          "bbox": [
+            0.615,
+            0.922,
+            0.942,
+            0.966
+          ],
+          "content": "Learn more at [consumerfinance.gov](https://www.consumerfinance.gov/) and [ready.gov/financial-preparedness](http://ready.gov/financial-preparedness)"
+        }
+      ]
+    },
+    {
+      "page_idx": 2,
+      "blocks": [
+        {
+          "type": "table",
+          "bbox": [
+            0.057,
+            0.046,
+            0.942,
+            0.321
+          ],
+          "content": "| Loans and credit cards | Account number | Customer service number |\n| --- | --- | --- |\n| Mortgage |  |  |\n| Home equity loan |  |  |\n| Car loan |  |  |\n| Credit card |  |  |\n| Student loan |  |  |\n| Other: |  |  |",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_2_table_0.jpg"
+        },
+        {
+          "type": "table",
+          "bbox": [
+            0.056,
+            0.345,
+            0.942,
+            0.616
+          ],
+          "content": "| Home and utilities | Account number | Customer service number |\n| --- | --- | --- |\n| Rent |  |  |\n| Cable or satellite |  |  |\n| Water |  |  |\n| Electricity |  |  |\n| Phone |  |  |\n| Other: |  |  |",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_2_table_1.jpg"
+        },
+        {
+          "type": "table",
+          "bbox": [
+            0.054,
+            0.641,
+            0.941,
+            0.945
+          ],
+          "content": "| Other accounts and insurance | Account number | Customer service number |\n| --- | --- | --- |\n| Homeowners or renters insurance |  |  |\n| Auto insurance |  |  |\n| Medical insurance |  |  |\n| Checking account |  |  |\n| Savings account |  |  |\n| Investment account |  |  |\n| Other: |  |  |",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_2_table_2.jpg"
+        }
+      ]
+    },
+    {
+      "page_idx": 3,
+      "blocks": [
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.054,
+            0.054,
+            0.381,
+            0.079
+          ],
+          "level": 2,
+          "content": "Inventory your belongings"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.054,
+            0.084,
+            0.475,
+            0.145
+          ],
+          "content": "A written inventory of your belongings, backed up by a video of each room in your home, can help prove what you lost and what was damaged."
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.054,
+            0.18,
+            0.248,
+            0.203
+          ],
+          "level": 2,
+          "content": "After a disaster"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.053,
+            0.21,
+            0.488,
+            0.291
+          ],
+          "content": "If a disaster strikes your home, as soon as possible, contact your credit card company, your mortgage lender, and other creditors to let them know about your situation. Most of them have ways to help."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.053,
+            0.303,
+            0.469,
+            0.383
+          ],
+          "content": "If you can’t live in your home, check with your utility companies (e.g. electric, gas, cable) to see if you can shut off service to add extra money to your budget."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.054,
+            0.395,
+            0.474,
+            0.455
+          ],
+          "content": "Many people and groups will offer help. Disasterchasing criminals may also show up and try to scam you."
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.054,
+            0.486,
+            0.178,
+            0.505
+          ],
+          "level": 2,
+          "content": "Watch out for:"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.054,
+            0.514,
+            0.488,
+            0.57
+          ],
+          "content": "§ Up-front fees to help you claim services, benefits, or get loans. Government employees never charge to help you get a benefit or service."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.054,
+            0.58,
+            0.484,
+            0.635
+          ],
+          "content": "§ Contractors selling repairs door-to-door, especially if they offer deep discounts or ask you to pay them up front"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.055,
+            0.644,
+            0.458,
+            0.68
+          ],
+          "content": "§ Insurance agents who try to sell you after-the-fact policies"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.054,
+            0.69,
+            0.481,
+            0.727
+          ],
+          "content": "Organizations with names similar to government agencies or charities"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.539,
+            0.071,
+            0.642,
+            0.092
+          ],
+          "level": 2,
+          "content": "About us"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.538,
+            0.105,
+            0.902,
+            0.226
+          ],
+          "content": "The Consumer Financial Protection Bureau regulates the offering and provision of consumer financial products and services under the federal consumer financial laws, and educates and empowers consumers to make better informed financial decisions."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.539,
+            0.238,
+            0.846,
+            0.26
+          ],
+          "content": "Learn more at [consumerfinance.gov](https://www.consumerfinance.gov)"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.54,
+            0.284,
+            0.717,
+            0.305
+          ],
+          "level": 2,
+          "content": "Connect with us"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.54,
+            0.317,
+            0.856,
+            0.36
+          ],
+          "content": "Submit a complaint [consumerfinance.gov/complain](https://consumerfinance.gov/complaint)<u>t</u>"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.542,
+            0.371,
+            0.567,
+            0.4
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_3_image_16.jpg"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.579,
+            0.375,
+            0.857,
+            0.416
+          ],
+          "content": "Tell your story [consumerfinance.gov/your-story](https://www.consumerfinance.gov/your-story)"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.539,
+            0.431,
+            0.858,
+            0.473
+          ],
+          "content": "Get answers to money questions [consumerfinance.gov/askcfpb](https://consumerfinance.gov/askcfpb)"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.538,
+            0.488,
+            0.755,
+            0.548
+          ],
+          "content": "Share your thoughts f[acebook.com/cfpb](https://www.facebook.com/cfpb) [twitter.com/cfpb](https://twitter.com/CFPB)"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.537,
+            0.578,
+            0.897,
+            0.739
+          ],
+          "content": "The Federal Emergency Management Agency's mission is to help people before, during, and after disasters. The Ready Campaign is designed to educate and empower the American people to prepare for, respond to and mitigate emergencies, including natural disasters and man-made disasters."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.539,
+            0.75,
+            0.832,
+            0.792
+          ],
+          "content": "Learn more at [ready.gov/financialpreparedness](http://ready.gov/financial-preparedness)"
+        },
+        {
+          "type": "footer",
+          "bbox": [
+            0.058,
+            0.895,
+            0.351,
+            0.946
+          ],
+          "content": "cfpb Consumer Financial Protection Bureau"
+        },
+        {
+          "type": "footer",
+          "bbox": [
+            0.528,
+            0.892,
+            0.721,
+            0.947
+          ],
+          "content": "FEMA AND"
+        },
+        {
+          "type": "footer",
+          "bbox": [
+            0.774,
+            0.868,
+            0.945,
+            0.944
+          ],
+          "content": "Ready R"
+        },
+        {
+          "type": "page_number",
+          "bbox": [
+            0.892,
+            0.96,
+            0.931,
+            0.973
+          ],
+          "content": "8/2019"
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "file_suffix": "pdf",
+    "producer": {
+      "name": "mineru",
+      "version": "4.4.3"
+    },
+    "document": {
+      "title": "Your disaster checklist",
+      "authors": [
+        "Consumer Financial Protection Agency and Federal Emergency Managment Agency and Ready"
+      ],
+      "subject": "Disaster Preparedness",
+      "description": "Disaster Preparedness",
+      "languages": [
+        "en-US"
+      ],
+      "created_at": "2019-08-28T14:10:27-04:00",
+      "modified_at": "2019-09-04T16:14:21-04:00",
+      "creator_application": "Adobe InDesign CC 2017 (Macintosh)",
+      "producer_application": "Adobe PDF Library 15.0",
+      "page_count": 4,
+      "page_count_kind": "physical"
+    }
+  },
+  "extensions": {
+    "mineru": {
+      "tier": "standard",
+      "parse_mode": "txt"
+    },
+    "docvortex_layout": {
+      "version": 1,
+      "pages": [
+        {
+          "page_idx": 0,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 1,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 2,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 3,
+          "width_pt": 612,
+          "height_pt": 792
+        }
+      ]
+    }
+  },
+  "is_full_document": true
+}

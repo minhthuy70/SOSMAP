@@ -1,0 +1,633 @@
+{
+  "pages": [
+    {
+      "page_idx": 0,
+      "blocks": [
+        {
+          "type": "header",
+          "bbox": [
+            0.039,
+            0.03,
+            0.224,
+            0.079
+          ],
+          "content": "American Red Cross"
+        },
+        {
+          "type": "header",
+          "bbox": [
+            0.678,
+            0.036,
+            0.951,
+            0.078
+          ],
+          "content": "Prêts comme la Croix-Rouge Prepare so you can protect."
+        },
+        {
+          "type": "doc_title",
+          "bbox": [
+            0.042,
+            0.1,
+            0.642,
+            0.142
+          ],
+          "level": 1,
+          "content": "Les personnes âgées"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.039,
+            0.146,
+            0.27,
+            0.168
+          ],
+          "content": "Liste de préparation"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.037,
+            0.173,
+            0.689,
+            0.325
+          ],
+          "content": "Bien que les catastrophes touchent tout le monde, les personnes âgées peuvent y être plus exposées en raison de leur handicap, de leur isolement et de l’interruption de leurs soins de santé. Le changement climatique entraîne des événements météorologiques plus fréquents et plus extrêmes. Mais nous pouvons prendre des mesures pour nous préparer. Préparez-vous dès maintenant pour vous protéger, protéger vos proches et protéger votre maison."
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.702,
+            0.15,
+            0.938,
+            0.321
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_0_image_5.jpg"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.034,
+            0.35,
+            0.096,
+            0.397
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_0_image_6.jpg"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.101,
+            0.355,
+            0.441,
+            0.378
+          ],
+          "level": 2,
+          "content": "Planifiez avec votre équipe"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.101,
+            0.381,
+            0.496,
+            0.466
+          ],
+          "content": "• Établissez un plan avec une équipe de personnes de confiance que vous pouvez aider et qui peuvent vous aider en cas de catastrophe."
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.481,
+            0.35,
+            0.543,
+            0.398
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_0_image_9.jpg"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.1,
+            0.468,
+            0.504,
+            0.509
+          ],
+          "content": "• Organisez une réunion d’équipe afin de planifier ensemble."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.131,
+            0.511,
+            0.396,
+            0.53
+          ],
+          "content": "Prévoyez comment vous ○ r vo ez comment vous"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.131,
+            0.518,
+            0.484,
+            0.575
+          ],
+          "continues_prev": true,
+          "content": "communiquerez entre vous avant, pendant et après la catastrophe."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.13,
+            0.575,
+            0.507,
+            0.66
+          ],
+          "content": "○ Discutez de la manière dont vos besoins médicaux, physiques et cognitifs peuvent affecter votre capacité à réagir à une catastrophe."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.131,
+            0.661,
+            0.503,
+            0.724
+          ],
+          "content": "○ Encouragez chacun à faire part de ses besoins, mais aussi des façons dont il peut aider."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.13,
+            0.725,
+            0.452,
+            0.767
+          ],
+          "content": "○ Attribuez les responsabilités à l’avance."
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.034,
+            0.782,
+            0.096,
+            0.83
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_0_image_16.jpg"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.101,
+            0.788,
+            0.395,
+            0.811
+          ],
+          "level": 2,
+          "content": "Comprenez les risques"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.102,
+            0.815,
+            0.5,
+            0.878
+          ],
+          "content": "• Renseignez-vous sur les catastrophes susceptibles de se produire dans votre communauté."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.101,
+            0.88,
+            0.475,
+            0.944
+          ],
+          "content": "• Comprenez comment votre communauté réagira afin de savoir à quoi vous attendre."
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.547,
+            0.349,
+            0.941,
+            0.393
+          ],
+          "level": 2,
+          "content": "Élaborez des plans pour rester en sécurité"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.548,
+            0.397,
+            0.969,
+            0.462
+          ],
+          "content": "• Établissez des plans avec votre équipe pour vous protéger des catastrophes qui pourraient toucher votre communauté."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.548,
+            0.463,
+            0.971,
+            0.525
+          ],
+          "content": "• Discutez avec votre médecin des moyens de répondre à vos besoins en matière de santé en cas de catastrophe."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.576,
+            0.527,
+            0.949,
+            0.632
+          ],
+          "content": "○ En fonction de la catastrophe, vous devrez peut-être vous cacher où vous vous trouvez ou évacuer pour être en sécurité. Réfléchissez aux questions suivantes :"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.577,
+            0.634,
+            0.931,
+            0.761
+          ],
+          "content": "○ Puis-je rester chez moi en toute sécurité sans électricité ? Auraije besoin d’électricité pour faire fonctionner certains équipements médicaux ou conserver les médicaments au froid ?"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.578,
+            0.763,
+            0.929,
+            0.847
+          ],
+          "content": "○ Si je dois évacuer, où irai-je ? Comment m’y rendrai-je ? Où séjournerai-je ? Qu’emporterai-je avec moi ?"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.577,
+            0.849,
+            0.957,
+            0.978
+          ],
+          "content": "○ Comment m’occuperai-je de mes animaux de compagnie ? Les animaux de compagnie sontils autorisés à l’endroit où je suis évacué ? Aurai-je la nourriture et les médicaments dont ils ont besoin ?"
+        }
+      ]
+    },
+    {
+      "page_idx": 1,
+      "blocks": [
+        {
+          "type": "footer",
+          "bbox": [
+            0.084,
+            0.954,
+            0.914,
+            0.967
+          ],
+          "content": "Les icônes des dangers et des actions de protection sont utilisées avec l’aimable autorisation de la FEMA et sont disponibles sur le site [community.fema.gov/ProtectiveActions/s/protective-actions-icons.](http://community.fema.gov/ProtectiveActions/s/protective-actions-icons)"
+        },
+        {
+          "type": "header",
+          "bbox": [
+            0.542,
+            0.032,
+            0.958,
+            0.052
+          ],
+          "content": "Les personnes âgées Liste de préparation"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.044,
+            0.061,
+            0.105,
+            0.108
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_1_image_2.jpg"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.117,
+            0.067,
+            0.498,
+            0.089
+          ],
+          "level": 2,
+          "content": "Prévoyez de rester en contact"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.118,
+            0.093,
+            0.493,
+            0.135
+          ],
+          "content": "• Écoutez les conseils de vos autorités locales."
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.514,
+            0.065,
+            0.576,
+            0.112
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_1_image_5.jpg"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.117,
+            0.138,
+            0.508,
+            0.179
+          ],
+          "content": "• Inscrivez-vous pour recevoir les alertes d’urgence locales."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.116,
+            0.18,
+            0.514,
+            0.243
+          ],
+          "content": "• Prévoyez une alimentation électrique de secours afin de pouvoir répondre à vos besoins essentiels en cas de panne."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.117,
+            0.245,
+            0.391,
+            0.264
+          ],
+          "content": "• Prévoyez une radio à piles."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.117,
+            0.266,
+            0.482,
+            0.308
+          ],
+          "content": "• Prévoyez de surveiller les conditions météorologiques."
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.044,
+            0.316,
+            0.108,
+            0.365
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_1_image_10.jpg"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.116,
+            0.32,
+            0.468,
+            0.362
+          ],
+          "level": 2,
+          "content": "Rassemblez les fournitures d’urgence"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.117,
+            0.367,
+            0.488,
+            0.451
+          ],
+          "content": "• Rassemblez de la nourriture, de l’eau et des médicaments. Organisez vos fournitures en un kit d’évacuation et un kit de confinement."
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.514,
+            0.343,
+            0.576,
+            0.39
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_1_image_13.jpg"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.136,
+            0.453,
+            0.543,
+            0.645
+          ],
+          "content": "○Kit d’évacuation : au moins trois jours de fournitures essentielles au cas où vous devriez évacuer immédiatement. Prévoyez des piles de rechange et des chargeurs pour vos appareils (téléphone portable, VPPC, fauteuil roulant, etc.). ○Kit de confinement : au moins deux semaines de fournitures. Les magasins et les pharmacies peuvent être fermés."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.117,
+            0.646,
+            0.533,
+            0.751
+          ],
+          "content": "• L’accès aux médicaments peut être interrompu lors d’une catastrophe. Discutez avec votre médecin des moyens de garantir l’accès à vos médicaments essentiels."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.117,
+            0.754,
+            0.535,
+            0.86
+          ],
+          "content": "• Prévoyez des fournitures pour vos animaux de compagnie et vos chiens d’assistance, comme de la nourriture, des médicaments, des sachets en plastique, une cage et une laisse."
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.583,
+            0.066,
+            0.905,
+            0.11
+          ],
+          "level": 2,
+          "content": "Préparez et protégez vos documents essentiels"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.584,
+            0.116,
+            0.956,
+            0.2
+          ],
+          "content": "• Conservez vos dossiers personnels financiers et médicaux dans un endroit sûr et facile d’accès (copies papier ou sauvegardées de manière sécurisée)."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.583,
+            0.202,
+            0.959,
+            0.332
+          ],
+          "content": "• Tenez à jour une liste d’informations médicales : maladies, allergies, médicaments, ordonnances, médecins et cartes d’assurance. Prévoyez une liste similaire pour vos animaux de compagnie et vos chiens d’assistance."
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.583,
+            0.349,
+            0.845,
+            0.37
+          ],
+          "level": 2,
+          "content": "Prenez soin de vous"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.584,
+            0.375,
+            0.949,
+            0.524
+          ],
+          "content": "• Il est normal d’avoir beaucoup de mauvais sentiments, de stress ou d’anxiété après une catastrophe ou toute autre situation d’urgence. Mangez des aliments sains et dormez suffisamment pour vous aider à gérer le stress."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.583,
+            0.527,
+            0.962,
+            0.675
+          ],
+          "content": "• Après une catastrophe, des escrocs, des voleurs d’identité et d’autres criminels peuvent chercher à profiter de certaines personnes. Travaillez avec des sources vérifiées et fiables et protégez vos informations personnelles et financières."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.583,
+            0.676,
+            0.968,
+            0.807
+          ],
+          "content": "• N’oubliez pas que vous pouvez joindre gratuitement la ligne d’assistance en cas de détresse après une catastrophe si vous avez besoin de parler à quelqu’un. Appelez le **1-800-985-5990** ou envoyez un SMS."
+        },
+        {
+          "type": "footer",
+          "bbox": [
+            0.056,
+            0.882,
+            0.891,
+            0.905
+          ],
+          "content": "Pour plus d’informations, rendez-vous sur [redcross.org/prepare](http://redcross.org/prepare) Télécharger l’application d’urgence"
+        },
+        {
+          "type": "footer",
+          "bbox": [
+            0.898,
+            0.879,
+            0.935,
+            0.908
+          ],
+          "content": ""
+        },
+        {
+          "type": "footer",
+          "bbox": [
+            0.245,
+            0.928,
+            0.752,
+            0.942
+          ],
+          "content": "Copyright © 2022 American National Red Cross. Version 1. Publiée le 1er septembre 2022"
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "file_suffix": "pdf",
+    "producer": {
+      "name": "mineru",
+      "version": "4.4.3"
+    },
+    "document": {
+      "title": "Les personnes âgées",
+      "authors": [
+        "American Red Cross"
+      ],
+      "subject": "Safety-Older-Adults-Preparedness-Checklist-French",
+      "description": "Safety-Older-Adults-Preparedness-Checklist-French",
+      "languages": [
+        "fr"
+      ],
+      "created_at": "2023-09-15T14:55:42-07:00",
+      "modified_at": "2023-12-19T05:35:25+05:30",
+      "creator_application": "Adobe InDesign 18.5 (Windows)",
+      "producer_application": "Adobe PDF Library 17.0",
+      "page_count": 2,
+      "page_count_kind": "physical"
+    }
+  },
+  "extensions": {
+    "mineru": {
+      "tier": "standard",
+      "parse_mode": "txt"
+    },
+    "docvortex_layout": {
+      "version": 1,
+      "pages": [
+        {
+          "page_idx": 0,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 1,
+          "width_pt": 612,
+          "height_pt": 792
+        }
+      ]
+    }
+  },
+  "is_full_document": true
+}

@@ -1,0 +1,3319 @@
+{
+  "metadata": {
+    "file_suffix": "pdf",
+    "producer": {
+      "name": "mineru",
+      "version": "4.4.3"
+    },
+    "document": {
+      "languages": [
+        "en-US"
+      ],
+      "created_at": "2018-11-29T14:51:23+02:00",
+      "modified_at": "2019-01-09T08:59:30+01:00",
+      "creator_application": "Adobe InDesign CC 14.0 (Macintosh)",
+      "producer_application": "Adobe PDF Library 15.0",
+      "page_count": 8,
+      "page_count_kind": "physical"
+    }
+  },
+  "extensions": {
+    "mineru": {
+      "tier": "standard",
+      "parse_mode": "txt"
+    },
+    "docvortex_layout": {
+      "version": 1,
+      "pages": [
+        {
+          "page_idx": 0,
+          "width_pt": 595,
+          "height_pt": 842
+        },
+        {
+          "page_idx": 1,
+          "width_pt": 595,
+          "height_pt": 842
+        },
+        {
+          "page_idx": 2,
+          "width_pt": 595,
+          "height_pt": 842
+        },
+        {
+          "page_idx": 3,
+          "width_pt": 595,
+          "height_pt": 842
+        },
+        {
+          "page_idx": 4,
+          "width_pt": 595,
+          "height_pt": 842
+        },
+        {
+          "page_idx": 5,
+          "width_pt": 595,
+          "height_pt": 842
+        },
+        {
+          "page_idx": 6,
+          "width_pt": 595,
+          "height_pt": 842
+        },
+        {
+          "page_idx": 7,
+          "width_pt": 595,
+          "height_pt": 842
+        }
+      ]
+    }
+  },
+  "pages": [
+    {
+      "page_idx": 0,
+      "blocks": [
+        {
+          "type": "image",
+          "index": 0,
+          "bbox": [
+            0.065,
+            0.221,
+            0.433,
+            0.478
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 0,
+              "bbox": [
+                0.065,
+                0.221,
+                0.433,
+                0.478
+              ],
+              "image_path": "images/page_0_image_0.jpg",
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 1,
+          "bbox": [
+            0.067,
+            0.044,
+            0.57,
+            0.172
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "CHEMICAL RELEASES ASSOCIATED WITH FLOODS"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.065,
+            0.667,
+            0.587,
+            0.786
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "This leaflet provides brief information about Natech and other chemical releases caused directly or indirectly by floods. It is an extract from the WHO publication Chemical releases caused by natural hazard events and disasters – information for public health authorities. The full document provides additional information on the roles of the health sector in prevention, preparedness, response and recovery in relation to Natech events."
+            }
+          ]
+        },
+        {
+          "type": "footer",
+          "index": 3,
+          "bbox": [
+            0.629,
+            0.885,
+            0.933,
+            0.951
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "World Health Organization"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 1,
+      "blocks": [
+        {
+          "type": "doc_title",
+          "index": 0,
+          "bbox": [
+            0.068,
+            0.062,
+            0.441,
+            0.095
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "WHAT IS A FLOOD?"
+            }
+          ],
+          "level": 1
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.066,
+            0.125,
+            0.479,
+            0.212
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Floods are the most common natural hazard event and are the leading cause of deaths from disasters worldwide (1). The frequency of major flooding events is increasing as a consequence of climate change, urbanization and other factors (2, 3).",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.066,
+            0.218,
+            0.473,
+            0.267
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "A flood is a temporary situation where normally dry land is covered with water, e.g. as a result of the following (1, 2):"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.068,
+            0.279,
+            0.465,
+            0.326
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Gradually rising inland water",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": ", such as rivers, lakes and groundwater, due to heavy rainfall or snowmelt."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.068,
+            0.332,
+            0.458,
+            0.364
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• "
+            },
+            {
+              "type": "text",
+              "content": "Coastal flooding",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " caused by a tropical cyclone, storm surge or tsunami."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.067,
+            0.37,
+            0.47,
+            0.432
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "The accumulation of water on the surface",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " due to prolonged rainfall resulting in water-logging and the rise of the groundwater table above the surface."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.068,
+            0.438,
+            0.354,
+            0.454
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• "
+            },
+            {
+              "type": "text",
+              "content": "The breaching of a dam",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " or levee."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.067,
+            0.46,
+            0.486,
+            0.54
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Sudden flooding",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " with short duration as a result of heavy rainfall in a storm or a release from a dam. This is known as a flash flood, and is particularly destructive on a sloping terrain where the water flows very rapidly."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.543,
+            0.146,
+            0.909,
+            0.18
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Some areas are particularly prone to flooding, for example:",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 9,
+          "bbox": [
+            0.544,
+            0.199,
+            0.911,
+            0.328
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 9,
+              "bbox": [
+                0.544,
+                0.199,
+                0.911,
+                0.328
+              ],
+              "image_path": "images/page_1_image_9.jpg",
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.544,
+            0.357,
+            0.871,
+            0.39
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Areas along rivers. These river floods are often seasonal.",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 11,
+          "bbox": [
+            0.545,
+            0.389,
+            0.915,
+            0.519
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 11,
+              "bbox": [
+                0.545,
+                0.389,
+                0.915,
+                0.519
+              ],
+              "image_path": "images/page_1_image_11.jpg",
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 12,
+          "bbox": [
+            0.087,
+            0.575,
+            0.924,
+            0.911
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 12,
+              "bbox": [
+                0.087,
+                0.575,
+                0.924,
+                0.911
+              ],
+              "image_path": "images/page_1_image_12.jpg",
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "footer",
+          "index": 13,
+          "bbox": [
+            0.067,
+            0.96,
+            0.459,
+            0.976
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "CHEMICAL RELEASES ASSOCIATED WITH FLOODS"
+            }
+          ]
+        },
+        {
+          "type": "page_number",
+          "index": 14,
+          "bbox": [
+            0.915,
+            0.961,
+            0.931,
+            0.974
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 2,
+      "blocks": [
+        {
+          "type": "doc_title",
+          "index": 0,
+          "bbox": [
+            0.068,
+            0.061,
+            0.852,
+            0.096
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "RISK FACTORS FOR CHEMICAL RELEASE"
+            }
+          ],
+          "level": 1
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.065,
+            0.124,
+            0.876,
+            0.161
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "An analysis of past events suggests that storage tanks and pipework are particularly vulnerable to damage by floods (5).",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 2,
+          "bbox": [
+            0.084,
+            0.187,
+            0.848,
+            0.233
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "FACTORS THAT INCREASE THE VULNERABILITY OF AN AREA TO CHEMICAL RELEASE DURING FLOODS INCLUDE THE FOLLOWING (1 , 3):"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "image",
+          "index": 3,
+          "bbox": [
+            0.158,
+            0.257,
+            0.25,
+            0.333
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 3,
+              "bbox": [
+                0.158,
+                0.257,
+                0.25,
+                0.333
+              ],
+              "image_path": "images/page_2_image_3.jpg",
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 4,
+          "bbox": [
+            0.155,
+            0.339,
+            0.253,
+            0.36
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Location"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.067,
+            0.369,
+            0.34,
+            0.402
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• Location of industrial facilities in flood-prone areas."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.068,
+            0.407,
+            0.287,
+            0.44
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• High population density around industrial sites."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.067,
+            0.445,
+            0.308,
+            0.523
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Land with little capacity for absorbing rain, e.g. because of erosion, deforestation or impermeable coverings such as concrete."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 8,
+          "bbox": [
+            0.429,
+            0.255,
+            0.552,
+            0.327
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 8,
+              "bbox": [
+                0.429,
+                0.255,
+                0.552,
+                0.327
+              ],
+              "image_path": "images/page_2_image_8.jpg",
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 9,
+          "bbox": [
+            0.441,
+            0.339,
+            0.557,
+            0.36
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Structures"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.363,
+            0.369,
+            0.617,
+            0.402
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• Structures that are not flood resilient."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.363,
+            0.407,
+            0.583,
+            0.44
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• Inadequate planning and building regulations."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 12,
+          "bbox": [
+            0.739,
+            0.256,
+            0.848,
+            0.327
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 12,
+              "bbox": [
+                0.739,
+                0.256,
+                0.848,
+                0.327
+              ],
+              "image_path": "images/page_2_image_12.jpg",
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 13,
+          "bbox": [
+            0.696,
+            0.339,
+            0.891,
+            0.383
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Preparedness and warning systems"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 14,
+          "bbox": [
+            0.657,
+            0.39,
+            0.906,
+            0.408
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• Inadequate warning systems."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 15,
+          "bbox": [
+            0.657,
+            0.413,
+            0.919,
+            0.446
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• Inadequate safety measures or emergency planning."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 16,
+          "bbox": [
+            0.657,
+            0.45,
+            0.925,
+            0.483
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• Lack of public awareness about flood risks."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 17,
+          "bbox": [
+            0.082,
+            0.554,
+            0.783,
+            0.599
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "A FLOOD MAY INCREASE RISKS BY REDUCING RESPONSE CAPACITY IN THE FOLLOWING WAYS (6, 7):"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "image",
+          "index": 18,
+          "bbox": [
+            0.151,
+            0.649,
+            0.259,
+            0.734
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 18,
+              "bbox": [
+                0.151,
+                0.649,
+                0.259,
+                0.734
+              ],
+              "image_path": "images/page_2_image_18.jpg",
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 19,
+          "bbox": [
+            0.065,
+            0.744,
+            0.305,
+            0.794
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "The release of hazardous materials",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " may hamper search and rescue operations."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 20,
+          "bbox": [
+            0.443,
+            0.65,
+            0.559,
+            0.735
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 20,
+              "bbox": [
+                0.443,
+                0.65,
+                0.559,
+                0.735
+              ],
+              "image_path": "images/page_2_image_20.jpg",
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 21,
+          "bbox": [
+            0.362,
+            0.744,
+            0.602,
+            0.761
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Damage to on-site emergency"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 22,
+          "bbox": [
+            0.36,
+            0.763,
+            0.628,
+            0.841
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "equipment",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " will hamper response, as will "
+            },
+            {
+              "type": "text",
+              "content": "damage to essential infrastructure,",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " such as the power supply, water supply and telecommunications."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 23,
+          "bbox": [
+            0.695,
+            0.662,
+            0.843,
+            0.734
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 23,
+              "bbox": [
+                0.695,
+                0.662,
+                0.843,
+                0.734
+              ],
+              "image_path": "images/page_2_image_23.jpg",
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 24,
+          "bbox": [
+            0.655,
+            0.743,
+            0.888,
+            0.76
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Off-site emergency-response"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 25,
+          "bbox": [
+            0.654,
+            0.76,
+            0.924,
+            0.824
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "personnel",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " and other resources may not be available as they may be occupied in dealing with the consequences of the flood."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 26,
+          "bbox": [
+            0.086,
+            0.866,
+            0.884,
+            0.885
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "INDUSTRIAL SITE EMERGENCY-RESPONSE PLANS SHOULD INCLUDE FLOOD SCENARIOS, so that"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 27,
+          "bbox": [
+            0.086,
+            0.885,
+            0.883,
+            0.918
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "workers and managers will be prepared for the specific conditions that exacerbate an emergency situation during and following a flood."
+            }
+          ]
+        },
+        {
+          "type": "page_number",
+          "index": 28,
+          "bbox": [
+            0.068,
+            0.96,
+            0.084,
+            0.974
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "3"
+            }
+          ]
+        },
+        {
+          "type": "footer",
+          "index": 29,
+          "bbox": [
+            0.54,
+            0.96,
+            0.932,
+            0.976
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "CHEMICAL RELEASES ASSOCIATED WITH FLOODS"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 3,
+      "blocks": [
+        {
+          "type": "doc_title",
+          "index": 0,
+          "bbox": [
+            0.068,
+            0.061,
+            0.817,
+            0.097
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "MECHANISMS OF CHEMICAL RELEASE"
+            }
+          ],
+          "level": 1
+        },
+        {
+          "type": "image",
+          "index": 1,
+          "bbox": [
+            0.065,
+            0.147,
+            0.169,
+            0.214
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 1,
+              "bbox": [
+                0.065,
+                0.147,
+                0.169,
+                0.214
+              ],
+              "image_path": "images/page_3_image_1.jpg",
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 2,
+          "bbox": [
+            0.18,
+            0.147,
+            0.368,
+            0.231
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Displacement of storage tanks and rupturing of pipework"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.063,
+            0.234,
+            0.45,
+            0.33
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Rising floodwaters can displace and overturn chemical-storage tanks and rupture pipework and pipelines.",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " Drums of chemicals can be lifted and carried in the floodwater. They can get damaged by collisions and release their contents."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 4,
+          "bbox": [
+            0.548,
+            0.148,
+            0.64,
+            0.212
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 4,
+              "bbox": [
+                0.548,
+                0.148,
+                0.64,
+                0.212
+              ],
+              "image_path": "images/page_3_image_4.jpg",
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 5,
+          "bbox": [
+            0.654,
+            0.147,
+            0.905,
+            0.169
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Toxic reactions and fire"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.653,
+            0.174,
+            0.918,
+            0.221
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Released chemicals can mix and react with the water, potentially generating toxic reaction",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.536,
+            0.22,
+            0.93,
+            0.377
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "products or a fire or explosion hazard (5).",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " When flammable hydrocarbons are released into floodwaters, ignition can result in pool fires. These are buoyant flames above a horizontal pool of vaporizing hydrocarbon fuel and can carry a fire to new sources of flammable material or into residential areas (8). They are a particular risk at storage depots or refineries for petroleum products."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 8,
+          "bbox": [
+            0.071,
+            0.448,
+            0.204,
+            0.53
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 8,
+              "bbox": [
+                0.071,
+                0.448,
+                0.204,
+                0.53
+              ],
+              "image_path": "images/page_3_image_8.jpg",
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 9,
+          "bbox": [
+            0.4,
+            0.408,
+            0.598,
+            0.478
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "HEAVY RAIN AND RISING FLOODWATERS"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "image",
+          "index": 10,
+          "bbox": [
+            0.706,
+            0.397,
+            0.82,
+            0.487
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 10,
+              "bbox": [
+                0.706,
+                0.397,
+                0.82,
+                0.487
+              ],
+              "image_path": "images/page_3_image_10.jpg",
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.825,
+            0.433,
+            0.923,
+            0.497
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Damage to power supply",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 12,
+          "bbox": [
+            0.068,
+            0.536,
+            0.194,
+            0.557
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Toxic runoff"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 13,
+          "bbox": [
+            0.065,
+            0.562,
+            0.447,
+            0.736
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "The inundation of an area with water can cause chemical release in other ways (2, 9). In rural areas, runoff from flooded areas can carry with it eroded soil containing "
+            },
+            {
+              "type": "text",
+              "content": "fertilizers, herbicides and insecticides.",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " Runoff from motorways, roads and bridges may contain "
+            },
+            {
+              "type": "text",
+              "content": "heavy metals, petroleum hydrocarbons and polycyclic aromatic hydrocarbons.",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " Runoff from inundated waste sites may contain a "
+            },
+            {
+              "type": "text",
+              "content": "variety of toxic chemicals, depending on what was stored on the site",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " ( 10)."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 14,
+          "bbox": [
+            0.538,
+            0.5,
+            0.932,
+            0.611
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Damage to the power supply can cause process upsets and affect safety measures",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " such as temperature and pressure monitors and control valves, potentially resulting in runaway chemical reactions and blow-down."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 15,
+          "bbox": [
+            0.536,
+            0.615,
+            0.656,
+            0.688
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 15,
+              "bbox": [
+                0.536,
+                0.615,
+                0.656,
+                0.688
+              ],
+              "image_path": "images/page_3_image_15.jpg",
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 16,
+          "bbox": [
+            0.66,
+            0.635,
+            0.894,
+            0.698
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Release of waste from chemical plants, mines and dams",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 17,
+          "bbox": [
+            0.533,
+            0.702,
+            0.929,
+            0.845
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Flooding of internal plant drainage systems may release waste oil or other chemical waste",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " if not segregated from surface water drainage systems. "
+            },
+            {
+              "type": "text",
+              "content": "Abandoned mines, such as coal mines, may flood,",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " releasing acidic water containing sulfuric acid from the oxidation of sulfides upon exposure of the water to air (9). "
+            },
+            {
+              "type": "text",
+              "content": "Tailings dams containing mining waste may burst",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " under the pressure of water, releasing highly toxic waste and mud (4)."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 18,
+          "bbox": [
+            0.084,
+            0.867,
+            0.912,
+            0.919
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "CHEMICALS IN FLOODWATERS MAY CONTAMINATE DRINKING-WATER SOURCES",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " and, as floodwaters recede, may be deposited on farmland and in buildings such as homes and schools. Contaminated farmland may remain unfit for agricultural use for many years (3)."
+            }
+          ]
+        },
+        {
+          "type": "footer",
+          "index": 19,
+          "bbox": [
+            0.067,
+            0.959,
+            0.458,
+            0.976
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "CHEMICAL RELEASES ASSOCIATED WITH FLOODS"
+            }
+          ]
+        },
+        {
+          "type": "page_number",
+          "index": 20,
+          "bbox": [
+            0.915,
+            0.961,
+            0.93,
+            0.974
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "4"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 4,
+      "blocks": [
+        {
+          "type": "doc_title",
+          "index": 0,
+          "bbox": [
+            0.068,
+            0.062,
+            0.881,
+            0.096
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "POTENTIAL IMPACTS ON HUMAN HEALTH"
+            }
+          ],
+          "level": 1
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.065,
+            0.125,
+            0.906,
+            0.16
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Chemicals released following a flood can cause dermal, respiratory and systemic toxic effects following direct exposure of victims and rescuers.",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.065,
+            0.165,
+            0.897,
+            0.228
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Toxic effects and injuries may also result from environmental contamination, fires and explosions. The general public, rescuers and those involved in clean-up operations may be exposed to a range of hazards, which can be divided into those related to chemicals and those unrelated (10, 11). Examples are given below."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 3,
+          "bbox": [
+            0.067,
+            0.26,
+            0.24,
+            0.322
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Chemicalrelated"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.362,
+            0.261,
+            0.895,
+            0.31
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Burns",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " from fires and exposure to corrosive chemicals (formation of toxic and/or flammable vapours upon reaction of the released chemicals with the floodwaters)."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.361,
+            0.317,
+            0.911,
+            0.351
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• "
+            },
+            {
+              "type": "text",
+              "content": "Respiratory tract injury",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " from inhalation of irritant gases, including combustion products."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.356,
+            0.359,
+            0.932,
+            0.424
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Poisoning from exposure to spilled toxic chemicals",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " and the consumption of contaminated food or water. Depending on the speed, volume and flow of floodwaters, however, the risk of chemical exposure may be reduced by dilution in the water."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.361,
+            0.43,
+            0.93,
+            0.496
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Carbon monoxide poisoning",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " resulting from the incorrect use of fuelburning generators for electricity, barbeques, braziers or buckets of coal or charcoal for heating and cooking, or petrol-driven pumps and dehumidifiers to dry out flooded rooms (1, 2, 12)."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.362,
+            0.502,
+            0.912,
+            0.551
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Injuries and poisoning",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " in workers involved in rescue and cleanup, including excessive exposure to pesticides used for vector and rodent control."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 9,
+          "bbox": [
+            0.067,
+            0.652,
+            0.223,
+            0.743
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Non chemicalrelated"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "paragraph_title",
+          "index": 10,
+          "bbox": [
+            0.363,
+            0.662,
+            0.472,
+            0.681
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• Drowning."
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.361,
+            0.687,
+            0.841,
+            0.706
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• "
+            },
+            {
+              "type": "text",
+              "content": "Hypothermia",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " from immersion in water at less than 24 °C."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.361,
+            0.713,
+            0.823,
+            0.732
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• "
+            },
+            {
+              "type": "text",
+              "content": "Venomous bites and stings",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " from displaced animals (1)."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 13,
+          "bbox": [
+            0.36,
+            0.739,
+            0.926,
+            0.788
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Injuries and deaths",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " as a result of floating debris. Injuries may also occur during the rescue and clean-up phases, e.g. when cutting and moving fallen debris."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 14,
+          "bbox": [
+            0.361,
+            0.796,
+            0.929,
+            0.876
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Consequences of evacuation",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": ", e.g. increased risk of infectious diseases at the evacuation sites, exacerbation of pre-existing health problems during patient transfer, saturation of health-care facilities reducing ability to provide adequate treatment, potential problems with water supply and sanitation, etc. (13)."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 15,
+          "bbox": [
+            0.363,
+            0.882,
+            0.875,
+            0.915
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• "
+            },
+            {
+              "type": "text",
+              "content": "Psychosocial effects",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": ", including post-traumatic stress disorder ( 1 1 , 14)."
+            }
+          ]
+        },
+        {
+          "type": "page_number",
+          "index": 16,
+          "bbox": [
+            0.069,
+            0.96,
+            0.084,
+            0.974
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "5"
+            }
+          ]
+        },
+        {
+          "type": "footer",
+          "index": 17,
+          "bbox": [
+            0.54,
+            0.96,
+            0.932,
+            0.976
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "CHEMICAL RELEASES ASSOCIATED WITH FLOODS"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 5,
+      "blocks": [
+        {
+          "type": "paragraph_title",
+          "index": 0,
+          "bbox": [
+            0.054,
+            0.062,
+            0.943,
+            0.096
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "RESPONSE AND RECOVERY CONSIDERATIONS"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "paragraph_title",
+          "index": 1,
+          "bbox": [
+            0.067,
+            0.125,
+            0.44,
+            0.143
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Key activities for response and recovery are:"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "image",
+          "index": 2,
+          "bbox": [
+            0.09,
+            0.158,
+            0.203,
+            0.235
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 2,
+              "bbox": [
+                0.09,
+                0.158,
+                0.203,
+                0.235
+              ],
+              "image_path": "images/page_5_image_2.jpg",
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.083,
+            0.244,
+            0.213,
+            0.287
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Risk assessment",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 4,
+          "bbox": [
+            0.313,
+            0.158,
+            0.421,
+            0.234
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 4,
+              "bbox": [
+                0.313,
+                0.158,
+                0.421,
+                0.234
+              ],
+              "image_path": "images/page_5_image_4.jpg",
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.299,
+            0.245,
+            0.427,
+            0.288
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Prevention of exposure",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 6,
+          "bbox": [
+            0.535,
+            0.162,
+            0.641,
+            0.235
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 6,
+              "bbox": [
+                0.535,
+                0.162,
+                0.641,
+                0.235
+              ],
+              "image_path": "images/page_5_image_6.jpg",
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.514,
+            0.245,
+            0.687,
+            0.31
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Medical assessment and management",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 8,
+          "bbox": [
+            0.77,
+            0.159,
+            0.888,
+            0.232
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 8,
+              "bbox": [
+                0.77,
+                0.159,
+                0.888,
+                0.232
+              ],
+              "image_path": "images/page_5_image_8.jpg",
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.728,
+            0.244,
+            0.892,
+            0.287
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Risk and crisis communication",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 10,
+          "bbox": [
+            0.07,
+            0.375,
+            0.123,
+            0.427
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 10,
+              "bbox": [
+                0.07,
+                0.375,
+                0.123,
+                0.427
+              ],
+              "image_path": "images/page_5_image_10.jpg",
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 11,
+          "bbox": [
+            0.065,
+            0.444,
+            0.318,
+            0.471
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Risk assessment"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "image",
+          "index": 12,
+          "bbox": [
+            0.126,
+            0.494,
+            0.287,
+            0.606
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 12,
+              "bbox": [
+                0.126,
+                0.494,
+                0.287,
+                0.606
+              ],
+              "image_path": "images/page_5_image_12.jpg",
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 13,
+          "bbox": [
+            0.362,
+            0.372,
+            0.931,
+            0.42
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "1. Obtain information on potentially affected hazardous sites, including waste dumps, in order to assess the risks to health and determine the appropriate risk-management measures."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 14,
+          "bbox": [
+            0.361,
+            0.425,
+            0.916,
+            0.488
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2. Identify the chemicals involved in the accident: check if an inventory is available, e.g. in the site emergency plan; if not use the Flash environmental assessment tool (15). Look for labels with hazard information."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 15,
+          "bbox": [
+            0.362,
+            0.493,
+            0.927,
+            0.541
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "3. Collect and consider any clinical information available from exposed individuals, as this may help to identify some chemicals or chemical groups."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 16,
+          "bbox": [
+            0.362,
+            0.546,
+            0.899,
+            0.594
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "4. If feasible, organize the collection and analysis of environmental samples (air, soil, water, crops) in order to identify and quantify contamination by chemicals."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 17,
+          "bbox": [
+            0.362,
+            0.599,
+            0.9,
+            0.631
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "5. Assess the possibility of contamination of drinking-water sources and foods."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 18,
+          "bbox": [
+            0.075,
+            0.693,
+            0.12,
+            0.741
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 18,
+              "bbox": [
+                0.075,
+                0.693,
+                0.12,
+                0.741
+              ],
+              "image_path": "images/page_5_image_18.jpg",
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 19,
+          "bbox": [
+            0.362,
+            0.687,
+            0.899,
+            0.72
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "1. Based on the risk assessments, provide advice as required to the civil defence, fire or other designated service on the need for:"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 20,
+          "bbox": [
+            0.065,
+            0.76,
+            0.268,
+            0.819
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Prevention of exposure"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "image",
+          "index": 21,
+          "bbox": [
+            0.123,
+            0.829,
+            0.261,
+            0.926
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 21,
+              "bbox": [
+                0.123,
+                0.829,
+                0.261,
+                0.926
+              ],
+              "image_path": "images/page_5_image_21.jpg",
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 22,
+          "bbox": [
+            0.386,
+            0.735,
+            0.603,
+            0.749
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "containment measures"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 23,
+          "bbox": [
+            0.386,
+            0.75,
+            0.771,
+            0.765
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• restrictions on access to contaminated sites"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 24,
+          "bbox": [
+            0.386,
+            0.765,
+            0.814,
+            0.78
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• the need for personal protective equipment (PPE)"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 25,
+          "bbox": [
+            0.386,
+            0.781,
+            0.923,
+            0.796
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• shelter-in-place or evacuation advisories for affected communities."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 26,
+          "bbox": [
+            0.362,
+            0.802,
+            0.911,
+            0.85
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2. Ensure that people involved in clean-up and rescue operations are adequately equipped with PPE and are aware of the possibility of chemical spills."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 27,
+          "bbox": [
+            0.362,
+            0.855,
+            0.854,
+            0.887
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "3. Organize facilities for decontaminating chemically-exposed individuals."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 28,
+          "bbox": [
+            0.362,
+            0.893,
+            0.923,
+            0.926
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "4. Provide comprehensive information to the general public regarding precautionary measures (see Risk and Crisis Communication below)."
+            }
+          ]
+        },
+        {
+          "type": "footer",
+          "index": 29,
+          "bbox": [
+            0.067,
+            0.959,
+            0.458,
+            0.976
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "CHEMICAL RELEASES ASSOCIATED WITH FLOODS"
+            }
+          ]
+        },
+        {
+          "type": "page_number",
+          "index": 30,
+          "bbox": [
+            0.915,
+            0.96,
+            0.93,
+            0.974
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "6"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 6,
+      "blocks": [
+        {
+          "type": "paragraph_title",
+          "index": 0,
+          "bbox": [
+            0.067,
+            0.222,
+            0.309,
+            0.312
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Medical assessment and management"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "image",
+          "index": 1,
+          "bbox": [
+            0.099,
+            0.319,
+            0.271,
+            0.44
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 1,
+              "bbox": [
+                0.099,
+                0.319,
+                0.271,
+                0.44
+              ],
+              "image_path": "images/page_6_image_1.jpg",
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.363,
+            0.155,
+            0.892,
+            0.187
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "1. Ensure that chemically-exposed individuals are decontaminated before they enter the health-care facility."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.363,
+            0.193,
+            0.892,
+            0.225
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2. Ensure that health personnel follow procedures for wearing PPE when managing chemically-contaminated victims."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.363,
+            0.23,
+            0.922,
+            0.263
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "3. Conduct triage and patient assessment. Note that chemical injuries or poisoning may be combined with traumatic injuries."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.363,
+            0.268,
+            0.873,
+            0.3
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "4. Obtain advice on the management of chemical exposure from a poisons centre, if available."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.363,
+            0.305,
+            0.869,
+            0.337
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "5. Provide specific medical treatment (e.g. antidotal treatment) as required."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.363,
+            0.343,
+            0.918,
+            0.391
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "6. Consider the need to collect biological samples from chemicallyexposed individuals (including first-responders) in order to identify and, if possible, quantify exposure."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.363,
+            0.396,
+            0.931,
+            0.429
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "7. Register all exposed individuals and ensure adequate documentation and record-keeping in case there is a need for long-term follow-up."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.363,
+            0.434,
+            0.904,
+            0.497
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "8. Ensure that after the first response, measures are taken in the recovery stage to prevent indirect chemical effects and long-term exposures. Provide mental health and psychosocial support for affected communities."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 10,
+          "bbox": [
+            0.067,
+            0.643,
+            0.299,
+            0.703
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Risk and crisis communication"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "image",
+          "index": 11,
+          "bbox": [
+            0.103,
+            0.739,
+            0.273,
+            0.843
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 11,
+              "bbox": [
+                0.103,
+                0.739,
+                0.273,
+                0.843
+              ],
+              "image_path": "images/page_6_image_11.jpg",
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.363,
+            0.575,
+            0.883,
+            0.638
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "1. Provide information, updated as necessary, to the public, firstresponders and decision-makers about chemical and other hazards arising from the event. Ensure that the public is informed about:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 13,
+          "bbox": [
+            0.388,
+            0.644,
+            0.584,
+            0.66
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• the Natech event(s)"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 14,
+          "bbox": [
+            0.388,
+            0.661,
+            0.56,
+            0.676
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• who is in charge"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 15,
+          "bbox": [
+            0.388,
+            0.676,
+            0.579,
+            0.69
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• what is being done"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 16,
+          "bbox": [
+            0.388,
+            0.69,
+            0.816,
+            0.706
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• the nature and hazards of the chemicals involved"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 17,
+          "bbox": [
+            0.388,
+            0.706,
+            0.869,
+            0.736
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• what individuals should do to protect themselves and their families"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 18,
+          "bbox": [
+            0.388,
+            0.737,
+            0.675,
+            0.752
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "when to seek medical attention"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 19,
+          "bbox": [
+            0.388,
+            0.753,
+            0.671,
+            0.768
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• how to get further information."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 20,
+          "bbox": [
+            0.363,
+            0.796,
+            0.764,
+            0.813
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2. Some specific health-protection topics include:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 21,
+          "bbox": [
+            0.388,
+            0.819,
+            0.833,
+            0.834
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• food and water advisories, in case of contamination"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 22,
+          "bbox": [
+            0.388,
+            0.835,
+            0.753,
+            0.85
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "prevention of carbon monoxide poisoning"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 23,
+          "bbox": [
+            0.388,
+            0.85,
+            0.897,
+            0.896
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• precautions during clean-up, e.g. use of personal protective equipment, safe use of cutting equipment, handling of asbestos cement, etc."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 24,
+          "bbox": [
+            0.388,
+            0.897,
+            0.767,
+            0.913
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "potential hazards in flood-damaged homes."
+            }
+          ]
+        },
+        {
+          "type": "page_number",
+          "index": 25,
+          "bbox": [
+            0.068,
+            0.96,
+            0.083,
+            0.974
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "7"
+            }
+          ]
+        },
+        {
+          "type": "footer",
+          "index": 26,
+          "bbox": [
+            0.541,
+            0.96,
+            0.931,
+            0.976
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "CHEMICAL RELEASES ASSOCIATED WITH FLOODS"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 7,
+      "blocks": [
+        {
+          "type": "paragraph_title",
+          "index": 0,
+          "bbox": [
+            0.07,
+            0.063,
+            0.324,
+            0.094
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "REFERENCES"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "ref_text",
+          "index": 1,
+          "bbox": [
+            0.068,
+            0.126,
+            0.477,
+            0.232
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "1. Doocy S, Daniels A, Murray S, Kirsch TD. The human impact of floods: a historical review of events 1980–2009 and systematic literature review. PLoS Currents Disasters. 2013 April 16; Edition 1. doi: 10.1371/currents.dis.f4deb457904936b07c09daa98ee8171a (http://currents.plos.org/disasters/article/the-human-impact-of-floods-a-historical-review-of-events-1980-2009-and-systematic-literature-review/, accessed 7 July 2017)."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 2,
+          "bbox": [
+            0.067,
+            0.249,
+            0.461,
+            0.31
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2. Menne B, Murray V. Floods in the WHO European Region, health effects and their prevention. Copenhagen: WHO Regional Office for Europe; 2013 (http://www.euro.who.int/__data/assets/pdf_file/0020/189020/e96853.pdf, accessed 7 July 2017)."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 3,
+          "bbox": [
+            0.067,
+            0.325,
+            0.479,
+            0.387
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "3. OECD Studies in risk management: Italy – Industrial hazards triggered by floods. Paris: Organisation for Economic Co-operation and Development; 2006 (https://www.oecd.org/italy/36099995.pdf,accessed 7 July 2017)."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 4,
+          "bbox": [
+            0.067,
+            0.403,
+            0.482,
+            0.448
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "4. Krausmann E, Mushtaq F. A qualitative Natech damage scale for the impact of floods on selected industrial facilities. Natural Hazards. 2008;46:179–97. doi: 10.1007/s11069-007-9203-5."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 5,
+          "bbox": [
+            0.068,
+            0.465,
+            0.483,
+            0.51
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "5. Cozzani V, Campedel M, Renni E, Krausmann E. Industrial accidents triggered by flood events: analysis of past accidents. Journal of Hazardous Materials. 2010;175:501–9."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 6,
+          "bbox": [
+            0.067,
+            0.527,
+            0.458,
+            0.572
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "6. Krausmann E, Cruz AM, Salzano E. Natech risk assessment and management: reducing the risk of natural-hazard impact on hazardous installations. Amsterdam: Elsevier; 2017."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 7,
+          "bbox": [
+            0.068,
+            0.588,
+            0.472,
+            0.665
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "7. Cruz AM, Steinberg LJ, Vetere Arellano AL, Nordvik J-P, Pisano F. State of the art in Natech risk management. Ispra: European Commission Joint Research Centre; 2004 (EC JRC, UN ISDR EUR 21292 EN. http://www.unisdr.org/files/2631_FinalNatechStateofthe20Artcorrected.pdf, accessed 7 July 2017)."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 8,
+          "bbox": [
+            0.067,
+            0.681,
+            0.485,
+            0.741
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "8. Hamins A, Kashiwagi T, Burch RR. Characteristics of pool fire burning. ASTM special technical publication 1284. 1996. pp. 15–41 (http://fire.nist.gov/bfrlpubs/fire96/PDF/f96068.pdf, accessed 7 July 2017)."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 9,
+          "bbox": [
+            0.51,
+            0.125,
+            0.926,
+            0.186
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "9. Euripidou E, Murray V. Public health impacts of floods and chemical contamination. Journal of Public Health. 2004;26(4):376–83 (http://jpubhealth.oxfordjournals.org/content/26/4/376.full.pdf,accessed 7 July 2017)."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 10,
+          "bbox": [
+            0.511,
+            0.202,
+            0.932,
+            0.263
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "10. Young S, Balluz L, Malilay J. Natural and technologic hazardous material releases during and after natural disasters: a review. Science of the Total Environment. 2004;322(1–3):3–20 (http://dx.doi.org/10.1016/S0048-9697(03)00446-7, accessed 7 July 2017)."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 11,
+          "bbox": [
+            0.512,
+            0.28,
+            0.918,
+            0.356
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "11. Shrubsole D. Natural disasters and public health issues: a review of the literature with a focus on the recovery period. Institute for Catastrophic Loss Reduction (ICLR) Research Paper Series No. 4; Toronto: ICLR; 1999 (http://www.iclr.org/images/Natural_Disasters_and_Public_Health_Issues.pdf, accessed 7 July 2017)."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 12,
+          "bbox": [
+            0.511,
+            0.372,
+            0.925,
+            0.496
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "12. Waite T, Murray V, Baker D. Carbon monoxide poisoning and flooding: changes in risk before, during and after flooding require appropriate public health interventions. PLoS Currents Disasters. 2014 July 3; Edition 1. doi: 0.1371/currents. dis.2b2eb9e15f9b982784938803584487f1 (http://currents.plos.org/disasters/article/carbon-monoxide-poisoning-and-flooding-changes-in-risk-before-during-and-after-flooding-require-appropriate-public-health-interventions/, accessed 20 September 2017)."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 13,
+          "bbox": [
+            0.511,
+            0.511,
+            0.921,
+            0.588
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "13. Hasegawa A, Ohira T, Maeda M, Yasumura S, Tanigawa K. Emergency responses and health consequences after the Fukushima accident: evacuation and relocation. Clinical Oncology. 2016;28:237–44 (http://www.sciencedirect.com/science/article/pii/S0936655516000054, accessed 7 July 2017)."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 14,
+          "bbox": [
+            0.512,
+            0.604,
+            0.919,
+            0.711
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "14. Stanke C, Murray V, Amlôt R, Nurse J, Williams R. The effects of flooding on mental health: outcomes and recommendations from a review of the literature. PLoS Currents Disasters. 2012 May 30; Edition 1. doi: 10.1371/4f9f1fa9c3cae (http://currents.plos.org/disasters/article/the-effects-of-flooding-on-mental-health-outcomes-and-recommendations-from-a-review-of-the-literature/ accessed 29 September 2017)."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 15,
+          "bbox": [
+            0.512,
+            0.727,
+            0.924,
+            0.788
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "15. Flash environmental assessment tool (FEAT 2.0): pocket guide. Geneva: United Nations Environment Programme/Office for the Coordination of Humanitarian Affairs Joint Unit; 2017 (http://www.eecentre.org/?p=1596, accessed 7 July 2017)."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 16,
+          "bbox": [
+            0.067,
+            0.817,
+            0.24,
+            0.832
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "WHO/CED/PHE/EPE/18.02"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 17,
+          "bbox": [
+            0.066,
+            0.845,
+            0.915,
+            0.859
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "© WHO 2018. Some rights reserved. This work is available under the CC BY-NC-SA 3.0 IGO licence (https://creativecommons.org/licenses/by-nc-sa/3.0/igo/)."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 18,
+          "bbox": [
+            0.066,
+            0.871,
+            0.915,
+            0.911
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "All reasonable precautions have been taken by WHO to verify the information contained in this publication. However, the published material is being distributed without warranty of any kind, either expressed or implied. The responsibility for the interpretation and use of the material lies with the reader. In no event shall WHO be liable for damages arising from its use."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 19,
+          "bbox": [
+            0.067,
+            0.923,
+            0.348,
+            0.937
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Design and layout: Lushomo Communications Ltd."
+            }
+          ]
+        },
+        {
+          "type": "footer",
+          "index": 20,
+          "bbox": [
+            0.067,
+            0.96,
+            0.458,
+            0.975
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "CHEMICAL RELEASES ASSOCIATED WITH FLOODS"
+            }
+          ]
+        },
+        {
+          "type": "page_number",
+          "index": 21,
+          "bbox": [
+            0.915,
+            0.961,
+            0.93,
+            0.974
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "8"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "is_full_document": true,
+  "schema": "docvortex.middle",
+  "schema_version": "2.0"
+}

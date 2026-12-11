@@ -1,0 +1,416 @@
+{
+  "metadata": {
+    "file_suffix": "pdf",
+    "producer": {
+      "name": "mineru",
+      "version": "4.4.3"
+    },
+    "document": {
+      "created_at": "2021-08-16T22:09:56+05:30",
+      "modified_at": "2021-08-16T22:10:08+05:30",
+      "producer_application": "ABBYY FineReader 11",
+      "page_count": 2,
+      "page_count_kind": "physical"
+    }
+  },
+  "extensions": {
+    "mineru": {
+      "tier": "standard",
+      "parse_mode": "ocr"
+    },
+    "docvortex_layout": {
+      "version": 1,
+      "pages": [
+        {
+          "page_idx": 0,
+          "width_pt": 606,
+          "height_pt": 843
+        },
+        {
+          "page_idx": 1,
+          "width_pt": 608,
+          "height_pt": 845
+        }
+      ]
+    }
+  },
+  "pages": [
+    {
+      "page_idx": 0,
+      "blocks": [
+        {
+          "type": "header",
+          "index": 0,
+          "bbox": [
+            0.128,
+            0.067,
+            0.293,
+            0.174
+          ],
+          "content": []
+        },
+        {
+          "type": "header",
+          "index": 1,
+          "bbox": [
+            0.551,
+            0.054,
+            0.939,
+            0.113
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "WORLD HEALTH ORGANIZATION\nREGIONAL OFFICE FOR EUROPE\nCOPENHAGEN"
+            }
+          ]
+        },
+        {
+          "type": "header",
+          "index": 2,
+          "bbox": [
+            0.445,
+            0.133,
+            0.938,
+            0.175
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "REGIONAL COMMITTEE FOR EUROPE\nForty-ninth session, Florence, 13 – 17 September 1999"
+            }
+          ]
+        },
+        {
+          "type": "header",
+          "index": 3,
+          "bbox": [
+            0.669,
+            0.19,
+            0.936,
+            0.22
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "RESOLUTION"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.823,
+            0.261,
+            0.936,
+            0.277
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "EUR/RC49/R6"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.794,
+            0.276,
+            0.935,
+            0.292
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "15 September 1999"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.885,
+            0.29,
+            0.935,
+            0.304
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "13499"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.762,
+            0.304,
+            0.935,
+            0.32
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "ORIGINAL: ENGLISH"
+            }
+          ]
+        },
+        {
+          "type": "doc_title",
+          "index": 8,
+          "bbox": [
+            0.183,
+            0.361,
+            0.879,
+            0.425
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "NECESSARY PUBLIC HEALTH ACTION ON NATURAL DISASTERS AND EMERGENCIES AND INTERNATIONAL COOPERATION FOR EMERGENCY PREPAREDNESS"
+            }
+          ],
+          "level": 1
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.175,
+            0.466,
+            0.378,
+            0.484
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "The Regional Committee,"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.126,
+            0.512,
+            0.925,
+            0.554
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Considering the devastating and tragic impact of the recent catastrophic earthquakes in Turkey and Greece and the enormous suffering caused to the people;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.125,
+            0.581,
+            0.891,
+            0.623
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Wishing to express its great sympathy with the people of Turkey and Greece and to share their anguish and grief;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.125,
+            0.65,
+            0.917,
+            0.691
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Welcoming the solidarity displayed and assistance provided to these countries by the international community;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 13,
+          "bbox": [
+            0.125,
+            0.718,
+            0.923,
+            0.76
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Considering the threat of further similar disasters due to the location of some Member States of the Region on a major earthquake fault line or their exposure to other natural disaster risks;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 14,
+          "bbox": [
+            0.124,
+            0.786,
+            0.915,
+            0.85
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Emphasizing the need for an integrated, rapid and coordinated emergency response, both locally and internationally, in the face of major natural disasters, particularly in saving life and lessening human suffering;"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 1,
+      "blocks": [
+        {
+          "type": "header",
+          "index": 0,
+          "bbox": [
+            0.132,
+            0.035,
+            0.241,
+            0.065
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "EUR/RC49/R6\npage 2"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.179,
+            0.09,
+            0.472,
+            0.107
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "REQUESTS the Regional Director to:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.177,
+            0.135,
+            0.934,
+            0.177
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "(a) review the Regional Office's capabilities and activities in the field of emergency and disaster preparedness;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.177,
+            0.204,
+            0.932,
+            0.269
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "(b) identify mechanisms for ensuring coordinated and immediate international action in the field of public health and for improving the role of the Regional Office in the responses to major natural disasters, paying particular attention to:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.225,
+            0.296,
+            0.928,
+            0.338
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- reviewing the guidelines for emergency preparedness and their application, to ensure that local capability for rapid reaction is strengthened; and"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.224,
+            0.343,
+            0.928,
+            0.385
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- establishing collaborative networks among Member States, using information technology to improve and speed up international relief efforts;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.176,
+            0.412,
+            0.925,
+            0.453
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "(c) bring this resolution to the attention of the Director-General for possible consideration at the global level of the Organization;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.176,
+            0.48,
+            0.914,
+            0.521
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "(d) submit a report on the above for consideration by the Standing Committee of the Regional Committee and subsequently by the Regional Committee at its fiftieth session."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "is_full_document": true,
+  "schema": "docvortex.middle",
+  "schema_version": "2.0"
+}

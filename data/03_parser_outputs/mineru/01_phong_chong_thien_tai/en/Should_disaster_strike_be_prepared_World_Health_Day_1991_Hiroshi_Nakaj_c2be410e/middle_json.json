@@ -1,0 +1,951 @@
+{
+  "metadata": {
+    "file_suffix": "pdf",
+    "producer": {
+      "name": "mineru",
+      "version": "4.4.3"
+    },
+    "document": {
+      "created_at": "2019-03-25T12:49:57+01:00",
+      "modified_at": "2019-03-25T12:50:18+01:00",
+      "creator_application": "Canon",
+      "producer_application": "Adobe Acrobat Pro 11.0.0 Paper Capture Plug-in",
+      "page_count": 2,
+      "page_count_kind": "physical"
+    }
+  },
+  "extensions": {
+    "mineru": {
+      "tier": "standard",
+      "parse_mode": "ocr"
+    },
+    "docvortex_layout": {
+      "version": 1,
+      "pages": [
+        {
+          "page_idx": 0,
+          "width_pt": 585,
+          "height_pt": 832
+        },
+        {
+          "page_idx": 1,
+          "width_pt": 585,
+          "height_pt": 829
+        }
+      ]
+    }
+  },
+  "pages": [
+    {
+      "page_idx": 0,
+      "blocks": [
+        {
+          "type": "text",
+          "index": 0,
+          "bbox": [
+            0.984,
+            0.031,
+            1.0,
+            0.191
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "WHO/League of Red Cross Societies"
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 1,
+          "bbox": [
+            0.001,
+            0.0,
+            0.971,
+            0.412
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 1,
+              "bbox": [
+                0.001,
+                0.0,
+                0.971,
+                0.412
+              ],
+              "image_path": "images/page_0_image_1.jpg",
+              "content": ""
+            },
+            {
+              "type": "image_footnote",
+              "index": 2,
+              "bbox": [
+                0.974,
+                0.357,
+                0.991,
+                0.414
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "L. Sirman ©"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "doc_title",
+          "index": 3,
+          "bbox": [
+            0.234,
+            0.434,
+            0.787,
+            0.466
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "WORLD HEALTH DAY 1991"
+            }
+          ],
+          "level": 1
+        },
+        {
+          "type": "doc_title",
+          "index": 4,
+          "bbox": [
+            0.054,
+            0.485,
+            0.967,
+            0.538
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Should disaster strike - be prepared!"
+            }
+          ],
+          "level": 1
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.356,
+            0.543,
+            0.668,
+            0.564
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "by Dr Hiroshi Nakajima"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.313,
+            0.564,
+            0.714,
+            0.579
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Director-General of the World Health Organization"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.047,
+            0.601,
+            0.348,
+            0.672
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Today we celebrate the forty-third anniversary of the World Health Organization. During recent decades, we have seen significant ad-"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.047,
+            0.672,
+            0.348,
+            0.782
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "vances in health, social and economic development. And yet this progress has been repeatedly interrupted and set back by man-made and natural disasters. We cannot pursue our long-term strategies for Health for all without paying attention to this global problem."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.047,
+            0.781,
+            0.35,
+            0.962
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "WHO's definition of a disaster is: \"Any occurrence that causes damage, economic disruption, loss of human life and deterioration in health and the health services on a scale sufficient to warrant an extraordinary response from outside the affected community or area.\" Under this definition, a disaster occurs, somewhere in the world, almost every day. By its very definition, it is clear that response to a disaster must involve all sectors of government and the whole community."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.363,
+            0.602,
+            0.664,
+            0.756
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Unfortunately, it is virtually impossible to prevent most disasters. Nevertheless, we can forestall or alleviate many of their worst effects by anticipating them and by being prepared. WHO's concern is with reducing the adverse impact of disasters on human health, through preparedness and by bringing the right technology to bear in a timely, coordinated and effective manner, for each phase of operation,"
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 11,
+          "bbox": [
+            0.368,
+            0.763,
+            0.66,
+            1.0
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 11,
+              "bbox": [
+                0.368,
+                0.763,
+                0.66,
+                1.0
+              ],
+              "image_path": "images/page_0_image_11.jpg",
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.675,
+            0.602,
+            0.974,
+            0.631
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "namely, relief, rehabilitation and reconstruction."
+            }
+          ],
+          "continues_prev": true
+        },
+        {
+          "type": "text",
+          "index": 13,
+          "bbox": [
+            0.674,
+            0.63,
+            0.976,
+            0.796
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Part of preparedness for disasters, as for any other condition of ill-health, is to have a sound understanding of the epidemiological situation and the ability to anticipate disaster events. WHO, in cooperation with governmental and non-governmental organizations, and with other organizations and bodies of the United Nations system, is engaged in tracking the history of major disasters, in time and place and in magnitude of effects."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 14,
+          "bbox": [
+            0.674,
+            0.794,
+            0.976,
+            0.88
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "These data show, for example, that in 1988 alone there were 74 major floods, five cyclones, 11 hurricanes, 34 giant storms, 17 landslides, 17 earthquakes, 18 droughts and 162 major accidents, of a magnitude exceeding"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 15,
+          "bbox": [
+            0.676,
+            0.888,
+            0.977,
+            0.956
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "A Turkish boy sits amid earthquake rubble; a family lie poisoned by volcanic gases in Cameroon; a hurricane pounds the Florida coast. WHO is helping countries to anticipate disaster events."
+            }
+          ]
+        },
+        {
+          "type": "page_number",
+          "index": 16,
+          "bbox": [
+            0.051,
+            0.972,
+            0.066,
+            0.985
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2"
+            }
+          ]
+        },
+        {
+          "type": "footer",
+          "index": 17,
+          "bbox": [
+            0.733,
+            0.973,
+            0.973,
+            0.986
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "WORLD HEALTH, January-February 1991"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 1,
+      "blocks": [
+        {
+          "type": "image",
+          "index": 0,
+          "bbox": [
+            0.0,
+            0.0,
+            0.635,
+            0.409
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 0,
+              "bbox": [
+                0.0,
+                0.0,
+                0.635,
+                0.409
+              ],
+              "image_path": "images/page_1_image_0.jpg",
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.023,
+            0.435,
+            0.324,
+            0.575
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "local and national capacities to cope. By way of recent examples: the earthquake in the Islamic Republic of Iran in June 1990 took an estimated 40,000 lives and left half a million homeless. In the Chinese province of Hunan, floods caused by torrential rains followed by violent storms affected some 20 million people, with direct economic loss in the order of US\\$ 435 million."
+            }
+          ],
+          "continues_prev": true
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.024,
+            0.574,
+            0.324,
+            0.754
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "The greatest number of disasters occur in those countries that are already most adversely affected by ill-health and poor economic conditions. Most types of natural disasters are apt to recur in the same countries or areas. Furthermore, with the continuing deterioration of the environment, including deforestation and misuse of land, we have every reason to believe that the frequency of disasters, such as flood and drought, will increase in the coming decade."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.023,
+            0.752,
+            0.324,
+            0.962
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "By better monitoring the weather and climatic patterns over time, we can anticipate some types of disaster. We can reduce the impact of such events when they occur, for example, by planning and designing buildings correctly, starting with the health facilities, which could also serve as models of construction. We also know that certain sequelae of specific types of disaster occur repeatedly, including epidemics of diarrhoeal diseases with floods, malnutrition – if not downright famine – with prolonged drought, and burns from volcanic eruptions or forest"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.338,
+            0.434,
+            0.637,
+            0.478
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "fires. This has allowed us in the most efficacious way to prepare for and respond to a specific type of disaster."
+            }
+          ],
+          "continues_prev": true
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.337,
+            0.477,
+            0.639,
+            0.672
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Unless response is properly coordinated, the well-intentioned donor community may end up by providing excessive amounts of some types of supplies, while ignoring others that may be more urgently needed. Standard lists of supplies can be useful in responding to defined emergency situations. As important as the immediate response to the emergency is the long-term rehabilitation and reconstruction of the affected area. And these should be considered as part of emergency preparedness."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.337,
+            0.67,
+            0.639,
+            0.838
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "International solidarity and cooperation are essential to reducing the adverse effects of disasters. For this reason, the United Nations has declared the 1990s to be the International Decade for Natural Disaster Reduction. It is particularly appropriate that World Health Day this year should draw attention to how we can reduce the impact of disasters. Our slogan is: Should disaster strike – be prepared!"
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 7,
+          "bbox": [
+            0.397,
+            0.838,
+            0.62,
+            0.932
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 7,
+              "bbox": [
+                0.397,
+                0.838,
+                0.62,
+                0.932
+              ],
+              "image_path": "images/page_1_image_7.jpg",
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.388,
+            0.944,
+            0.622,
+            0.961
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Hiroshi Nakajima, M.D., Ph.D."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.691,
+            0.041,
+            0.841,
+            0.112
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Cover: Frantic search for survivors after an earthquake; being prepared for disasters saves lives!\nPhoto WHO/PAHO"
+            }
+          ],
+          "continues_prev": true
+        },
+        {
+          "type": "image",
+          "index": 10,
+          "bbox": [
+            0.85,
+            0.042,
+            0.953,
+            0.144
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 10,
+              "bbox": [
+                0.85,
+                0.042,
+                0.953,
+                0.144
+              ],
+              "image_path": "images/page_1_image_10.jpg",
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.693,
+            0.145,
+            0.85,
+            0.159
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "IX ISSN 0043-8502"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.692,
+            0.162,
+            0.955,
+            0.185
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "World Health is the official illustrated magazine of the World Health Organization."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 13,
+          "bbox": [
+            0.693,
+            0.191,
+            0.797,
+            0.22
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Editor: John Bland"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 14,
+          "bbox": [
+            0.693,
+            0.225,
+            0.851,
+            0.254
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Deputy Editor: Christiane Viedma"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "paragraph_title",
+          "index": 15,
+          "bbox": [
+            0.693,
+            0.258,
+            0.803,
+            0.287
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Art Editor: Peter Davies"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "paragraph_title",
+          "index": 16,
+          "bbox": [
+            0.693,
+            0.292,
+            0.876,
+            0.321
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "News Page Editor: Philippe Stroot"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 17,
+          "bbox": [
+            0.691,
+            0.326,
+            0.956,
+            0.372
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "World Health appears six times a year in English, French, Portuguese, Russian and Spanish, and four times a year in Arabic and Farsi. The German edition is obtainable from: German Green Cross, Schuhmarkt 4, 3550 Marburg, FRG."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 18,
+          "bbox": [
+            0.69,
+            0.371,
+            0.957,
+            0.468
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Articles and photographs not copyrighted may be reproduced provided credit is given to the World Health Organization. Signed articles do not necessarily reflect WHO's views. The designations employed and the presentation of material published in World Health do not imply the expression of any opinion whatsoever on the part of the Organization concerning the legal status of any country, territory or other area or of its authorities, or concerning the delimitation of its frontiers or boundaries."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 19,
+          "bbox": [
+            0.675,
+            0.499,
+            0.787,
+            0.517
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Contents"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 20,
+          "bbox": [
+            0.674,
+            0.518,
+            0.972,
+            0.572
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "WORLD HEALTH DAY 1991\nShould disaster strike –\nbe prepared!\nby Hiroshi Nakajima ....2"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 21,
+          "bbox": [
+            0.674,
+            0.575,
+            0.972,
+            0.603
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Challenges for the 1990s\nby Hamad A. Hamad-Elneil ....4"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 22,
+          "bbox": [
+            0.674,
+            0.607,
+            0.973,
+            0.634
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Silent disasters of Africa\nby Maniza S. Zaman ....7"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 23,
+          "bbox": [
+            0.674,
+            0.637,
+            0.973,
+            0.691
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Should disaster relief strike – be prepared!\nby Claude de Ville de Goyet\nand Patricia Bittner ....10"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 24,
+          "bbox": [
+            0.675,
+            0.694,
+            0.973,
+            0.721
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Under the volcanoes\nby John S. Mills .... 13"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 25,
+          "bbox": [
+            0.675,
+            0.725,
+            0.973,
+            0.752
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Should disaster strike – be prepared! 16-17"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 26,
+          "bbox": [
+            0.675,
+            0.755,
+            0.973,
+            0.783
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "NGOs have proved their worth\nby Bruce Dick .... 18"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 27,
+          "bbox": [
+            0.675,
+            0.787,
+            0.973,
+            0.814
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Superfluous to requirement!\nby John Bland .... 20"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 28,
+          "bbox": [
+            0.676,
+            0.818,
+            0.973,
+            0.845
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Health services are casualties too by John Ash and Mike Gomez ..... 22"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 29,
+          "bbox": [
+            0.676,
+            0.849,
+            0.973,
+            0.876
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Myths and lessons\nby Andrei K. Kisselev .... 24"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 30,
+          "bbox": [
+            0.676,
+            0.879,
+            0.973,
+            0.907
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Bangladesh bears the brunt\nby Ahmed Fazl .... 26"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 31,
+          "bbox": [
+            0.676,
+            0.91,
+            0.973,
+            0.938
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Working with UNDRO\nby M'Hamad Essaafi .... 28"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 32,
+          "bbox": [
+            0.677,
+            0.94,
+            0.971,
+            0.956
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "News Page 30-31"
+            }
+          ]
+        },
+        {
+          "type": "footer",
+          "index": 33,
+          "bbox": [
+            0.027,
+            0.973,
+            0.266,
+            0.986
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "WORLD HEALTH, January-February 1991"
+            }
+          ]
+        },
+        {
+          "type": "page_number",
+          "index": 34,
+          "bbox": [
+            0.936,
+            0.973,
+            0.95,
+            0.986
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "3"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "is_full_document": true,
+  "schema": "docvortex.middle",
+  "schema_version": "2.0"
+}

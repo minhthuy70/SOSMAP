@@ -1,0 +1,321 @@
+{
+  "metadata": {
+    "file_suffix": "pdf",
+    "producer": {
+      "name": "mineru",
+      "version": "4.4.3"
+    },
+    "document": {
+      "authors": [
+        "Kodak Capture Software"
+      ],
+      "created_at": "2013-09-06T14:24:40+02:00",
+      "modified_at": "2013-09-06T14:24:40+02:00",
+      "page_count": 1,
+      "page_count_kind": "physical"
+    }
+  },
+  "extensions": {
+    "mineru": {
+      "tier": "standard",
+      "parse_mode": "ocr"
+    },
+    "docvortex_layout": {
+      "version": 1,
+      "pages": [
+        {
+          "page_idx": 0,
+          "width_pt": 581,
+          "height_pt": 832
+        }
+      ]
+    }
+  },
+  "pages": [
+    {
+      "page_idx": 0,
+      "blocks": [
+        {
+          "type": "header",
+          "index": 0,
+          "bbox": [
+            0.01,
+            0.018,
+            0.195,
+            0.143
+          ],
+          "content": []
+        },
+        {
+          "type": "header",
+          "index": 1,
+          "bbox": [
+            0.222,
+            0.022,
+            0.966,
+            0.139
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "世界衛生大會決議\nQRARJEMGIEYALGHEE\nRESOLUTION OF THE WORLD HEALTH ASSEMBLY\nRÉSOLUTION DE L'ASSEMBLÉE MONDIALE DE LA SANTÉ\nРЕЗОЛЮЦИЯ ВСЕМИРНОЙ ACCAMБЛЕИ ЗДРАВООХРАНЕНИЯ\nRESOLUCION DE LA ASAMBLEA MUNDIAL DE LA SALUD"
+            }
+          ]
+        },
+        {
+          "type": "header",
+          "index": 2,
+          "bbox": [
+            0.061,
+            0.167,
+            0.4,
+            0.182
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "THIRTY-FOURTH WORLD HEALTH ASSEMBLY"
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 3,
+          "bbox": [
+            0.588,
+            0.12,
+            0.759,
+            0.238
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 3,
+              "bbox": [
+                0.588,
+                0.12,
+                0.759,
+                0.238
+              ],
+              "image_path": "images/page_0_image_3.jpg",
+              "content": "OHNNEQUEOMS\nLIBRARY"
+            }
+          ],
+          "sub_type": "seal"
+        },
+        {
+          "type": "header",
+          "index": 4,
+          "bbox": [
+            0.838,
+            0.167,
+            0.921,
+            0.181
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "WHA34.26"
+            }
+          ]
+        },
+        {
+          "type": "header",
+          "index": 5,
+          "bbox": [
+            0.839,
+            0.195,
+            0.948,
+            0.21
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "22 May 1981"
+            }
+          ]
+        },
+        {
+          "type": "doc_title",
+          "index": 6,
+          "bbox": [
+            0.185,
+            0.254,
+            0.808,
+            0.284
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "PROMOTION OF PREVENTION OF ADVERSE HEALTH EFFECTS OF DISASTERS AND EMERGENCIES THROUGH PREPAREDNESS"
+            }
+          ],
+          "level": 1
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.149,
+            0.298,
+            0.53,
+            0.313
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "The Thirty-fourth World Health Assembly,"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.101,
+            0.325,
+            0.952,
+            0.355
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Recalling resolutions EB51.R43, EB55.R62 and WHA28.48 on the role of the World Health Organization in emergencies and disasters;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.102,
+            0.367,
+            0.925,
+            0.396
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Noting that a great number of Member States, in particular developing countries in view of their socioeconomic situation, are vulnerable to the effects of disasters;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.102,
+            0.408,
+            0.943,
+            0.439
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Recognizing that sudden calamities and disasters adversely affect a country's health services and impede its development;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.101,
+            0.45,
+            0.95,
+            0.48
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Stressing that, despite the undoubted importance of relief in emergencies, preventive measures and preparedness are of fundamental importance;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.102,
+            0.493,
+            0.876,
+            0.521
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Reaffirming that the Organization should assume a leadership role in disaster preparedness;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 13,
+          "bbox": [
+            0.101,
+            0.534,
+            0.942,
+            0.563
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "1. COMMENDS the Director-General for his valuable efforts in providing and coordinating emergency relief for disaster-stricken countries;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 14,
+          "bbox": [
+            0.1,
+            0.575,
+            0.924,
+            0.605
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2. URGES Member States to strengthen the Organization's role in all health aspects of disasters and to increase their direct cooperation with countries at risk;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 15,
+          "bbox": [
+            0.099,
+            0.616,
+            0.94,
+            0.701
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "3. REQUESTS the Director-General, while continuing the Organization's useful emergency action, to strengthen its capacity and increase its resources, whether from budgetary or extrabudgetary sources, to promote the development of approaches to the prevention of adverse health effects of disasters, when possible, and the preparedness of Member States to deal with disasters, to participate in the coordination of aid and to report on the matter to future Health Assemblies."
+            }
+          ]
+        },
+        {
+          "type": "footer",
+          "index": 16,
+          "bbox": [
+            0.557,
+            0.769,
+            0.918,
+            0.797
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Sixteenth Plenary Meeting, 22 May 1981\nA34/VR/16"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "is_full_document": true,
+  "schema": "docvortex.middle",
+  "schema_version": "2.0"
+}

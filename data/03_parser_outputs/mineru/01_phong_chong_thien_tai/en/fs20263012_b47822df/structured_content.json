@@ -1,0 +1,747 @@
+{
+  "pages": [
+    {
+      "page_idx": 0,
+      "blocks": [
+        {
+          "type": "header",
+          "bbox": [
+            0.055,
+            0.01,
+            0.274,
+            0.079
+          ],
+          "content": "USGS science for a changing world"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.055,
+            0.102,
+            0.5,
+            0.119
+          ],
+          "content": "**Prepared in cooperation with the Great Lakes Restoration Initiative**"
+        },
+        {
+          "type": "doc_title",
+          "bbox": [
+            0.054,
+            0.135,
+            0.844,
+            0.198
+          ],
+          "level": 1,
+          "content": "Water In, No Water Out—How a Rain Garden Reduced Stormwater at City Hall in Gary, Indiana"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.055,
+            0.25,
+            0.157,
+            0.268
+          ],
+          "level": 2,
+          "content": "Introduction"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.054,
+            0.282,
+            0.49,
+            0.528
+          ],
+          "content": "Urban stormwater runoff can be an issue in many communities because it may cause flooding, overwhelm sewage treatment plants, and negatively affect water quality in local streams, lakes, and other waterbodies (box 1). Stormwater runoff can be controlled by using \"green infrastructure,\" which consists of engineered structures that imitate nature to collect stormwater runoff, reduce the amount of runoff, and improve water quality (Baker and Others, 2022). In 2014, the city of Gary, Indiana implemented green infrastructure to reduce the negative effects of urban stormwater on Lake Michigan and its tributaries (Lampe and others, 2022, fig. 1). From November 2016 to June 2017, the mostly impermeable parking lot in front of Gary City Hall (fig. 2) was removed and rebuilt with a rain garden (fig. 3). The U.S. Geological Survey (USGS) studied how the rain garden reduced stormwater runoff and published results in Scientific Investigations Report 2022–5101 (Lampe and others, 2022)."
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.527,
+            0.23,
+            0.751,
+            0.25
+          ],
+          "level": 2,
+          "content": "What is Urban Stormwater?"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.525,
+            0.263,
+            0.921,
+            0.326
+          ],
+          "content": "Urban stormwater refers to rainfall or snowmelt not absorbed by pervious surfaces like lawns, as well as flows from impervious surfaces such as roads, roofs, and parking lots that are densely packed in urban areas."
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.529,
+            0.335,
+            0.918,
+            0.505
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_0_image_7.jpg"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.0,
+            0.529,
+            0.999,
+            0.912
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [
+            {
+              "bbox": [
+                0.202,
+                0.916,
+                0.796,
+                0.949
+              ],
+              "content": "Native plants in the rain garden serve two purposes. The plants The plants help evapotranspire moisture from the soil to the air, and attractive flowers make the parking lot more beautiful."
+            }
+          ],
+          "image_source": "images/page_0_image_8.jpg"
+        },
+        {
+          "type": "footer",
+          "bbox": [
+            0.055,
+            0.957,
+            0.206,
+            0.98
+          ],
+          "content": "U.S. Department of the Interior U.S. Geological Survey"
+        },
+        {
+          "type": "page_number",
+          "bbox": [
+            0.494,
+            0.965,
+            0.506,
+            0.978
+          ],
+          "content": "1"
+        },
+        {
+          "type": "footer",
+          "bbox": [
+            0.841,
+            0.957,
+            0.944,
+            0.98
+          ],
+          "content": "Fact Sheet 2026–3012 2026"
+        }
+      ]
+    },
+    {
+      "page_idx": 1,
+      "blocks": [
+        {
+          "type": "image",
+          "bbox": [
+            0.079,
+            0.044,
+            0.545,
+            0.491
+          ],
+          "content": "",
+          "captions": [
+            {
+              "bbox": [
+                0.076,
+                0.505,
+                0.458,
+                0.521
+              ],
+              "content": "Figure 1. Location map of Gary, Indiana City Hall study site."
+            }
+          ],
+          "footnotes": [],
+          "image_source": "images/page_1_image_0.jpg"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.055,
+            0.549,
+            0.318,
+            0.567
+          ],
+          "level": 2,
+          "content": "Why Study Green Infrastructure?"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.054,
+            0.581,
+            0.469,
+            0.749
+          ],
+          "content": "Within the Great Lakes watershed, urban stormwater flows into storm drains that are either routed directly to receiving waterbodies or conveyed to treatment plants before being discharged to nearby streams that ultimately flow into the Great Lakes. Excess stormwater can cause problems such as localized flooding, increased sediment, increased water temperature, reduced dissolved oxygen, degraded aquatic habitat, loss of fish and other aquatic life, and decreased water quality (Baker and others, 2022). Stormwater contaminants can include sediment, metals, nutrients, bacteria, and organic compounds (Great Lakes Commission, 2018)."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.053,
+            0.749,
+            0.482,
+            0.947
+          ],
+          "content": "Green infrastructure is a tool that can be used to control stormwater, but there is a lack of high-quality data on the operation and performance of green infrastructure such as rain gardens, which in turn can make it difficult to assess their overall performance. In 2014, the U.S. Geological Survey, in cooperation with the U.S. Environmental Protection Agency (EPA), began studies to monitor the effectiveness of green infrastructure in several cities in the Great Lakes watershed (USGS, 2017). This fact sheet focuses on the installation and monitoring of a rain garden in the parking lot of Gary City Hall (Lampe and others, 2022). Information on the other Great Lakes study sites can be found at https://geonarrative.usgs.gov/glri[urban\\_stormwater/](https://geonarrative.usgs.gov/glri_urban_stormwater/) (USGS, 2017)."
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.578,
+            0.052,
+            0.741,
+            0.246
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_1_image_5.jpg"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.489,
+            0.266,
+            0.913,
+            0.523
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [
+            {
+              "bbox": [
+                0.488,
+                0.524,
+                0.912,
+                0.566
+              ],
+              "content": "0 0.02 0.04 0.06 0.08 MILES Base from Esri and its licensors, copyright 2025 0 0.040.02 0.06 0.08 KILOMETERS"
+            }
+          ],
+          "image_source": "images/page_1_image_6.jpg"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.519,
+            0.601,
+            0.935,
+            0.845
+          ],
+          "content": "",
+          "captions": [
+            {
+              "bbox": [
+                0.509,
+                0.871,
+                0.935,
+                0.919
+              ],
+              "content": "Figure 2. Photograph of Gary City Hall in Gary, Indiana, in 2016, before construction of green infrastructure. Photograph by David C. Lampe, U.S. Geological Survey."
+            }
+          ],
+          "footnotes": [],
+          "image_source": "images/page_1_image_8.jpg"
+        },
+        {
+          "type": "page_number",
+          "bbox": [
+            0.494,
+            0.965,
+            0.506,
+            0.978
+          ],
+          "content": "2"
+        }
+      ]
+    },
+    {
+      "page_idx": 2,
+      "blocks": [
+        {
+          "type": "image",
+          "bbox": [
+            0.061,
+            0.039,
+            0.472,
+            0.219
+          ],
+          "content": "",
+          "captions": [
+            {
+              "bbox": [
+                0.048,
+                0.243,
+                0.481,
+                0.276
+              ],
+              "content": "Figure 3. Photograph of Gary City Hall after construction of the rain garden in 2017. Photograph by the U.S. Geological Survey."
+            }
+          ],
+          "footnotes": [],
+          "image_source": "images/page_2_image_0.jpg"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.51,
+            0.041,
+            0.73,
+            0.061
+          ],
+          "level": 2,
+          "content": "Why Install a Rain Garden?"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.508,
+            0.074,
+            0.939,
+            0.275
+          ],
+          "content": "Rain gardens are shallow depressions that mimic natural landscapes and provide a temporary holding basin while runoff infiltrates into the ground or evapotranspires, meaning that the runoff evaporates directly from the soil or is taken up by plants and transpired (fig. 4; EPA, undated). Rain gardens help manage storm water more sustainably than conventional treatment techniques by reducing flooding and improving water quality. The soil beneath the rain garden is replaced or amended with a soil mix that is ideal for infiltration and healthy growth of deeprooted plants. Many communities support the installation of rain gardens by hosting workshops and seminars or offering grant programs that make them more attainable to the general public, including federal grant programs (EPA, 2025, undated)."
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.056,
+            0.3,
+            0.999,
+            0.999
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_2_image_4.jpg"
+        }
+      ]
+    },
+    {
+      "page_idx": 3,
+      "blocks": [
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.055,
+            0.042,
+            0.345,
+            0.061
+          ],
+          "level": 2,
+          "content": "The Gary, Indiana Rain Garden Story"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.054,
+            0.075,
+            0.488,
+            0.242
+          ],
+          "content": "To better understand the performance of green infrastructure, the USGS studied how stormwater runoff drained from the Gary City Hall parking lot before and after the parking lot was rebuilt with a rain garden. Until 2017, stormwater from the paved parking area on the south side of Gary City Hall drained through an underground conduit and entered the city’s combined storm and sanitary sewer beneath Massachusetts Street (figs. 1, 2). The water was treated at the sanitary treatment plant, or, if the plant’s capacity was overwhelmed by the volume of stormwater, it likely mixed with sewage and was discharged to nearby tributaries of Lake Michigan (Lampe and others, 2022)."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.053,
+            0.241,
+            0.489,
+            0.411
+          ],
+          "content": "In 2016, prior to installing the rain garden, the USGS installed equipment to record runoff, groundwater levels, and weather conditions at the site (fig. 5). After the construction of the new parking area and central rain garden in June 2017, monitoring continued at the previously installed monitoring stations and five additional monitoring stations were installed to monitor the volume of water entering and leaving the rain garden (fig. 6). The monitoring stations were operated during warm weather months in 2016, 2017, and 2018 to calculate annual water budgets for the parking lot and determine how much the rain garden reduced stormwater runoff."
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.52,
+            0.042,
+            0.934,
+            0.45
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_3_image_3.jpg"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.0,
+            0.429,
+            1.0,
+            1.0
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_3_image_4.jpg"
+        }
+      ]
+    },
+    {
+      "page_idx": 4,
+      "blocks": [
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.054,
+            0.042,
+            0.354,
+            0.078
+          ],
+          "level": 2,
+          "content": "Calculating the Rain Garden's Effects on Stormwater Runoff"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.054,
+            0.093,
+            0.375,
+            0.353
+          ],
+          "content": "Water budgets are the sum of water flowing in and out of a system over a period of time. Annual water budgets were estimated for the pre-installation and post-installation monitoring periods at the Gary City Hall study area. Data were collected to calculate the annual water budgets, including precipitation, stormwater discharge from the parking lot drains to the sewer, and calculated evapotranspiration during storms (USGS, 2020). These measured and estimated data were used to understand the effect of rain garden installation on stormwater runoff volumes within the Gary City Hall study area. A more detailed explanation of the development of the water budgets for this study is available in Lampe and others (2022)."
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.055,
+            0.38,
+            0.337,
+            0.417
+          ],
+          "level": 2,
+          "content": "The Rain Garden Nearly Eliminated Stormwater Runoff"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.395,
+            0.047,
+            0.939,
+            0.535
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_4_image_3.jpg"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.054,
+            0.43,
+            0.369,
+            0.568
+          ],
+          "content": "The green infrastructure reduced stormwater discharge into the combined sewer system by 80.3 percent; this was a reduction of about 21,400 gallons in 2017 and about 39,300 gallons in 2018 (Lampe and others, 2022). Most of the precipitation at the study site was held in the rain garden's storage before being removed by evapotranspiration or infiltration (groundwater recharge)."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.054,
+            0.567,
+            0.37,
+            0.614
+          ],
+          "content": "Following are results calculated from the annual water budgets as reported in Lampe and others (2022):"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.076,
+            0.617,
+            0.342,
+            0.695
+          ],
+          "content": "1. Before the rain garden was installed, about 25 percent of the precipitation at the site discharged to the sewer. After installation, only 2 percent was discharged annually."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.074,
+            0.703,
+            0.482,
+            0.735
+          ],
+          "content": "2. Each year, about 30 percent of the total precipitation in the study area entered the rain garden."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.074,
+            0.744,
+            0.433,
+            0.792
+          ],
+          "content": "3. After the rain garden was installed, 99 percent of precipitation captured was used by the rain garden, watering plants and recharging the local aquifer."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.074,
+            0.8,
+            0.475,
+            0.862
+          ],
+          "content": "4. Groundwater recharge in the rain garden was estimated to be about 15 inches in 2018, which is between 2.5 to 5 times more than the recharge values for the turf grasscovered areas in the study area outside of the rain garden."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.055,
+            0.865,
+            0.476,
+            0.897
+          ],
+          "content": "This study shows that green infrastructure can be effective at decreasing stormwater discharges."
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.513,
+            0.593,
+            0.941,
+            0.951
+          ],
+          "content": "",
+          "captions": [
+            {
+              "bbox": [
+                0.388,
+                0.55,
+                0.895,
+                0.583
+              ],
+              "content": "Figure 6. Site plan of the new rain garden and scientific monitoring locations at Gary City Hall, Gary, Indiana."
+            },
+            {
+              "bbox": [
+                0.054,
+                0.923,
+                0.494,
+                0.955
+              ],
+              "content": "[Right] A U.S. Geological Survey scientist collecting a chloride sample from a rain garden flume."
+            }
+          ],
+          "footnotes": [],
+          "image_source": "images/page_4_image_13.jpg"
+        },
+        {
+          "type": "page_number",
+          "bbox": [
+            0.494,
+            0.969,
+            0.505,
+            0.982
+          ],
+          "content": "5"
+        }
+      ]
+    },
+    {
+      "page_idx": 5,
+      "blocks": [
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.055,
+            0.042,
+            0.196,
+            0.06
+          ],
+          "level": 2,
+          "content": "References Cited"
+        },
+        {
+          "type": "ref_text",
+          "bbox": [
+            0.057,
+            0.08,
+            0.444,
+            0.172
+          ],
+          "content": "Baker, N.T., Sullivan, D.J., Selbig, W.R., Haefner, R.J., Lampe, D.C., Bayless, E.R., and McHale, M.R., 2022, Green infrastructure in the Great Lakes—Assessment of performance, barriers, and unintended consequences: U.S. Geological Survey Circular 1496, 70 p., accessed August 25, 2022, at [https://doi.org/10.3133/cir1496](https://doi.org/10.3133/cir1496)."
+        },
+        {
+          "type": "ref_text",
+          "bbox": [
+            0.057,
+            0.181,
+            0.472,
+            0.258
+          ],
+          "content": "Great Lakes Commission, 2018, Great Lakes regional green infrastructure policy analysis—Addressing barriers to implementation: Great Lakes Commission and Credit Valley Conservation, 51 p. [Also available at [https://www.glc.org/wp-content/uploads/GI-policy-analysis.pdf.](https://www.glc.org/wp-content/uploads/GI-policy-analysis.pdf.)]"
+        },
+        {
+          "type": "ref_text",
+          "bbox": [
+            0.056,
+            0.266,
+            0.469,
+            0.343
+          ],
+          "content": "Lampe, D.C., Bayless, E.R., and Follette, D.D., 2022, Stormwater reduction and water budget for a rain garden on sandy soil, Gary, Indiana, 2016–18: U.S. Geological Survey Scientific Investigations Report 2022–5101, 39 p., accessed June 2, 2026, at [https://doi.org/10.3133/sir20225101](https://doi.org/10.3133/sir20225101)."
+        },
+        {
+          "type": "ref_text",
+          "bbox": [
+            0.512,
+            0.042,
+            0.942,
+            0.135
+          ],
+          "content": "U.S. Environmental Protection Agency [EPA], 2025, Green infrastructure funding and technical assistance opportunities (updated June 4, 2025): U.S. Environmental Protection Agency web page, accessed April 2025 at [https://www.epa.gov/green-infrastructure/green-infrastructure-funding-and-technical-assistance-opportunities](https://www.epa.gov/green-infrastructure/green-infrastructure-funding-and-technical-assistance-opportunities)."
+        },
+        {
+          "type": "ref_text",
+          "bbox": [
+            0.512,
+            0.143,
+            0.934,
+            0.22
+          ],
+          "content": "U.S. Environmental Protection Agency [EPA], [undated], Soak up the rain—Rain gardens (updated January 13, 2026): U.S. Environmental Protection Agency web page, accessed April, 2026, at [https://www.epa.gov/soakuptherain/soak-rain-rain-gardens](https://www.epa.gov/soakuptherain/soak-rain-rain-gardens)."
+        },
+        {
+          "type": "ref_text",
+          "bbox": [
+            0.512,
+            0.228,
+            0.935,
+            0.29
+          ],
+          "content": "U.S. Geological Survey [USGS], 2017, GLRI urban stormwater monitoring: U.S. Geological Survey web page, accessed December 15, 2025, at https://geonarrative.usgs.gov/glri[urban\\_stormwater/](https://geonarrative.usgs.gov/glri_urban_stormwater/)."
+        },
+        {
+          "type": "ref_text",
+          "bbox": [
+            0.512,
+            0.299,
+            0.938,
+            0.36
+          ],
+          "content": "U.S. Geological Survey [USGS], 2020, USGS water data for the Nation: U.S. Geological Survey National Water Information System database, accessed June 7, 2020, at [https://doi.org/10.5066/F7P55KJN](https://doi.org/10.5066/F7P55KJN)."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.569,
+            0.742,
+            0.94,
+            0.875
+          ],
+          "content": "By Becky Hammer-Lester For more information, contact: Director, Ohio-Kentucky-Indiana Water Science Center U.S. Geological Survey 9818 Bluegrass Parkway Louisville, KY 40299 [GS-W-OKI\\_Director@usgs.gov](mailto:GS-%20%20W-%20%20OKI_%20Director%40usgs.gov%20?subject=) or visit our website at [https://www.usgs.gov/centers/oki-water](https://www.usgs.gov/centers/oki-water)"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.572,
+            0.889,
+            0.915,
+            0.949
+          ],
+          "content": "Publishing support provided by the U.S. Geological Survey Pembroke Publishing Service Center ISSN 2327-6932 (online) [https://doi.org/10.3133/fs20263012](https://doi.org/10.3133/fs20263012)"
+        },
+        {
+          "type": "page_number",
+          "bbox": [
+            0.494,
+            0.965,
+            0.506,
+            0.977
+          ],
+          "content": "6"
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "file_suffix": "pdf",
+    "producer": {
+      "name": "mineru",
+      "version": "4.4.3"
+    },
+    "document": {
+      "title": "fs20263012.pdf - Water In, No Water Out—How a Rain Garden Reduced Stormwater at City Hall in Gary, Indiana",
+      "authors": [
+        "Becky Hammer-Lester"
+      ],
+      "subject": "Fact Sheet 2026–3012",
+      "keywords": [
+        "Urban stormwater runoff can be an issue in many communities because it may cause flooding, overwhelm sewage\r\ntreatment plants, and negatively affect water quality in local streams, lakes, and other waterbodies (box 1). Stormwater runoff can be controlled by using \"green infrastructure,\" which consists of engineered structures that imitate nature to collect stormwater runoff, reduce the amount of runoff, and improve water quality\r\n(Baker and Others, 2022). In 2014, the city of Gary, Indiana implemented green infrastructure to reduce the negative effects\r\nof urban stormwater on Lake Michigan and its tributaries (Lampe and others, 2022, fig. 1). From November 2016 to June 2017,\r\nthe mostly impermeable parking lot in front of Gary City Hall (fig. 2) was removed and rebuilt with a rain garden (fig. 3). The\r\nU.S. Geological Survey (USGS) studied how the rain garden reduced stormwater runoff and published results in Scientific\r\nInvestigations Report 2022–5101 (Lampe and others, 2022)."
+      ],
+      "description": "Fact Sheet 2026–3012",
+      "languages": [
+        "en-US"
+      ],
+      "created_at": "2026-09-18T15:09:42-04:00",
+      "modified_at": "2026-09-21T09:40:34-07:00",
+      "creator_application": "Adobe InDesign 21.3 (Windows)",
+      "producer_application": "Adobe PDF Library 18.0",
+      "page_count": 6,
+      "page_count_kind": "physical"
+    }
+  },
+  "extensions": {
+    "mineru": {
+      "tier": "standard",
+      "parse_mode": "txt"
+    },
+    "docvortex_layout": {
+      "version": 1,
+      "pages": [
+        {
+          "page_idx": 0,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 1,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 2,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 3,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 4,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 5,
+          "width_pt": 612,
+          "height_pt": 792
+        }
+      ]
+    }
+  },
+  "is_full_document": true
+}

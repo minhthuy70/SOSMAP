@@ -1,0 +1,1787 @@
+{
+  "metadata": {
+    "file_suffix": "pdf",
+    "producer": {
+      "name": "mineru",
+      "version": "4.4.3"
+    },
+    "document": {
+      "title": "Earthquake-Preparedness-Checklist-R3",
+      "languages": [
+        "en-US"
+      ],
+      "created_at": "2022-06-10T13:50:26-07:00",
+      "modified_at": "2022-10-18T11:50:07-04:00",
+      "creator_application": "Adobe InDesign 17.3 (Windows)",
+      "producer_application": "Adobe PDF Library 16.0.7",
+      "page_count": 2,
+      "page_count_kind": "physical"
+    }
+  },
+  "extensions": {
+    "mineru": {
+      "tier": "standard",
+      "parse_mode": "txt"
+    },
+    "docvortex_layout": {
+      "version": 1,
+      "pages": [
+        {
+          "page_idx": 0,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 1,
+          "width_pt": 612,
+          "height_pt": 792
+        }
+      ]
+    }
+  },
+  "pages": [
+    {
+      "page_idx": 0,
+      "blocks": [
+        {
+          "type": "header",
+          "index": 0,
+          "bbox": [
+            0.044,
+            0.035,
+            0.224,
+            0.079
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "+ American Red Cross"
+            }
+          ]
+        },
+        {
+          "type": "header",
+          "index": 1,
+          "bbox": [
+            0.756,
+            0.036,
+            0.955,
+            0.078
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Be Red Cross Ready Prepare so you can protect."
+            }
+          ]
+        },
+        {
+          "type": "doc_title",
+          "index": 2,
+          "bbox": [
+            0.045,
+            0.098,
+            0.369,
+            0.139
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Earthquake"
+            }
+          ],
+          "level": 1
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.041,
+            0.143,
+            0.28,
+            0.163
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Preparedness Checklist"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.038,
+            0.172,
+            0.718,
+            0.261
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "An earthquake is a sudden, rapid shaking of the earth caused by the shifting of underground rock. Deaths and injuries occur when people fall trying to walk or run during shaking or when they are hit by falling debris. Smaller earthquakes, called aftershocks, always follow the mainshock. Earthquakes can cause tsunamis, landslides, fires, and damage to utilities. Earthquakes can happen anywhere, and there is no way to predict them. But we can take action to prepare. Prepare now to protect yourself, your loved ones, and your home."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 5,
+          "bbox": [
+            0.751,
+            0.107,
+            0.938,
+            0.26
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 5,
+              "bbox": [
+                0.751,
+                0.107,
+                0.938,
+                0.26
+              ],
+              "image_path": "images/page_0_image_5.jpg",
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 6,
+          "bbox": [
+            0.391,
+            0.286,
+            0.609,
+            0.306
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "What to Do: Before"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "image",
+          "index": 7,
+          "bbox": [
+            0.042,
+            0.321,
+            0.104,
+            0.37
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 7,
+              "bbox": [
+                0.042,
+                0.321,
+                0.104,
+                0.37
+              ],
+              "image_path": "images/page_0_image_7.jpg",
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 8,
+          "bbox": [
+            0.114,
+            0.326,
+            0.29,
+            0.341
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Understand Your Risk"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.112,
+            0.344,
+            0.479,
+            0.375
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Earthquakes can happen anywhere but are more common in certain areas. Find out if you live in an area prone to earthquakes."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 10,
+          "bbox": [
+            0.507,
+            0.323,
+            0.569,
+            0.371
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 10,
+              "bbox": [
+                0.507,
+                0.323,
+                0.569,
+                0.371
+              ],
+              "image_path": "images/page_0_image_10.jpg",
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 11,
+          "bbox": [
+            0.121,
+            0.397,
+            0.395,
+            0.413
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Practice Drop, Cover, and Hold On"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.059,
+            0.429,
+            0.451,
+            0.494
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Practice how to DROP, COVER, and HOLD ON",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": ", a life-saving skill. During an earthquake, you should Drop, Cover, and Hold On to protect yourself from falling debris. Practice with your entire household so everyone knows what to do. Here is how to practice:"
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 13,
+          "bbox": [
+            0.065,
+            0.506,
+            0.139,
+            0.562
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 13,
+              "bbox": [
+                0.065,
+                0.506,
+                0.139,
+                0.562
+              ],
+              "image_path": "images/page_0_image_13.jpg",
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 14,
+          "bbox": [
+            0.153,
+            0.513,
+            0.443,
+            0.564
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "DROP",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " where you are onto your hands and knees. This position protects you from being knocked down and allows you to crawl to a protected space."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 15,
+          "bbox": [
+            0.065,
+            0.583,
+            0.139,
+            0.639
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 15,
+              "bbox": [
+                0.065,
+                0.583,
+                0.139,
+                0.639
+              ],
+              "image_path": "images/page_0_image_15.jpg",
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 16,
+          "bbox": [
+            0.154,
+            0.585,
+            0.411,
+            0.6
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "COVER your head and neck with your arms."
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 17,
+          "bbox": [
+            0.153,
+            0.605,
+            0.445,
+            0.635
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• If a sturdy table or desk is nearby, crawl underneath it for protection."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 18,
+          "bbox": [
+            0.153,
+            0.637,
+            0.429,
+            0.667
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• If you cannot find a protected space, crawl to an interior wall (away from windows)."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 19,
+          "bbox": [
+            0.153,
+            0.67,
+            0.409,
+            0.701
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• Stay on your knees and bend over to protect yourself from injury."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 20,
+          "bbox": [
+            0.065,
+            0.718,
+            0.139,
+            0.775
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 20,
+              "bbox": [
+                0.065,
+                0.718,
+                0.139,
+                0.775
+              ],
+              "image_path": "images/page_0_image_20.jpg",
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 21,
+          "bbox": [
+            0.154,
+            0.723,
+            0.362,
+            0.738
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "HOLD ON until the shaking stops."
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "image",
+          "index": 22,
+          "bbox": [
+            0.507,
+            0.556,
+            0.569,
+            0.603
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 22,
+              "bbox": [
+                0.507,
+                0.556,
+                0.569,
+                0.603
+              ],
+              "image_path": "images/page_0_image_22.jpg",
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 23,
+          "bbox": [
+            0.508,
+            0.675,
+            0.572,
+            0.724
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 23,
+              "bbox": [
+                0.508,
+                0.675,
+                0.572,
+                0.724
+              ],
+              "image_path": "images/page_0_image_23.jpg",
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 24,
+          "bbox": [
+            0.154,
+            0.742,
+            0.432,
+            0.788
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• If you are under a table or desk, hold onto it as things will be moving. Use an arm to protect your head and neck."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 25,
+          "bbox": [
+            0.153,
+            0.791,
+            0.446,
+            0.822
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• If you are not under a protected space, protect your head and neck with both arms."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 26,
+          "bbox": [
+            0.042,
+            0.854,
+            0.103,
+            0.9
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 26,
+              "bbox": [
+                0.042,
+                0.854,
+                0.103,
+                0.9
+              ],
+              "image_path": "images/page_0_image_26.jpg",
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 27,
+          "bbox": [
+            0.113,
+            0.853,
+            0.304,
+            0.869
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Plan to Stay Connected"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 28,
+          "bbox": [
+            0.112,
+            0.872,
+            0.449,
+            0.886
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• Have a backup battery or a way to charge your cell phone."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 29,
+          "bbox": [
+            0.112,
+            0.888,
+            0.462,
+            0.903
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• Have a battery-powered radio so that you can stay informed."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 30,
+          "bbox": [
+            0.112,
+            0.905,
+            0.468,
+            0.935
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• Create a personal support team of people you may assist and who can assist you."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 31,
+          "bbox": [
+            0.112,
+            0.938,
+            0.519,
+            0.969
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• There is no way to predict an earthquake, but earthquake early-warning systems are in development. See if they are available in your area."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 32,
+          "bbox": [
+            0.578,
+            0.328,
+            0.728,
+            0.345
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Secure Your Space"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 33,
+          "bbox": [
+            0.578,
+            0.347,
+            0.785,
+            0.361
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "To prevent injuries, secure your space."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 34,
+          "bbox": [
+            0.578,
+            0.363,
+            0.956,
+            0.426
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• Identify things that might fall during shaking. Imagine if the room were picked up, shaken up and down, and side to side. Which items could fall and injure you? Consider things such as televisions, shelves, mirrors, pictures, water heaters, refrigerators, and bookcases."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 35,
+          "bbox": [
+            0.577,
+            0.429,
+            0.953,
+            0.46
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• Secure these items so they don’t injure you during an earthquake. Straps, hooks, latches, and other safety devices are widely available."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 36,
+          "bbox": [
+            0.578,
+            0.462,
+            0.959,
+            0.492
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• If you live in an area prone to earthquakes, get your building evaluated and consider structural improvements."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 37,
+          "bbox": [
+            0.578,
+            0.495,
+            0.939,
+            0.542
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• Earthquakes are generally not covered by household or renters’ insurance. Earthquake insurance policies may be available. Check with insurance providers."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 38,
+          "bbox": [
+            0.577,
+            0.562,
+            0.768,
+            0.578
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Learn Emergency Skills"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 39,
+          "bbox": [
+            0.577,
+            0.58,
+            0.931,
+            0.611
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• Learn First Aid and CPR to help others. People may be injured, and emergency services may not be available."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 40,
+          "bbox": [
+            0.578,
+            0.614,
+            0.841,
+            0.627
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• Learn how to turn off the utilities in your home."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 41,
+          "bbox": [
+            0.578,
+            0.63,
+            0.873,
+            0.644
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• Get a fire extinguisher and learn how to use it safely."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 42,
+          "bbox": [
+            0.578,
+            0.647,
+            0.844,
+            0.661
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• Be ready to live without power, gas, and water."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 43,
+          "bbox": [
+            0.579,
+            0.682,
+            0.803,
+            0.697
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Gather Emergency Supplies"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 44,
+          "bbox": [
+            0.578,
+            0.7,
+            0.969,
+            0.73
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Gather food, water, and medicine. Stores and pharmacies might be closed. Organize supplies into a Go-Kit, Stay-at-Home Kit, and a Bed-Kit."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 45,
+          "bbox": [
+            0.579,
+            0.733,
+            0.958,
+            0.779
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• Go-Kit: at least three days of supplies that you can carry with you. Include batteries and chargers for your devices (cell phone, CPAP, wheelchair, etc.)"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 46,
+          "bbox": [
+            0.579,
+            0.782,
+            0.866,
+            0.795
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• Stay-at-Home Kit: at least two weeks of supplies."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 47,
+          "bbox": [
+            0.579,
+            0.798,
+            0.962,
+            0.878
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• Bed-Kit: a bag of supplies attached to your bed. Include items you will need if an earthquake happens while you are sleeping. Store sturdy shoes to protect your feet from glass, one of the most common earthquake injuries. Also include a flashlight, glasses, a dust mask, and a whistle."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 48,
+          "bbox": [
+            0.578,
+            0.88,
+            0.942,
+            0.911
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• Have a 1-month supply of medication in a child-proof container and other needed medical supplies or equipment."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 49,
+          "bbox": [
+            0.578,
+            0.913,
+            0.97,
+            0.961
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• Keep personal, financial, and medical records safe and easy to access (hard copies or securely backed up). Consider keeping a list of your medications and dosages on a small card to carry with you."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 1,
+      "blocks": [
+        {
+          "type": "footer",
+          "index": 0,
+          "bbox": [
+            0.19,
+            0.955,
+            0.809,
+            0.967
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Hazard and Protective Actions Icons are used courtesy of FEMA and are available at "
+            },
+            {
+              "type": "hyperlink",
+              "url": "https://community.fema.gov/ProtectiveActions/s/protective-actions-icons",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "community.fema.gov/ProtectiveActions/s/protective-actions-icons"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "header",
+          "index": 1,
+          "bbox": [
+            0.821,
+            0.032,
+            0.958,
+            0.046
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Earthquake Checklist"
+            }
+          ]
+        },
+        {
+          "type": "doc_title",
+          "index": 2,
+          "bbox": [
+            0.391,
+            0.064,
+            0.607,
+            0.085
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "What to Do: During"
+            }
+          ],
+          "level": 1
+        },
+        {
+          "type": "image",
+          "index": 3,
+          "bbox": [
+            0.042,
+            0.118,
+            0.104,
+            0.166
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 3,
+              "bbox": [
+                0.042,
+                0.118,
+                0.104,
+                0.166
+              ],
+              "image_path": "images/page_1_image_3.jpg",
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 4,
+          "bbox": [
+            0.116,
+            0.121,
+            0.451,
+            0.155
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "When Shaking Starts, DROP, COVER, and HOLD ON to Protect Yourself"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.116,
+            0.159,
+            0.341,
+            0.173
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Know what to do in different situations:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.116,
+            0.176,
+            0.478,
+            0.208
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• If you are in bed, "
+            },
+            {
+              "type": "text",
+              "content": "STAY",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " there and "
+            },
+            {
+              "type": "text",
+              "content": "COVER",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " your head and neck with a pillow. Lie face down."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.117,
+            0.211,
+            0.481,
+            0.245
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• If you are outdoors, drop, then crawl towards open space if you can. Stay away from buildings, power lines, and trees."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.592,
+            0.121,
+            0.951,
+            0.189
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• If you are driving, stop and stay in your vehicle. Avoid stopping near buildings, trees, overpasses, and utility wires. Proceed cautiously once the earthquake has stopped. Avoid bridges or ramps."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.592,
+            0.192,
+            0.972,
+            0.261
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• If you are in a wheelchair or use a walker, lock your wheels, and remain seated until the shaking stops. Protect your head and neck with your arms, a pillow, a book, or whatever is available. If you are unable to drop, brace yourself and protect your head and neck."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 10,
+          "bbox": [
+            0.401,
+            0.274,
+            0.598,
+            0.294
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "What to Do: After"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "image",
+          "index": 11,
+          "bbox": [
+            0.042,
+            0.311,
+            0.104,
+            0.359
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 11,
+              "bbox": [
+                0.042,
+                0.311,
+                0.104,
+                0.359
+              ],
+              "image_path": "images/page_1_image_11.jpg",
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 12,
+          "bbox": [
+            0.118,
+            0.318,
+            0.199,
+            0.335
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Stay Safe"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 13,
+          "bbox": [
+            0.117,
+            0.338,
+            0.451,
+            0.37
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• Wait a minute before getting up. Check for any immediate dangers around you and protect yourself."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 14,
+          "bbox": [
+            0.117,
+            0.374,
+            0.465,
+            0.405
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• Anticipate broken glass and debris on the ground, so put on sturdy shoes as soon as possible."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 15,
+          "bbox": [
+            0.117,
+            0.409,
+            0.475,
+            0.459
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• If it is safe, exit the building. Go outside to a clear area. Check to make sure nothing will fall on you, such as bricks from a building, power lines, and trees."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 16,
+          "bbox": [
+            0.118,
+            0.462,
+            0.446,
+            0.493
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• If you do not have a safe area outside, it may be better to remain inside."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 17,
+          "bbox": [
+            0.117,
+            0.497,
+            0.482,
+            0.565
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• If you are near the coast, a tsunami could follow the earthquake. As soon as the shaking stops, climb to safety. Walk quickly to higher ground or inland away from the coast. Don’t wait for officials to issue a warning."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 18,
+          "bbox": [
+            0.117,
+            0.568,
+            0.482,
+            0.6
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• Expect aftershocks. "
+            },
+            {
+              "type": "text",
+              "content": "Drop, Cover, and Hold On",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " whenever you feel shaking."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 19,
+          "bbox": [
+            0.118,
+            0.604,
+            0.232,
+            0.617
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• If you are trapped:"
+            }
+          ]
+        },
+        {
+          "type": "footer",
+          "index": 20,
+          "bbox": [
+            0.247,
+            0.928,
+            0.752,
+            0.942
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Copyright © 2022 by the American National Red Cross. Version 1. Published June 1, 2022."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 21,
+          "bbox": [
+            0.123,
+            0.621,
+            0.484,
+            0.67
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Protect your mouth, nose, and eyes from airborne debris. You can use a cloth, clothing, or a dust mask to cover your mouth and nose."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 22,
+          "bbox": [
+            0.124,
+            0.674,
+            0.477,
+            0.723
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Signal for help. Use a whistle or knock loudly on a solid piece of the building three times every few minutes. Rescue personnel listen for such sounds."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 23,
+          "bbox": [
+            0.117,
+            0.727,
+            0.421,
+            0.741
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• Care for any injuries you may have and assist others."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 24,
+          "bbox": [
+            0.514,
+            0.319,
+            0.577,
+            0.367
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 24,
+              "bbox": [
+                0.514,
+                0.319,
+                0.577,
+                0.367
+              ],
+              "image_path": "images/page_1_image_24.jpg",
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 25,
+          "bbox": [
+            0.117,
+            0.745,
+            0.488,
+            0.777
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• If your home has been damaged and is no longer safe, leave and go to a safer place. If you can, take your Go-Kit of supplies."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 26,
+          "bbox": [
+            0.116,
+            0.78,
+            0.371,
+            0.794
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• Use flashlights, not candles, due to fire risk."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 27,
+          "bbox": [
+            0.116,
+            0.797,
+            0.479,
+            0.848
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• Do not use matches, lighters, appliances, or light switches until you are sure there are no gas leaks. Sparks from electrical switches could ignite the gas, causing an explosion."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 28,
+          "bbox": [
+            0.592,
+            0.324,
+            0.723,
+            0.34
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Stay Connected"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 29,
+          "bbox": [
+            0.592,
+            0.343,
+            0.884,
+            0.375
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• Listen to local radio, TV, or other news sources for emergency information."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 30,
+          "bbox": [
+            0.592,
+            0.379,
+            0.91,
+            0.394
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• Let friends and family know you are safe when you can."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 31,
+          "bbox": [
+            0.514,
+            0.65,
+            0.577,
+            0.696
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 31,
+              "bbox": [
+                0.514,
+                0.65,
+                0.577,
+                0.696
+              ],
+              "image_path": "images/page_1_image_31.jpg",
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 32,
+          "bbox": [
+            0.514,
+            0.424,
+            0.577,
+            0.471
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 32,
+              "bbox": [
+                0.514,
+                0.424,
+                0.577,
+                0.471
+              ],
+              "image_path": "images/page_1_image_32.jpg",
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 33,
+          "bbox": [
+            0.592,
+            0.431,
+            0.821,
+            0.447
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Check Your Home for Safety"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 34,
+          "bbox": [
+            0.592,
+            0.45,
+            0.803,
+            0.465
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• Follow guidance from local officials."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 35,
+          "bbox": [
+            0.592,
+            0.469,
+            0.915,
+            0.501
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• Inspect the outside of your home for damage before reentering. If safe to do so, check the inside of your home."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 36,
+          "bbox": [
+            0.592,
+            0.504,
+            0.915,
+            0.535
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• Check for damage to gas, water, electrical, and sewage systems. If there is damage, turn the utility off."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 37,
+          "bbox": [
+            0.598,
+            0.539,
+            0.931,
+            0.589
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- If you suspect a gas leak, leave your home, and call 911. Once you are in a safe place, report the issue to your utility company."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 38,
+          "bbox": [
+            0.592,
+            0.592,
+            0.926,
+            0.625
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• If needed, have your home inspected by a professional for damage and safety issues."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 39,
+          "bbox": [
+            0.592,
+            0.656,
+            0.766,
+            0.671
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Take Care of Yourself"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 40,
+          "bbox": [
+            0.592,
+            0.676,
+            0.919,
+            0.69
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• It’s normal to have a lot of bad feelings, stress, or anxiety."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 41,
+          "bbox": [
+            0.593,
+            0.694,
+            0.914,
+            0.725
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• Eat healthy food and get enough sleep to help you deal with stress."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 42,
+          "bbox": [
+            0.592,
+            0.729,
+            0.941,
+            0.761
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• You can contact the Disaster Distress Helpline for free if you need to talk to someone. Call or text "
+            },
+            {
+              "type": "text",
+              "content": "1-800-985-5990.",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "footer",
+          "index": 43,
+          "bbox": [
+            0.078,
+            0.881,
+            0.308,
+            0.905
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Prepare so you can protect"
+            }
+          ]
+        },
+        {
+          "type": "footer",
+          "index": 44,
+          "bbox": [
+            0.676,
+            0.886,
+            0.873,
+            0.901
+          ],
+          "content": [
+            {
+              "type": "hyperlink",
+              "url": "https://www.redcross.org/get-help/how-to-prepare-for-emergencies/mobile-apps.html",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Download the Emergency App"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "footer",
+          "index": 45,
+          "bbox": [
+            0.884,
+            0.879,
+            0.92,
+            0.908
+          ],
+          "content": []
+        }
+      ]
+    }
+  ],
+  "is_full_document": true,
+  "schema": "docvortex.middle",
+  "schema_version": "2.0"
+}

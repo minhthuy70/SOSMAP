@@ -1,0 +1,1557 @@
+{
+  "metadata": {
+    "file_suffix": "pdf",
+    "producer": {
+      "name": "mineru",
+      "version": "4.4.3"
+    },
+    "document": {
+      "languages": [
+        "en-US"
+      ],
+      "created_at": "2024-12-03T15:14:24-05:00",
+      "modified_at": "2024-12-03T15:14:25-05:00",
+      "creator_application": "Adobe InDesign 19.5 (Macintosh)",
+      "producer_application": "Adobe PDF Library 17.0",
+      "page_count": 2,
+      "page_count_kind": "physical"
+    }
+  },
+  "extensions": {
+    "mineru": {
+      "tier": "standard",
+      "parse_mode": "txt"
+    },
+    "docvortex_layout": {
+      "version": 1,
+      "pages": [
+        {
+          "page_idx": 0,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 1,
+          "width_pt": 612,
+          "height_pt": 792
+        }
+      ]
+    }
+  },
+  "pages": [
+    {
+      "page_idx": 0,
+      "blocks": [
+        {
+          "type": "header",
+          "index": 0,
+          "bbox": [
+            0.044,
+            0.036,
+            0.235,
+            0.079
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "+ Cruz Roja Americana"
+            }
+          ]
+        },
+        {
+          "type": "header",
+          "index": 1,
+          "bbox": [
+            0.697,
+            0.036,
+            0.954,
+            0.077
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Prepárese con la Cruz Roja Prepárese ante desastres."
+            }
+          ]
+        },
+        {
+          "type": "doc_title",
+          "index": 2,
+          "bbox": [
+            0.041,
+            0.105,
+            0.68,
+            0.192
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Cuestiones esenciales de la preparación"
+            }
+          ],
+          "level": 1
+        },
+        {
+          "type": "paragraph_title",
+          "index": 3,
+          "bbox": [
+            0.039,
+            0.195,
+            0.434,
+            0.216
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Lista de verificación para la preparación"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.038,
+            0.236,
+            0.739,
+            0.338
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Los desastres desestabilizan nuestras vidas. Algunos desastres, como inundaciones o incendios domésticos, pueden ocurrir en cualquier lugar. Otros desastres, como incendios forestales y huracanes, son más comunes en determinadas áreas. El cambio climático está causando eventos climáticos más frecuentes y extremos. Esto aumenta nuestro riesgo de muerte, lesiones, pérdida de propiedad y daños. Pero podemos actuar para prepararnos. Prepárese ahora para protegerse usted, a sus seres queridos y a su hogar."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 5,
+          "bbox": [
+            0.847,
+            0.215,
+            0.954,
+            0.33
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 5,
+              "bbox": [
+                0.847,
+                0.215,
+                0.954,
+                0.33
+              ],
+              "image_path": "images/page_0_image_5.jpg",
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 6,
+          "bbox": [
+            0.041,
+            0.372,
+            0.098,
+            0.416
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 6,
+              "bbox": [
+                0.041,
+                0.372,
+                0.098,
+                0.416
+              ],
+              "image_path": "images/page_0_image_6.jpg",
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 7,
+          "bbox": [
+            0.116,
+            0.372,
+            0.254,
+            0.389
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Esté preparado"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.115,
+            0.389,
+            0.4,
+            0.406
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Estar preparado significa que usted:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.116,
+            0.41,
+            0.429,
+            0.458
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• Conozca qué peligros, como tornados o inundaciones, pueden ocurrir en su comunidad."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.115,
+            0.462,
+            0.464,
+            0.494
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• Tenga planes en marcha para que usted y sus seres queridos sepan cómo responder"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.116,
+            0.497,
+            0.448,
+            0.53
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• Cuente con una forma de monitorear las condiciones de emergencia en su área"
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 12,
+          "bbox": [
+            0.519,
+            0.448,
+            0.576,
+            0.491
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 12,
+              "bbox": [
+                0.519,
+                0.448,
+                0.576,
+                0.491
+              ],
+              "image_path": "images/page_0_image_12.jpg",
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 13,
+          "bbox": [
+            0.115,
+            0.533,
+            0.464,
+            0.565
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• Cuente con habilidades para emergencias, como RCP y primeros auxilios"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 14,
+          "bbox": [
+            0.115,
+            0.568,
+            0.458,
+            0.617
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• Cuente con suministros de emergencia como comida, agua y medicamentos para poder satisfacer sus necesidades básicas"
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 15,
+          "bbox": [
+            0.042,
+            0.64,
+            0.098,
+            0.683
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 15,
+              "bbox": [
+                0.042,
+                0.64,
+                0.098,
+                0.683
+              ],
+              "image_path": "images/page_0_image_15.jpg",
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 16,
+          "bbox": [
+            0.116,
+            0.63,
+            0.303,
+            0.646
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Entienda sus riesgos"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 17,
+          "bbox": [
+            0.115,
+            0.65,
+            0.478,
+            0.778
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• Algunos peligros, como inundaciones e incendios domésticos, pueden ocurrir en cualquier lugar. Otros, incluyendo terremotos y huracanes, son más comunes en determinadas áreas. Contacte a la oficina de su agencia de manejo de emergencias del gobierno estatal o local para aprender más sobre sus riesgos locales."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 18,
+          "bbox": [
+            0.519,
+            0.673,
+            0.576,
+            0.716
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 18,
+              "bbox": [
+                0.519,
+                0.673,
+                0.576,
+                0.716
+              ],
+              "image_path": "images/page_0_image_18.jpg",
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 19,
+          "bbox": [
+            0.115,
+            0.791,
+            0.414,
+            0.808
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Planifique mantenerse conectado"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "image",
+          "index": 20,
+          "bbox": [
+            0.042,
+            0.808,
+            0.098,
+            0.851
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 20,
+              "bbox": [
+                0.042,
+                0.808,
+                0.098,
+                0.851
+              ],
+              "image_path": "images/page_0_image_20.jpg",
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 21,
+          "bbox": [
+            0.115,
+            0.811,
+            0.481,
+            0.844
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Durante un desastre es importante mantenerse conectado e informado."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 22,
+          "bbox": [
+            0.115,
+            0.849,
+            0.462,
+            0.881
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• Regístrese para recibir alertas de emergencia gratuitas de su gobierno local."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 23,
+          "bbox": [
+            0.115,
+            0.884,
+            0.476,
+            0.916
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• Tenga una batería de respaldo o una manera para cargar su teléfono celular."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 24,
+          "bbox": [
+            0.115,
+            0.919,
+            0.334,
+            0.936
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• Tenga una radio a batería."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 25,
+          "bbox": [
+            0.593,
+            0.372,
+            0.9,
+            0.405
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• Planifique monitorear las condiciones climáticas cerca de usted."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 26,
+          "bbox": [
+            0.594,
+            0.425,
+            0.911,
+            0.441
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Aprenda habilidades de emergencia"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 27,
+          "bbox": [
+            0.593,
+            0.445,
+            0.902,
+            0.493
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Prepárese ahora para tener habilidades esenciales y poder tener cubiertas sus necesidades básicas."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 28,
+          "bbox": [
+            0.594,
+            0.497,
+            0.869,
+            0.515
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• Aprenda primeros auxilios y RCP."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 29,
+          "bbox": [
+            0.594,
+            0.517,
+            0.954,
+            0.63
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• Los servicios públicos pueden estar fuera de línea. Esté preparado para vivir sin electricidad, gas ni agua. Planifique para sus necesidades, lo que incluye teléfonos celulares y equipo médico. Converse con su médico. Planifique contar con electricidad de respaldo."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 30,
+          "bbox": [
+            0.594,
+            0.643,
+            0.895,
+            0.66
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Reúna suministros de emergencia"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 31,
+          "bbox": [
+            0.592,
+            0.664,
+            0.938,
+            0.717
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Reúna comida, agua y medicamentos. Organice sus suministros en un kit de salida y en un kit para quedarse en casa."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 32,
+          "bbox": [
+            0.594,
+            0.721,
+            0.934,
+            0.801
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• Kit de salida: al menos tres días de suministros que pueda llevar con usted. Incluya baterías de respaldo y cargadores para sus dispositivos (teléfono celular, CPAP, silla de ruedas, etc.)"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 33,
+          "bbox": [
+            0.594,
+            0.804,
+            0.934,
+            0.852
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• Kit para quedarse en casa: al menos dos semanas de suministros. Las tiendas y las farmacias pueden estar cerradas."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 34,
+          "bbox": [
+            0.594,
+            0.855,
+            0.939,
+            0.905
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• Tenga 1 mes de suministros de medicamentos en un contenedor a prueba de niños y suministros o equipo médico."
+            }
+          ]
+        },
+        {
+          "type": "footer",
+          "index": 35,
+          "bbox": [
+            0.659,
+            0.953,
+            0.754,
+            0.966
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Patrocinado por"
+            }
+          ]
+        },
+        {
+          "type": "footer",
+          "index": 36,
+          "bbox": [
+            0.762,
+            0.943,
+            0.957,
+            0.969
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "品StateFarm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 1,
+      "blocks": [
+        {
+          "type": "header",
+          "index": 0,
+          "bbox": [
+            0.708,
+            0.032,
+            0.958,
+            0.046
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Cuestiones esenciales lista verificación"
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 1,
+          "bbox": [
+            0.041,
+            0.076,
+            0.099,
+            0.12
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 1,
+              "bbox": [
+                0.041,
+                0.076,
+                0.099,
+                0.12
+              ],
+              "image_path": "images/page_1_image_1.jpg",
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 2,
+          "bbox": [
+            0.106,
+            0.076,
+            0.468,
+            0.093
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Reúna suministros de emergencia (cont.)"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.108,
+            0.095,
+            0.486,
+            0.177
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• Guarde los registros personales, financieros y médicos en un lugar seguro y de fácil acceso (copias impresas o de seguridad). Contemple guardar una lista de sus medicamentos y dosis en una pequeña tarjeta para llevarla con usted."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.106,
+            0.185,
+            0.442,
+            0.218
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• Personalice sus kit para satisfacer las necesidades de su hogar y la temporada."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.106,
+            0.225,
+            0.37,
+            0.242
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Los suministros básicos incluyen:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.121,
+            0.247,
+            0.408,
+            0.265
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "– Agua: 1 galón por persona por día"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.12,
+            0.267,
+            0.484,
+            0.284
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "– Alimentos: no perecederos, fácil de preparar"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.121,
+            0.287,
+            0.219,
+            0.302
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "– Abrelatas"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.121,
+            0.306,
+            0.409,
+            0.323
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "– Medicamentos y artículos médicos"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.121,
+            0.325,
+            0.347,
+            0.342
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "– Linternas o luces a batería"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.121,
+            0.345,
+            0.437,
+            0.378
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "– Radio a batería o a manivela (radio del tiempo NOAA, de ser posible)"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.121,
+            0.38,
+            0.301,
+            0.397
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "– Baterías adicionales"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 13,
+          "bbox": [
+            0.121,
+            0.4,
+            0.322,
+            0.417
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "– Kit de primeros auxilios"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 14,
+          "bbox": [
+            0.121,
+            0.42,
+            0.353,
+            0.437
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "– Herramienta multipropósito"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 15,
+          "bbox": [
+            0.121,
+            0.44,
+            0.381,
+            0.457
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "– Elementos de higiene personal"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 16,
+          "bbox": [
+            0.121,
+            0.459,
+            0.389,
+            0.476
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "– Teléfono celular con cargadores"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 17,
+          "bbox": [
+            0.122,
+            0.479,
+            0.402,
+            0.511
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "– Información de contacto familiar y de emergencia"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 18,
+          "bbox": [
+            0.121,
+            0.514,
+            0.248,
+            0.53
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "– Efectivo extra"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 19,
+          "bbox": [
+            0.121,
+            0.534,
+            0.312,
+            0.551
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "– Manta de emergencia"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 20,
+          "bbox": [
+            0.122,
+            0.554,
+            0.454,
+            0.586
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "– Sombreros, guantes, botas, abrigos, etc. (para clima frío)"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 21,
+          "bbox": [
+            0.121,
+            0.589,
+            0.481,
+            0.637
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "– Sombreros para el sol, anteojos de sol, protector solar, repelente para insectos, etc. (clima cálido)"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 22,
+          "bbox": [
+            0.121,
+            0.64,
+            0.27,
+            0.657
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "– Cambio de ropa"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 23,
+          "bbox": [
+            0.121,
+            0.66,
+            0.274,
+            0.677
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "– Mapa(s) del área"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 24,
+          "bbox": [
+            0.121,
+            0.68,
+            0.481,
+            0.729
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "– Guarde los registros personales, financieros y médicos en un lugar seguro y de fácil acceso (copias impresas o de seguridad)."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 25,
+          "bbox": [
+            0.041,
+            0.742,
+            0.098,
+            0.786
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 25,
+              "bbox": [
+                0.041,
+                0.742,
+                0.098,
+                0.786
+              ],
+              "image_path": "images/page_1_image_25.jpg",
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 26,
+          "bbox": [
+            0.107,
+            0.742,
+            0.46,
+            0.759
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Elabore planes para mantenerse seguro"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 27,
+          "bbox": [
+            0.105,
+            0.761,
+            0.482,
+            0.827
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "¿Quedarse o irse? Según la emergencia, puede que necesite quedarse en donde está o evacuar para mantenerse a salvo. Si necesita ir a otro lado, piense acerca de estas preguntas:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 28,
+          "bbox": [
+            0.106,
+            0.835,
+            0.224,
+            0.851
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• ¿Dónde iré?"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 29,
+          "bbox": [
+            0.106,
+            0.854,
+            0.276,
+            0.872
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• ¿Cómo llegaré allí?"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 30,
+          "bbox": [
+            0.591,
+            0.076,
+            0.781,
+            0.093
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• ¿Dónde me quedaré?"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 31,
+          "bbox": [
+            0.591,
+            0.095,
+            0.791,
+            0.113
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• ¿Qué llevaré conmigo?"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 32,
+          "bbox": [
+            0.591,
+            0.126,
+            0.841,
+            0.16
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Planifique reconectarse con seres queridos"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "image",
+          "index": 33,
+          "bbox": [
+            0.525,
+            0.149,
+            0.581,
+            0.193
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 33,
+              "bbox": [
+                0.525,
+                0.149,
+                0.581,
+                0.193
+              ],
+              "image_path": "images/page_1_image_33.jpg",
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 34,
+          "bbox": [
+            0.591,
+            0.168,
+            0.952,
+            0.218
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• Si están separados o si el teléfono e internet no funcionan, cuente con un plan para comunicarse con seres queridos."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 35,
+          "bbox": [
+            0.591,
+            0.22,
+            0.951,
+            0.268
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• Complete una tarjeta de contacto para cada miembro su hogar. Asegúrese de que la lleven con ellos."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 36,
+          "bbox": [
+            0.591,
+            0.27,
+            0.958,
+            0.32
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• Los mensajes de texto funcionan bien. Puede que sea posible enviar un mensaje de texto cuando no pueda realizar una llamada."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 37,
+          "bbox": [
+            0.591,
+            0.322,
+            0.935,
+            0.402
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• Designe a un contacto fuera de la ciudad que pueda ayudar a los miembros de su hogar a volver a contactarse. Puede ser más fácil comunicarse con gente fuera del área afectada."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 38,
+          "bbox": [
+            0.591,
+            0.405,
+            0.945,
+            0.454
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• Acuerde encontrarse en un lugar específico para poder volver a contactarse con seres queridos cuando sea seguro."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 39,
+          "bbox": [
+            0.606,
+            0.456,
+            0.937,
+            0.489
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "– Si tiene que irse de su vivienda, elija una ubicación específica cercana."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 40,
+          "bbox": [
+            0.606,
+            0.492,
+            0.92,
+            0.54
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "– Si tiene que irse de su comunidad, elija una ubicación específica fuera de su comunidad."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 41,
+          "bbox": [
+            0.591,
+            0.549,
+            0.883,
+            0.565
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Plan para cuidar de usted mismo"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "image",
+          "index": 42,
+          "bbox": [
+            0.525,
+            0.571,
+            0.582,
+            0.615
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 42,
+              "bbox": [
+                0.525,
+                0.571,
+                0.582,
+                0.615
+              ],
+              "image_path": "images/page_1_image_42.jpg",
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 43,
+          "bbox": [
+            0.591,
+            0.571,
+            0.929,
+            0.62
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• Es normal tener sentimientos malos, estrés o ansiedad luego de un desastre u otra emergencia."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 44,
+          "bbox": [
+            0.591,
+            0.622,
+            0.944,
+            0.67
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• Planifique comer alimentos saludables y duerma suficiente para ayudarlo a lidiar con el estrés."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 45,
+          "bbox": [
+            0.591,
+            0.674,
+            0.958,
+            0.754
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• Tenga en cuenta que puede comunicarse con la Línea de Ayuda de Angustia por Desastres de forma gratuita si necesita hablar con alguien. Llame o envíe un mensaje de texto al "
+            },
+            {
+              "type": "text",
+              "content": "1-800-985-5990.",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 46,
+          "bbox": [
+            0.068,
+            0.892,
+            0.88,
+            0.912
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Para obtener más información, visite redcross.org/prepare Descargue la aplicación Emergency App"
+            }
+          ]
+        },
+        {
+          "type": "footer",
+          "index": 47,
+          "bbox": [
+            0.891,
+            0.888,
+            0.928,
+            0.916
+          ],
+          "content": []
+        },
+        {
+          "type": "footer",
+          "index": 48,
+          "bbox": [
+            0.215,
+            0.935,
+            0.782,
+            0.949
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Copyright © 2024 de la Cruz Roja Nacional Americana. Versión 1. Publicado el 1 de enero de 2022."
+            }
+          ]
+        },
+        {
+          "type": "footer",
+          "index": 49,
+          "bbox": [
+            0.131,
+            0.955,
+            0.867,
+            0.967
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Los iconos de peligro y de medidas de protección se utilizan por cortesía de la FEMA y están disponibles en community.fema.gov/ProtectiveActions/s/protective-actions-icons"
+            }
+          ]
+        },
+        {
+          "type": "footer",
+          "index": 50,
+          "bbox": [
+            0.875,
+            0.972,
+            0.958,
+            0.984
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "325501-29 10/24"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "is_full_document": true,
+  "schema": "docvortex.middle",
+  "schema_version": "2.0"
+}

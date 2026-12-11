@@ -1,0 +1,435 @@
+**Flood-Inundation Maps for Río Grande de Arecibo in and near Utuado Municipio, Puerto Rico, 2026**
+
+Scientific Investigations Report 2026–5046
+
+**U.S. Department of the Interior U.S. Geological Survey**
+
+# Flood-Inundation Maps for Río Grande de Arecibo in and near Utuado Municipio, Puerto Rico, 2026
+
+By Chad J. Ostheimer, Legna M. Torres-Garcia, and Julieta M. Gomez-Fragoso
+
+Scientific Investigations Report 2026–5046
+
+# U.S. Geological Survey, Reston, Virginia: 2026
+
+For more information on the USGS—the Federal source for science about the Earth, its natural and living resources, natural hazards, and the environment—visit https://www.usgs.gov.
+
+For an overview of USGS information products, including maps, imagery, and publications, visit https://store.usgs.gov/or contact the store at 1–888–275–8747.
+
+Inundated areas shown should not be used for navigation, regulatory, permitting, or other legal purposes. The U.S. Geological Survey provides these maps “as- is” for a quick reference, emergency planning tool but assumes no legal liability or responsibility resulting from the use of this information.
+
+The content of this report is originally modified from Whitehead and Ostheimer (2009). The data, discussion, and other sections are updated serially as different study areas are investigated with the techniques described in this report (Ostheimer, 2012, 2013; Ostheimer and Huitger, 2019; Ostheimer and others, 2026; Ostheimer and Torres- Garcia, 2025; Ostheimer and Whitehead, 2024; Whitehead, 2011, 2015, 2019; Whitehead and Ostheimer, 2014, 2015, 2024).
+
+Any use of trade, firm, or product names is for descriptive purposes only and does not imply endorsement by the U.S. Government.
+
+Although this information product, for the most part, is in the public domain, it also may contain copyrighted materials as noted in the text. Permission to reproduce [copyrighted items](https://www.usgs.gov/survey-manual/11006-use-copyrighted-material-usgs-information-products) must be secured from the copyright owner.
+
+## Suggested citation:
+
+Ostheimer, C.J., Torres- Garcia, L.M., and Gomez- Fragoso, J.M., 2026, Flood- inundation maps for Río Grande de Arecibo in and near Utuado Municipio, Puerto Rico, 2026: U.S. Geological Survey Scientific Investigations Report 2026–5046, 14 p., [https://doi.org/ 10.3133/ sir20265046](https://doi.org/10.3133/sir20265046).
+
+## Associated data for this publication:
+
+Ostheimer, C.J., 2026, Geospatial data sets and hydraulic model for Río Grande de Arecibo in Utuado, Puerto Rico: U.S. Geological Survey data release, [https://doi.org/ 10.5066/ P13XGWES](https://doi.org/10.5066/P13XGWES).
+
+ISSN 2328- 0328 (online)
+
+## Acknowledgments
+
+The authors thank the Autoridad de Acueductos y Alcantarillado de Puerto Rico (Puerto Rico Aqueduct and Sewer Authority) for their financial support of the streamgage referred to in this report. The authors would also like to thank the U.S. Geological Survey Supplemental Oversight Team, which received funding for this effort through Title VII of Division N in the Consolidated Appropriations Act, 2023 (Public Law 117–328; 136 Stat. 5215; as described by Hinck and Stachyra, 2023, in Consolidated Appropriations Act, 2023—USGS disaster emergency recovery activities: U.S. Geological Survey Fact Sheet 2023–3025, at [https://doi.org/10.3133/fs20233025](https://doi.org/10.3133/fs20233025)).
+
+## Contents
+
+- Acknowledgments....iii
+- Abstract....1
+- Introduction....1
+- Study Area....3
+- Previous Studies....3
+- Enhancing Flood-Risk Awareness....3
+- Methods....5
+- Standard Procedures for Creating a Flood Map....6
+- Topographic Data....6
+- Bathymetric and Structure Data....6
+- Energy-Loss Factors....7
+- Hydrologic Data....8
+- Hydraulic Model....9
+- Development of Water-Surface Profiles....9
+- Development of Flood-Inundation Maps....10
+- Data Dissemination....10
+- Uncertainties and Limitations of Flood-Inundation Maps....10
+- Summary....12
+- References Cited....12
+
+## Figures
+
+- 1. Map showing (A) the municipalities along Río Grande de Arecibo and selected tributaries and (B) the barrios (neighborhoods) of the municipality of Utuado Municipio, Puerto Rico....2
+- 2. Map showing the study area along Río Grande de Arecibo, selected roads and tributaries, and the location of the U.S. Geological Survey streamgage 50024950, Río Grande de Arecibo below Utuado, Puerto Rico....4
+- 3. Map showing the floodplain boundary for stage 34.00 ft at the U.S. Geological Survey streamgage 50024950, Río Grande de Arecibo below Utuado, Puerto Rico overlain on orthorectified imagery....11
+
+## Tables
+
+- 1. Summary of information for the U.S. Geological Survey streamgage below Utuado, Puerto Rico ....3
+- 2. Maximum stage record for the U.S. Geological Survey streamgage below Utuado, Puerto Rico ....5
+- 3. Minimum and maximum target water-surface stages and National Weather Service designated stages for U.S. Geological Survey streamgage 50024950, Río Grande de Arecibo below Utuado, Puerto Rico....5
+- 4. Survey characteristics used to create the Río Grande de Arecibo hydraulic model .....6
+- 5. Comparisons of published National Geodetic Survey bench mark coordinates and elevations to those surveyed by the U.S. Geological Survey ....7
+
+- 6. Streamflow adjustment factors used in the Río Grande de Arecibo hydraulic model....7
+- 7. Hydraulic parameters used to create the Río Grande de Arecibo hydraulic model....8
+- 8. Selected stages and associated streamflows for the U.S. Geological Survey streamgage 50024950, Río Grande de Arecibo below Utuado, Puerto Rico....8
+- 9. Drainage areas and percentages for selected locations on Río Grande de Arecibo....8
+- 10. Calibration of model to target water-surface elevations at the U.S. Geological Survey streamgage 50024950, Río Grande de Arecibo below Utuado, Puerto Rico....9
+
+## Conversion Factors
+
+U.S. customary units to International System of Units
+
+<table><tbody><tr><td>Multiply</td><td>By</td><td>To obtain</td></tr><tr><td colspan="3">Length</td></tr><tr><td>foot (ft)</td><td>0.3048</td><td>meter (m)</td></tr><tr><td>mile (mi)</td><td>1.609</td><td>kilometer (km)</td></tr><tr><td colspan="3">Area</td></tr><tr><td>square mile (mi<sup>2</sup>)</td><td>2.590</td><td>square kilometer (km<sup>2</sup>)</td></tr><tr><td colspan="3">Flow rate</td></tr><tr><td>cubic foot per second (ft<sup>3</sup>/s)</td><td>0.02832</td><td>cubic meter per second (m<sup>3</sup>/s)</td></tr></tbody></table>
+
+## Datums
+
+Vertical coordinate information is referenced to (1) stage, the height above an arbitrary datum established at a streamgage, and (2) elevation, the height above the Puerto Rico Vertical Datum of 2002 (PRVD 02).
+
+Horizontal coordinate information is referenced to the North American Datum of 1983 (NAD 83).
+
+Abbreviations
+
+| AEP | annual exceedance probability |
+| --- | --- |
+| DEM | digital elevation model |
+| FEMA | Federal Emergency Management Agency |
+| GIS | geographic information system |
+| GPS | global positioning system |
+| HEC-RAS | Hydrologic Engineering Center's River Analysis System |
+| lidar | light detection and ranging |
+| n | Manning's roughness coefficient |
+| NWS | National Weather Service |
+| RAS | River Analysis System |
+| RMSE | root mean square error |
+| USACE | U.S. Army Corps of Engineers |
+| USGS | U.S. Geological Survey |
+
+# Flood-Inundation Maps for Río Grande de Arecibo in and near Utuado Municipio, Puerto Rico, 2026
+
+By Chad J. Ostheimer, Legna M. Torres-Garcia, and Julieta M. Gomez-Fragoso
+
+## Abstract
+
+The U.S. Geological Survey (USGS) created digital flood-​inundation maps for a 3.4-​mile reach of Río Grande de Arecibo in the municipality of Utuado Municipio, Puerto Rico. Water-​surface profiles were computed for the stream reach by using a one-​dimensional, steady-​state, step-​backwater model. This model was calibrated to the current (2026) stage-​streamflow relation (rating curve number 11.0) for the USGS streamgage 50024950, Río Grande de Arecibo below Utuado, Puerto Rico. The resulting hydraulic model was used to compute 11 water-​surface profiles for water levels (flood stages) ranging from 14.00 to 34.00 feet at the streamgage and ranging from what are referred to as “minor flood stage” to above “major flood stage,” as reported by the National Weather Service. The 34.00-​foot stage exceeds the peak stage (32.92 feet) recorded at this streamgage in 1998. The simulated water-​surface profiles were used in combination with a digital elevation model derived from lidar data to map the inundated areas associated with each flood profile.
+
+The flood-​inundation maps and the supporting hydraulic model produced by this study can be used by emergency managers and local officials to define flood hazard areas and assess flood mitigation strategies to help protect life and property, to coordinate flood response activities such as evacuations and road closures, and to aid post-​flood recovery efforts. Information about map limitations, associated uncertainties, and how to view the maps and access the associated data online is included in this report.
+
+## Introduction
+
+Utuado Municipio is a municipality in the central mountainous region, the Cordillera Central, of Puerto Rico. Utuado Municipio has 24 barrios (neighborhoods): Ángeles, Arenas, Caguana, Caníaco, Caonillas Abajo, Caonillas Arriba, Consejo, Don Alonso, Guaonico, Las Palmas, Límon, Mameyes Abajo, Paso Palma, Río Abajo, Roncador, Sabana Grande, Salto Abajo, Salto Arriba, Santa Isabel, Santa Rosa, Tetuán, Utuado Barrio-​Pueblo (hereafter, Utuado Barrio-Pueblo is referred to as Utuado), Viví Abajo, and Viví Arriba (fig. 1). Utuado Municipio is the third-​largest municipality by land area in Puerto Rico, with a population of approximately 28,287 (U.S. Census Bureau, 2020). The municipality is characterized by steep terrain, deep river valleys, and large water bodies such as the Lago Dos Bocas and Lago Caonillas reservoirs. Two major rivers, the Río Viví and Río Grande de Arecibo, flow through the municipality.
+
+The Río Grande de Arecibo is the main north-​flowing drainage system in the western part of Puerto Rico. It passes through the municipality of Utuado Municipio via the barrios of Arenas, Guaonico, Salto Arriba, and Salto Abajo. Near the downtown area of Utuado, within the barrios of Viví Abajo and Viví Arriba, the Río Viví joins the Río Grande de Arecibo.
+
+Because of its steep topography and surrounding rivers, prolonged rainfall events make Utuado Municipio highly susceptible to flooding that can trigger secondary hazards such as landslides, as observed during Hurricane María in 2017 (Baum and others, 2024). Utuado has experienced severe flooding events, including the historic floods of 1970 and 1975, when the combined floodwaters of the Río Grande de Arecibo and Río Viví inundated the downtown region (Torres-​Sierra, 2002).
+
+Hurricane Georges, a Category 3 storm that made landfall on September 22, 1998, demonstrated the vulnerability of certain areas in Utuado (Torres-​Sierra, 2002). During this event, the U.S. Geological Survey (USGS) streamgage 50024950, Río Grande de Arecibo below Utuado (USGS, 2025d; hereafter referred to as the Utuado streamgage) was damaged and unable to record the flood peak. An indirect flood measurement after the event indicated a maximum peak streamflow of 76,400 cubic feet per second (ft<sup>3</sup>/s) at the streamgage. Upstream, the USGS streamgage 50021700, Río Grande de Arecibo above Utuado (USGS, 2025d), recorded a peak streamflow of 45,600 ft<sup>3</sup>/s (Torres-​Sierra, 2002). Hurricane Georges produced the largest flood streamflow on record, resulting in the partial destruction of a levee built in 1975 to protect the Jesús María Lago subdivision (fig. 2). The failure of the levee caused inundation in the subdivision, with flood depths exceeding 8.2 feet (ft) (Torres-​Sierra, 2002). The levee was not rebuilt after Hurricane Georges. The nearly annual series of hurricane rainfall events, including the more recent extreme event of Hurricane Fiona in 2022 (Ramos Scharrón and others, 2023), highlight the benefits of developing resources such as floodinundation maps to improve preparedness for future events.
+
+![](images/page_11_image_2.jpg)
+
+Figure 1. Map showing (A) the municipalities along Río Grande de Arecibo and selected tributaries and (B) the barrios (neighborhoods) of the municipality of Utuado Municipio, Puerto Rico.
+
+## Study Area
+
+The study reach includes a 3.4-​mile (mi) reach of Río Grande de Arecibo that borders Utuado, Puerto Rico (fig. 2). The downstream limit of this hydraulic analysis of the Río Grande de Arecibo is about 350 ft from the Puerto Rico Route 123 access bridge, which is about 0.51 mi downstream from the Utuado streamgage location. The upstream limit is immediately downstream from the confluence with Río Viví, which is about 100 ft upstream from Puerto Rico Route 111. The Utuado streamgage has a drainage area of 71.7 square miles (mi<sup>2</sup>) (table 1) and was established in April 1996 (table 2). The Río Viví at its confluence with the Río Grande de Arecibo has a drainage area of 16.5 mi<sup>2</sup> (USGS, 2019). Immediately downstream from the Río Viví confluence, the Río Grande de Arecibo has a drainage area of 64.8 mi<sup>2</sup>.
+
+The area closest to and downstream from the Utuado streamgage is primarily rural and forested, but about 1.4 mi upstream from the streamgage, the flat areas of the overbanks nearest the stream become urban (USGS, 2024). The stream channel throughout the study reach is mainly composed of exposed bedrock with large rocks, sand, and gravel. Tall sawgrass, several underbrush species, and patches of bamboo in some areas, grow along the streambanks. Because of urban development, nearby bridge areas within the reach have been channelized.
+
+## Previous Studies
+
+The flood insurance study for the Commonwealth of Puerto Rico and Municipalities was published by the Federal Emergency Management Agency (FEMA) in April of 2005 and revised in November of 2009 (FEMA, 2009). For Río Grande de Arecibo, the 2009 revised study redelineates the areas prone to large floods corresponding to the 1-​and 0.2-​percent annual exceedance probability (AEP) floods from FEMA work that originated in the 1970s; however, no AEP information is provided in the 2009 flood insurance study (FEMA, 2009) for the Utuado streamgage location. The detailed flooding analyses for Río Grande de Arecibo in the 2009 flood insurance study
+
+include, and extend beyond, the upstream and downstream limits of this study’s reach. Although the FEMA (2009) work provides flood-​profile information for two statistical floods (the 1-​, and 0.2-​percent AEP floods), this study expands the available flood-​profile information for the Utuado Municipio area by including 11 water-​surface profiles tied to stages at a streamgage and is up to date with current (as of July 2025) stream and structure information.
+
+## Enhancing Flood-Risk Awareness
+
+Information about current and forecast stages by the National Weather Service (NWS) at a USGS streamgage can be used by residents near the streamgage. However, this information is of limited use to residents upstream or downstream from the streamgage because water-​surface elevation is not constant along a stream reach. Knowing the stage at a streamgage does little to inform nearby residents and officials about the depth and extent of flooding. One way to address these informational gaps is to produce a library of flood-​inundation maps for a reach that are referenced to stages at a streamgage within that reach.
+
+Uncertainty in the estimated flood depth from a known stage increases as distance from a streamgage increases. To limit flood-​depth uncertainty, flood-​inundation mapping reaches are generally limited to locations with drainage areas within 10 percent of the drainage area at the streamgage location. As a result, flood-​inundation mapping may not be available upstream or downstream from a primary tributary, even if the tributary enters the main channel near the streamgage.
+
+By referring to the appropriate flood-​inundation map, emergency responders can better understand the potential severity of flooding (depth of water and inundated area), identify roads that are or could soon be flooded, and make plans to notify or evacuate residents that could be affected by flooding. In addition, the ability to visualize the potential area of flooding on a map could help motivate residents to take precautions and heed warnings that they previously may have disregarded (Kuser Olsen and others, 2018).
+
+Table 1. Summary of information for the U.S. Geological Survey streamgage below Utuado, Puerto Rico.
+
+[Streamgage data from U.S. Geological Survey (2025d). Horizontal coordinates are in the North American Datum of 1983. Streamgage location is shown in figure 2. USGS, U.S. Geological Survey; mi<sup>2</sup>, square mile; Blw, below; PR, Puerto Rico]
+
+| USGS streamgage name | Station number | Drainage area (mi<sup>2</sup>) | Latitude | Longitude |
+| --- | --- | --- | --- | --- |
+| RioGrandedeAreciboBlwUtuado,PR | 50024950 | 71.7 | 18°18'00.36" | -66°42'13.38" |
+
+![](images/page_13_chart_2.jpg)
+
+Figure 2. Map showing the study area along Río Grande de Arecibo, selected roads and tributaries, and the location of the U.S. Geological Survey streamgage 50024950, Río Grande de Arecibo below Utuado, Puerto Rico.
+
+Table 2. Maximum stage record for the U.S. Geological Survey streamgage below Utuado, Puerto Rico.
+
+[Streamgage data from U.S. Geological Survey (2025d). Streamgage location is shown in figure 2. USGS, U.S. Geological Survey; PRVD 02, Puerto Rico Vertical Datum of 2002; Blw, below; PR, Puerto Rico]
+
+<table><tr><td rowspan="2">USGSstreamgage name</td><td rowspan="2">Station number</td><td rowspan="2">Period of record</td><td colspan="4">Maximum stage</td></tr><tr><td>Streamgage stage (feet)</td><td>Stage elevation (feet above PRVD 02)</td><td>Streamflow (cubic feet per second)</td><td>Date</td></tr><tr><td>Rio Grande de Arecibo Blw Utuado, PR</td><td>50024950</td><td>1996–2025</td><td>32.92</td><td>345.75</td><td>76,400</td><td>September 22, 1998</td></tr></table>
+
+## Methods
+
+The current (2025) stage-​streamflow relation (rating curve number 11.0; USGS, 2025f) at the Utuado streamgage was used to compute streamflows for the stages modeled in the U.S. Army Corps of Engineers (USACE) Hydrologic Engineering Center’s River Analysis System (HEC–RAS) version 6.3.1 (USACE, 2025). Stage is defined as the height above an arbitrary datum at a streamgage. Rating curves are created by measuring streamflow at different water levels (stages) and drawing a smooth curve through those measurements to show how stage and streamflow relate at a streamgage. Because channel and overbank conditions change over time, this stage-​streamflow relationship also changes. Each time the relationship is updated, it is assigned a new rating curve number, identifying the specific period during which that rating curve is valid. The HEC–RAS software was used to develop 11 water-​surface profiles, corresponding to stages from 14.00 to 34.00 ft above the Utuado streamgage datum, in 2-​ft increments (table 3).
+
+A 10.00-​ft stage corresponds approximately to bankfull conditions at the Utuado streamgage location (the NWS refers to the Utuado streamgage location as UTXP4; NWS, 2025a; fig. 2). “Bankfull” is defined by the NWS as the “action
+
+stage” or “the stage which, when reached by a rising stream, represents the level where the NWS or a partner/user needs to take some type of mitigation action in preparation for possible significant hydrologic activity” (NWS, 2025b). The 14.00-​ft stage is defined by the NWS as the “minor flood stage” or “a general term indicating minimal or no property damage but possibly some public inconvenience” (NWS, 2025b). The 14.00-​ft stage was chosen because it was the stage just before flood water would begin to directly affect homes and businesses.
+
+For the upper boundary, the 34.00-​ft stage was chosen because it exceeds the peak-​of-​record stage of 32.92 ft from 1998 at the Utuado streamgage (table 2; USGS, 2025d). The 34.00-​ft stage also exceeds the “major flood stage” (18.00 ft) as defined by the NWS. The NWS defines major flooding as “a general term including extensive inundation and property damage. (Usually characterized by the evacuation of people and livestock and the closure of both primary and secondary roads.)” (NWS, 2025b). In addition, a stage of 34.00 ft is associated with an estimated streamflow of 81,100 ft<sup>3</sup>/s from the stage-​streamflow relation, meaning that the highest mapped stage will exceed the peak-​of-​record streamflow of 76,400 ft<sup>3</sup>/s from September 1998.
+
+Table 3. Minimum and maximum target water-surface stages and National Weather Service designated stages for U.S. Geological Survey streamgage 50024950, Río Grande de Arecibo below Utuado, Puerto Rico.
+
+[Streamgage data from U.S. Geological Survey (2025d). Stage designations from National Weather Service (2025b). All data are shown in feet. USGS, U.S. Geological Survey; Blw, below; PR, Puerto Rico]
+
+| USGS streamgage name | Station number | Minimum stage included in this report | Maximum stage included in this report | Action stage | Major flood stage |
+| --- | --- | --- | --- | --- | --- |
+| Rio Grande deArecibo Blw Utuado, PR | 50024950 | 14.00 | 34.00 | 10.00 | 18.00 |
+
+## Standard Procedures for Creating a Flood Map
+
+The USGS has standardized procedures for creating floodinundation maps to ensure that the methods used and products are consistent (USGS, 2025c,). Tasks specific to development of the flood maps consisting of (1) collecting topographic, bathymetric, and geometric data for selected cross sections and structures (such as bridges or culverts) along the study reach, (2) estimating energy-​loss factors (roughness coefficients) in the stream channel and floodplain, (3) computing streamflows for each stage to be modeled, (4) computing and calibrating water-​surface profiles using HEC–RAS (USACE, 2025), (5) producing estimated flood-​inundation maps for selected stages using RAS Mapper (a feature within HEC–RAS; USACE, undated) and a geographic information system (GIS), and (6) preparing maps as shapefile polygons that depict the area of flood inundation and as depth grids that provide the depth of floodwaters, available through a USGS flood inundation mapping application (USGS, 2025b). These methods follow procedures described in Bales and others (2007) and Whitehead and Ostheimer (2009). Techniques that were modified from previously documented methods to accommodate local hydrologic conditions or availability of data as a part of this work are described in this report.
+
+## Topographic Data
+
+The topographic data used in this study are referenced vertically to the Puerto Rico Vertical Datum of 2002 (PRVD 02) and horizontally to the North American Datum of 1983 (NAD 83). Cross-​section elevation data were obtained from a digital elevation model (DEM) that was derived from lidar data collected from July 2018 to August 2018 for the USGS (USGS, 2020) as part of the USGS 3D Elevation Program (USGS, 2025a). The DEM is USGS Quality Level 2 (USGS, 2025a) with a cell size of 3.28 ft, a nominal pulse spacing of 2.33 ft, and a vertical root-​mean-​square error (RMSE) of 0.89 ft. Lidar is a technology consisting of a global positioning system (GPS), an inertial navigation system, and a laser scanner (typically mounted in a small aircraft) that transmits brief pulses of light to the ground surface (USGS, 2025g). Those pulses are reflected, or scattered back, and their travel time is used to calculate the distance between the laser scanner and the ground.
+
+The RAS Mapper feature (USACE, undated) within HEC–RAS was used to extract station and elevation data from the DEM at 164 cross sections (table 4) for use in HEC–RAS (USACE, 2025). The DEM-​derived cross sections were co-​located with the field-​surveyed cross sections where possible (for details on field-​surveyed cross sections, refer to Bathymetric and Structure Data section). In those cases, DEM-based elevations were combined with the survey elevations to form composite cross sections. In-​channel widths and elevations for DEM-​derived cross sections that did not have field-​surveyed elevations were estimated by interpolating between the closest field-​surveyed cross sections as a function of distance along the hydraulic baseline.
+
+## Bathymetric and Structure Data
+
+Channel cross sections were surveyed to collect data on elevations and dimensions below the water surface that are not provided by conventional lidar. Structures (such as bridges, culverts, dams, or weirs) that had the potential to affect watersurface elevations during floods along the streams were also surveyed. The USGS used a differential GPS and differentialleveling (hereafter referred to as “conventional”) surveys for this study. Differential GPS surveys were completed using Level III real-​time network surveying techniques (Rydlund and Densmore, 2012) and were used to establish an elevation control network at selected locations along the study reach. Elevations determined using the differential GPS at two bench mark locations (table 5) had a vertical RMSE of 0.09 ft when compared with National Geodetic Survey published elevations (National Oceanic and Atmospheric Administration, 2025).
+
+The USGS used the elevation control network to complete conventional surveys at two structures and 10 cross sections to obtain their geometry. All conventional surveys were done to third-​order accuracy criteria in both horizontal and vertical directions (Federal Geodetic Control Committee, 1984). USGS field crews surveyed the two hydraulic structures (table 4) along Río Grande de Arecibo in July of 2025. Conventional surveys of bathymetric data for 10 cross sections were also completed. The maximum distance between cross sections (both conventionally surveyed and DEM-​derived) was 357 ft, and the average distance was 109 ft. The cross-​sectional spacing resulted in an absolute average streambed elevation change of 0.83 ft between cross sections.
+
+Table 4. Survey characteristics used to create the Río Grande de Arecibo hydraulic model.
+
+| Study reach length (miles) | Total number of cross sections | Number of surveyed cross sections | Number of hydraulic structures | Downstream hydraulic model boundary condition | Upstream hydraulic model boundary condition |
+| --- | --- | --- | --- | --- | --- |
+| 3.4 | 164 | 10 | 2 | Normal depth slope<sup>1</sup> of 0.00490 ft/ft | Normal depth slope<sup>1</sup> of 0.00319 ft/ft |
+
+<sup>1</sup>Normal depth is the depth when the streamflow is uniform, steady, one-​dimensional, and is not affected by downstream obstructions. Flow is considered uniform if the energy line, water surface, and channel bottom are all parallel (Chow, 1959). The slope used to compute the normal depth of flow for all stages was based on the minimum channel slope between two field-​surveyed cross sections near the end of the modeled reach.
+
+Table 5. Comparisons of published National Geodetic Survey bench mark coordinates and elevations to those surveyed by the U.S. Geological Survey.
+
+[All data are shown in feet. Northing and easting are given in the North American Datum of 1983, State Plane Coordinate System (Puerto Rico Virgin Islands); elevation is given in the Puerto Rico Vertical Datum of 2002. NGS, National Geodetic Survey; USGS, U.S. Geological Survey; n/a, not applicable]
+
+<table><tr><td rowspan="2">NGS bench mark name</td><td rowspan="2">Permanent  $identifier^1$ </td><td colspan="3">Published NGS</td><td colspan="3">Surveyed by USGS</td><td colspan="3">Deltas</td></tr><tr><td>Northing</td><td>Easting</td><td>Elevation</td><td>Northing</td><td>Easting</td><td>Elevation</td><td>Northing</td><td>Easting</td><td>Elevation</td></tr><tr><td>L 1027 2010</td><td>DO1504</td><td>n/a</td><td>n/a</td><td>542.3</td><td>n/a</td><td>n/a</td><td>542.39</td><td>n/a</td><td>n/a</td><td>-0.09</td></tr><tr><td>UTUADO</td><td>AB9838</td><td>815,215.41</td><td>557,944.83</td><td>546.18</td><td>815,215.44</td><td>557,944.82</td><td>546.26</td><td>-0.03</td><td>0.01</td><td>-0.08</td></tr></table>
+
+<sup>1</sup>Permanent identifier refers to the designation given to the bench mark by the National Geodetic Survey (National Oceanic and Atmospheric Administration, 2025).
+
+## Energy-Loss Factors
+
+Hydraulic analyses require the estimation of energy losses that result from frictional resistance between the streamflow and the channel. The amount of frictional resistance may be quantified by the Manning’s roughness coefficient (n value). Initial (precalibration) n values were selected based on field observations and high-​resolution aerial photographs (Esri, Maxar, Earthstar Geographics, and the GIS Community, 2009). As part of the calibration process, the initial n values were adjusted until the differences between computed and observed water-​surface elevations at the Utuado streamgage were minimized for stage 14.00 ft. Frictional resistance of obstructions such as rocks and vegetation are diminished as the depth of streamflow over them increases. The use of these flow adjustment factors allows the model to linearly vary (reduce) the stream roughness coefficients with increasing streamflow (USACE, undated). The (base) n values for the subcritical reaches were then modified using flow adjustment factors (see the Hydraulic Model section for discussion of critical and supercritical reaches) (table 6). Similar to the base n value calibration process, the flow adjustment factors were adjusted until the differences between computed and observed water-​surface elevations at the Utuado streamgage were minimized for stages 16.00 to 34.00 ft. Flow adjustment factors were not used in the critical and supercritical reaches as they had little to no effect and added more uncertainty into areas already having high energy losses.
+
+For Río Grande de Arecibo, the base n values in the subcritical reaches ranged from 0.050 to 0.061 for the main channel and from 0.062 to 0.068 for the overbank (floodplain) areas (table 7). The base n values in the critical and supercritical reaches ranged from 0.050 to 0.060 for the main channel and were set to 0.068 for the overbank (floodplain) areas (table 7). Using the flow adjustment factors (table 6), the adjusted base n values of the subcritical reaches for stage 34.00 ft (with an estimated streamflow of 81,100 ft<sup>3</sup>/s and an associated flow adjustment factor of 0.83) were reduced to 0.042 to 0.051 for the main channel and from 0.051 to 0.056 for the overbank (floodplain) areas.
+
+Table 6. Streamflow adjustment factors used in the Río Grande de Arecibo hydraulic model.
+
+[ft<sup>3</sup>/s, cubic foot per second; ft, foot]
+
+| Streamflow | Stage | Flow adjustment |
+| --- | --- | --- |
+| (ft<sup>3</sup>/s) | (ft) | factor |
+| 8,280 | 14.00 | 1.00 |
+| 12,900 | 16.00 | 1.00 |
+| 18,100 | 18.00 | 0.98 |
+| 24,000 | 20.00 | 0.96 |
+| 30,600 | 22.00 | 0.95 |
+| 37,700 | 24.00 | 0.94 |
+| 45,300 | 26.00 | 0.94 |
+| 53,500 | 28.00 | 0.93 |
+| 62,200 | 30.00 | 0.92 |
+| 71,400 | 32.00 | 0.83 |
+| 1<sub>81</sub>,100 | 34.00 | 0.83 |
+
+<sup>1</sup>The streamflow of 81,100 ft<sup>3</sup>/s associated with stage 34.00 ft is an estimate based upon an extension of rating curve number 11.0.
+
+Table 7. Hydraulic parameters used to create the Río Grande de Arecibo hydraulic model.
+
+[n, base Manning’s roughness coefficient]
+
+<table><tr><td colspan="4">n for subcritical reaches</td><td colspan="4">n for critical and subcritical reaches</td></tr><tr><td colspan="2">Main channel</td><td colspan="2">Overbanks</td><td colspan="2">Main channel</td><td colspan="2">Overbanks</td></tr><tr><td>Lowest value</td><td>Highest value</td><td>Lowest value</td><td>Highest value</td><td>Lowest value</td><td>Highest value</td><td>Lowest value</td><td>Highest value</td></tr><tr><td>0.050</td><td>0.061</td><td>0.062</td><td>0.068</td><td>0.050</td><td>0.060</td><td>0.068</td><td>0.068</td></tr></table>
+
+## Hydrologic Data
+
+For the modeled profiles, the streamflows used in the model simulations (table 8) were obtained from the current stage-​streamflow relation (rating curve number 11.0) for the Utuado streamgage. Stage data recorded at the Utuado streamgage is referenced to a local datum but can be converted to water-​surface elevations referenced to PRVD 02 by adding 312.83 ft. Vertical datum surveys for the Utuado streamgage were completed in July 2018 using Level II static surveying techniques (Rydlund and Densmore, 2012) and have a vertical accuracy of 0.22 ft. Continuous records of streamflow are computed from a stage-​streamflow relation, which has been developed for the streamgages, and are also available through the USGS National Water Data for the Nation website (USGS, 2025e).
+
+It should be noted that rating curve number 11.0 has a maximum stage and streamflow of 33.78 ft and 80,000 ft<sup>3</sup>/s, respectively. As part of this study, the stage-​streamflow relation was extended to 34.00 ft using the HEC–RAS hydraulic model; therefore, the streamflow associated with stage 34.00 ft is a model-​derived estimate. Because the changes in drainage area (table 9) between the Utuado streamgage location and the top and bottom ends of the reach are both within 9.6 percent, the streamflows for each modeled profile were kept constant throughout the study reach.
+
+Table 8. Selected stages and associated streamflows for the U.S. Geological Survey streamgage 50024950, Río Grande de Arecibo below Utuado, Puerto Rico.
+
+[Streamgage data from U.S. Geological Survey (2025d). ft, foot; ft<sup>3</sup>/s, cubic foot per second; PRVD 02, Puerto Rico Vertical Datum of 2002]
+
+| Stage<sup>1</sup> | Elevation (ft, | Streamflow |
+| --- | --- | --- |
+| (ft) | PRVD 02) | (ft<sup>3</sup>/s) |
+| 14.00 | 326.83 | 8,280 |
+| 16.00 | 328.83 | 12,900 |
+| 18.00 | 330.83 | 18,100 |
+| 20.00 | 332.83 | 24,000 |
+| 22.00 | 334.83 | 30,600 |
+| 24.00 | 336.83 | 37,700 |
+| 26.00 | 338.83 | 45,300 |
+| 28.00 | 340.83 | 53,500 |
+| 30.00 | 342.83 | 62,200 |
+| 32.00 | 344.83 | 71,400 |
+| 2<sub>34</sub>.00 | 346.83 | 2<sub>81</sub>,100 |
+
+<sup>1</sup>Flood profiles are 2-​ft increments of stage, referenced to the height above an arbitrary datum established at U.S. Geological Survey streamgage 50024950, Rio Grande de Arecibo Below Utuado, Puerto Rico (USGS, 2025d).
+
+<sup>2</sup>Rating curve number 11.0 has a maximum stage and streamflow of 33.78 ft and 80,000 ft<sup>3</sup>/s, respectively. The rating was extended to stage 34.00 ft as part of this study; therefore, the streamflow associated with stage 34.00 ft is an estimate.
+
+Table 9. Drainage areas and percentages for selected locations on Río Grande de Arecibo.
+
+[mi<sup>2</sup>, square miles; %, percent; USGS, U.S. Geological Survey; Blw, below; PR, Puerto Rico]
+
+| Location | River station<sup>1</sup> | Drainage area (mi<sup>2</sup>) | Drainage area compared to Utuado streamgage location |
+| --- | --- | --- | --- |
+| Bottomofthereach,about350feetdownstreamfromthe | 248 | 72.2 | 100.7% |
+| PuertoRico123accessbridge(approximately0.51mile |  |  |  |
+| downstreamfromthestreamgagelocation) |  |  |  |
+| AtUSGSstreamgage50024950,RioGrandedeArecibo | 2,927 | 71.7 | 100.0% |
+| BlwUtuado,PR |  |  |  |
+| Topofthereach,belowconfluencewithRíoViví | 17,956 | 64.8 | 90.4% |
+
+<sup>1</sup>River station numbers are referenced (in feet) above the hydraulic baseline used in the hydraulic model. For this study, the hydraulic baseline is about 600 feet downstream from the Puerto Rico 123 access bridge (approximately 0.55 mile downstream from the streamgage location).
+
+## Hydraulic Model
+
+HEC–RAS is a one-​or two-​dimensional step-​backwater model used to simulate water-​surface profiles with steady-​state (gradually varied) or unsteady-​state flow computation options (USACE, 2025). The analyses for this study were completed with HEC–RAS version 6.3.1 using the one-​dimensional, steady-​state flow computation option. A subcritical (tranquil) flow regime was initially assumed for the simulations.
+
+Inputs to HEC-​RAS were the flow regime, boundary conditions, and streamflow values. Starting water-​surface elevations were set based on a normal-​depth slope of 0.00490 foot per foot slope (ft/ft) (table 4). This normal-​depth slope was estimated from the minimum channel slope between two field-​surveyed cross sections near the downstream end of the model reach. Normal depth is defined as the depth when the streamflow is uniform, steady, one-​dimensional, and unaffected by downstream obstructions. Streamflow is considered uniform if the energy line, water surface, and channel bottom all are parallel (Chow, 1959).
+
+After initial model runs, two separate reaches (with narrow valley contractions, steep channel slopes, or both; fig. 2) with potential critical or supercritical flow solutions were identified. To test for valid critical and supercritical flow, the model was run in a mixed-​flow regime. When this regime is selected, the model runs the hydraulic computations in both stream directions: from downstream to upstream (testing for subcritical flow conditions) and from upstream to downstream (testing for critical and super-​critical flow conditions). Any critical and supercritical calculations that are not supported in both computational regimes will revert to a subcritical solution. Use of the mixed flow regime option requires an additional boundary condition at the upstream end of the model. The upstream boundary condition was set to be a normal-​depth slope of 0.00319 ft/ft (table 4) estimated from the minimum channel slope between two field-​surveyed cross sections near the upstream end of the modeled reach. The mixed flow regime computations supported the existence of both a supercritical and critical reach within the model. The first reach (supercritical flow; fig. 2) begins about 0.50 mi upstream from the Utuado streamgage and extends upstream about 300 ft. The second reach (critical flow; fig. 2) begins about 0.65 mi upstream from the Utuado streamgage and extends upstream about 200 ft.
+
+## Development of Water-Surface Profiles
+
+The hydraulic model was calibrated so that the simulated water-​surface elevation at the Utuado streamgage matched the target water-​surface elevations predicted by the stagestreamflow relation for a given streamflow. The calibrated hydraulic model was used to generate water-​surface profiles for 11 stages in 2-​ft intervals from 14.00 to 34.00 ft, as referenced to the local datum of the Utuado streamgage. These stages correspond to elevations from 326.83 ft to 346.83 ft PRVD 02, respectively. The modeled and target water-​surface elevations at the Utuado streamgage are given in table 10. As described in the Hydrologic Data section, the stage-​streamflow relation was extended to include stage 34.00 ft. As a result, no comparison between the modeled and stage-​streamflow relation elevations are available above stage 32.00 ft. The RMSE of the differences between the modeled and target water-​surface elevations for stages 14.00 ft to 32.00 ft is 0.07 ft; the minimum and maximum differences were –0.22 ft and 0.06 ft, respectively.
+
+Table 10. Calibration of model to target water-surface elevations at the U.S. Geological Survey streamgage 50024950, Río Grande de Arecibo below Utuado, Puerto Rico.
+
+[ft, foot; PRVD 02, Puerto Rico Vertical Datum of 2002; n/a, not available]
+
+<table><tbody><tr><td rowspan="2">Stage of water-surface profile (ft)</td><td colspan="2">Water-surface elevation (ft above PRVD 02)</td><td rowspan="2">Difference (ft)</td></tr><tr><td>Target</td><td>Modeled</td></tr><tr><td>14.00</td><td>326.83</td><td>326.61</td><td>-0.22</td></tr><tr><td>16.00</td><td>328.83</td><td>328.85</td><td>0.02</td></tr><tr><td>18.00</td><td>330.83</td><td>330.86</td><td>0.03</td></tr><tr><td>20.00</td><td>332.83</td><td>332.83</td><td>0.00</td></tr><tr><td>22.00</td><td>334.83</td><td>334.84</td><td>0.01</td></tr><tr><td>24.00</td><td>336.83</td><td>336.80</td><td>-0.03</td></tr><tr><td>26.00</td><td>338.83</td><td>338.83</td><td>0.00</td></tr><tr><td>28.00</td><td>340.83</td><td>340.80</td><td>-0.03</td></tr><tr><td>30.00</td><td>342.83</td><td>342.82</td><td>-0.01</td></tr><tr><td>32.00</td><td>344.83</td><td>344.89</td><td>0.06</td></tr><tr><td>34.00</td><td>346.83</td><td>346.80</td><td>n/a<sup>1</sup></td></tr></tbody></table>
+
+<sup>1</sup>Rating curve number 11.0 has a maximum stage and streamflow of 33.78 ft and 80,000 cubic feet per second, respectively. The rating was extended to stage 34.00 ft as part of this study; therefore, no comparisons between the model and rating are available above stage 32.00 ft.
+
+## Development of Flood-Inundation Maps
+
+Flood-​inundation maps for the 11 water-​surface profiles were created using GIS software to combine the water-​surface profiles and DEM data. Estimated floodinundation boundaries and depth grids were developed for each simulated water-​surface profile with RAS Mapper (USACE, undated). RAS Mapper allows the preparation of geometric data for import into HEC–RAS and the processing of simulation results exported from HEC–RAS. Shapefile polygons and depth grids of the inundated areas for each water-​surface profile were manually edited with GIS software to ensure a hydraulically reasonable transition of the flood boundaries among modeled cross sections.
+
+Any inundated areas that were detached from the main channel were examined to identify subsurface connections with Río Grande de Arecibo, such as culverts or similar engineering structures under roadways. Where such connections existed, the mapped inundated areas were retained in their respective flood maps; otherwise, the erroneously delineated parts of the flood area were deleted. The flood-​inundation areas were overlain on highresolution, georeferenced aerial photographs (Esri, Maxar, Earthstar Geographics, and the GIS Community, 2009) of the study area. One example of a profile (stage 34.00 ft) overlain on georeferenced imagery is illustrated in figure 3. Bridge surfaces are shown as not inundated up to the lowest flood stage that completely inundates one or both road approaches to the bridge. Estimates of water depths can be determined with the interactive mapping application (USGS, 2025b) described in the Data Dissemination section.
+
+## Data Dissemination
+
+All data used in the creation of the flood-​inundation boundaries are available in a companion USGS data release (Ostheimer, 2026). The data release includes floodinundation polygons and depth grids for each 2-​ft increment of stage and the HEC–RAS model containing all input and output files involved with the hydraulic simulation.
+
+The USGS Flood Inundation Mapper website ([https](https://fim.wim.usgs.gov/fim/)​[://fim.wim](https://fim.wim.usgs.gov/fim/)​[.usgs.gov/](https://fim.wim.usgs.gov/fim/)​[fim/](https://fim.wim.usgs.gov/fim/)) (USGS, 2025b) was established to make USGS flood-​inundation study information available to the public. The website is a mapping application that has collections of maps that provide detailed information on flood areas and depths for modeled sites. The website makes customized flood-​inundation maps for the Utuado streamgage readily available, along with the current stage and streamflow and any available forecasted stage. A link is provided on the website to connect users to the USGS Water Data for the Nation (USGS, 2025e), the source of the current and historical water level and streamflow information. A second link connects to the NWS’s National Water Prediction Service site (NWS, 2025a) where users could obtain additional information on forecasted peak
+
+stages if the NWS adds forecasting at the Utuado streamgage site in the future. The estimated flood-​inundation maps have sufficient detail to allow for accurate preparation and decision-​making by emergency response teams. Depending on the flood magnitude, roadways are shown as shaded (inundated and likely impassable) or not shaded (dry and likely passable) to facilitate emergency planning. Buildings are shaded where ground surfaces near the building are inundated. This shading should not be interpreted to mean that the structure is completely submerged. In these instances, the water depth (as indicated in the mapping application by clicking on an inundated area) near the building would be an estimate of the water level inside the structure, if no floodproofing measures had been implemented.
+
+## Uncertainties and Limitations of Flood-Inundation Maps
+
+Although the flood-​inundation maps represent the boundaries of floods with a distinct area, some uncertainty is associated with these maps. The flood boundaries shown were estimated on the basis of water stages and streamflows at the selected USGS streamgage. Water-​surface elevations along the stream reach were estimated by steady-​state hydraulic modeling, assuming unobstructed flow, and used streamflows and hydrologic conditions anticipated at the USGS streamgage. The hydraulic model reflects the land-​cover and land-​use characteristics and any bridge, dam, levee, or other hydraulic structures existing as of July 2025. Unique meteorological factors (such as timing and distribution of precipitation) may cause actual streamflows along the modeled reach to be different from those assumed during a flood, which may lead to deviations from the water-​surface elevations and inundation boundaries shown here and in the datasets. Additional areas may be flooded because of unanticipated conditions such as changes in the streambed elevation or roughness, backwater into major tributaries along a main stem river, or backwater from localized debris or ice jams. The accuracy of the floodwater area portrayed on these maps will vary with the accuracy of the DEM used to simulate the land surface.
+
+If this series of flood-​inundation maps will be used in conjunction with NWS river forecasts, there may be additional uncertainties. The NWS uses forecast models to estimate the quantity and timing of water flowing through selected stream reaches in the United States. These forecast models (1) estimate the amount of runoff generated by precipitation and snowmelt, (2) simulate the movement of floodwater as it proceeds downstream, and (3) predict the flow and stage (and water-​surface elevation) for the stream at a given location (National Water Prediction Service forecast point) throughout the forecast period (every 6 hours for the upcoming 3 to 5 days in many locations). For more information on National Water Prediction Service forecasts, please refer to [ht](https://water.noaa.gov)​[tps://wate](https://water.noaa.gov)​[r.noaa.gov](https://water.noaa.gov).
+
+![](images/page_20_image_2.jpg)
+
+Figure 3. Map showing the floodplain boundary for stage 34.00 ft at the U.S. Geological Survey streamgage 50024950, Río Grande de Arecibo below Utuado, Puerto Rico overlain on orthorectified imagery.
+
+For this study reach, the floodplain boundaries for stages 12.00 ft and greater have more uncertainty because no direct streamflow measurements have been made above 4,090 ft<sup>3</sup>/s (stage 10.45 ft) at the Utuado streamgage. The current stage-​streamflow relation (rating curve number 11.0) for the Utuado streamgage is limited to 80,000 ft<sup>3</sup>/s (stage 33.78 ft). The stage-​streamflow relation was extended to the highest modeled streamflow of 81,100 ft<sup>3</sup>/s (stage 34.00 ft) as part of this work. Although the model is expected to produce reasonable results for the full range of study streamflow estimates, results could not be verified with measured stage-​streamflow data available as of July 2025.
+
+## Summary
+
+The U.S. Geological Survey (USGS) developed a series of 11 digital flood-​inundation maps for a 3.4-​mile reach of Río Grande de Arecibo in Utuado, Puerto Rico. The maps were calibrated to USGS streamgage 50024950, Río Grande de Arecibo below Utuado, Puerto Rico. The U.S. Army Corps of Engineers’ Hydrologic Engineering Center’s River Analysis System (HEC–RAS) and RAS Mapper programs were used to compute water-​surface profiles and to delineate estimated flood-​inundation areas and depths of flooding in 2-​foot (ft) increments from stages 14.00 ft to 34.00 ft. The 34.00-​ft stage exceeded the maximum stage of 32.92 ft recorded at USGS streamgage 5002950. The HEC–RAS hydraulic model was calibrated to the current stage-​streamflow relation (rating curve number 11.0) at USGS streamgage 5002950. The model was used to compute 11 water-​surface profiles for flood stages from “minor flood stage” to above “major flood stage,” as reported by the National Weather Service. The computed water-​surface profiles were then used in combination with a digital elevation model, derived from lidar data, to delineate estimated flood-​inundation areas and flood depth grids. The flood maps are available through a mapping application that can be accessed on the USGS Flood Inundation Mapper website ([https](https://fim.wim.usgs.gov/fim/)​[://fim.wim](https://fim.wim.usgs.gov/fim/)​[.usgs.gov/](https://fim.wim.usgs.gov/fim/)​[fim/](https://fim.wim.usgs.gov/fim/)).
+
+The maps on this interactive website can give users an indication of depth of water at any point in the study area by using the mouse cursor to click within the shaded areas. These maps, in conjunction with the real-​time stage data from the USGS streamgages and potential future forecasted flood stage data from the National Weather Service’s National Water Prediction Service, can help emergency planners and the public make more informed decisions about flood risk.
+
+## References Cited
+
+Bales, J.D., Wagner, C.R., Tighe, K.C., and Terziotti, S., 2007, LiDAR-​derived flood-​inundation maps for real-​time floodmapping applications, Tar River Basin, North Carolina: U.S. Geological Survey Scientific Investigations Report 2007–5032, 42 p., accessed June 30, 2026, at [https://doi.org/10.3133/sir20075032](https://doi.org/10.3133/sir20075032).
+
+Baum, R.L., Brien, D.L., Reid, M.E., Schulz, W.H., and Tello, M.J., 2024, Assessing locations susceptible to shallow landslide initiation during prolonged intense rainfall in the Lares, Utuado, and Naranjito municipalities of Puerto Rico: Natural Hazards and Earth System Sciences, v. 24, no. 5, p. 1579–1605, accessed June 30, 2026, at [https://doi.org/](https://doi.org/10.5194/nhess-24-1579-2024)​[10.5194/](https://doi.org/10.5194/nhess-24-1579-2024)​[nhess-](https://doi.org/10.5194/nhess-24-1579-2024)​[24-](https://doi.org/10.5194/nhess-24-1579-2024)​[1579-](https://doi.org/10.5194/nhess-24-1579-2024)​[2024](https://doi.org/10.5194/nhess-24-1579-2024).
+
+Chow, V.T., 1959, Open-​channel hydraulics: New York, McGraw-​Hill, 680 p.
+
+Esri, Maxar, Earthstar Geographics, and the GIS Community, 2009, World\_Imagery—MapServer (rev. June 30, 2026): Esri webpage, accessed June 30, 2026, at [https://services.arcgisonline.com/ArcGIS/rest/services/World\_](https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/)​[Imagery/](https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/)​[MapServer/](https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/).
+
+Federal Emergency Management Agency [FEMA], 2009, Flood insurance study for Commonwealth of Puerto Rico and Municipalities—Volume 1 of 5 (rev. November 18, 2009): FEMA Flood Insurance Study Number 72000CV001B, 318 p., accessed June 30, 2026, at [https://map1.msc.fema.gov/data/72/S/PDF/](https://map1.msc.fema.gov/data/72/S/PDF/72000CV001B.pdf?LOC=c22969e1a4dc26be971aef430799ea67)​[72000CV001B.pdf?](https://map1.msc.fema.gov/data/72/S/PDF/72000CV001B.pdf?LOC=c22969e1a4dc26be971aef430799ea67)​[LOC=](https://map1.msc.fema.gov/data/72/S/PDF/72000CV001B.pdf?LOC=c22969e1a4dc26be971aef430799ea67)​[c2](https://map1.msc.fema.gov/data/72/S/PDF/72000CV001B.pdf?LOC=c22969e1a4dc26be971aef430799ea67)​[2969e1a4dc](https://map1.msc.fema.gov/data/72/S/PDF/72000CV001B.pdf?LOC=c22969e1a4dc26be971aef430799ea67)​[26be971aef 430799ea67](https://map1.msc.fema.gov/data/72/S/PDF/72000CV001B.pdf?LOC=c22969e1a4dc26be971aef430799ea67).
+
+Federal Geodetic Control Committee, 1984, Standards and specifications for geodetic control networks: Rockville, Md., Federal Geodetic Control Committee, [variously paged], accessed June 30, 2026, at [https](https://www.ngs.noaa.gov/FGCS/tech_pub/1984-stds-specs-geodetic-control-networks.pdf)​[://www.ngs](https://www.ngs.noaa.gov/FGCS/tech_pub/1984-stds-specs-geodetic-control-networks.pdf)​[.noaa.gov/](https://www.ngs.noaa.gov/FGCS/tech_pub/1984-stds-specs-geodetic-control-networks.pdf)​[FGCS/ tech\_](https://www.ngs.noaa.gov/FGCS/tech_pub/1984-stds-specs-geodetic-control-networks.pdf)​[pub/](https://www.ngs.noaa.gov/FGCS/tech_pub/1984-stds-specs-geodetic-control-networks.pdf)​[1984-](https://www.ngs.noaa.gov/FGCS/tech_pub/1984-stds-specs-geodetic-control-networks.pdf)​[stds-](https://www.ngs.noaa.gov/FGCS/tech_pub/1984-stds-specs-geodetic-control-networks.pdf)​[specs-](https://www.ngs.noaa.gov/FGCS/tech_pub/1984-stds-specs-geodetic-control-networks.pdf)​[geodetic-](https://www.ngs.noaa.gov/FGCS/tech_pub/1984-stds-specs-geodetic-control-networks.pdf)​[control-](https://www.ngs.noaa.gov/FGCS/tech_pub/1984-stds-specs-geodetic-control-networks.pdf)​[networks.pdf](https://www.ngs.noaa.gov/FGCS/tech_pub/1984-stds-specs-geodetic-control-networks.pdf).
+
+Kuser Olsen, V.B., Momen, B., Langsdale, S.M., Galloway, G.E., Link, E., Brubaker, K.L., Ruth, M., and Hill, R.L., 2018, An approach for improving flood risk communication using realistic interactive visualization: Journal of Flood Risk Management, v. 11, S2, p. S783–S793, accessed June 30, 2026, at [https://doi.org/](https://doi.org/10.1111/jfr3.12257)​[10.1111/](https://doi.org/10.1111/jfr3.12257)​[jfr3.12257](https://doi.org/10.1111/jfr3.12257).
+
+National Oceanic and Atmospheric Administration, 2025, National Geodetic Survey—Finding survey marks and datasheets: National Geodetic Survey website, accessed June 30, 2026, at [https://geodesy.noaa.gov/datasheets/index.shtml](https://geodesy.noaa.gov/datasheets/index.shtml).
+
+National Weather Service [NWS], 2025a, National Water Prediction Service—Río Grande de Arecibo below Utuado: National Oceanic and Atmospheric Administration website, accessed June 30, 2026, at [htt](https://water.noaa.gov/gauges/UTXP4)​[ps://water](https://water.noaa.gov/gauges/UTXP4)​[.noaa.gov/](https://water.noaa.gov/gauges/UTXP4)​[gauges/](https://water.noaa.gov/gauges/UTXP4)​[UTXP4](https://water.noaa.gov/gauges/UTXP4).
+
+National Weather Service [NWS], 2025b, National Weather Service glossary: accessed June 30, 2026, at [https://f](https://forecast.weather.gov/glossary.php?word=flood+categories)​[orecast.we](https://forecast.weather.gov/glossary.php?word=flood+categories)​[ather.gov/](https://forecast.weather.gov/glossary.php?word=flood+categories)​[glossary.php?](https://forecast.weather.gov/glossary.php?word=flood+categories)​[word= flood+categories](https://forecast.weather.gov/glossary.php?word=flood+categories).
+
+Ostheimer, C.J., 2012, Development of a flood-​warning system and flood-​inundation mapping in Licking County, Ohio: U.S. Geological Survey Scientific Investigations Report 2012–5137, 13 p., accessed June 30, 2026, at [https://doi.org/10.3133/sir20125137](https://doi.org/10.3133/sir20125137).
+
+Ostheimer, C.J., 2013, Development of flood profiles and flood-​inundation maps for the Village of Killbuck, Ohio: U.S. Geological Survey Scientific Open File Report 2013–1032, 8 p., accessed June 30, 2026, at [https://doi.org/10.3133/ofr20131032](https://doi.org/10.3133/ofr20131032).
+
+Ostheimer, C.J., 2026, Geospatial data sets and hydraulic model for flood-​inundation maps for Río Grande de Arecibo in and near Utuado, Puerto Rico: U.S. Geological Survey data release, at [https://doi.org/](https://doi.org/10.5066/P13XGWES)​[10.5066/](https://doi.org/10.5066/P13XGWES)​[P13XGWES](https://doi.org/10.5066/P13XGWES).
+
+Ostheimer, C.J., and Huitger, C.A., 2019, Development of a flood-​inundation map library and precipitation-​runoff modeling for the Clear Fork Mohican River in and near Bellville, Ohio: U.S. Geological Survey Scientific Investigations Report 2019–5017, 34 p., 1 app., accessed June 30, 2026, at [https://doi.org/10.3133/sir20195017](https://doi.org/10.3133/sir20195017).
+
+Ostheimer, C.J., and Torres-​Garcia, L.M., 2025, Floodinundation maps for Río de La Plata in and near Comerío, Puerto Rico, 2025: U.S. Geological Survey Scientific Investigations Report 2025–5094, 15 p., accessed June 30, 2026, at [https://doi.org/10.3133/sir20255094](https://doi.org/10.3133/sir20255094).
+
+Ostheimer, C.J., Torres-​Garcia, L.M., and Gomez-​Fragoso, J.M., 2026, Flood-​inundation maps for Río Grande de Loíza in and near Caguas, Puerto Rico, 2026: U.S. Geological Survey Scientific Investigations Report 2025–5112, 16 p., accessed June 30, 2026, at [https://doi.org/10.3133/sir20255112](https://doi.org/10.3133/sir20255112).
+
+Ostheimer, C.J., and Whitehead, M.T., 2024, Floodinundation maps for the Cuyahoga River in and near Independence, Ohio, 2024: U.S. Geological Survey Scientific Investigations Report 2024–5122, 16 p., accessed June 30, 2026, at [https://doi.org/10.3133/sir20245122](https://doi.org/10.3133/sir20245122).
+
+Ramos Scharrón, C. E., Hernández Ayala, J. J., Arima, E. Y., and Russell, F., 2023, Preliminary analyses of the hydrometeorological characteristics of Hurricane Fiona in Puerto Rico: Hydrology, v. 10, no. 2, 18 p., accessed June 30, 2026, at [https://doi.org/10.3390/hydrology10020040](https://doi.org/10.3390/hydrology10020040).
+
+Rydlund, P.H., Jr., and Densmore, B.K., 2012, Methods of practice and guidelines for using survey-​grade global navigation satellite systems (GNSS) to establish vertical datum in the United States Geological Survey: U.S. Geological Survey Techniques and Methods 11–D1, 102 p., accessed June 30, 2026, at [https://doi.org/](https://doi.org/10.3133/tm11D1)​[10.3133/](https://doi.org/10.3133/tm11D1)​[tm11D1](https://doi.org/10.3133/tm11D1).
+
+Torres-​Sierra, H., 2002, Flood of September 22, 1998, in Arecibo and Utuado, Puerto Rico: U.S. Geological Survey Water-​Resources Investigations Report 01–4247, 23 p., accessed June 30, 2026, at [https://doi.org/10.3133/wri20014247](https://doi.org/10.3133/wri20014247).
+
+U.S. Army Corps of Engineers [USACE], undated, HEC– RAS mapper user’s manual: USACE, Hydrologic Engineering Center website, accessed June 30, 2026, at [h](https://www.hec.usace.army.mil/confluence/rasdocs/rmum/latest)​[ttps://www](https://www.hec.usace.army.mil/confluence/rasdocs/rmum/latest)​[.hec.usace](https://www.hec.usace.army.mil/confluence/rasdocs/rmum/latest)​[.army.mil/](https://www.hec.usace.army.mil/confluence/rasdocs/rmum/latest)​[confluence/](https://www.hec.usace.army.mil/confluence/rasdocs/rmum/latest)​[rasdocs/ rmum/latest](https://www.hec.usace.army.mil/confluence/rasdocs/rmum/latest).
+
+U.S. Army Corps of Engineers [USACE], 2025, HEC–RAS— River analysis system: U.S. Army Corps of Engineers, Hydrologic Engineering Center website, accessed June 30, 2026, at [h](https://www.hec.usace.army.mil/software/hec-ras/)​[ttps://www](https://www.hec.usace.army.mil/software/hec-ras/)​[.hec.usace](https://www.hec.usace.army.mil/software/hec-ras/)​[.army.mil/](https://www.hec.usace.army.mil/software/hec-ras/)​[software/ hec-](https://www.hec.usace.army.mil/software/hec-ras/)​[ras/](https://www.hec.usace.army.mil/software/hec-ras/).
+
+U.S. Census Bureau, 2020, County—Utuado Municipio, Puerto Rico: U.S. Census Bureau website, accessed June 30, 2026, at http​s://data.c​ensus.gov/​profile/​Utuado [Municipio,](https://data.census.gov/profile/Utuado_Municipio,_Puerto_Rico?g=050XX00US72141#populations-and-people)​[\_](https://data.census.gov/profile/Utuado_Municipio,_Puerto_Rico?g=050XX00US72141#populations-and-people)​[Puerto\_](https://data.census.gov/profile/Utuado_Municipio,_Puerto_Rico?g=050XX00US72141#populations-and-people)​[Rico?](https://data.census.gov/profile/Utuado_Municipio,_Puerto_Rico?g=050XX00US72141#populations-and-people)​[g=](https://data.census.gov/profile/Utuado_Municipio,_Puerto_Rico?g=050XX00US72141#populations-and-people)​[050XX00](https://data.census.gov/profile/Utuado_Municipio,_Puerto_Rico?g=050XX00US72141#populations-and-people)​[US72141#po pulations-](https://data.census.gov/profile/Utuado_Municipio,_Puerto_Rico?g=050XX00US72141#populations-and-people)​[and-](https://data.census.gov/profile/Utuado_Municipio,_Puerto_Rico?g=050XX00US72141#populations-and-people)​[people](https://data.census.gov/profile/Utuado_Municipio,_Puerto_Rico?g=050XX00US72141#populations-and-people).
+
+U.S. Geological Survey [USGS], 2019, The StreamStats program, U.S. Geological Survey website, accessed on January 1, 2025, at [https://streamstats.usgs.gov/ss/](https://streamstats.usgs.gov/ss/).
+
+U.S. Geological Survey [USGS], 2020, USGS one meter x74y203 PR PRVI D 2018, U.S. Geological Survey web page, accessed June 30, 2026, at [https://](https://www.sciencebase.gov/catalog/item/5eb2295882cefae35a29c545)​[www.scienc](https://www.sciencebase.gov/catalog/item/5eb2295882cefae35a29c545)​[ebase.gov/](https://www.sciencebase.gov/catalog/item/5eb2295882cefae35a29c545)​[catalog/](https://www.sciencebase.gov/catalog/item/5eb2295882cefae35a29c545)​[item/ 5eb2295882cefae35a29c545](https://www.sciencebase.gov/catalog/item/5eb2295882cefae35a29c545).
+
+U.S. Geological Survey [USGS], 2024, Annual NLCD Collection 1 Science Products, U.S. Geological Survey web page, accessed June 30, 2026, at [https://doi.org/10.5066/P94UXNTS](https://doi.org/10.5066/P94UXNTS).
+
+U.S. Geological Survey [USGS], 2025a, 3D elevation program: U.S. Geological Survey website, accessed June 30, 2026, at [h](https://www.usgs.gov/3d-elevation-program)​[ttps://www](https://www.usgs.gov/3d-elevation-program)​[.usgs.gov/](https://www.usgs.gov/3d-elevation-program)​[3delevation-](https://www.usgs.gov/3d-elevation-program)​[program](https://www.usgs.gov/3d-elevation-program).
+
+U.S. Geological Survey [USGS], 2025b, Flood inundation mapper: U.S. Geological Survey database, accessed June 30, 2026, at [https](https://fim.wim.usgs.gov/fim/)​[://fim.wim](https://fim.wim.usgs.gov/fim/)​[.usgs.gov/](https://fim.wim.usgs.gov/fim/)​[fim/](https://fim.wim.usgs.gov/fim/).
+
+U.S. Geological Survey [USGS], 2025c, Flood inundation mapping (FIM) program: U.S. Geological Survey website, accessed June 30, 2026, at [htt](https://water.usgs.gov/osw/flood_inundation)​[ps://water](https://water.usgs.gov/osw/flood_inundation)​[.usgs.gov/](https://water.usgs.gov/osw/flood_inundation)​[osw/ flood\_](https://water.usgs.gov/osw/flood_inundation)​[inundation](https://water.usgs.gov/osw/flood_inundation).
+
+U.S. Geological Survey [USGS], 2025d, USGS 50024950 Río Grande de Arecibo Blw Utuado, PR in USGS water data for the Nation: U.S. Geological Survey National Water Information System database, accessed June 30, 2026, at [https://doi.org/](https://doi.org/10.5066/F7P55KJN)​[10.5066/](https://doi.org/10.5066/F7P55KJN)​[F7P55KJN](https://doi.org/10.5066/F7P55KJN). [Site information directly accessible at [https:/](https://waterdata.usgs.gov/monitoring-location/50024950)​[/waterdata](https://waterdata.usgs.gov/monitoring-location/50024950)​[.usgs.gov/](https://waterdata.usgs.gov/monitoring-location/50024950)​[monitoringlocation/50024950](https://waterdata.usgs.gov/monitoring-location/50024950).]
+
+U.S. Geological Survey [USGS], 2025e, USGS water data for the Nation: U.S. Geological Survey National Water Information System database, accessed June 30, 2026, at [https://doi.org/](https://doi.org/10.5066/F7P55KJN)​[10.5066/](https://doi.org/10.5066/F7P55KJN)​[F7P55KJN](https://doi.org/10.5066/F7P55KJN).
+
+U.S. Geological Survey [USGS], 2025f, National Water Information System rating for station 50024950 Río Grande de Arecibo Blw Utuado, PR: U.S. Geological Survey web page, accessed June 30, 2026, at [https:/](https://waterdata.usgs.gov/nwisweb/get_ratings?site_no=50024950&file_type=exsa)​[/waterdata](https://waterdata.usgs.gov/nwisweb/get_ratings?site_no=50024950&file_type=exsa)​[.usgs.gov/ nwisweb/](https://waterdata.usgs.gov/nwisweb/get_ratings?site_no=50024950&file_type=exsa)​[get\_](https://waterdata.usgs.gov/nwisweb/get_ratings?site_no=50024950&file_type=exsa)​[ratings?](https://waterdata.usgs.gov/nwisweb/get_ratings?site_no=50024950&file_type=exsa)​[site\_](https://waterdata.usgs.gov/nwisweb/get_ratings?site_no=50024950&file_type=exsa)​[no=](https://waterdata.usgs.gov/nwisweb/get_ratings?site_no=50024950&file_type=exsa)​[50024950&file\_](https://waterdata.usgs.gov/nwisweb/get_ratings?site_no=50024950&file_type=exsa)​[type=](https://waterdata.usgs.gov/nwisweb/get_ratings?site_no=50024950&file_type=exsa)​[exsa](https://waterdata.usgs.gov/nwisweb/get_ratings?site_no=50024950&file_type=exsa).
+
+U.S. Geological Survey [USGS], 2025g, What is Lidar data and where can I download it?: U.S. Geological Survey web page, accessed June 30, 2026, at [h](https://www.usgs.gov/faqs/what-lidar-data-and-where-can-i-download-it)​[ttps://www](https://www.usgs.gov/faqs/what-lidar-data-and-where-can-i-download-it)​[.usgs.gov/](https://www.usgs.gov/faqs/what-lidar-data-and-where-can-i-download-it)​[faqs/ what-](https://www.usgs.gov/faqs/what-lidar-data-and-where-can-i-download-it)​[lidar-](https://www.usgs.gov/faqs/what-lidar-data-and-where-can-i-download-it)​[data-](https://www.usgs.gov/faqs/what-lidar-data-and-where-can-i-download-it)​[and-](https://www.usgs.gov/faqs/what-lidar-data-and-where-can-i-download-it)​[where-](https://www.usgs.gov/faqs/what-lidar-data-and-where-can-i-download-it)​[can-](https://www.usgs.gov/faqs/what-lidar-data-and-where-can-i-download-it)​[i-](https://www.usgs.gov/faqs/what-lidar-data-and-where-can-i-download-it)​[download-](https://www.usgs.gov/faqs/what-lidar-data-and-where-can-i-download-it)​[it](https://www.usgs.gov/faqs/what-lidar-data-and-where-can-i-download-it).
+
+Whitehead, M.T., 2011, Development of a flood-​warning network and flood-​inundation mapping for the Blanchard River in Ottawa, Ohio: U.S. Geological Survey Scientific Investigations Report 2011–5189, 8 p., 12 pl., accessed June 30, 2026, at [https://doi.org/10.3133/sir20115189](https://doi.org/10.3133/sir20115189).
+
+Whitehead, M.T., 2015, Flood-​inundation maps for the Scioto River at La Rue, Ohio: U.S. Geological Survey Scientific Investigations Report 2015–5100, 11 p., accessed June 30, 2026, at [https://doi.org/10.3133/sir20155100](https://doi.org/10.3133/sir20155100).
+
+Whitehead, M.T., 2019, Flood-​inundation maps for Nimishillen Creek near North Industry, Ohio, 2019: U.S. Geological Survey Scientific Investigations Report 2019–5083, 11 p., accessed June 30, 2026, at [https://doi.org/10.3133/sir20195083](https://doi.org/10.3133/sir20195083).
+
+Whitehead, M.T., and Ostheimer, C.J., 2009, Development of a flood-​warning system and flood-​inundation mapping for the Blanchard River in Findlay, Ohio: U.S. Geological Survey Scientific Investigations Report 2008–5234, 9 p., 11 pl., accessed June 30, 2026, at [https://doi.org/10.3133/sir20085234](https://doi.org/10.3133/sir20085234).
+
+Whitehead, M.T., and Ostheimer, C.J., 2014, Floodinundation maps and updated components for a floodwarning system or the City of Marietta, Ohio and selected communities along the Lower Muskingum River and Ohio River: U.S. Geological Survey Scientific Investigations Report 2014–5195, 16 p., accessed June 30, 2026, at [https://doi.org/10.3133/sir20145195](https://doi.org/10.3133/sir20145195).
+
+Whitehead, M.T., and Ostheimer, C.J., 2015, Flood-​inundation maps for Grand River, Red Cedar River, and Sycamore Creek near Lansing, Michigan (ver. 1.1, February 2016): U.S. Geological Survey Scientific Investigations Report 2015–5101, 23 p., accessed June 30, 2026, at [https://doi.org/10.3133/sir20155101](https://doi.org/10.3133/sir20155101).
+
+Whitehead, M.T., and Ostheimer, C.J., 2024, Floodinundation maps for the Cuyahoga River at Jaite, Ohio, 2024: U.S. Geological Survey Scientific Investigations Report 2024–5115, 12 p., accessed June 30, 2026, at [https://doi.org/10.3133/sir20245115](https://doi.org/10.3133/sir20245115).
+
+**For more information about this report, contact:** Director, Ohio-Kentucky-Indiana Water Science Center U.S. Geological Survey 6460 Busch Blvd, Suite 100 Columbus, OH 43229 gs-w-oki\_director@usgs.gov or visit our website at [https://www.usgs.gov/centers/oki-water](https://www.usgs.gov/centers/oki-water)
