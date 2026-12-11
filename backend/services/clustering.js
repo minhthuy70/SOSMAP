@@ -159,7 +159,7 @@ function getEarliestDate(incidents) {
  * @param {number} timeWindowHours - Time window to check for increase (default: 24 hours)
  * @returns {Array} Emerging hotspots
  */
-function detectEmergingHotspots(incidents, timeWindowHours = 24) {
+function detectEmergingHotspots(incidents, timeWindowHours = 24, distanceThresholdKm = 2) {
   const now = new Date();
   const windowStart = new Date(now.getTime() - timeWindowHours * 60 * 60 * 1000);
 
@@ -167,7 +167,7 @@ function detectEmergingHotspots(incidents, timeWindowHours = 24) {
     new Date(i.created_at) >= windowStart
   );
 
-  const recentClusters = clusterIncidents(recentIncidents, 0.5, 3);
+  const recentClusters = clusterIncidents(recentIncidents, distanceThresholdKm, 3);
 
   return recentClusters.map(cluster => ({
     ...cluster,

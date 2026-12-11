@@ -3,7 +3,7 @@
  * Limits API requests per user with different limits for different roles
  */
 
-const rateLimit = require('express-rate-limit');
+const { rateLimit } = require('express-rate-limit');
 
 // Store for rate limit data (in production, use Redis)
 const userRateLimits = new Map();
