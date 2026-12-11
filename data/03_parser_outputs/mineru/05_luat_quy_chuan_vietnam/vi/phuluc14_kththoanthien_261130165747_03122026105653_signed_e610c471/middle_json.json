@@ -1,0 +1,1192 @@
+{
+  "metadata": {
+    "file_suffix": "pdf",
+    "producer": {
+      "name": "mineru",
+      "version": "4.4.3"
+    },
+    "document": {
+      "authors": [
+        "python-docx"
+      ],
+      "languages": [
+        "en-US"
+      ],
+      "created_at": "2026-11-30T16:57:33+07:00",
+      "modified_at": "2026-12-03T10:56:52+07:00",
+      "creator_application": "Microsoft® Word 2016",
+      "producer_application": "Microsoft® Word 2016; modified using iText® Core 7.2.3 (AGPL version) ©2000-2022 iText Group NV; modified using openPdf® Core 7.2.3 (AGPL version) ©2000-2020 openPdf",
+      "page_count": 7,
+      "page_count_kind": "physical"
+    }
+  },
+  "extensions": {
+    "mineru": {
+      "tier": "standard",
+      "parse_mode": "txt"
+    },
+    "docvortex_layout": {
+      "version": 1,
+      "pages": [
+        {
+          "page_idx": 0,
+          "width_pt": 595,
+          "height_pt": 842
+        },
+        {
+          "page_idx": 1,
+          "width_pt": 595,
+          "height_pt": 842
+        },
+        {
+          "page_idx": 2,
+          "width_pt": 595,
+          "height_pt": 842
+        },
+        {
+          "page_idx": 3,
+          "width_pt": 595,
+          "height_pt": 842
+        },
+        {
+          "page_idx": 4,
+          "width_pt": 595,
+          "height_pt": 842
+        },
+        {
+          "page_idx": 5,
+          "width_pt": 595,
+          "height_pt": 842
+        },
+        {
+          "page_idx": 6,
+          "width_pt": 595,
+          "height_pt": 842
+        }
+      ]
+    }
+  },
+  "pages": [
+    {
+      "page_idx": 0,
+      "blocks": [
+        {
+          "type": "doc_title",
+          "index": 0,
+          "bbox": [
+            0.158,
+            0.068,
+            0.886,
+            0.124
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Phụ lục XIV SƠ ĐỒ TỔNG QUÁT TỪ ĐIỂN DỮ LIỆU LĨNH VỰC KINH TẾ HỢP TÁC VÀ PHÁT TRIỂN NÔNG THÔN"
+            }
+          ],
+          "level": 1
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.156,
+            0.124,
+            0.89,
+            0.165
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "(Ban hành kèm theo Thông tư số /2026/TT-BNNMT ngày tháng năm 2026 của Bộ trưởng Bộ Nông nghiệp và Môi trường)"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.135,
+            0.176,
+            0.91,
+            0.293
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Sơ đồ tổng quát và cấu trúc Từ điển dữ liệu lĩnh vực kinh tế hợp tác và phát triển nông thôn theo quy định tại Điều 15 Thông tư này mô tả cấu trúc logic 07 lớp dữ liệu, 10 nhóm dữ liệu, quy tắc mã từ vựng và mối quan hệ giữa Từ điển dữ liệu với Danh mục dữ liệu tại Phụ lục III, Bảng Từ điển dữ liệu tại Phụ lục XV và Cấu trúc siêu dữ liệu tại Phụ lục XVI ban hành kèm theo Thông tư này."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 3,
+          "bbox": [
+            0.198,
+            0.298,
+            0.534,
+            0.319
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "1. Cấu trúc logic Từ điển dữ liệu"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.135,
+            0.324,
+            0.909,
+            0.423
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "a) Từ điển dữ liệu được tổ chức theo 07 lớp dữ liệu (SDL, DLG, DM, DLC, GD, TH, MO), 10 nhóm dữ liệu nghiệp vụ (G01 đến G10) tương ứng các điểm a đến k khoản 1 Điều 5 Thông tư này và 02 cấp mã hóa: cấp thực thể (bảng dữ liệu) và cấp phần tử (trường dữ liệu). Lớp SDL và lớp DLG được tổ chức dùng chung cho toàn bộ các nhóm dữ liệu."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.136,
+            0.427,
+            0.909,
+            0.468
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "b) Từ điển dữ liệu gồm 82 thực thể và 1.207 phần tử dữ liệu, phân bố theo lớp và nhóm dữ liệu tại Bảng 1."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.135,
+            0.472,
+            0.909,
+            0.532
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "c) Mỗi mục từ vựng (thực thể, phần tử) có đồng thời định nghĩa nghiệp vụ và định nghĩa kỹ thuật, kèm theo thông tin quản trị theo quy định tại khoản 1 Điều 15 Thông tư này."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "index": 8,
+          "bbox": [
+            0.14,
+            0.56,
+            0.906,
+            0.93
+          ],
+          "content": [
+            {
+              "type": "table_caption",
+              "index": 7,
+              "bbox": [
+                0.274,
+                0.537,
+                0.772,
+                0.558
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Bảng 1. Số thực thể dữ liệu theo lớp và nhóm dữ liệu"
+                }
+              ]
+            },
+            {
+              "type": "table_body",
+              "index": 8,
+              "bbox": [
+                0.14,
+                0.56,
+                0.906,
+                0.93
+              ],
+              "image_path": "images/page_0_table_8.jpg",
+              "content": "<table><tbody><tr><td>Nhóm dữ liệu</td><td>SDL</td><td>DLG</td><td>DM</td><td>DLC</td><td>GD</td><td>TH</td><td>MO</td><td>Tổng thực thể</td><td>Tổng phần tử</td></tr><tr><td>G01. Hợp tác xã nông nghiệp</td><td>-</td><td>-</td><td>1</td><td>4</td><td>1</td><td>1</td><td>2</td><td>9</td><td>172</td></tr><tr><td>G02. Trang trại nông nghiệp</td><td>-</td><td>-</td><td>-</td><td>1</td><td>-</td><td>-</td><td>-</td><td>1</td><td>31</td></tr><tr><td>G03. Liên kết sản xuất và tiêu thụ sản phẩm nông nghiệp</td><td>-</td><td>-</td><td>1</td><td>1</td><td>2</td><td>-</td><td>1</td><td>5</td><td>81</td></tr><tr><td>G04. Bố trí dân cư nông thôn</td><td>-</td><td>-</td><td>6</td><td>2</td><td>3</td><td>1</td><td>-</td><td>12</td><td>210</td></tr><tr><td>G05. Phát triển ngành muối</td><td>-</td><td>-</td><td>-</td><td>1</td><td>1</td><td>-</td><td>-</td><td>2</td><td>46</td></tr><tr><td>G06. Cơ điện nông nghiệp, nông thôn</td><td>-</td><td>-</td><td>2</td><td>5</td><td>3</td><td>2</td><td>-</td><td>12</td><td>195</td></tr><tr><td>G07. Bảo tồn và phát triển ngành nghề nông thôn</td><td>-</td><td>-</td><td>3</td><td>3</td><td>-</td><td>4</td><td>-</td><td>10</td><td>163</td></tr><tr><td>G08. Đào tạo nghề nông nghiệp cho lao động nông thôn</td><td>-</td><td>-</td><td>2</td><td>5</td><td>1</td><td>1</td><td>-</td><td>9</td><td>151</td></tr><tr><td>G09. Bảo hiểm nông nghiệp</td><td>-</td><td>-</td><td>-</td><td>-</td><td>1</td><td>-</td><td>1</td><td>2</td><td>32</td></tr></tbody></table>"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 1,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.515,
+            0.044,
+            0.532,
+            0.059
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "index": 1,
+          "bbox": [
+            0.14,
+            0.065,
+            0.906,
+            0.255
+          ],
+          "content": [
+            {
+              "type": "table_body",
+              "index": 1,
+              "bbox": [
+                0.14,
+                0.065,
+                0.906,
+                0.255
+              ],
+              "image_path": "images/page_1_table_1.jpg",
+              "content": "<table><tbody><tr><td>Nhóm dữ liệu</td><td>SDL</td><td>DLG</td><td>DM</td><td>DLC</td><td>GD</td><td>TH</td><td>MO</td><td>Tổng thực thể</td><td>Tổng phần tử</td></tr><tr><td>G10. Hộ nông nghiệp, lâm nghiệp, ngư nghiệp, diêm nghiệp có mức sống trung bình</td><td>-</td><td>-</td><td>2</td><td>1</td><td>3</td><td>1</td><td>1</td><td>8</td><td></td></tr><tr><td>Dùng chung toàn miền (SDL, DLG)</td><td>9</td><td>3</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>12</td><td>126</td></tr><tr><td>Tổng số thực thể</td><td>9</td><td>3</td><td>17</td><td>23</td><td>15</td><td>10</td><td>5</td><td>82</td><td>1.207</td></tr><tr><td>Tổng số phần tử</td><td>103</td><td>23</td><td>165</td><td>526</td><td>214</td><td>124</td><td>52</td><td></td><td>1.207</td></tr></tbody></table>"
+            }
+          ],
+          "continues_prev": true
+        },
+        {
+          "type": "paragraph_title",
+          "index": 2,
+          "bbox": [
+            0.197,
+            0.262,
+            0.434,
+            0.283
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2. Quy tắc mã từ vựng"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.135,
+            0.287,
+            0.911,
+            0.406
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "a) Cấu trúc mã: cấp thực thể NNMT-KTHT-[Mã Lớp]-TV-XXX; cấp phần tử NNMT-KTHT-[Mã Lớp]-TV-XXX-YYYY. Trong đó: NNMT là mã ngành nông nghiệp và môi trường; KTHT là mã miền lĩnh vực kinh tế hợp tác và phát triển nông thôn; [Mã Lớp] là một trong các mã SDL, DLG, DM, DLC, GD, TH, MO; TV là ký hiệu từ vựng; XXX là số thứ tự thực thể trong lớp, gồm 03 chữ số; YYYY là số thứ tự phần tử trong thực thể, gồm 04 chữ số."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.135,
+            0.409,
+            0.91,
+            0.49
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "b) Số thứ tự thực thể được cấp tuần tự trong từng lớp; số thứ tự phần tử được cấp tuần tự trong từng thực thể. Phần tử kế thừa mã lớp và mã thực thể cha; mã từ vựng định danh khái niệm (bảng, trường), không dùng làm mã định danh đối tượng hoặc khóa chính của bản ghi."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.135,
+            0.493,
+            0.909,
+            0.555
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "c) Mã đã cấp không được cấp lại cho thực thể, phần tử khác. Mã đã cấp nhưng không sử dụng được giữ nguyên, ghi chú lý do và trạng thái \"Ngừng sử dụng\" trong Từ điển dữ liệu (Bảng 2)."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.135,
+            0.559,
+            0.911,
+            0.676
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "d) Khi định nghĩa nghiệp vụ hoặc định nghĩa kỹ thuật của mục từ vựng thay đổi mà không làm thay đổi bản chất khái niệm thì giữ nguyên mã, tăng phiên bản và ghi nhận nội dung thay đổi, căn cứ phê duyệt, ngày hiệu lực tại bảng KTHT_SDL_PhienBan. Khi thực thể được tách, gộp làm thay đổi bản chất khái niệm thì cấp mã mới, mã cũ chuyển trạng thái \"Được thay thế\" và ghi mã từ vựng thay thế; không xóa mã đã cấp."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.135,
+            0.679,
+            0.911,
+            0.855
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "đ) Quy tắc mã thay thế áp dụng đối với bản ghi dữ liệu chủ: tất cả các bảng lớp DLC có trường mã dữ liệu chủ thay thế (maDuLieuChuThayThe). Khi đối tượng quản lý (hợp tác xã, liên hiệp hợp tác xã, trang trại, chuỗi liên kết và các đối tượng khác) sáp nhập, hợp nhất, chia tách hoặc thay đổi mã nghiệp vụ: lưu mã cũ, mã mới và quan hệ thay thế tại trường maDuLieuChuThayThe; bản ghi cũ giữ nguyên mã định danh bản ghi, chuyển trạng thái lưu trữ theo Phụ lục XV, ghi ngày hết hiệu lực; phiên bản tương ứng tại KTHT_SDL_PhienBan ghi trạng thái \"Được thay thế\"; không xóa mã đã cấp, bảo đảm toàn vẹn tham chiếu và khả năng truy xuất lịch sử theo điểm b khoản 1 Điều 7 Thông tư này."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.135,
+            0.86,
+            0.911,
+            0.92
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "e) Phần tử dữ liệu đã có trong danh mục dùng chung, Từ điển dữ liệu dùng chung cấp quốc gia, cấp Bộ (đơn vị hành chính, định danh cá nhân, mã số hợp tác xã, mã số doanh nghiệp) được tham chiếu theo mã dùng chung, không"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 2,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.516,
+            0.044,
+            0.531,
+            0.059
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "3"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.136,
+            0.067,
+            0.908,
+            0.108
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "định nghĩa lại. Trường dữ liệu mở rộng của địa được cấp mã từ vựng theo quy tắc tại Mục này khi được chuẩn hóa, tích hợp vào Từ điển dữ liệu."
+            }
+          ],
+          "continues_prev": true
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.136,
+            0.112,
+            0.909,
+            0.192
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "g) Trạng thái mục từ vựng và phiên bản thống nhất với trường trạng thái của bảng KTHT_SDL_PhienBan, gồm: \"Hiệu lực\" (đang áp dụng), \"Ngừng sử dụng\" (mã giữ nguyên, không cấp lại, không có mã thay thế) và \"Được thay thế\" (ghi mã từ vựng thay thế theo điểm d Mục này)."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "index": 4,
+          "bbox": [
+            0.14,
+            0.219,
+            0.905,
+            0.509
+          ],
+          "content": [
+            {
+              "type": "table_caption",
+              "index": 3,
+              "bbox": [
+                0.238,
+                0.196,
+                0.807,
+                0.216
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Bảng 2. Dải mã từ vựng cấp thực thể đã cấp theo lớp dữ liệu"
+                }
+              ]
+            },
+            {
+              "type": "table_body",
+              "index": 4,
+              "bbox": [
+                0.14,
+                0.219,
+                0.905,
+                0.509
+              ],
+              "image_path": "images/page_2_table_4.jpg",
+              "content": "<table><tbody><tr><td>ST T</td><td>Mã lớp</td><td>Tên lớp</td><td>Số thực thể</td><td>Dải mã đã cấp</td><td>Mã đã cấp, ngừng sử dụng</td></tr><tr><td>1</td><td>SDL</td><td>Siêu dữ liệu</td><td>9</td><td>TV-001 đến TV-009</td><td>-</td></tr><tr><td>2</td><td>DLG</td><td>Dữ liệu gốc</td><td>3</td><td>TV-001 đến TV-003</td><td>-</td></tr><tr><td>3</td><td>DM</td><td>Dữ liệu danh mục dùng chung</td><td>17</td><td>TV-001 đến TV-020</td><td>NNMT-KTHT-DM-TV-005</td></tr><tr><td>4</td><td>DLC</td><td>Dữ liệu chủ</td><td>23</td><td>TV-001 đến TV-027</td><td>-</td></tr><tr><td>5</td><td>GD</td><td>Dữ liệu giao dịch</td><td>15</td><td>TV-001 đến TV-018</td><td>NNMT-KTHT-GD-TV-011</td></tr><tr><td>6</td><td>TH</td><td>Dữ liệu tổng hợp và phân tích</td><td>10</td><td>TV-001 đến TV-011</td><td>-</td></tr><tr><td>7</td><td>MO</td><td>Dữ liệu mở</td><td>5</td><td>TV-001 đến TV-007</td><td>NNMT-KTHT-MO-TV-004</td></tr></tbody></table>"
+            },
+            {
+              "type": "table_footnote",
+              "index": 5,
+              "bbox": [
+                0.197,
+                0.528,
+                0.674,
+                0.549
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Lý do ngừng sử dụng đối với từng mã tại Bảng 2:"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.137,
+            0.555,
+            0.907,
+            0.596
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- NNMT-KTHT-DM-TV-005: Mã đã cấp, không sử dụng; giữ nguyên, không cấp lại."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.137,
+            0.599,
+            0.907,
+            0.641
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- NNMT-KTHT-MO-TV-004: Mã đã cấp, không sử dụng; giữ nguyên, không cấp lại."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.136,
+            0.644,
+            0.909,
+            0.706
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- NNMT-KTHT-GD-TV-011: Biên bản kiểm tra địa bàn vùng dự án bố trí dân cư: không quản lý thành bảng dữ liệu riêng (thông tin kiểm tra được lưu dưới dạng hồ sơ phi cấu trúc gắn với dự án); mã giữ nguyên, không cấp lại."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 3,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.516,
+            0.044,
+            0.531,
+            0.058
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "4"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 1,
+          "bbox": [
+            0.198,
+            0.065,
+            0.548,
+            0.089
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "3. Sơ đồ tổng quát Từ điển dữ liệu"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "image",
+          "index": 2,
+          "bbox": [
+            0.151,
+            0.099,
+            0.897,
+            0.749
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 2,
+              "bbox": [
+                0.151,
+                0.099,
+                0.897,
+                0.749
+              ],
+              "image_path": "images/page_3_image_2.jpg",
+              "content": ""
+            },
+            {
+              "type": "image_caption",
+              "index": 3,
+              "bbox": [
+                0.158,
+                0.76,
+                0.887,
+                0.798
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Hình 1. Sơ đồ tổng quát Từ điển dữ liệu lĩnh vực kinh tế hợp tác và phát triển nông thôn"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "index": 5,
+          "bbox": [
+            0.14,
+            0.826,
+            0.906,
+            0.931
+          ],
+          "content": [
+            {
+              "type": "table_caption",
+              "index": 4,
+              "bbox": [
+                0.332,
+                0.803,
+                0.715,
+                0.823
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Bảng 3. Thành phần của Từ điển dữ liệu"
+                }
+              ]
+            },
+            {
+              "type": "table_body",
+              "index": 5,
+              "bbox": [
+                0.14,
+                0.826,
+                0.906,
+                0.931
+              ],
+              "image_path": "images/page_3_table_5.jpg",
+              "content": "<table><tbody><tr><td>Thành phần</td><td>Mô tả</td><td>Liên kết</td></tr><tr><td>Mã từ vựng</td><td>Mã định danh thực thể (TV-XXX) hoặc phần tử (TV-XXX-YYYY); mã thực thể cha đối với phần tử.</td><td>Phụ lục XV</td></tr><tr><td>Định nghĩa nghiệp vụ</td><td>Tên thực thể hoặc bảng dữ liệu, tên trường nghiệp vụ, định nghĩa, ngữ cảnh sử dụng, lớp sử dụng.</td><td>Phụ lục XV</td></tr></tbody></table>"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 4,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.516,
+            0.044,
+            0.531,
+            0.059
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "5"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "index": 1,
+          "bbox": [
+            0.14,
+            0.065,
+            0.906,
+            0.284
+          ],
+          "content": [
+            {
+              "type": "table_body",
+              "index": 1,
+              "bbox": [
+                0.14,
+                0.065,
+                0.906,
+                0.284
+              ],
+              "image_path": "images/page_4_table_1.jpg",
+              "content": "<table><tbody><tr><td>Thành phần</td><td>Mô tả</td><td>Liên kết</td></tr><tr><td>Định nghĩa kỹ thuật</td><td>Tên trường vật lý, loại dữ liệu, kiểu dữ liệu kỹ thuật, độ dài tối đa, tính chất khóa, mối quan hệ, bảng danh mục tham chiếu đối với khóa ngoại, mô tả và quy tắc hợp lệ.</td><td>Phụ lục VI, XV</td></tr><tr><td>Thông tin quản trị</td><td>Tài liệu viện dẫn, cơ quan chủ quản dữ liệu, nguồn dữ liệu có thẩm quyền, có chứa dữ liệu cá nhân hay không, tần suất cập nhật, mức độ chia sẻ, mức độ bảo mật, phiên bản, trạng thái, ngày hiệu lực; ghi ở cấp thực thể, áp dụng cho phần tử thuộc thực thể.</td><td>Phụ lục III, XI; mục I.3 Phụ lục XV; Phụ lục XVI</td></tr><tr><td>Siêu dữ liệu</td><td>Hồ sơ mô tả bảng, trường, bản ghi; chất lượng, nhật ký, bảo mật, dòng chảy, mối quan hệ, phiên bản; liên kết qua trường mã siêu dữ liệu, mã từ điển.</td><td>Phụ lục XVI</td></tr></tbody></table>"
+            }
+          ],
+          "continues_prev": true
+        },
+        {
+          "type": "table",
+          "index": 3,
+          "bbox": [
+            0.139,
+            0.327,
+            0.906,
+            0.932
+          ],
+          "content": [
+            {
+              "type": "table_caption",
+              "index": 2,
+              "bbox": [
+                0.2,
+                0.303,
+                0.848,
+                0.323
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Bảng 4. Thông tin tối thiểu của Từ điển dữ liệu theo khoản 1 Điều 15"
+                }
+              ]
+            },
+            {
+              "type": "table_body",
+              "index": 3,
+              "bbox": [
+                0.139,
+                0.327,
+                0.906,
+                0.932
+              ],
+              "image_path": "images/page_4_table_3.jpg",
+              "content": "<table><tbody><tr><td>ST T</td><td>Thông tin</td><td>Nhóm thông tin</td><td>Cấp áp dụng</td><td>Nơi thể hiện</td></tr><tr><td>1</td><td>Mã từ vựng</td><td>Định danh</td><td>Thực thể, phần tử</td><td>Phụ lục XV</td></tr><tr><td>2</td><td>Mã thực thể cha</td><td>Định danh</td><td>Phần tử</td><td>Phụ lục XV</td></tr><tr><td>3</td><td>Tên thực thể hoặc bảng dữ liệu</td><td>Nghiệp vụ, kỹ thuật</td><td>Thực thể</td><td>Phụ lục XV</td></tr><tr><td>4</td><td>Tên trường nghiệp vụ</td><td>Nghiệp vụ</td><td>Phần tử</td><td>Phụ lục XV</td></tr><tr><td>5</td><td>Tên trường vật lý</td><td>Kỹ thuật</td><td>Phần tử</td><td>Phụ lục XV</td></tr><tr><td>6</td><td>Loại dữ liệu; kiểu dữ liệu kỹ thuật; độ dài tối đa</td><td>Kỹ thuật</td><td>Phần tử</td><td>Phụ lục XV</td></tr><tr><td>7</td><td>Tính chất khóa; mối quan hệ</td><td>Kỹ thuật</td><td>Thực thể, phần tử</td><td>Phụ lục VI, XV; KTHT_SDL_MoiQuan He</td></tr><tr><td>8</td><td>Bảng danh mục tham chiếu đối với khóa ngoại</td><td>Kỹ thuật</td><td>Phần tử</td><td>Phụ lục XV</td></tr><tr><td>9</td><td>Mô tả và quy tắc hợp lệ</td><td>Nghiệp vụ, kỹ thuật</td><td>Phần tử</td><td>Phụ lục XV</td></tr><tr><td>10</td><td>Tài liệu viện dẫn</td><td>Quản trị</td><td>Thực thể (áp dụng cho phần tử thuộc thực thể)</td><td>Mục I.3 Phụ lục XV</td></tr><tr><td>11</td><td>Cơ quan chủ quản dữ liệu</td><td>Quản trị</td><td>Thực thể (áp dụng cho phần tử thuộc thực thể)</td><td>Mục I.3 Phụ lục XV; KTHT_SDL_Chung</td></tr><tr><td>12</td><td>Nguồn dữ liệu có thẩm quyền</td><td>Quản trị</td><td>Thực thể (áp dụng cho phần tử thuộc thực thể)</td><td>Phụ lục III; mục I.3 Phụ lục XV; KTHT_SDL_Chung</td></tr><tr><td>13</td><td>Có chứa dữ liệu cá nhân hay không</td><td>Quản trị</td><td>Thực thể (áp dụng cho phần tử thuộc thực thể)</td><td>Mục I.3 Phụ lục XV; KTHT_SDL_Chung</td></tr><tr><td>14</td><td>Tần suất cập nhật</td><td>Quản trị</td><td>Thực thể (áp</td><td>Phụ lục III; mục I.3 Phụ</td></tr></tbody></table>"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 5,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.516,
+            0.045,
+            0.532,
+            0.059
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "6"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "index": 1,
+          "bbox": [
+            0.14,
+            0.065,
+            0.905,
+            0.352
+          ],
+          "content": [
+            {
+              "type": "table_body",
+              "index": 1,
+              "bbox": [
+                0.14,
+                0.065,
+                0.905,
+                0.352
+              ],
+              "image_path": "images/page_5_table_1.jpg",
+              "content": "<table><tbody><tr><td>ST T</td><td>Thông tin</td><td>Nhóm thông tin</td><td>Cấp áp dụng</td><td>Nơi thể hiện</td></tr><tr><td></td><td></td><td></td><td>dụng cho phần tử thuộc thực thể)</td><td>lục XV; KTHT_SDL_Chung</td></tr><tr><td>15</td><td>Mức độ chia sẻ</td><td>Quản trị</td><td>Thực thể (áp dụng cho phần tử thuộc thực thể)</td><td>Mục I.3 Phụ lục XV; KTHT_SDL_Chung</td></tr><tr><td>16</td><td>Mức độ bảo mật</td><td>Quản trị</td><td>Thực thể (áp dụng cho phần tử thuộc thực thể)</td><td>Mục I.3 Phụ lục XV; KTHT_SDL_BaoMat</td></tr><tr><td>17</td><td>Phiên bản, trạng thái, ngày hiệu lực</td><td>Quản trị</td><td>Thực thể (áp dụng cho phần tử thuộc thực thể)</td><td>Mục I.3 Phụ lục XV; KTHT_SDL_Chung, KTHT_SDL_PhienBan</td></tr></tbody></table>"
+            }
+          ],
+          "continues_prev": true
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.136,
+            0.371,
+            0.909,
+            0.427
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Thông tin quản trị được ghi ở cấp thực thể tại mục I.3 Phụ lục XV và áp dụng cho các phần tử thuộc thực thể; trường hợp phần tử có thông tin khác thì được ghi nhận tại siêu dữ liệu chung (KTHT_SDL_Chung) của phần tử."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 3,
+          "bbox": [
+            0.197,
+            0.432,
+            0.701,
+            0.453
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "4. Phạm vi lớp SDL và MO trong Từ điển dữ liệu"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.135,
+            0.458,
+            0.909,
+            0.536
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "a) Lớp SDL và lớp MO thuộc mô hình 07 lớp tại Điều 17 Thông tư này. Lớp SDL gồm 9 thực thể dưới đây, được đặc tả tại Phụ lục XVI và các mã từ vựng lớp SDL tại Phụ lục XV; siêu dữ liệu được hệ thống tự động ghi nhận khi dữ liệu biến động:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.196,
+            0.541,
+            0.906,
+            0.562
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- KTHT_SDL_Chung (NNMT-KTHT-SDL-TV-001): Siêu dữ liệu chung;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.137,
+            0.567,
+            0.908,
+            0.608
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- KTHT_SDL_ChatLuongDuLieu (NNMT-KTHT-SDL-TV-002): Siêu dữ liệu chất lượng dữ liệu;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.136,
+            0.613,
+            0.909,
+            0.654
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- KTHT_SDL_NhatKyHoatDong (NNMT-KTHT-SDL-TV-003): Siêu dữ liệu nhật ký hoạt động;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.136,
+            0.658,
+            0.909,
+            0.699
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- KTHT_SDL_BaoMat (NNMT-KTHT-SDL-TV-004): Siêu dữ liệu bảo mật, phân quyền;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.136,
+            0.704,
+            0.909,
+            0.744
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- KTHT_SDL_DuLieuMo (NNMT-KTHT-SDL-TV-005): Siêu dữ liệu dữ liệu mở;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.136,
+            0.749,
+            0.909,
+            0.789
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- KTHT_SDL_ChiTietDuLieu (NNMT-KTHT-SDL-TV-006): Siêu dữ liệu chi tiết loại hình dữ liệu;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.136,
+            0.795,
+            0.909,
+            0.835
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- KTHT_SDL_DongChayDuLieu (NNMT-KTHT-SDL-TV-007): Siêu dữ liệu dòng chảy dữ liệu;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.136,
+            0.84,
+            0.909,
+            0.88
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- KTHT_SDL_MoiQuanHe (NNMT-KTHT-SDL-TV-008): Siêu dữ liệu mối quan hệ thực thể;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 13,
+          "bbox": [
+            0.137,
+            0.885,
+            0.909,
+            0.926
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- KTHT_SDL_PhienBan (NNMT-KTHT-SDL-TV-009): Siêu dữ liệu phiên bản."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 6,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.516,
+            0.044,
+            0.531,
+            0.059
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "7"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.136,
+            0.066,
+            0.909,
+            0.146
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "b) Lớp MO gồm 5 thực thể dưới đây; các mã từ vựng lớp MO mô tả hồ sơ công bố, nội dung tập dữ liệu mở theo Bảng 4 Phụ lục III được cung cấp từ dữ liệu nguồn hoặc sản phẩm dẫn xuất, có cấu trúc, truy vết nguồn và đã xử lý dữ liệu cá nhân theo điểm đ khoản 2 Điều 20 Thông tư này:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.136,
+            0.15,
+            0.909,
+            0.192
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- KTHT_MO_ThongKeQuyMoHTX (NNMT-KTHT-MO-TV-001): Dữ liệu mở thống kê số lượng, quy mô hợp tác xã;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.136,
+            0.196,
+            0.909,
+            0.236
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- KTHT_MO_DanhMucHTXKieuMoi (NNMT-KTHT-MO-TV-002): Dữ liệu mở danh sách hợp tác xã kiểu mới, điển hình;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.136,
+            0.242,
+            0.907,
+            0.282
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "KTHT_MO_BanDoPhanBoHTXChuoi (NNMT-KTHT-MO-TV-003): Dữ liệu mở bản đồ phân bố hợp tác xã và vùng chuỗi liên kết;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.137,
+            0.287,
+            0.909,
+            0.328
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- KTHT_MO_ThongKeBaoHiemNN (NNMT-KTHT-MO-TV-005): Dữ liệu mở kết quả hỗ trợ bảo hiểm nông nghiệp."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.136,
+            0.332,
+            0.909,
+            0.373
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- NNMT-KTHT-MO-TV-007: Dữ liệu mở thống kê hộ có mức sống trung bình (tên bảng vật lý cần bổ sung tại mục I.2 Phụ lục XV)."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 7,
+          "bbox": [
+            0.197,
+            0.378,
+            0.611,
+            0.399
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "5. Quy tắc chọn lớp khi phân loại đa lớp"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.135,
+            0.404,
+            0.91,
+            0.56
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Trường hợp một trường dữ liệu có thể thuộc nhiều lớp dữ liệu, lớp ghi trong mã từ vựng được xác định theo thứ tự ưu tiên: (1) DLC - thuộc tính đối tượng chủ ổn định; (2) GD - phát sinh từ giao dịch, hồ sơ, biến động; (3) TH - kết quả tổng hợp, phân tích; (4) DLG - chưa qua chuẩn hóa; (5) DM - mang tính tham chiếu mã danh mục. Thứ tự này áp dụng khi xác định vai trò nghiệp vụ đa lớp, không dùng để thay mã đã cấp theo nơi khai thác. Bản nguồn, bản chủ và bản công bố của cùng một đối tượng liên kết với nhau bằng siêu dữ liệu, không gộp thành một bản ghi."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 9,
+          "bbox": [
+            0.136,
+            0.563,
+            0.907,
+            0.605
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "6. Đăng ký tích hợp vào Hệ thống Từ điển dữ liệu dùng chung quốc gia"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.135,
+            0.608,
+            0.909,
+            0.765
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "a) Từ điển dữ liệu lĩnh vực kinh tế hợp tác và phát triển nông thôn được đăng ký tích hợp vào Hệ thống Từ điển dữ liệu dùng chung quốc gia theo quy định tại khoản 2 Điều 16 Thông tư này, thống nhất với Từ điển dữ liệu nông nghiệp và môi trường. Bảng KTHT_TD_PhanTuDuLieu là bảng Từ điển dữ liệu của lĩnh vực (không phải bảng dùng chung của Bộ), có cấu trúc theo khoản 1 Điều 15 Thông tư này và Phụ lục XV; trường mã từ điển (maTuDien) của các bảng dữ liệu tham chiếu bảng này; bảng này được đăng ký tích hợp vào Hệ thống Từ điển dữ liệu dùng chung."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.135,
+            0.769,
+            0.91,
+            0.849
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "b) Cục Kinh tế hợp tác và Phát triển nông thôn tổ chức đăng ký, cập nhật Từ điển dữ liệu khi có thay đổi về mã từ vựng, định nghĩa, phiên bản, trạng thái; Cục Chuyển đổi số phối hợp bảo đảm kết nối, tích hợp kỹ thuật theo điểm b khoản 1 Điều 21 Thông tư này."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "is_full_document": true,
+  "schema": "docvortex.middle",
+  "schema_version": "2.0"
+}

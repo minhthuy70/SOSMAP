@@ -1,0 +1,568 @@
+{
+  "pages": [
+    {
+      "page_idx": 0,
+      "blocks": [
+        {
+          "type": "text",
+          "bbox": [
+            0.149,
+            0.066,
+            0.897,
+            0.163
+          ],
+          "content": "**Phụ lục I HƯỚNG DẪN PHƯƠNG PHÁP ĐO, TÍNH KHỐI LƯỢNG LÂM SẢN** (Kèm theo Thông tư số: /2026/TT-BNNMT ngày tháng năm 2026 của Bộ trưởng Bộ Nông nghiệp và Môi trường)"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.199,
+            0.189,
+            0.737,
+            0.213
+          ],
+          "content": "1. Đối với gỗ tròn, gỗ đẽo thành hình dạng khối trụ tròn:"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.136,
+            0.218,
+            0.908,
+            0.309
+          ],
+          "content": "a) Chiều dài: Đo khoảng cách ngắn nhất giữa mặt cắt ngang ở hai đầu của lóng gỗ. Nếu mặt cắt ngang của đầu gỗ bị nghiêng, bị lõm thì đo ở vị trí có chiều dài ngắn nhất giữa hai đầu lóng gỗ. Đơn vị tính là mét (m), lấy số nguyên và hai số hàng thập phân sau số hàng đơn vị;"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.136,
+            0.314,
+            0.909,
+            0.426
+          ],
+          "content": "b) Đường kính: Đo ở hai đầu lóng gỗ (trừ phần vỏ cây); mỗi đầu lóng gỗ đo ở hai vị trí có đường kính lớn nhất và nhỏ nhất sau đó tính trị số trung bình cộng để xác định đường kính của mỗi đầu lóng gỗ; đường kính trung bình của lóng gỗ được tính bằng trị số trung bình cộng đường kính của hai đầu lóng gỗ; đơn vị đo là cm; lấy số nguyên và một số hàng thập phân sau số hàng đơn vị;"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.197,
+            0.431,
+            0.635,
+            0.454
+          ],
+          "content": "c) Khối lượng được xác định theo thể tích gỗ:"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.198,
+            0.46,
+            0.38,
+            0.482
+          ],
+          "content": "$\\mathrm{V} = \\pi / 4 \\times (\\mathrm{D}_{\\mathrm{tb}})^2 \\times 1$"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.199,
+            0.491,
+            0.3,
+            0.513
+          ],
+          "content": "Trong đó:"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.137,
+            0.518,
+            0.908,
+            0.564
+          ],
+          "content": "V: Thể tích mét khối (m<sup>3</sup>), lấy số nguyên và ba số hàng thập phân sau số hàng đơn vị"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.197,
+            0.569,
+            0.433,
+            0.593
+          ],
+          "content": "π: Hằng số pi (π = 3,14)"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.198,
+            0.6,
+            0.619,
+            0.622
+          ],
+          "content": "D<sub>tb</sub>: Đường kính trung bình của lóng gỗ (m)"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.198,
+            0.628,
+            0.611,
+            0.651
+          ],
+          "content": "l: Chiều dài ngắn nhất giữa hai mặt cắt (m)"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.137,
+            0.657,
+            0.906,
+            0.703
+          ],
+          "content": "d) Sai số tính thể tích gỗ trong mỗi lần đo đối với từng khúc, lóng gỗ tròn, gỗ khối trụ tròn là mười phần trăm (±10%)."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.137,
+            0.708,
+            0.907,
+            0.754
+          ],
+          "content": "2. Đối với gỗ xẻ, gỗ đẽo thành hình dạng thanh, tấm, hộp (mặt cắt ngang, mặt cắt dọc có hình vuông hoặc hình chữ nhật):"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.137,
+            0.759,
+            0.908,
+            0.827
+          ],
+          "content": "a) Chiều dài: Đo khoảng cách ngắn nhất giữa mặt cắt ngang ở hai đầu của từng thanh, tấm, hộp gỗ. Đơn vị tính là m, lấy số nguyên và hai số hàng thập phân sau số hàng đơn vị;"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.136,
+            0.832,
+            0.909,
+            0.923
+          ],
+          "content": "b) Chiều rộng và chiều dày: Đo khoảng cách giữa hai mặt cắt dọc đối diện của từng thanh, tấm, hộp gỗ. Trường hợp các mặt gỗ bị chéo, lượn sóng thì đo tại vị trí có kích thước lớn nhất, nhỏ nhất và tính trị số trung bình cộng; đơn vị đo là cm, lấy số nguyên và một số hàng thập phân sau số hàng đơn vị;"
+        }
+      ]
+    },
+    {
+      "page_idx": 1,
+      "blocks": [
+        {
+          "type": "page_number",
+          "bbox": [
+            0.515,
+            0.032,
+            0.532,
+            0.048
+          ],
+          "content": "2"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.197,
+            0.065,
+            0.635,
+            0.089
+          ],
+          "content": "c) Khối lượng được xác định theo thể tích gỗ:"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.199,
+            0.095,
+            0.32,
+            0.115
+          ],
+          "content": "V= l x a x b"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.199,
+            0.123,
+            0.3,
+            0.145
+          ],
+          "content": "Trong đó:"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.197,
+            0.15,
+            0.892,
+            0.174
+          ],
+          "content": "V: Thể tích (m<sup>3</sup>), lấy số nguyên và ba số hàng thập phân sau số hàng đơn vị"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.197,
+            0.178,
+            0.611,
+            0.202
+          ],
+          "content": "l: Chiều dài ngắn nhất giữa hai mặt cắt (m)"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.198,
+            0.206,
+            0.484,
+            0.23
+          ],
+          "content": "a: Chiều rộng của hộp gỗ (m)"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.198,
+            0.234,
+            0.476,
+            0.258
+          ],
+          "content": "b: Chiều dày của hộp gỗ (m)"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.137,
+            0.262,
+            0.906,
+            0.307
+          ],
+          "content": "d) Sai số tính thể tích gỗ trong mỗi lần đo đối với từng thanh, tấm, hộp gỗ xẻ, đẽo là năm phần trăm (±5%)."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.198,
+            0.312,
+            0.751,
+            0.335
+          ],
+          "content": "3. Đối với gỗ xẻ, gỗ đẽo thành hình dạng khối trụ đa giác:"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.137,
+            0.34,
+            0.907,
+            0.406
+          ],
+          "content": "a) Chiều dài: Đo khoảng cách ngắn nhất giữa mặt cắt ngang ở hai đầu của gỗ khối trụ đa giác. Đơn vị tính là m, lấy số nguyên và hai số hàng thập phân sau số hàng đơn vị;"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.137,
+            0.41,
+            0.908,
+            0.477
+          ],
+          "content": "b) Tính tiết diện mặt cắt ngang: Là trị số trung bình cộng của mặt cắt có diện tích lớn nhất và nhỏ nhất của gỗ khối trụ đa giác. Đơn vị tính là mét vuông (m<sup>2</sup>), lấy số nguyên và hai số hàng thập phân sau số hàng đơn vị;"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.197,
+            0.481,
+            0.635,
+            0.504
+          ],
+          "content": "c) Khối lượng được xác định theo thể tích gỗ:"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.199,
+            0.51,
+            0.287,
+            0.53
+          ],
+          "content": "V= l x S"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.199,
+            0.539,
+            0.3,
+            0.56
+          ],
+          "content": "Trong đó:"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.198,
+            0.565,
+            0.892,
+            0.589
+          ],
+          "content": "V: Thể tích (m<sup>3</sup>), lấy số nguyên và ba số hàng thập phân sau số hàng đơn vị"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.197,
+            0.593,
+            0.674,
+            0.617
+          ],
+          "content": "l: Chiều dài ngắn nhất giữa hai mặt cắt ngang (m)"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.198,
+            0.621,
+            0.69,
+            0.645
+          ],
+          "content": "S: Tiết diện mặt cắt ngang của khối gỗ đa giác (m<sup>2</sup>)"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.137,
+            0.649,
+            0.906,
+            0.694
+          ],
+          "content": "d) Sai số tính thể tích gỗ trong mỗi lần đo đối với từng khối gỗ trụ đa giác là năm phần trăm (±5%)."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.197,
+            0.699,
+            0.769,
+            0.723
+          ],
+          "content": "4. Phương pháp đo, xác định khối lượng gỗ còn nguyên cây"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.137,
+            0.727,
+            0.908,
+            0.771
+          ],
+          "content": "Gỗ còn nguyên cây (là cây gỗ còn gốc, rễ, thân, cành, còn lá hoặc không còn lá) được đo tính như sau:"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.136,
+            0.777,
+            0.909,
+            0.864
+          ],
+          "content": "a) Chiều cao: Đo chiều dài toàn thân hoặc chiều cao khi cây chưa khai thác tính từ vị trí gốc cây sát mặt đất đến ngọn chính của cây gỗ; đơn vị tính là m; lấy số nguyên và hai số hàng thập phân sau số hàng đơn vị đối với cây sau khai thác; số nguyên và một số hàng thập phân sau số hàng đơn vị đối với cây chưa khai thác;"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.137,
+            0.868,
+            0.908,
+            0.933
+          ],
+          "content": "b) Đường kính: Đo chu vi hoặc đường kính ở vị trí 1,3 m tính từ vị trí gốc cây sát mặt đất; đơn vị đo là cm; lấy số nguyên và một số hàng thập phân sau số hàng đơn vị;"
+        }
+      ]
+    },
+    {
+      "page_idx": 2,
+      "blocks": [
+        {
+          "type": "page_number",
+          "bbox": [
+            0.515,
+            0.032,
+            0.531,
+            0.047
+          ],
+          "content": "3"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.198,
+            0.066,
+            0.789,
+            0.089
+          ],
+          "content": "c) Khôi lượng được xác định theo thể tích gô còn nguyên cây:"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.198,
+            0.095,
+            0.719,
+            0.116
+          ],
+          "content": "$V = (C^{2}_{1.3}/4\\pi) \\times H_{vn} \\times f \\text{ hoặc } V = (\\pi/4) \\times D^{2}_{1.3} \\times H_{vn} \\times f$"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.199,
+            0.124,
+            0.299,
+            0.145
+          ],
+          "content": "Trong đó:"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.137,
+            0.15,
+            0.907,
+            0.195
+          ],
+          "content": "V: Khối lượng gô còn nguyên cây được tính bằng thể tích (m³) lấy số nguyên và ba số hàng thập phân sau số hàng đơn vị"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.198,
+            0.201,
+            0.573,
+            0.222
+          ],
+          "content": "$C_{1.3}$ : Chu vi tại vị trí 1,3 m của cây (m)"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.198,
+            0.23,
+            0.618,
+            0.25
+          ],
+          "content": "$D_{1.3}$ : Đường kính tại vị trí 1,3m của cây (m)"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.198,
+            0.256,
+            0.42,
+            0.278
+          ],
+          "content": "π: Hằng số pi (π=3,14)"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.198,
+            0.284,
+            0.799,
+            0.307
+          ],
+          "content": "$\\mathrm{H_{vn}}$ Chiều dài hoặc chiều cao toàn cây đo từ gốc đến ngọn (m)"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.138,
+            0.312,
+            0.906,
+            0.357
+          ],
+          "content": "f: Hình sô thân cây (đối với cây rừng trồng giá trị của f bằng 0,5; đối với cây rừng tự nhiên giá trị của f bằng 0,45)."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.137,
+            0.361,
+            0.907,
+            0.405
+          ],
+          "content": "d) Sai số tính thể tích gô trong mỗi lần đo đối với từng cây là mười phần trăm (± 10%)."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.137,
+            0.411,
+            0.909,
+            0.498
+          ],
+          "content": "đ) Trường hợp cây sau khai thác còn thân, ngọn, cành lá nhưng đã bị cắt phần gốc; hoặc cây sau khai thác có nhiều thân, cành: đo chiều dài, đường kính đoạn thân cây, cành cây đủ kích thước là gô tròn theo quy định tại Thông tư này và xác định khối lượng thân cây, cành cây theo hướng dẫn tại khoản 1 Phụ lục này."
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "file_suffix": "pdf",
+    "producer": {
+      "name": "mineru",
+      "version": "4.4.3"
+    },
+    "document": {
+      "title": "Bộ NÔNG NGHIỆP",
+      "authors": [
+        "User"
+      ],
+      "languages": [
+        "en"
+      ],
+      "created_at": "2026-12-03T12:43:33+07:00",
+      "modified_at": "2026-12-04T09:23:22+07:00",
+      "creator_application": "Microsoft® Word 2019",
+      "producer_application": "Microsoft® Word 2019; modified using iText® Core 7.2.3 (AGPL version) ©2000-2022 iText Group NV; modified using openPdf® Core 7.2.3 (AGPL version) ©2000-2020 openPdf",
+      "page_count": 3,
+      "page_count_kind": "physical"
+    }
+  },
+  "extensions": {
+    "mineru": {
+      "tier": "standard",
+      "parse_mode": "txt"
+    },
+    "docvortex_layout": {
+      "version": 1,
+      "pages": [
+        {
+          "page_idx": 0,
+          "width_pt": 596,
+          "height_pt": 842
+        },
+        {
+          "page_idx": 1,
+          "width_pt": 596,
+          "height_pt": 842
+        },
+        {
+          "page_idx": 2,
+          "width_pt": 596,
+          "height_pt": 842
+        }
+      ]
+    }
+  },
+  "is_full_document": true
+}

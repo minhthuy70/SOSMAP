@@ -1,0 +1,942 @@
+{
+  "metadata": {
+    "file_suffix": "pdf",
+    "producer": {
+      "name": "mineru",
+      "version": "4.4.3"
+    },
+    "document": {
+      "authors": [
+        "python-docx"
+      ],
+      "languages": [
+        "en-US"
+      ],
+      "created_at": "2026-11-30T16:55:10+07:00",
+      "modified_at": "2026-12-03T10:56:08+07:00",
+      "creator_application": "Microsoft® Word 2016",
+      "producer_application": "Microsoft® Word 2016; modified using iText® Core 7.2.3 (AGPL version) ©2000-2022 iText Group NV; modified using openPdf® Core 7.2.3 (AGPL version) ©2000-2020 openPdf",
+      "page_count": 11,
+      "page_count_kind": "physical"
+    }
+  },
+  "extensions": {
+    "mineru": {
+      "tier": "standard",
+      "parse_mode": "txt"
+    },
+    "docvortex_layout": {
+      "version": 1,
+      "pages": [
+        {
+          "page_idx": 0,
+          "width_pt": 842,
+          "height_pt": 595
+        },
+        {
+          "page_idx": 1,
+          "width_pt": 842,
+          "height_pt": 595
+        },
+        {
+          "page_idx": 2,
+          "width_pt": 842,
+          "height_pt": 595
+        },
+        {
+          "page_idx": 3,
+          "width_pt": 842,
+          "height_pt": 595
+        },
+        {
+          "page_idx": 4,
+          "width_pt": 842,
+          "height_pt": 595
+        },
+        {
+          "page_idx": 5,
+          "width_pt": 842,
+          "height_pt": 595
+        },
+        {
+          "page_idx": 6,
+          "width_pt": 842,
+          "height_pt": 595
+        },
+        {
+          "page_idx": 7,
+          "width_pt": 842,
+          "height_pt": 595
+        },
+        {
+          "page_idx": 8,
+          "width_pt": 842,
+          "height_pt": 595
+        },
+        {
+          "page_idx": 9,
+          "width_pt": 842,
+          "height_pt": 595
+        },
+        {
+          "page_idx": 10,
+          "width_pt": 842,
+          "height_pt": 595
+        }
+      ]
+    }
+  },
+  "pages": [
+    {
+      "page_idx": 0,
+      "blocks": [
+        {
+          "type": "text",
+          "index": 0,
+          "bbox": [
+            0.105,
+            0.094,
+            0.927,
+            0.206
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Phụ lục VIII MÔ HÌNH ỨNG DỤNG LĨNH VỰC KINH TẾ HỢP TÁC VÀ PHÁT TRIỂN NÔNG THÔN",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " (Ban hành kèm theo Thông tư số /2026/TT-BNNMT ngày tháng năm 2026 của Bộ trưởng Bộ Nông nghiệp và Môi trường)"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.094,
+            0.221,
+            0.938,
+            0.444
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Mô hình ứng dụng lĩnh vực kinh tế hợp tác và phát triển nông thôn tại khoản 2 Điều 8 Thông tư này xác định các hệ thống thông tin, cơ sở dữ liệu, phân hệ, nền tảng số, thành phần tích hợp, thành phần phân tích và công cụ khai thác dữ liệu phục vụ quản lý nhà nước, chỉ đạo, điều hành, tác nghiệp chuyên ngành, cung cấp dịch vụ công và chia sẻ dữ liệu theo 10 nhóm dữ liệu (G01 đến G10). Các ứng dụng được tổ chức theo 06 lớp ứng dụng thống nhất với mô hình tham chiếu ứng dụng của Khung kiến trúc dữ liệu ngành nông nghiệp và môi trường ban hành kèm theo Quyết định số 1805/QĐ-BNNMT ngày 19 tháng 5 năm 2026 của Bộ trưởng Bộ Nông nghiệp và Môi trường; lấy dữ liệu làm trung tâm, tham chiếu mô hình nghiệp vụ tại Phụ lục VII, danh mục dữ liệu tại Phụ lục III, mô hình triển khai tại Phụ lục IX và Từ điển dữ liệu tại Phụ lục XV ban hành kèm theo Thông tư này; kết nối, chia sẻ qua LDOP, NDXP, NDOP."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 1,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.51,
+            0.062,
+            0.523,
+            0.083
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2"
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 1,
+          "bbox": [
+            0.115,
+            0.083,
+            0.917,
+            0.82
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 1,
+              "bbox": [
+                0.115,
+                0.083,
+                0.917,
+                0.82
+              ],
+              "image_path": "images/page_1_image_1.jpg",
+              "content": ""
+            },
+            {
+              "type": "image_caption",
+              "index": 2,
+              "bbox": [
+                0.201,
+                0.831,
+                0.83,
+                0.865
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Hình 1. Sơ đồ tổng quát tham chiếu ứng dụng lĩnh vực kinh tế hợp tác và phát triển nông thôn"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 2,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.51,
+            0.062,
+            0.523,
+            0.083
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "3"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 1,
+          "bbox": [
+            0.138,
+            0.091,
+            0.736,
+            0.124
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "II. ÁNH XẠ CÁC LỚP ỨNG DỤNG VỚI MÔ HÌNH THAM CHIẾU ỨNG DỤNG"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.096,
+            0.131,
+            0.934,
+            0.189
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Các ứng dụng của lĩnh vực được tổ chức theo đúng 06 lớp ứng dụng của Mô hình tham chiếu ứng dụng (ARM) tại Điều 13 Quyết định số 1805/QĐ-BNNMT ngày 19/5/2026 của Bộ trưởng Bộ Nông nghiệp và Môi trường."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "index": 4,
+          "bbox": [
+            0.098,
+            0.229,
+            0.934,
+            0.891
+          ],
+          "content": [
+            {
+              "type": "table_caption",
+              "index": 3,
+              "bbox": [
+                0.201,
+                0.193,
+                0.832,
+                0.224
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Bảng 1. ÁNH XẠ LỚP ỨNG DỤNG LĨNH VỰC VỚI MÔ HÌNH THAM CHIẾU ỨNG DỤNG"
+                }
+              ]
+            },
+            {
+              "type": "table_body",
+              "index": 4,
+              "bbox": [
+                0.098,
+                0.229,
+                0.934,
+                0.891
+              ],
+              "image_path": "images/page_2_table_4.jpg",
+              "content": "<table><tbody><tr><td>STT</td><td>Lớp ứng dụng</td><td>Mô tả chính</td><td>Thành phần, ứng dụng trong lĩnh vực</td><td>Mã hệ thống</td><td>Liên kết lớp dữ liệu</td></tr><tr><td>1</td><td>Ứng dụng tác nghiệp chuyên ngành</td><td>Hỗ trợ hoạt động cốt lõi, nghiệp vụ chuyên môn của lĩnh vực.</td><td>Hệ thống thông tin quản lý hợp tác xã nông nghiệp và các phân hệ nghiệp vụ chuyên ngành (trang trại; liên kết sản xuất; bố trí dân cư; ngành muối; cơ điện nông nghiệp; ngành nghề nông thôn; đào tạo nghề; hỗ trợ bảo hiểm nông nghiệp; hộ nông nghiệp, lâm nghiệp, ngư nghiệp, diêm nghiệp có mức sống trung bình); Nền tảng số dùng chung cho hợp tác xã nông nghiệp; ứng dụng web, ứng dụng di động tác nghiệp.</td><td>SYS-01 đến SYS-10; SYS-13</td><td>DLG, DLC, GD</td></tr><tr><td>2</td><td>Hỗ trợ giải quyết thủ tục hành chính, cung cấp dịch vụ công</td><td>Thực hiện thủ tục hành chính, dịch vụ công trực tuyến.</td><td>Hệ thống thông tin giải quyết thủ tục hành chính của Bộ; tiếp nhận hồ sơ qua Cổng Dịch vụ công quốc gia; tiếp nhận, tái sử dụng kết quả giải quyết thủ tục hành chính vào cơ sở dữ liệu lĩnh vực.</td><td>SYS-14</td><td>DLC, GD, MO</td></tr><tr><td>3</td><td>Ứng dụng quản trị dữ liệu</td><td>Quản trị toàn vòng đời dữ liệu (siêu dữ liệu, chất lượng, an toàn).</td><td>Cơ sở dữ liệu lĩnh vực; công cụ quản lý Từ điển dữ liệu, siêu dữ liệu, dữ liệu danh mục, dữ liệu chủ; kiểm soát chất lượng, dòng chảy, phiên bản dữ liệu; phân loại, phân quyền, an toàn dữ liệu.</td><td>SYS-11</td><td>SDL, tất cả 07 lớp</td></tr><tr><td>4</td><td>Ứng dụng tích hợp - chia sẻ dữ liệu</td><td>Tích hợp, liên thông dữ liệu giữa các hệ thống, với NDXP.</td><td>Cổng kết nối API (API Gateway) của lĩnh vực; Nền tảng chia sẻ, điều phối dữ liệu của Bộ (LDOP); kết nối nền tảng tích hợp, chia sẻ dữ liệu cấp tỉnh (LGSP) qua Cổng tích hợp địa phương (LIG); kết nối NDXP, NDOP; dịch vụ đồng bộ với nguồn dữ liệu ngoài lĩnh vực tại Bảng 4.</td><td>SYS-15</td><td>Tất cả 07 lớp</td></tr><tr><td>5</td><td>Ứng dụng phân tích,</td><td>Phân tích dữ liệu, hỗ trợ</td><td>Phân hệ phân tích, báo cáo và điều hành; báo cáo</td><td>SYS-12</td><td>TH, MO</td></tr></tbody></table>"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 3,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.51,
+            0.063,
+            0.522,
+            0.083
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "4"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "index": 1,
+          "bbox": [
+            0.099,
+            0.092,
+            0.933,
+            0.334
+          ],
+          "content": [
+            {
+              "type": "table_body",
+              "index": 1,
+              "bbox": [
+                0.099,
+                0.092,
+                0.933,
+                0.334
+              ],
+              "image_path": "images/page_3_table_1.jpg",
+              "content": "<table><tbody><tr><td>STT</td><td>Lớp ứng dụng</td><td>Mô tả chính</td><td>Thành phần, ứng dụng trong lĩnh vực</td><td>Mã hệ thống</td><td>Liên kết lớp dữ liệu</td></tr><tr><td></td><td>xử lý, thống kê, dashboard</td><td>chỉ đạo, điều hành, cảnh báo sớm.</td><td>thống kê định kỳ; bảng điều hành (dashboard), chỉ số quản lý; bản đồ chuyên đề; phân tích, cảnh báo biến động; nền tảng phân tích, xử lý dữ liệu dùng chung của Bộ.</td><td></td><td></td></tr><tr><td>6</td><td>Cổng dữ liệu mở, cổng API, truy xuất nguồn gốc</td><td>Cung cấp dữ liệu mở, API công khai, dịch vụ truy xuất nguồn gốc.</td><td>Cổng dữ liệu của Bộ Nông nghiệp và Môi trường; cổng API công khai dữ liệu mở; cung cấp thông tin chuỗi liên kết, tiêu chuẩn chứng nhận phục vụ truy xuất nguồn gốc sản phẩm.</td><td>SYS-16; SYS-03 (truy xuất nguồn gốc)</td><td>MO</td></tr></tbody></table>"
+            }
+          ],
+          "continues_prev": true
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.095,
+            0.36,
+            0.935,
+            0.446
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Các dịch vụ nền tảng dùng chung của Bộ (định danh, xác thực, đăng nhập một lần; quản lý người dùng, phân quyền; thông báo; quản lý quy trình; quản lý tệp, hồ sơ điện tử; ghi nhật ký, giám sát dịch vụ) được các lớp ứng dụng tái sử dụng theo phân quyền, không tổ chức thành lớp ứng dụng riêng của lĩnh vực."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 3,
+          "bbox": [
+            0.139,
+            0.45,
+            0.495,
+            0.482
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "III. ÁNH XẠ NHÓM DỮ LIỆU VÀ HỆ THỐNG"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.095,
+            0.489,
+            0.936,
+            0.573
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Bảng dưới đây ánh xạ nhóm dữ liệu với hệ thống, ứng dụng; chức năng, đơn vị vận hành và tích hợp tại Bảng 3. Một hệ thống có thể phục vụ nhiều nhóm; mã hệ thống không phải mã tập dữ liệu. Cơ sở dữ liệu lĩnh vực (SYS-11), phân hệ phân tích, báo cáo (SYS-12) và LDOP (SYS-15) phục vụ tất cả các nhóm dữ liệu."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "index": 6,
+          "bbox": [
+            0.099,
+            0.614,
+            0.934,
+            0.884
+          ],
+          "content": [
+            {
+              "type": "table_caption",
+              "index": 5,
+              "bbox": [
+                0.337,
+                0.579,
+                0.696,
+                0.609
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Bảng 2. ÁNH XẠ NHÓM DỮ LIỆU VÀ HỆ THỐNG"
+                }
+              ]
+            },
+            {
+              "type": "table_body",
+              "index": 6,
+              "bbox": [
+                0.099,
+                0.614,
+                0.934,
+                0.884
+              ],
+              "image_path": "images/page_3_table_6.jpg",
+              "content": "<table><tbody><tr><td>Mã nhóm</td><td>Tên nhóm dữ liệu</td><td>Mã viết tắt hệ thống</td><td>Mã hệ thống</td></tr><tr><td>G01</td><td>Hợp tác xã nông nghiệp</td><td>HTX-NN; NTS-HTX</td><td>SYS-01; SYS-13</td></tr><tr><td>G02</td><td>Trang trại nông nghiệp</td><td>TT-NN</td><td>SYS-02</td></tr><tr><td>G03</td><td>Liên kết sản xuất và tiêu thụ sản phẩm nông nghiệp</td><td>LK-SX</td><td>SYS-03</td></tr><tr><td>G04</td><td>Bố trí dân cư nông thôn</td><td>BTDC</td><td>SYS-04</td></tr><tr><td>G05</td><td>Phát triển ngành muối</td><td>MUOI</td><td>SYS-05</td></tr><tr><td>G06</td><td>Cơ điện nông nghiệp, nông thôn</td><td>CD-NN; TTHC-BO</td><td>SYS-06; SYS-14</td></tr><tr><td>G07</td><td>Bảo tồn và phát triển ngành nghề nông thôn</td><td>NNNT</td><td>SYS-07</td></tr><tr><td>G08</td><td>Đào tạo nghề nông nghiệp cho lao động nông thôn</td><td>DTN-NDCN</td><td>SYS-08</td></tr><tr><td>G09</td><td>Bảo hiểm nông nghiệp</td><td>BHNN</td><td>SYS-09</td></tr></tbody></table>"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 4,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.51,
+            0.062,
+            0.523,
+            0.083
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "5"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "index": 1,
+          "bbox": [
+            0.099,
+            0.093,
+            0.933,
+            0.194
+          ],
+          "content": [
+            {
+              "type": "table_body",
+              "index": 1,
+              "bbox": [
+                0.099,
+                0.093,
+                0.933,
+                0.194
+              ],
+              "image_path": "images/page_4_table_1.jpg",
+              "content": "<table><tbody><tr><td>Mã nhóm</td><td>Tên nhóm dữ liệu</td><td>Mã viết tắt hệ thống</td><td>Mã hệ thống</td></tr><tr><td>G10</td><td>Hộ nông nghiệp, lâm nghiệp, ngư nghiệp, diêm nghiệp có mức sống trung bình</td><td>MSTB</td><td>SYS-10</td></tr></tbody></table>"
+            }
+          ],
+          "continues_prev": true
+        },
+        {
+          "type": "paragraph_title",
+          "index": 2,
+          "bbox": [
+            0.139,
+            0.229,
+            0.461,
+            0.261
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "IV. DANH MỤC HỆ THỐNG, ỨNG DỤNG"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.095,
+            0.267,
+            0.937,
+            0.353
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Danh mục xác định mã SYS-01 đến SYS-16 để tham chiếu thống nhất với Phụ lục VII ban hành kèm theo Thông tư này. Tình trạng vận hành, phạm vi chức năng thực tế và lộ trình đầu tư, nâng cấp được xác định trong kế hoạch, dự án đầu tư ứng dụng công nghệ thông tin được cấp có thẩm quyền phê duyệt."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "index": 5,
+          "bbox": [
+            0.099,
+            0.392,
+            0.934,
+            0.891
+          ],
+          "content": [
+            {
+              "type": "table_caption",
+              "index": 4,
+              "bbox": [
+                0.353,
+                0.359,
+                0.68,
+                0.388
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Bảng 3. DANH MỤC HỆ THỐNG, ỨNG DỤNG"
+                }
+              ]
+            },
+            {
+              "type": "table_body",
+              "index": 5,
+              "bbox": [
+                0.099,
+                0.392,
+                0.934,
+                0.891
+              ],
+              "image_path": "images/page_4_table_5.jpg",
+              "content": "<table><tbody><tr><td>Mã HT</td><td>Tên hệ thống, ứng dụng</td><td>Mã viết tắt</td><td>Mã nhóm</td><td>Chức năng chính</td><td>Đơn vị vận hành</td><td>Lớp ứng dụng</td><td>Tích hợp</td></tr><tr><td>SYS-01</td><td>Hệ thống thông tin quản lý hợp tác xã nông nghiệp</td><td>HTX-NN</td><td>G01</td><td>Quản lý thông tin hoạt động, thành viên, kết quả sản xuất, kinh doanh của hợp tác xã, liên hiệp hợp tác xã, tổ hợp tác; khai thác thông tin đăng ký từ Hệ thống thông tin quốc gia về hợp tác xã</td><td>Cục Kinh tế hợp tác và Phát triển nông thôn; Sở Nông nghiệp và Môi trường</td><td>Ứng dụng tác nghiệp chuyên ngành</td><td>Hệ thống thông tin quốc gia về hợp tác xã; CSDL quốc gia về dân cư; Hệ thống định danh và xác thực điện tử đối với tổ chức; Hệ thống thông tin quản lý Chương trình OCOP; SYS-13; SYS-11; SYS-15</td></tr><tr><td>SYS-02</td><td>Phân hệ quản lý trang trại nông nghiệp</td><td>TT-NN</td><td>G02</td><td>Quản lý thông tin trang trại, quy mô, kết quả sản xuất; tham chiếu thông tin đất đai qua mã thửa đất</td><td>Cục Kinh tế hợp tác và Phát triển nông thôn; Sở Nông nghiệp và Môi trường; Ủy ban nhân dân cấp xã</td><td>Ứng dụng tác nghiệp chuyên ngành</td><td>CSDL quốc gia về dân cư; CSDL quốc gia về đất đai; CSDL lĩnh vực lâm nghiệp; SYS-11; SYS-15</td></tr><tr><td>SYS-03</td><td>Phân hệ quản lý</td><td>LK-SX</td><td>G03</td><td>Quản lý chuỗi liên kết, kết</td><td>Cục Kinh tế hợp</td><td>Ứng dụng</td><td>CSDL quốc gia về</td></tr></tbody></table>"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 5,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.511,
+            0.063,
+            0.523,
+            0.083
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "6"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "index": 1,
+          "bbox": [
+            0.099,
+            0.093,
+            0.934,
+            0.892
+          ],
+          "content": [
+            {
+              "type": "table_body",
+              "index": 1,
+              "bbox": [
+                0.099,
+                0.093,
+                0.934,
+                0.892
+              ],
+              "image_path": "images/page_5_table_1.jpg",
+              "content": "<table><tbody><tr><td>Mã HT</td><td>Tên hệ thống, ứng dụng</td><td>Mã viết tắt</td><td>Mã nhóm</td><td>Chức năng chính</td><td>Đơn vị vận hành</td><td>Lớp ứng dụng</td><td>Tích hợp</td></tr><tr><td></td><td>liên kết sản xuất và tiêu thụ sản phẩm nông nghiệp</td><td></td><td></td><td>quả liên kết, tiêu chuẩn chứng nhận áp dụng; cung cấp thông tin phục vụ truy xuất nguồn gốc sản phẩm của chuỗi</td><td>tác và Phát triển nông thôn; Sở Nông nghiệp và Môi trường</td><td>tác nghiệp chuyên ngành</td><td>dân cư; Hệ thống định danh và xác thực điện tử đối với tổ chức; CSDL lĩnh vực trồng trọt (mã số vùng trồng); SYS-01; SYS-02; SYS-11; SYS-15; SYS-16</td></tr><tr><td>SYS-04</td><td>Phân hệ quản lý bố trí dân cư nông thôn</td><td>BTDC</td><td>G04</td><td>Quản lý dự án, phương án, điểm bố trí ổn định dân cư; hộ, thành viên hộ được bố trí; kết quả thực hiện</td><td>Cục Kinh tế hợp tác và Phát triển nông thôn; Sở Nông nghiệp và Môi trường; Ủy ban nhân dân cấp xã</td><td>Ứng dụng tác nghiệp chuyên ngành</td><td>CSDL quốc gia về dân cư; CSDL lĩnh vực lâm nghiệp; SYS-11; SYS-15</td></tr><tr><td>SYS-05</td><td>Phân hệ quản lý phát triển ngành muối</td><td>MUOI</td><td>G05</td><td>Quản lý vùng đất làm muối, diện tích theo phương thức sản xuất; sản xuất, chế biến, tiêu thụ muối</td><td>Cục Kinh tế hợp tác và Phát triển nông thôn; Sở Nông nghiệp và Môi trường</td><td>Ứng dụng tác nghiệp chuyên ngành</td><td>CSDL quốc gia về đăng ký doanh nghiệp; CSDL lĩnh vực thủy lợi, đê điều; SYS-11; SYS-15</td></tr><tr><td>SYS-06</td><td>Phân hệ quản lý cơ điện nông nghiệp, nông thôn</td><td>CD-NN</td><td>G06</td><td>Quản lý máy, thiết bị nông nghiệp; cơ sở sản xuất, cung ứng, nghiên cứu, đào tạo; kiểm định, công nhận tiến bộ kỹ thuật, nhập khẩu; mức độ cơ giới hóa; sử dụng năng lượng tái tạo</td><td>Cục Kinh tế hợp tác và Phát triển nông thôn; Sở Nông nghiệp và Môi trường</td><td>Ứng dụng tác nghiệp chuyên ngành</td><td>CSDL quốc gia về đăng ký doanh nghiệp; CSDL quốc gia về dân cư; Hệ thống định danh và xác thực điện tử đối với tổ chức; Hệ thống thông tin giải quyết thủ tục hành chính; SYS-14; SYS-08; SYS-11; SYS-15</td></tr></tbody></table>"
+            }
+          ],
+          "continues_prev": true
+        }
+      ]
+    },
+    {
+      "page_idx": 6,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.51,
+            0.063,
+            0.522,
+            0.083
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "7"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "index": 1,
+          "bbox": [
+            0.098,
+            0.093,
+            0.934,
+            0.895
+          ],
+          "content": [
+            {
+              "type": "table_body",
+              "index": 1,
+              "bbox": [
+                0.098,
+                0.093,
+                0.934,
+                0.895
+              ],
+              "image_path": "images/page_6_table_1.jpg",
+              "content": "<table><tbody><tr><td>Mã HT</td><td>Tên hệ thống, ứng dụng</td><td>Mã viết tắt</td><td>Mã nhóm</td><td>Chức năng chính</td><td>Đơn vị vận hành</td><td>Lớp ứng dụng</td><td>Tích hợp</td></tr><tr><td>SYS-07</td><td>Phân hệ quản lý ngành nghề nông thôn, làng nghề</td><td>NNNT</td><td>G07</td><td>Quản lý nghề, làng nghề, làng nghề truyền thống được công nhận; bảo tồn, khôi phục; kết quả hoạt động; nghệ nhân, thợ giỏi; tham chiếu mã sản phẩm OCOP</td><td>Cục Kinh tế hợp tác và Phát triển nông thôn; Sở Nông nghiệp và Môi trường</td><td>Ứng dụng tác nghiệp chuyên ngành</td><td>CSDL lĩnh vực lâm nghiệp; Hệ thống thông tin quản lý Chương trình OCOP; SYS-11; SYS-15</td></tr><tr><td>SYS-08</td><td>Phân hệ quản lý đào tạo nghề nông nghiệp</td><td>DTN-NDCN</td><td>G08</td><td>Quản lý tổ chức, cơ sở đào tạo, chương trình, người dạy nghề, người học, kết quả đào tạo</td><td>Cục Kinh tế hợp tác và Phát triển nông thôn; Sở Nông nghiệp và Môi trường</td><td>Ứng dụng tác nghiệp chuyên ngành</td><td>CSDL quốc gia về dân cư; Hệ thống định danh và xác thực điện tử đối với tổ chức; SYS-11; SYS-15</td></tr><tr><td>SYS-09</td><td>Phân hệ quản lý hỗ trợ bảo hiểm nông nghiệp</td><td>BHNN</td><td>G09</td><td>Tổng hợp đối tượng, địa bàn, phí bảo hiểm, phí được hỗ trợ, giá trị thiệt hại, bồi thường theo địa bàn và năm</td><td>Cục Kinh tế hợp tác và Phát triển nông thôn; Sở Nông nghiệp và Môi trường</td><td>Ứng dụng tác nghiệp chuyên ngành</td><td>SYS-11; SYS-15; SYS-16</td></tr><tr><td>SYS-10</td><td>Phân hệ quản lý hộ nông nghiệp, lâm nghiệp, ngư nghiệp, diêm nghiệp có mức sống trung bình</td><td>MSTB</td><td>G10</td><td>Quản lý thông tin hộ gia đình; cập nhật kết quả rà soát, xác định, công nhận hộ có mức sống trung bình; theo dõi biến động, tổng hợp, thống kê, báo cáo số lượng hộ theo địa bàn, lĩnh vực sản xuất và năm.</td><td>Cục Kinh tế hợp tác và Phát triển nông thôn; Sở Nông nghiệp và Môi trường</td><td>Ứng dụng tác nghiệp chuyên ngành</td><td>SYS-11; SYS-15; SYS-16</td></tr><tr><td>SYS-11</td><td>Cơ sở dữ liệu lĩnh vực kinh tế hợp tác và phát triển nông thôn</td><td>CSDL-KTHT</td><td>G01- G10</td><td>Lưu trữ, quản trị dữ liệu 07 lớp; Từ điển dữ liệu, siêu dữ liệu, dữ liệu danh mục, dữ liệu chủ, chất lượng, dòng chảy, phiên bản và phân quyền dữ liệu</td><td>Cục Kinh tế hợp tác và Phát triển nông thôn</td><td>Ứng dụng quản trị dữ liệu</td><td>Các phân hệ SYS-01 đến SYS-10, SYS-13, SYS-14; SYS-12; SYS-15; SYS-16</td></tr><tr><td>SYS-12</td><td>Phân hệ phân tích,</td><td>BC-DH</td><td>G01-</td><td>Tổng hợp, phân tích, thống</td><td>Cục Kinh tế hợp</td><td>Ứng dụng</td><td>SYS-11 (chỉ đọc dữ</td></tr></tbody></table>"
+            }
+          ],
+          "continues_prev": true
+        }
+      ]
+    },
+    {
+      "page_idx": 7,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.51,
+            0.062,
+            0.523,
+            0.083
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "8"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "index": 1,
+          "bbox": [
+            0.099,
+            0.092,
+            0.934,
+            0.846
+          ],
+          "content": [
+            {
+              "type": "table_body",
+              "index": 1,
+              "bbox": [
+                0.099,
+                0.092,
+                0.934,
+                0.846
+              ],
+              "image_path": "images/page_7_table_1.jpg",
+              "content": "<table><tbody><tr><td>Mã HT</td><td>Tên hệ thống, ứng dụng</td><td>Mã viết tắt</td><td>Mã nhóm</td><td>Chức năng chính</td><td>Đơn vị vận hành</td><td>Lớp ứng dụng</td><td>Tích hợp</td></tr><tr><td></td><td>báo cáo và điều hành lĩnh vực kinh tế hợp tác và phát triển nông thôn</td><td></td><td>G10</td><td>kê, báo cáo, bảng điều hành, bản đồ chuyên đề; chỉ đọc từ dữ liệu tổng hợp</td><td>tác và Phát triển nông thôn</td><td>phân tích, xử lý, thống kê, dashboard</td><td>liệu tổng hợp)</td></tr><tr><td>SYS-13</td><td>Nền tảng số dùng chung cho hợp tác xã nông nghiệp</td><td>NTS-HTX</td><td>G01</td><td>Hỗ trợ hợp tác xã nông nghiệp ứng dụng công nghệ số; kết nối, đồng bộ dữ liệu với SYS-01 theo ranh giới trách nhiệm và quyền cập nhật dữ liệu được xác định</td><td>Cục Kinh tế hợp tác và Phát triển nông thôn</td><td>Ứng dụng tác nghiệp chuyên ngành</td><td>Hệ thống thông tin quốc gia về hợp tác xã; CSDL quốc gia về dân cư; Hệ thống định danh và xác thực điện tử đối với tổ chức; Hệ thống thông tin quản lý Chương trình OCOP; SYS-01; SYS-15</td></tr><tr><td>SYS-14</td><td>Hệ thống thông tin giải quyết thủ tục hành chính của Bộ Nông nghiệp và Môi trường</td><td>TTHC-BO</td><td>G06</td><td>Tiếp nhận, giải quyết thủ tục hành chính; cung cấp kết quả giải quyết thủ tục hành chính (hồ sơ nhập khẩu, công nhận tiến bộ kỹ thuật) cho cơ sở dữ liệu lĩnh vực</td><td>Đơn vị được Bộ giao vận hành</td><td>Hỗ trợ giải quyết thủ tục hành chính, cung cấp dịch vụ công</td><td>Cổng Dịch vụ công quốc gia; SYS-06; SYS-11; SYS-15</td></tr><tr><td>SYS-15</td><td>Nền tảng chia sẻ, điều phối dữ liệu của Bộ (LDOP)</td><td>LDOP</td><td>G01- G10</td><td>Tích hợp, chia sẻ, điều phối dữ liệu giữa hệ thống của Bộ, địa phương và nền tảng quốc gia</td><td>Cục Chuyển đổi số</td><td>Ứng dụng tích hợp - chia sẻ dữ liệu</td><td>NDXP; NDOP; LGSP cấp tỉnh qua Cổng tích hợp địa phương (LIG)</td></tr><tr><td>SYS-16</td><td>Cổng dữ liệu của Bộ Nông nghiệp và Môi trường</td><td>CDLM</td><td>G01; G03; G09; G10</td><td>Công bố dữ liệu mở lĩnh vực (KTHT_MO_...) cho tổ chức, cá nhân khai thác</td><td>Cục Chuyển đổi số</td><td>Cổng dữ liệu mở, cổng API, truy xuất nguồn gốc</td><td>SYS-11; SYS-15</td></tr></tbody></table>"
+            },
+            {
+              "type": "table_caption",
+              "index": 2,
+              "bbox": [
+                0.18,
+                0.871,
+                0.852,
+                0.903
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Bảng 4. HỆ THỐNG THÔNG TIN, CƠ SỞ DỮ LIỆU BÊN NGOÀI ĐƯỢC KẾT NỐI, KHAI THÁC"
+                }
+              ]
+            }
+          ],
+          "continues_prev": true
+        }
+      ]
+    },
+    {
+      "page_idx": 8,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.51,
+            0.062,
+            0.522,
+            0.083
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "9"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "index": 1,
+          "bbox": [
+            0.098,
+            0.093,
+            0.935,
+            0.895
+          ],
+          "content": [
+            {
+              "type": "table_body",
+              "index": 1,
+              "bbox": [
+                0.098,
+                0.093,
+                0.935,
+                0.895
+              ],
+              "image_path": "images/page_8_table_1.jpg",
+              "content": "<table><tbody><tr><td>STT</td><td>Hệ thống, cơ sở dữ liệu</td><td>Cơ quan quản lý</td><td>Dữ liệu kết nối, khai thác</td><td>Nhóm dữ liệu</td><td>Hệ thống lĩnh vực</td><td>Phương thức</td></tr><tr><td>1</td><td>Hệ thống thông tin quốc gia về hợp tác xã</td><td>Bộ Tài chính</td><td>Mã số, thông tin đăng ký hợp tác xã, liên hiệp hợp tác xã</td><td>G01</td><td>SYS-01; SYS-13</td><td>Qua LDOP (kết nối NDXP, NDOP)</td></tr><tr><td>2</td><td>Cơ sở dữ liệu quốc gia về đăng ký doanh nghiệp</td><td>Bộ Tài chính</td><td>Mã số doanh nghiệp, thông tin đăng ký của tổ chức, cơ sở có liên quan</td><td>G05, G06</td><td>SYS-05; SYS-06</td><td>Qua LDOP (kết nối NDXP, NDOP)</td></tr><tr><td>3</td><td>Cơ sở dữ liệu quốc gia về dân cư</td><td>Bộ Công an</td><td>Số định danh cá nhân, thông tin công dân</td><td>G01, G02, G03, G04, G06, G08, G09, G10</td><td>SYS-01; SYS-02; SYS-03; SYS-04; SYS-06; SYS-08; SYS-10; SYS-13</td><td>Qua LDOP (kết nối NDXP, NDOP)</td></tr><tr><td>4</td><td>Hệ thống định danh và xác thực điện tử đối với tổ chức</td><td>Bộ Công an</td><td>Mã định danh điện tử của tổ chức</td><td>G01, G03, G06, G08</td><td>SYS-01; SYS-03; SYS-06; SYS-08; SYS-13</td><td>Qua LDOP (kết nối NDXP, NDOP)</td></tr><tr><td>5</td><td>Cơ sở dữ liệu quốc gia về đất đai</td><td>Bộ Nông nghiệp và Môi trường</td><td>Thửa đất, loại đất, diện tích</td><td>G02</td><td>SYS-02</td><td>Qua LDOP (kết nối NDXP, NDOP)</td></tr><tr><td>6</td><td>Cơ sở dữ liệu lĩnh vực lâm nghiệp</td><td>Cục Lâm nghiệp và Kiểm lâm</td><td>Chủ rừng, loại rừng; cơ sở chế biến lâm sản</td><td>G02, G04, G07</td><td>SYS-02; SYS-04; SYS-07</td><td>Qua LDOP (kết nối NDXP, NDOP)</td></tr><tr><td>7</td><td>Hệ thống thông tin quản lý Chương trình mỗi xã một sản phẩm (OCOP)</td><td>Văn phòng Điều phối Trung ương Chương trình mục tiêu quốc gia</td><td>Mã sản phẩm OCOP</td><td>G01, G07</td><td>SYS-01; SYS-07; SYS-13</td><td>Qua LDOP (kết nối NDXP, NDOP)</td></tr><tr><td>8</td><td>Cơ sở dữ liệu lĩnh vực trồng trọt (mã số vùng trồng)</td><td>Cục Trồng trọt và Bảo vệ thực vật</td><td>Mã số vùng trồng</td><td>G03</td><td>SYS-03</td><td>Qua LDOP (kết nối NDXP, NDOP)</td></tr></tbody></table>"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 9,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.507,
+            0.062,
+            0.527,
+            0.083
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "10"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "index": 1,
+          "bbox": [
+            0.099,
+            0.092,
+            0.933,
+            0.357
+          ],
+          "content": [
+            {
+              "type": "table_body",
+              "index": 1,
+              "bbox": [
+                0.099,
+                0.092,
+                0.933,
+                0.357
+              ],
+              "image_path": "images/page_9_table_1.jpg",
+              "content": "<table><tbody><tr><td>STT</td><td>Hệ thống, cơ sở dữ liệu</td><td>Cơ quan quản lý</td><td>Dữ liệu kết nối, khai thác</td><td>Nhóm dữ liệu</td><td>Hệ thống lĩnh vực</td><td>Phương thức</td></tr><tr><td>9</td><td>Hệ thống thông tin giải quyết thủ tục hành chính (cấp bộ, cấp tỉnh)</td><td>Bộ Nông nghiệp và Môi trường; Ủy ban nhân dân cấp tỉnh</td><td>Hồ sơ, kết quả giải quyết thủ tục hành chính</td><td>G06</td><td>SYS-06; SYS-14</td><td>Qua LDOP (kết nối NDXP, NDOP)</td></tr><tr><td>10</td><td>Cơ sở dữ liệu lĩnh vực thủy lợi, đê điều</td><td>Cục Quản lý và Xây dựng công trình thủy lợi; Cục Quản lý đê điều và Phòng, chống thiên tai</td><td>Hạ tầng thủy lợi, đê điều phục vụ sản xuất muối (tham chiếu)</td><td>G05</td><td>SYS-05</td><td>Qua LDOP (kết nối NDXP, NDOP)</td></tr></tbody></table>"
+            }
+          ],
+          "continues_prev": true
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.094,
+            0.381,
+            0.937,
+            0.577
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Các nền tảng của Nhà nước phục vụ kết nối, chia sẻ, công bố dữ liệu và hạ tầng (không phải nguồn dữ liệu của lĩnh vực): Nền tảng chia sẻ, điều phối dữ liệu của Bộ (LDOP): đầu mối kết nối, chia sẻ dữ liệu của Bộ; mọi luồng kết nối của cơ sở dữ liệu lĩnh vực với bên ngoài đi qua LDOP; Nền tảng chia sẻ, điều phối dữ liệu quốc gia (NDOP): điều phối dữ liệu với cơ sở dữ liệu quốc gia, bộ, ngành, địa phương; kết nối qua LDOP; Nền tảng tích hợp, chia sẻ dữ liệu quốc gia (NDXP): tích hợp, chia sẻ dữ liệu giữa các bộ, ngành, địa phương; kết nối qua LDOP; Cổng Dịch vụ công quốc gia: tiếp nhận, trả kết quả dịch vụ công trực tuyến; Cổng Dữ liệu quốc gia: công bố, cung cấp dữ liệu mở; Trung tâm dữ liệu quốc gia: hạ tầng lưu trữ, xử lý dữ liệu (khoản 2 Điều 9)."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 3,
+          "bbox": [
+            0.139,
+            0.581,
+            0.367,
+            0.612
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "V. NGUYÊN TẮC TÍCH HỢP"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.095,
+            0.617,
+            0.935,
+            0.678
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "1. Ứng dụng kết nối phải đăng ký đầu mối, tập dữ liệu, quyền truy cập và dịch vụ chia sẻ trên nền tảng phù hợp. Kết nối điểm - điểm chỉ thực hiện khi được cơ quan có thẩm quyền cho phép theo quy định và phương án kết nối đã phê duyệt."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.095,
+            0.684,
+            0.936,
+            0.768
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2. Dịch vụ chia sẻ dữ liệu (API) tuân thủ tiêu chuẩn, quy chuẩn kỹ thuật áp dụng; có xác thực, phân quyền, kiểm tra an toàn, ghi nhật ký và cơ chế xử lý lỗi. Giao thức, định dạng cụ thể theo Phụ lục IX ban hành kèm theo Thông tư này và phương án kết nối."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.094,
+            0.774,
+            0.937,
+            0.886
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "3. Dữ liệu chủ được lấy từ nguồn có thẩm quyền; mỗi đối tượng có một đầu mối cập nhật chính thức. Thông tin đăng ký hợp tác xã được khai thác từ Hệ thống thông tin quốc gia về hợp tác xã; dữ liệu sản phẩm OCOP, đất đai, dân cư, doanh nghiệp được tham chiếu theo mã định danh, không tạo mã trùng lặp. Bản đồng bộ chỉ cập nhật từ nguồn, có phiên bản và đối soát."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 10,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.507,
+            0.062,
+            0.526,
+            0.083
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "11"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.096,
+            0.093,
+            0.935,
+            0.153
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "4. Nền tảng số dùng chung cho hợp tác xã nông nghiệp (SYS-13) và Hệ thống thông tin quản lý hợp tác xã nông nghiệp (SYS-01) xác định rõ hệ thống nguồn đối với từng dữ liệu chủ và chiều đồng bộ."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.096,
+            0.158,
+            0.934,
+            0.216
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "5. Ứng dụng phân tích, báo cáo (SYS-12) chỉ đọc từ dữ liệu tổng hợp; không ghi ngược vào cơ sở dữ liệu nghiệp vụ. Dữ liệu mở không cập nhật ngược vào dữ liệu chủ, dữ liệu giao dịch."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.095,
+            0.221,
+            0.935,
+            0.309
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "6. Hệ thống thông tin, nền tảng số (phần mềm, ứng dụng, công cụ) đã vận hành, đang triển khai và có kế hoạch triển khai phải lấy dữ liệu làm trung tâm và tham chiếu mô hình nghiệp vụ tại Phụ lục VII ban hành kèm theo Thông tư này; không xây dựng hệ thống tách rời các nhóm dữ liệu quy định tại Điều 5 Thông tư này."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "is_full_document": true,
+  "schema": "docvortex.middle",
+  "schema_version": "2.0"
+}

@@ -1,0 +1,1856 @@
+{
+  "metadata": {
+    "file_suffix": "pdf",
+    "producer": {
+      "name": "mineru",
+      "version": "4.4.3"
+    },
+    "document": {
+      "modified_at": "2026-12-09T17:02:25+07:00",
+      "producer_application": "VGCASignService 1.0.11 ©2014 VGCA - Ban Co yeu Chinh phu; modified using iTextSharp™ 5.5.5 ©2000-2014 iText Group NV (AGPL-version)",
+      "page_count": 7,
+      "page_count_kind": "physical"
+    }
+  },
+  "extensions": {
+    "mineru": {
+      "tier": "standard",
+      "parse_mode": "ocr"
+    },
+    "docvortex_layout": {
+      "version": 1,
+      "pages": [
+        {
+          "page_idx": 0,
+          "width_pt": 594,
+          "height_pt": 843
+        },
+        {
+          "page_idx": 1,
+          "width_pt": 594,
+          "height_pt": 843
+        },
+        {
+          "page_idx": 2,
+          "width_pt": 594,
+          "height_pt": 843
+        },
+        {
+          "page_idx": 3,
+          "width_pt": 593,
+          "height_pt": 843
+        },
+        {
+          "page_idx": 4,
+          "width_pt": 594,
+          "height_pt": 843
+        },
+        {
+          "page_idx": 5,
+          "width_pt": 594,
+          "height_pt": 843
+        },
+        {
+          "page_idx": 6,
+          "width_pt": 593,
+          "height_pt": 843
+        }
+      ]
+    }
+  },
+  "pages": [
+    {
+      "page_idx": 0,
+      "blocks": [
+        {
+          "type": "header",
+          "index": 0,
+          "bbox": [
+            0.212,
+            0.081,
+            0.345,
+            0.102
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "CHÍNH PHỦ"
+            }
+          ]
+        },
+        {
+          "type": "header",
+          "index": 1,
+          "bbox": [
+            0.416,
+            0.08,
+            0.878,
+            0.123
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM\nĐộc lập - Tự do - Hạnh phúc"
+            }
+          ]
+        },
+        {
+          "type": "header",
+          "index": 2,
+          "bbox": [
+            0.181,
+            0.138,
+            0.377,
+            0.158
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Số: 437/2026/NĐ-CP"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.471,
+            0.139,
+            0.824,
+            0.161
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Hà Nội, ngày 08 tháng 12 năm 2026"
+            }
+          ]
+        },
+        {
+          "type": "doc_title",
+          "index": 4,
+          "bbox": [
+            0.458,
+            0.197,
+            0.597,
+            0.217
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "NGHỊ ĐỊNH"
+            }
+          ],
+          "level": 1
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.178,
+            0.214,
+            0.876,
+            0.316
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Sửa đổi, bổ sung một số điều của Nghị định số 46/2020/NĐ-CP ngày 09 tháng 4 năm 2020 của Chính phủ quy định thủ tục hải quan, kiểm tra, giám sát hải quan đối với hàng hóa quá cảnh thông qua Hệ thống quá cảnh hải quan ASEAN để thực hiện Nghị định thư 7 về Hệ thống quá cảnh hải quan"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.201,
+            0.327,
+            0.696,
+            0.35
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Căn cứ Luật Tổ chức Chính phủ số 63/2025/QH15;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.153,
+            0.36,
+            0.903,
+            0.422
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Căn cứ Luật Hải quan số 54/2014/QH13 được sửa đổi, bổ sung bởi Luật số 71/2014/QH13, Luật số 35/2018/QH14, Luật số 07/2022/QH15, Luật số 90/2025/QH15 và Luật số 11/2026/QH16;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.201,
+            0.433,
+            0.723,
+            0.455
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Căn cứ Luật Quản lý ngoại thương số 05/2017/QH14;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.202,
+            0.467,
+            0.612,
+            0.488
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Theo đề nghị của Bộ trưởng Bộ Tài chính;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.153,
+            0.499,
+            0.904,
+            0.599
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Chính phủ ban hành Nghị định sửa đổi, bổ sung một số điều của Nghị định số 46/2020/NĐ-CP ngày 09 tháng 4 năm 2020 của Chính phủ quy định thủ tục hải quan, kiểm tra, giám sát hải quan đối với hàng hóa quá cảnh thông qua Hệ thống quá cảnh hải quan ASEAN để thực hiện Nghị định thư 7 về Hệ thống quá cảnh hải quan."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 11,
+          "bbox": [
+            0.202,
+            0.609,
+            0.528,
+            0.632
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Điều 1. Bổ sung khoản 8 Điều 6"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.153,
+            0.643,
+            0.905,
+            0.743
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "“8. Việc khai thác, kết nối, chia sẻ, tái sử dụng dữ liệu có liên quan đến Nghị định này giữa Hệ thống ACTS, các cơ sở dữ liệu quốc gia, cơ sở dữ liệu chuyên ngành và các hệ thống thông tin có liên quan được thực hiện theo quy định của pháp luật và điều ước quốc tế mà Việt Nam là thành viên, bảo đảm phù hợp với chức năng, thiết kế và khả năng kỹ thuật của các hệ thống thông tin”."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 13,
+          "bbox": [
+            0.203,
+            0.751,
+            0.539,
+            0.775
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Điều 2. Sửa đổi, bổ sung Điều 22"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 14,
+          "bbox": [
+            0.156,
+            0.787,
+            0.905,
+            0.829
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "“Điều 22. Đăng ký, sửa đổi, bổ sung, hủy hiệu lực tài khoản người sử dụng Hệ thống ACTS"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 15,
+          "bbox": [
+            0.206,
+            0.84,
+            0.561,
+            0.862
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "1. Đăng ký tài khoản người sử dụng:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 16,
+          "bbox": [
+            0.156,
+            0.873,
+            0.906,
+            0.935
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "a) Doanh nghiệp gửi hồ sơ đến Cục Hải quan thông qua một trong các cách thức sau: qua Công dịch vụ công quốc gia, qua Hệ thống cung cấp dịch vụ công trực tuyến, gửi trực tiếp hoặc qua dịch vụ bưu chính, hồ sơ bao gồm:"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 1,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.521,
+            0.033,
+            0.538,
+            0.05
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.153,
+            0.082,
+            0.902,
+            0.123
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Đăng ký tài khoản người sử dụng theo mẫu do Bộ Tài chính ban hành: 01 bản chính;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.152,
+            0.136,
+            0.904,
+            0.198
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Giấy ủy quyền cho nhân viên của doanh nghiệp được thực hiện thủ tục quá cảnh hàng hóa thông qua Hệ thống ACTS theo mẫu do Bộ Tài chính ban hành: 01 bản chính;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.151,
+            0.211,
+            0.904,
+            0.314
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Giấy chứng nhận đăng ký doanh nghiệp: 01 bản chụp; Căn cước hoặc Căn cước công dân của người được ủy quyền: 01 bản chụp. Doanh nghiệp chỉ nộp các thành phần hồ sơ này trong trường hợp cơ quan hải quan không khai thác được thông tin hoặc thông tin khai thác được không đầy đủ, không chính xác theo quy định tại điểm b khoản này."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.15,
+            0.325,
+            0.904,
+            0.429
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "b) Trong thời gian 03 ngày làm việc kể từ ngày nhận được đề nghị đăng ký, cơ quan hải quan kiểm tra nội dung đăng ký của người sử dụng, chủ động khai thác, sử dụng thông tin đã có trong cơ sở dữ liệu quốc gia về dân cư, cơ sở dữ liệu quốc gia về đăng ký doanh nghiệp để xác minh thông tin và phản hồi kết quả cho người sử dụng qua hệ thống tương ứng hoặc bằng văn bản:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.151,
+            0.439,
+            0.902,
+            0.484
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Trường hợp hồ sơ chưa đầy đủ, chưa chính xác theo quy định, cơ quan hải quan gửi yêu cầu bổ sung, hoàn thiện hồ sơ tới người sử dụng."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.15,
+            0.495,
+            0.903,
+            0.577
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Trường hợp không khai thác được thông tin hoặc thông tin khai thác được không đầy đủ, không chính xác, cơ quan hải quan yêu cầu người sử dụng nộp bản chụp Giấy chứng nhận đăng ký doanh nghiệp, bản chụp Căn cước hoặc Căn cước công dân để giải quyết thủ tục hành chính."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.149,
+            0.589,
+            0.903,
+            0.651
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Trường hợp thông tin cung cấp đầy đủ, phù hợp, cơ quan hải quan phần hồi cho người sử dụng các thông tin về tài khoản người sử dụng và thông tin kết nối tới Hệ thống ACTS."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.15,
+            0.664,
+            0.901,
+            0.707
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Trường hợp từ chối thông tin đăng ký của người sử dụng, cơ quan hải quan thông báo rõ lý do từ chối tới người sử dụng;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.15,
+            0.718,
+            0.902,
+            0.76
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "c) Sau khi nhận được thông tin phản hồi từ cơ quan hải quan, người sử dụng thực hiện:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.15,
+            0.772,
+            0.902,
+            0.857
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Trường hợp cơ quan hải quan yêu cầu bổ sung, hoàn thiện hồ sơ hoặc cung cấp bản chụp các giấy tờ theo quy định, người sử dụng có trách nhiệm bổ sung, hoàn thiện hồ sơ trong thời hạn 05 ngày làm việc kể từ ngày nhận được yêu cầu của cơ quan hải quan."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.15,
+            0.868,
+            0.903,
+            0.932
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Trường hợp cơ quan hải quan chấp nhận thông tin đăng ký, người sử dụng dùng thông tin phần hồi của cơ quan hải quan để lấy thông tin truy cập vào Hệ thống ACTS và tiến hành các bước tiếp theo để hoàn thành việc đăng ký."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 2,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.522,
+            0.038,
+            0.539,
+            0.054
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "3"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 1,
+          "bbox": [
+            0.203,
+            0.085,
+            0.806,
+            0.109
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2. Sửa đổi, bổ sung thông tin đăng ký tài khoản người sử dụng:"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.155,
+            0.12,
+            0.904,
+            0.224
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "a) Đối với các chỉ tiêu thông tin liên quan đến tài khoản người dùng cá nhân của doanh nghiệp trên Hệ thống ACTS (bao gồm họ tên, số điện thoại, địa chỉ, mã bưu điện, tên quốc gia, mật khẩu, địa chỉ thư điện tử): Người sử dụng đăng nhập vào cổng thông tin điện tử hải quan, thực hiện cập nhật thông tin sửa đổi, bổ sung thông qua Hệ thống ACTS."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.155,
+            0.234,
+            0.902,
+            0.277
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "b) Đối với yêu cầu sửa đổi, bổ sung các chỉ tiêu thông tin khác liên quan đến người sử dụng:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.153,
+            0.289,
+            0.904,
+            0.433
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Người sử dụng gửi hồ sơ đến Cục Hải quan thông qua một trong các cách thức sau: qua Cổng dịch vụ công quốc gia, qua Hệ thống cung cấp dịch vụ công trực tuyến, gửi trực tiếp hoặc qua dịch vụ bưu chính. Hồ sơ bao gồm: 01 bản chính văn bản đề nghị sửa đổi, bổ sung thông tin người sử dụng theo mẫu do Bộ Tài chính ban hành; 01 bản chụp tài liệu chứng minh nội dung thay đổi thông tin trong trường hợp cơ quan hải quan không khai thác được thông tin hoặc thông tin khai thác được không đầy đủ, không chính xác."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.153,
+            0.444,
+            0.904,
+            0.567
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Trong thời gian 03 ngày làm việc kể từ ngày nhận được đề nghị sửa đổi, bổ sung, cơ quan hải quan kiểm tra nội dung yêu cầu sửa đổi, bổ sung thông tin của người sử dụng, chủ động khai thác, sử dụng thông tin đã có trong cơ sở dữ liệu quốc gia về dân cư, cơ sở dữ liệu quốc gia về đăng ký doanh nghiệp để xác minh thông tin và phần hồi kết quả cho người sử dụng qua hệ thống tương ứng hoặc bằng văn bản:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.153,
+            0.579,
+            0.903,
+            0.661
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Trường hợp không khai thác được thông tin hoặc thông tin khai thác được không đầy đủ, không chính xác thì cơ quan hải quan yêu cầu doanh nghiệp nộp bản chụp tài liệu chứng minh nội dung thay đổi thông tin để giải quyết thủ tục hành chính."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.153,
+            0.673,
+            0.903,
+            0.757
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Trường hợp hồ sơ chưa đầy đủ, chưa chính xác theo quy định, cơ quan hải quan gửi yêu cầu bổ sung, hoàn thiện hồ sơ tới người sử dụng. Người sử dụng có trách nhiệm bổ sung, hoàn thiện hồ sơ trong thời hạn 05 ngày làm việc kể từ ngày nhận được yêu cầu của cơ quan hải quan."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.154,
+            0.767,
+            0.903,
+            0.83
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Trường hợp thông tin cung cấp đầy đủ, phù hợp, cơ quan hải quan chấp nhận yêu cầu sửa đổi, bổ sung của người sử dụng và cập nhật thông qua Hệ thống ACTS."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.153,
+            0.842,
+            0.902,
+            0.886
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Trường hợp từ chối thông tin sửa đổi, bổ sung của người sử dụng, cơ quan hải quan thông báo rõ lý do từ chối tới người sử dụng."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.201,
+            0.897,
+            0.6,
+            0.92
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "3. Hủy hiệu lực tài khoản người sử dụng:"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 3,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.522,
+            0.032,
+            0.538,
+            0.048
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "4"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.152,
+            0.081,
+            0.906,
+            0.166
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Người sử dụng gửi Đề nghị hủy tài khoản người sử dụng theo mẫu do Bộ Tài chính ban hành đến Cục Hải quan thông qua một trong các cách thức sau: qua Cổng dịch vụ công quốc gia, qua Hệ thống cung cấp dịch vụ công trực tuyến, gửi trực tiếp hoặc qua dịch vụ bưu chính."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.15,
+            0.178,
+            0.906,
+            0.284
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Trong thời gian 03 ngày làm việc kể từ khi nhận được đề nghị hủy, cơ quan hải quan kiểm tra nội dung theo đề nghị của người sử dụng, chủ động khai thác, sử dụng thông tin đã có trong cơ sở dữ liệu quốc gia về dân cư, cơ sở dữ liệu quốc gia về đăng ký doanh nghiệp để xác minh thông tin và phần hồi kết quả cho người sử dụng qua hệ thống tương ứng hoặc bằng văn bản:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.149,
+            0.296,
+            0.905,
+            0.382
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Trường hợp hồ sơ chưa đầy đủ, chưa chính xác theo quy định, cơ quan hải quan gửi yêu cầu bổ sung, hoàn thiện hồ sơ tới người sử dụng. Người sử dụng có trách nhiệm bổ sung, hoàn thiện hồ sơ trong thời hạn 05 ngày làm việc kể từ ngày nhận được yêu cầu của cơ quan hải quan."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.149,
+            0.394,
+            0.904,
+            0.456
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Trường hợp thông tin cung cấp đầy đủ, phù hợp, cơ quan hải quan chấp nhận yêu cầu hủy hiệu lực tài khoản người sử dụng và cập nhật lên Hệ thống ACTS."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.149,
+            0.471,
+            0.903,
+            0.515
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Trường hợp từ chối thông tin đề nghị của người sử dụng, cơ quan hải quan thông báo rõ lý do từ chối tới người sử dụng\"."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 6,
+          "bbox": [
+            0.197,
+            0.526,
+            0.78,
+            0.549
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Điều 3. Sửa đổi, bổ sung một số khoản, điểm của Điều 34"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.198,
+            0.561,
+            0.558,
+            0.583
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "1. Sửa đổi, bổ sung khoản 1 như sau:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.197,
+            0.597,
+            0.536,
+            0.619
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "“1. Trách nhiệm của doanh nghiệp"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.147,
+            0.632,
+            0.904,
+            0.718
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Doanh nghiệp đối chiếu với các điều kiện quy định tại Điều 32 Nghị định này, gửi hồ sơ đến Cục Hải quan thông qua một trong các cách thức sau: qua Công dịch vụ công quốc gia, qua Hệ thống cung cấp dịch vụ công trực tuyến, gửi trực tiếp hoặc qua dịch vụ bưu chính, hồ sơ bao gồm:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.195,
+            0.73,
+            0.873,
+            0.753
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "a) Văn bản đề nghị theo mẫu do Bộ Tài chính ban hành: 01 bản chính;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.148,
+            0.766,
+            0.902,
+            0.809
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "b) Báo cáo tài chính đã được kiểm toán trong 02 năm tài chính liên tục, gần nhất: 01 bản chụp;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.149,
+            0.822,
+            0.902,
+            0.865
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "c) Báo cáo kiểm toán trong 02 năm tài chính liên tục, gần nhất: 01 bản chụp\"."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 13,
+          "bbox": [
+            0.195,
+            0.877,
+            0.628,
+            0.9
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2. Sửa đổi, bổ sung điểm a khoản 2 như sau:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 14,
+          "bbox": [
+            0.196,
+            0.906,
+            0.902,
+            0.93
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "“a) Kiểm tra hồ sơ đề nghị công nhận doanh nghiệp quá cảnh được ưu tiên"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 4,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.522,
+            0.036,
+            0.538,
+            0.053
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "5"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.153,
+            0.085,
+            0.904,
+            0.204
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Trên cơ sở hồ sơ do doanh nghiệp nộp, thông tin khai thác từ Cơ sở dữ liệu quốc gia về đăng ký doanh nghiệp và thông tin thu thập được, Cục Hải quan kiểm tra tính đầy đủ, hợp pháp, hợp lệ của hồ sơ; đối chiếu thông tin, kiểm tra niêm phong đặc biệt (đối với trường hợp doanh nghiệp sử dụng niêm phong đặc biệt) do doanh nghiệp cung cấp với các điều kiện áp dụng chế độ ưu tiên quy định tại Điều 32 Nghị định này."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.153,
+            0.209,
+            0.903,
+            0.289
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Trường hợp doanh nghiệp không đáp ứng các điều kiện để được áp dụng chế độ ưu tiên theo quy định, trong thời hạn 03 ngày làm việc kể từ ngày nhận đủ hồ sơ đề nghị, Cục Hải quan có văn bản trả lời doanh nghiệp, nêu rõ lý do không đáp ứng."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.153,
+            0.295,
+            0.904,
+            0.394
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Trường hợp doanh nghiệp đáp ứng các điều kiện áp dụng chế độ ưu tiên theo quy định, trong thời hạn 03 ngày làm việc kể từ ngày nhận đủ hồ sơ đề nghị, Cục Hải quan có văn bản thông báo về kế hoạch kiểm tra thực tế cho doanh nghiệp. Cục Hải quan thực hiện kiểm tra thực tế tại doanh nghiệp sau 10 ngày làm việc kể từ ngày gửi văn bản thông báo cho doanh nghiệp\"."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 4,
+          "bbox": [
+            0.201,
+            0.399,
+            0.624,
+            0.421
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Điều 4. Sửa đổi, bổ sung khoản 3 Điều 35"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "paragraph_title",
+          "index": 5,
+          "bbox": [
+            0.201,
+            0.429,
+            0.759,
+            0.45
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "“3. Trách nhiệm của doanh nghiệp quá cảnh được ưu tiên:"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.152,
+            0.457,
+            0.904,
+            0.556
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "a) Thông báo cho Cục Hải quan theo mẫu do Bộ Tài chính ban hành về các điều kiện mà doanh nghiệp không còn đáp ứng theo quy định tại Điều 32 Nghị định này thông qua một trong các cách thức sau: qua Cổng dịch vụ công quốc gia, qua Hệ thống cung cấp dịch vụ công trực tuyến, gửi trực tiếp hoặc qua dịch vụ bưu chính."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.153,
+            0.562,
+            0.904,
+            0.662
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "b) Thông báo cho Cục Hải quan theo mẫu do Bộ Tài chính ban hành và gửi các chứng từ chứng minh đã khắc phục các điều kiện không đáp ứng chế độ ưu tiên, trong thời hạn quy định tại điểm a khoản 2 Điều này thông qua một trong các cách thức sau: qua Cổng dịch vụ công quốc gia, qua Hệ thống cung cấp dịch vụ công trực tuyến, gửi trực tiếp hoặc qua dịch vụ bưu chính."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.153,
+            0.668,
+            0.904,
+            0.748
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "c) Gửi đơn theo mẫu do Bộ Tài chính ban hành cho Cục Hải quan trong trường hợp đề nghị từ bổ chế độ ưu tiên thông qua một trong các cách thức sau: qua Công dịch vụ công quốc gia, qua Hệ thống cung cấp dịch vụ công trực tuyến, gửi trực tiếp hoặc qua dịch vụ bưu chính."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.153,
+            0.754,
+            0.906,
+            0.871
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "d) Thông báo và gửi chứng từ chứng minh đã thực hiện xong quyết định xử phạt vi phạm hành chính của cơ quan hải quan quy định tại điểm b khoản 1 Điều này cho Cục Hải quan trong thời hạn quy định tại điểm b khoản 2 Điều này thông qua một trong các cách thức sau: qua Cổng dịch vụ công quốc gia, qua Hệ thống cung cấp dịch vụ công trực tuyến, gửi trực tiếp hoặc qua dịch vụ bưu chính\"."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 10,
+          "bbox": [
+            0.202,
+            0.882,
+            0.53,
+            0.905
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Điều 5. Thay thế một số cụm từ"
+            }
+          ],
+          "level": 2
+        }
+      ]
+    },
+    {
+      "page_idx": 5,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.518,
+            0.033,
+            0.535,
+            0.049
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "6"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.148,
+            0.08,
+            0.902,
+            0.141
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "1. Thay thế cụm từ “Tổng cục Hải quan” tại khoản 2 Điều 12, khoản 2 Điều 13, khoản 2 Điều 16, khoản 1 Điều 18, khoản 2 Điều 34, khoản 4, khoản 5 Điều 35, khoản 2 Điều 37, khoản 3 Điều 39 bằng cụm từ “Cục Hải quan”."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.149,
+            0.148,
+            0.902,
+            0.229
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2. Thay thế cụm từ “Chi cục Hải quan” tại khoản 4 Điều 6 bằng cụm từ “Hải quan cửa khẩu/ngoài cửa khẩu”; tại điểm b, điểm c, điểm d khoản 3 Điều 17 bằng cụm từ “Hải quan nơi hàng hóa quá cảnh”; tại điểm b, điểm d khoản 4 Điều 17 bằng cụm từ “Hải quan điểm đích”;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.148,
+            0.235,
+            0.902,
+            0.316
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "3. Thay thế cụm từ “Chi cục Hải quan cửa khẩu” tại điểm a, điểm b, điểm c, điểm d, điểm đ khoản 1 Điều 7, khoản 4, khoản 5 Điều 8, khoản 3, khoản 4 Điều 9, điểm c khoản 1 Điều 11, điểm a khoản 2, khoản 3, khoản 4 Điều 12, điểm a khoản 2, khoản 3, khoản 4 Điều 13 bằng cụm từ “Hải quan cửa khẩu”;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.148,
+            0.322,
+            0.902,
+            0.383
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "4. Thay thế cụm từ “Chi cục Hải quan ngoài cửa khẩu” tại điểm a, điểm b khoản 1 Điều 7, khoản 3, khoản 4 Điều 8, khoản 4, khoản 5 Điều 12 bằng cụm từ “Hải quan ngoài cửa khẩu”;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.148,
+            0.39,
+            0.902,
+            0.452
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "5. Thay thế cụm từ “Chi cục Hải quan quá cảnh” tại khoản 4, điểm b khoản 4 Điều 8, khoản 4 Điều 9, khoản 4 Điều 12, điểm a khoản 2, khoản 3, khoản 4 Điều 13, khoản 3 Điều 17 bằng cụm từ “Hải quan nơi hàng hóa quá cảnh”;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.148,
+            0.458,
+            0.901,
+            0.52
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "6. Thay thế cụm từ “Chi cục Hải quan điểm đi” tại khoản 3, điểm b khoản 4, khoản 5 Điều 8, khoản 3 Điều 9, điểm a, điểm b khoản 1, khoản 3 Điều 10, khoản 3, điểm a, điểm b, điểm c khoản 3 Điều 11 bằng cụm từ “Hải quan điểm đi”;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.148,
+            0.526,
+            0.901,
+            0.569
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "7. Thay thế cụm từ “Chi cục Hải quan điểm đích” tại điểm a khoản 2, khoản 3, khoản 5 Điều 12 bằng cụm từ “Hải quan điểm đích”;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.148,
+            0.575,
+            0.902,
+            0.637
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "8. Thay thế cụm từ “Tổng cục trưởng Tổng cục Hải quan” tại điểm b khoản 2 Điều 34, điểm a khoản 2, khoản 4, khoản 5 Điều 35 bằng cụm từ “Cục trưởng Cục Hải quan”;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.148,
+            0.643,
+            0.902,
+            0.724
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "9. Thay thế cụm từ “Chi cục trưởng Chi cục Hải quan” tại khoản 4 Điều 6, điểm a khoản 1, điểm a khoản 2 Điều 27, điểm b khoản 5 Điều 32, điểm b khoản 1, điểm c khoản 2 Điều 35 bằng cụm từ “Trưởng Hải quan cửa khẩu/ngoài cửa khẩu”;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.148,
+            0.731,
+            0.902,
+            0.792
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "10. Thay thế cụm từ “Chi cục trưởng” tại điểm c khoản 3, điểm b khoản 4 Điều 8, điểm b khoản 3 Điều 12, điểm b khoản 3 Điều 13, điểm d khoản 3, điểm d khoản 4 Điều 17 bằng cụm từ “Trưởng”;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.149,
+            0.799,
+            0.902,
+            0.841
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "11. Thay thế cụm từ “Bộ Giao thông vận tải” tại khoản 2 Điều 39 bằng cụm từ “Bộ Xây dựng”."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 12,
+          "bbox": [
+            0.198,
+            0.848,
+            0.493,
+            0.87
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Điều 6. Điều khoản thi hành"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 13,
+          "bbox": [
+            0.196,
+            0.879,
+            0.836,
+            0.902
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Nghị định này có hiệu lực thi hành từ ngày 01 tháng 03 năm 2027."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 6,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.535,
+            0.036,
+            0.55,
+            0.051
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "7"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 1,
+          "bbox": [
+            0.214,
+            0.082,
+            0.538,
+            0.105
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Điều 7. Điều khoản chuyển tiếp"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.164,
+            0.116,
+            0.918,
+            0.252
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Đối với hồ sơ đăng ký, sửa đổi, bổ sung, hủy hiệu lực tài khoản người sử dụng Hệ thống ACTS; hồ sơ công nhận doanh nghiệp quá cảnh được ưu tiên đã được cơ quan hải quan tiếp nhận trước thời điểm Nghị định này có hiệu lực nhưng chưa được giải quyết xong thì tổ chức, cá nhân được sử dụng hồ sơ đã nộp và kết quả các bước đã hoàn thành để thực hiện tiếp các bước trong quy trình thủ tục hành chính tương ứng và đảm bảo thời hạn xử lý hồ sơ theo quy định tại Nghị định này."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 3,
+          "bbox": [
+            0.166,
+            0.282,
+            0.26,
+            0.298
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Nơi nhận:"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.166,
+            0.299,
+            0.41,
+            0.314
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Ban Bí thư Trung ương Đắng;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.166,
+            0.314,
+            0.405,
+            0.329
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Ủy ban Thường vụ Quốc hội;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.166,
+            0.329,
+            0.501,
+            0.345
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Thủ tướng, các Phó Thủ tướng Chính phủ;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.166,
+            0.344,
+            0.383,
+            0.358
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Các bộ, cơ quan ngang bộ;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.166,
+            0.358,
+            0.452,
+            0.374
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- HĐND, UBND các tỉnh, thành phố;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.166,
+            0.374,
+            0.525,
+            0.389
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Văn phòng Trung ương và các Ban của Đảng;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.166,
+            0.389,
+            0.367,
+            0.404
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Văn phòng Tổng Bí thư;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.166,
+            0.404,
+            0.381,
+            0.418
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Văn phòng Chủ tịch nước;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.165,
+            0.418,
+            0.535,
+            0.434
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Hội đồng Dân tộc và các Ủy ban của Quốc hội;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 13,
+          "bbox": [
+            0.166,
+            0.433,
+            0.344,
+            0.448
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Văn phòng Quốc hội;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 14,
+          "bbox": [
+            0.166,
+            0.449,
+            0.367,
+            0.463
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Tòa án nhân dân tối cao;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 15,
+          "bbox": [
+            0.165,
+            0.464,
+            0.419,
+            0.48
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Viện kiểm sát nhân dân tối cao;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 16,
+          "bbox": [
+            0.165,
+            0.479,
+            0.34,
+            0.494
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Kiểm toán nhà nước;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 17,
+          "bbox": [
+            0.164,
+            0.494,
+            0.547,
+            0.51
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Ủy ban Trung ương Mặt trận Tổ quốc Việt Nam;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 18,
+          "bbox": [
+            0.164,
+            0.51,
+            0.586,
+            0.526
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Cơ quan trung ương của các tổ chức chính trị - xã hội;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 19,
+          "bbox": [
+            0.164,
+            0.523,
+            0.461,
+            0.541
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- VPCP: BTCN, các PCN, Trợ lý TTg,"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 20,
+          "bbox": [
+            0.171,
+            0.539,
+            0.359,
+            0.554
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "các Vụ, Cục, Công báo;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 21,
+          "bbox": [
+            0.164,
+            0.553,
+            0.343,
+            0.568
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Luru: VT, KTTH (2b)."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 22,
+          "bbox": [
+            0.664,
+            0.284,
+            0.857,
+            0.304
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "TM. CHÍNH PHỦ"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 23,
+          "bbox": [
+            0.663,
+            0.304,
+            0.86,
+            0.323
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "KT. THỦ TƯỚNG"
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 24,
+          "bbox": [
+            0.547,
+            0.32,
+            0.952,
+            0.458
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 24,
+              "bbox": [
+                0.547,
+                0.32,
+                0.952,
+                0.458
+              ],
+              "image_path": "images/page_6_image_24.jpg",
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 25,
+          "bbox": [
+            0.548,
+            0.321,
+            0.738,
+            0.459
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 25,
+              "bbox": [
+                0.548,
+                0.321,
+                0.738,
+                0.459
+              ],
+              "image_path": "images/page_6_image_25.jpg",
+              "content": "HPHU NUOC CONG HOA X.H.C.NYIET\n大\nC"
+            }
+          ],
+          "sub_type": "seal"
+        },
+        {
+          "type": "text",
+          "index": 26,
+          "bbox": [
+            0.596,
+            0.432,
+            0.862,
+            0.455
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Nguyễn Văn Thắng"
+            }
+          ]
+        },
+        {
+          "type": "page_number",
+          "index": 27,
+          "bbox": [
+            0.333,
+            0.57,
+            0.354,
+            0.582
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "15"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "is_full_document": true,
+  "schema": "docvortex.middle",
+  "schema_version": "2.0"
+}

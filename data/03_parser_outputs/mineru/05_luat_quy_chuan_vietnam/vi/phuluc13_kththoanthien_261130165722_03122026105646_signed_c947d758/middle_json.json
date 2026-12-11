@@ -1,0 +1,647 @@
+{
+  "metadata": {
+    "file_suffix": "pdf",
+    "producer": {
+      "name": "mineru",
+      "version": "4.4.3"
+    },
+    "document": {
+      "authors": [
+        "python-docx"
+      ],
+      "languages": [
+        "en-US"
+      ],
+      "created_at": "2026-11-30T16:57:09+07:00",
+      "modified_at": "2026-12-03T10:56:45+07:00",
+      "creator_application": "Microsoft® Word 2016",
+      "producer_application": "Microsoft® Word 2016; modified using iText® Core 7.2.3 (AGPL version) ©2000-2022 iText Group NV; modified using openPdf® Core 7.2.3 (AGPL version) ©2000-2020 openPdf",
+      "page_count": 8,
+      "page_count_kind": "physical"
+    }
+  },
+  "extensions": {
+    "mineru": {
+      "tier": "standard",
+      "parse_mode": "txt"
+    },
+    "docvortex_layout": {
+      "version": 1,
+      "pages": [
+        {
+          "page_idx": 0,
+          "width_pt": 842,
+          "height_pt": 595
+        },
+        {
+          "page_idx": 1,
+          "width_pt": 842,
+          "height_pt": 595
+        },
+        {
+          "page_idx": 2,
+          "width_pt": 842,
+          "height_pt": 595
+        },
+        {
+          "page_idx": 3,
+          "width_pt": 842,
+          "height_pt": 595
+        },
+        {
+          "page_idx": 4,
+          "width_pt": 842,
+          "height_pt": 595
+        },
+        {
+          "page_idx": 5,
+          "width_pt": 842,
+          "height_pt": 595
+        },
+        {
+          "page_idx": 6,
+          "width_pt": 842,
+          "height_pt": 595
+        },
+        {
+          "page_idx": 7,
+          "width_pt": 842,
+          "height_pt": 595
+        }
+      ]
+    }
+  },
+  "pages": [
+    {
+      "page_idx": 0,
+      "blocks": [
+        {
+          "type": "doc_title",
+          "index": 0,
+          "bbox": [
+            0.328,
+            0.096,
+            0.705,
+            0.149
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Phụ lục XIII BẢNG ĐÁNH GIÁ CHỈ SỐ HIỆU SUẤT DỮ LIỆU"
+            }
+          ],
+          "level": 1
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.111,
+            0.148,
+            0.923,
+            0.204
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "(Ban hành kèm theo Thông tư số /2026/TT-BNNMT ngày tháng năm 2026 của Bộ trưởng Bộ Nông nghiệp và Môi trường)"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.094,
+            0.22,
+            0.937,
+            0.47
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Bộ chỉ số hiệu suất dữ liệu lĩnh vực kinh tế hợp tác và phát triển nông thôn theo Điều 12 Thông tư này gồm các chỉ số đo lường về chất lượng, mức độ đầy đủ, khả năng đáp ứng khai thác và mức độ tái sử dụng dữ liệu, được xây dựng trên cơ sở 14 chỉ số thuộc 05 nhóm của Mô hình tham chiếu hiệu suất (PRM) tại Điều 17 Khung kiến trúc dữ liệu, Khung quản trị, quản lý dữ liệu và Từ điển dữ liệu nông nghiệp và môi trường (Phiên bản 1.0) ban hành kèm theo Quyết định số 1805/QĐ- BNNMT ngày 19/5/2026 của Bộ trưởng Bộ Nông nghiệp và Môi trường (giữ nguyên tên nhóm, tên chỉ số, công thức tính và mục tiêu) và các chỉ số đặc thù của lĩnh vực. Mỗi chỉ số được xác định thành phần PRM tương ứng, nhóm chỉ số theo Điều 12 Thông tư này, công thức, đơn vị đo, mục tiêu, kỳ theo dõi, nguồn dữ liệu đo, đơn vị thực hiện đo, đầu mối xác nhận và biện pháp xử lý khi không đạt; được định lượng, đo lường tự động từ dữ liệu của hệ thống và siêu dữ liệu, bảo đảm so sánh được giữa các kỳ, các địa phương."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 3,
+          "bbox": [
+            0.14,
+            0.477,
+            0.445,
+            0.505
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "1. Danh mục chỉ số, công thức và mục tiêu"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "table",
+          "index": 4,
+          "bbox": [
+            0.099,
+            0.51,
+            0.934,
+            0.9
+          ],
+          "content": [
+            {
+              "type": "table_body",
+              "index": 4,
+              "bbox": [
+                0.099,
+                0.51,
+                0.934,
+                0.9
+              ],
+              "image_path": "images/page_0_table_4.jpg",
+              "content": "<table><tbody><tr><td>Mã chỉ số</td><td>Tên chỉ số</td><td>Thành phần PRM (Quyết định số 1805/QĐ- BNNMT)</td><td>Nhóm chỉ số (Điều 12)</td><td>Công thức tính</td><td>Đơn vị đo</td><td>Mục tiêu</td></tr><tr><td colspan=\"7\">I. Nền tảng quản trị (Data Governance Foundation)</td></tr><tr><td>KPI-01</td><td>Tỷ lệ áp dụng chính thức Khung quản trị và phân quyền</td><td>Chỉ số 1, nhóm I</td><td>Mức độ đầy đủ</td><td>(Số tập dữ liệu được gán rõ cơ quan chủ quản dữ liệu, đơn vị quản lý, đơn vị tạo lập và quyền truy cập / Tổng số tập dữ liệu tại Phụ lục III) x 100%</td><td>Tập dữ liệu</td><td>100%</td></tr><tr><td>KPI-02</td><td>Tỷ lệ báo cáo điều hành tự động</td><td>Chỉ số 2, nhóm I</td><td>Mức độ tái sử dụng</td><td>(Số lượng báo cáo sinh ra tự động từ cơ sở dữ liệu lĩnh vực / Tổng số báo cáo định kỳ của lĩnh vực) x 100%</td><td>Báo cáo</td><td>Trên 80%</td></tr><tr><td colspan=\"7\">II. Kiểm soát chất lượng và tiêu chuẩn hóa (Data Quality &amp; Standardization)</td></tr><tr><td>KPI-03</td><td>Tỷ lệ dữ liệu chuẩn hóa theo Từ điển dữ liệu</td><td>Chỉ số 3, nhóm II</td><td>Chất lượng</td><td>(Số bản ghi tuân thủ đúng định dạng, quy tắc hợp lệ của Từ điển dữ liệu / Tổng số</td><td>Bản ghi</td><td>100%</td></tr></tbody></table>"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 1,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.51,
+            0.062,
+            0.523,
+            0.083
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "index": 1,
+          "bbox": [
+            0.098,
+            0.093,
+            0.934,
+            0.858
+          ],
+          "content": [
+            {
+              "type": "table_body",
+              "index": 1,
+              "bbox": [
+                0.098,
+                0.093,
+                0.934,
+                0.858
+              ],
+              "image_path": "images/page_1_table_1.jpg",
+              "content": "<table><tbody><tr><td>Mã chỉ số</td><td>Tên chỉ số</td><td>Thành phần PRM (Quyết định số 1805/QĐ- BNNMT)</td><td>Nhóm chỉ số (Điều 12)</td><td>Công thức tính</td><td>Đơn vị đo</td><td>Mục tiêu</td></tr><tr><td></td><td></td><td></td><td></td><td>bản ghi) x 100%</td><td></td><td></td></tr><tr><td>KPI-04</td><td>Tỷ lệ dữ liệu có siêu dữ liệu đầy đủ</td><td>Chỉ số 4, nhóm II</td><td>Mức độ đầy đủ</td><td>(Số tập dữ liệu có siêu dữ liệu chung (KTHT_SDL_Chung) đủ trường bắt buộc / Tổng số tập dữ liệu tại Phụ lục III) x 100%</td><td>Tập dữ liệu</td><td>100%</td></tr><tr><td>KPI-05</td><td>Tỷ lệ cảnh báo lỗi dữ liệu được xử lý đúng hạn (SLA)</td><td>Chỉ số 5, nhóm II</td><td>Chất lượng</td><td>(Số cảnh báo lỗi dữ liệu đã xử lý đúng hạn / Tổng số lỗi phát hiện) x 100%</td><td>Cảnh báo lỗi</td><td>100% (đạt SLA tại mục III Phụ lục XI)</td></tr><tr><td colspan=\"7\">III. Hiệu năng vận hành, kết nối và chia sẻ (Data Operations)</td></tr><tr><td>KPI-06</td><td>Tỷ lệ đồng bộ tự động</td><td>Chỉ số 6, nhóm III</td><td>Khả năng đáp ứng khai thác</td><td>(Số luồng dữ liệu đồng bộ thành công qua API / Tổng số yêu cầu đồng bộ) x 100%</td><td>Yêu cầu đồng bộ</td><td>100%</td></tr><tr><td>KPI-07</td><td>Độ trễ đồng bộ dữ liệu (Data Latency)</td><td>Chỉ số 7, nhóm III</td><td>Khả năng đáp ứng khai thác</td><td>(Thời gian hệ thống đích nhận dữ liệu) - (Thời gian hệ thống nguồn sinh dữ liệu)</td><td>Phút</td><td>Dưới 5 phút (tùy luồng nghiệp vụ)</td></tr><tr><td>KPI-08</td><td>Mức sẵn sàng API (API Availability/Uptime)</td><td>Chỉ số 8, nhóm III</td><td>Khả năng đáp ứng khai thác</td><td>(Tổng thời gian API hoạt động ổn định / Tổng thời gian trong kỳ) x 100%</td><td>Thời gian</td><td>Từ 99% trở lên</td></tr><tr><td colspan=\"7\">IV. Hiệu quả ứng dụng và tạo giá trị (Business Value &amp; Service Delivery)</td></tr><tr><td>KPI-09</td><td>Tỷ lệ thủ tục hành chính tái sử dụng dữ liệu đã có</td><td>Chỉ số 9, nhóm IV</td><td>Mức độ tái sử dụng</td><td>(Số hồ sơ thủ tục hành chính thuộc lĩnh vực được tự động điền, rút trích dữ liệu / Tổng số hồ sơ thủ tục hành chính thuộc lĩnh vực) x 100%</td><td>Hồ sơ</td><td>Trên 80%</td></tr><tr><td>KPI-10</td><td>Mức độ rút ngắn thời gian và chi phí tuân thủ</td><td>Chỉ số 10, nhóm IV</td><td>Khả năng đáp ứng khai thác</td><td>100% - [(Thời gian xử lý trung bình hiện tại / Thời gian xử lý quy định) x 100%]</td><td>Thời gian</td><td>Giảm từ 50% trở lên</td></tr><tr><td>KPI-11</td><td>Tỷ lệ quyết định điều hành dựa trên dữ liệu thời gian thực</td><td>Chỉ số 11, nhóm IV</td><td>Mức độ tái sử dụng</td><td>Số lượt lãnh đạo thao tác trên bảng điều khiển giám sát tập trung (IOC) thay cho xem báo cáo giấy</td><td>Lượt</td><td>Tăng trưởng liên tục</td></tr></tbody></table>"
+            }
+          ],
+          "continues_prev": true
+        }
+      ]
+    },
+    {
+      "page_idx": 2,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.511,
+            0.062,
+            0.522,
+            0.083
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "3"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "index": 1,
+          "bbox": [
+            0.098,
+            0.093,
+            0.934,
+            0.903
+          ],
+          "content": [
+            {
+              "type": "table_body",
+              "index": 1,
+              "bbox": [
+                0.098,
+                0.093,
+                0.934,
+                0.903
+              ],
+              "image_path": "images/page_2_table_1.jpg",
+              "content": "<table><tbody><tr><td>Mã chỉ số</td><td>Tên chỉ số</td><td>Thành phần PRM (Quyết định số 1805/QĐ- BNNMT)</td><td>Nhóm chỉ số (Điều 12)</td><td>Công thức tính</td><td>Đơn vị đo</td><td>Mục tiêu</td></tr><tr><td colspan=\"7\">V. An toàn thông tin và bảo vệ dữ liệu (Data Security &amp; Protection)</td></tr><tr><td>KPI-12</td><td>Số lượng sự cố dữ liệu (Data Incidents)</td><td>Chỉ số 12, nhóm V</td><td>Khả năng đáp ứng khai thác</td><td>Đếm số lượng sự cố (lộ lọt, sai lệch nghiêm trọng, gián đoạn truy cập trên 01 giờ)</td><td>Sự cố</td><td>0 sự cố</td></tr><tr><td>KPI-13</td><td>Mức độ mã hóa dữ liệu nhạy cảm</td><td>Chỉ số 13, nhóm V</td><td>Khả năng đáp ứng khai thác</td><td>(Số trường dữ liệu nhạy cảm được mã hóa / Tổng số trường nhạy cảm) x 100%</td><td>Trường dữ liệu</td><td>100%</td></tr><tr><td>KPI-14</td><td>Năng lực ngăn chặn truy cập trái phép</td><td>Chỉ số 14, nhóm V</td><td>Khả năng đáp ứng khai thác</td><td>(Số lượt truy cập trái phép bị chặn / Tổng số cố gắng truy cập trái phép) x 100%</td><td>Lượt truy cập</td><td>100%</td></tr><tr><td colspan=\"7\">VI. Chỉ số đặc thù lĩnh vực kinh tế hợp tác và phát triển nông thôn</td></tr><tr><td>KPI-15</td><td>Tỷ lệ bản ghi dữ liệu chủ có mã định danh hợp lệ, không trùng lặp</td><td>Đặc thù; tương ứng chỉ số 3, nhóm II</td><td>Chất lượng</td><td>(Số bản ghi dữ liệu chủ (lớp DLC) có mã định danh hợp lệ, duy nhất, không trùng đối tượng / Tổng số bản ghi dữ liệu chủ) x 100%</td><td>Bản ghi</td><td>100%</td></tr><tr><td>KPI-16</td><td>Tỷ lệ lớp dữ liệu không gian đạt chuẩn Hệ quy chiếu và Hệ tọa độ quốc gia VN-2000</td><td>Đặc thù; tương ứng chỉ số 3, nhóm II</td><td>Chất lượng</td><td>(Số lớp dữ liệu không gian có thông tin hệ quy chiếu VN-2000 hợp lệ trong siêu dữ liệu / Tổng số lớp dữ liệu không gian đăng ký) x 100%</td><td>Lớp dữ liệu không gian</td><td>100%</td></tr><tr><td>KPI-17</td><td>Tỷ lệ trường dữ liệu có mã từ vựng hợp lệ</td><td>Đặc thù; tương ứng chỉ số 3, nhóm II</td><td>Chất lượng</td><td>(Số trường dữ liệu trên hệ thống được ánh xạ mã từ vựng NNMT-KTHT-[Lớp]- TV-XXX-YYYY hợp lệ / Tổng số trường dữ liệu tại Phụ lục XV) x 100%</td><td>Trường dữ liệu</td><td>100%</td></tr><tr><td>KPI-18</td><td>Tỷ lệ tập dữ liệu thuộc trách nhiệm địa phương được cập nhật đầy đủ trong kỳ</td><td>Đặc thù; theo SLA cập nhật dữ liệu tại mục III Phụ lục XI</td><td>Mức độ đầy đủ</td><td>(Số cặp tập dữ liệu - tỉnh có dữ liệu kỳ được cập nhật đủ đối tượng, đủ trường bắt buộc / Tổng số cặp tập dữ liệu - tỉnh phải cập nhật trong kỳ theo mục II Phụ lục XI và Phụ lục III) x 100%</td><td>Tập dữ liệu theo địa phương</td><td>Từ 90% trở lên</td></tr><tr><td>KPI-19</td><td>Tỷ lệ bản ghi được liên kết bằng mã định danh từ cơ sở dữ liệu nguồn</td><td>Đặc thù; tương ứng chỉ số 9, nhóm IV</td><td>Mức độ tái sử dụng</td><td>(Số bản ghi về đối tượng đã có mã định danh quốc gia, mã định danh dùng chung được liên kết bằng mã đó, không tạo lập</td><td>Bản ghi</td><td>Trên 80%</td></tr></tbody></table>"
+            }
+          ],
+          "continues_prev": true
+        }
+      ]
+    },
+    {
+      "page_idx": 3,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.51,
+            0.062,
+            0.523,
+            0.083
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "4"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "index": 1,
+          "bbox": [
+            0.099,
+            0.091,
+            0.932,
+            0.758
+          ],
+          "content": [
+            {
+              "type": "table_body",
+              "index": 1,
+              "bbox": [
+                0.099,
+                0.091,
+                0.932,
+                0.758
+              ],
+              "image_path": "images/page_3_table_1.jpg",
+              "content": "<table><tbody><tr><td>Mã chỉ số</td><td>Tên chỉ số</td><td>Thành phần PRM (Quyết định số 1805/QĐ- BNNMT)</td><td>Nhóm chỉ số (Điều 12)</td><td>Công thức tính</td><td>Đơn vị đo</td><td>Mục tiêu</td></tr><tr><td></td><td></td><td></td><td></td><td>lại / Tổng số bản ghi về đối tượng đã có mã định danh quốc gia, mã định danh dùng chung) x 100%</td><td></td><td></td></tr><tr><td>KPI-20</td><td>Tỷ lệ tập dữ liệu dùng chung được khai thác qua kết nối, chia sẻ</td><td>Đặc thù; tương ứng chỉ số 9, nhóm IV</td><td>Mức độ tái sử dụng</td><td>(Số tập dữ liệu có mức độ chia sẻ \"Dùng chung\" có ít nhất một lượt khai thác qua dịch vụ dữ liệu, API trong kỳ / Tổng số tập dữ liệu có mức độ chia sẻ \"Dùng chung\") x 100%</td><td>Tập dữ liệu</td><td>Trên 80%</td></tr><tr><td>KPI-21</td><td>Tỷ lệ tập dữ liệu mở được công bố, cập nhật đúng kỳ</td><td>Đặc thù; theo SLA công bố dữ liệu mở tại mục III Phụ lục XI</td><td>Khả năng đáp ứng khai thác</td><td>(Số tập dữ liệu mở tại Bảng 4 Phụ lục III đã công bố và cập nhật đúng tần suất / Tổng số tập dữ liệu mở tại Bảng 4 Phụ lục III) x 100%</td><td>Tập dữ liệu</td><td>100%</td></tr><tr><td>KPI-22</td><td>Tỷ lệ yêu cầu chia sẻ dữ liệu được xử lý đúng thời hạn</td><td>Đặc thù; theo SLA xử lý yêu cầu chia sẻ tại mục III Phụ lục XI</td><td>Khả năng đáp ứng khai thác</td><td>(Số yêu cầu chia sẻ, cung cấp dữ liệu được xử lý trong thời hạn theo quy định của pháp luật về kết nối, chia sẻ dữ liệu / Tổng số yêu cầu được tiếp nhận trong kỳ) x 100%</td><td>Yêu cầu</td><td>100%</td></tr><tr><td>KPI-23</td><td>Tỷ lệ thay đổi Từ điển dữ liệu, danh mục dùng chung có phiên bản và căn cứ</td><td>Đặc thù; theo SLA quản lý phiên bản tại mục III Phụ lục XI</td><td>Chất lượng</td><td>(Số thay đổi có số phiên bản, nội dung thay đổi, căn cứ, ngày hiệu lực / Tổng số thay đổi Từ điển dữ liệu, danh mục dùng chung trong kỳ) x 100%</td><td>Thay đổi</td><td>100%</td></tr></tbody></table>"
+            },
+            {
+              "type": "table_footnote",
+              "index": 2,
+              "bbox": [
+                0.095,
+                0.759,
+                0.936,
+                0.864
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Ghi chú: \"Chỉ số n, nhóm X\" là chỉ số thứ n thuộc nhóm X của Bảng đánh giá chỉ số hiệu suất tại khoản 2 Điều 17 Khung ban hành kèm theo Quyết định số 1805/QĐ-BNNMT ngày 19/5/2026. Chỉ số đặc thù có mục tiêu xác định theo chỉ số tương ứng của Quyết định số 1805/QĐ-BNNMT ngày 19/5/2026 hoặc theo chỉ tiêu mức dịch vụ (SLA) tại mục III Phụ lục XI. Chỉ số đạt khi giá trị đạt mục tiêu (đối với KPI-07, KPI-12: không vượt mục tiêu)."
+                }
+              ]
+            }
+          ],
+          "continues_prev": true
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.138,
+            0.868,
+            0.937,
+            0.9
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Ghi chú: Cục KTHT: Cục Kinh tế hợp tác và Phát triển nông thôn; Cục CĐS: Cục Chuyển đổi số; Sở NN&MT: Sở Nông"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 4,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.51,
+            0.063,
+            0.522,
+            0.083
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "5"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.097,
+            0.096,
+            0.242,
+            0.122
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "nghiệp và Môi trường."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "index": 3,
+          "bbox": [
+            0.098,
+            0.164,
+            0.934,
+            0.899
+          ],
+          "content": [
+            {
+              "type": "table_caption",
+              "index": 2,
+              "bbox": [
+                0.139,
+                0.13,
+                0.631,
+                0.16
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "2. Kỳ theo dõi, nguồn dữ liệu đo, trách nhiệm và xử lý khi không đạt"
+                }
+              ]
+            },
+            {
+              "type": "table_body",
+              "index": 3,
+              "bbox": [
+                0.098,
+                0.164,
+                0.934,
+                0.899
+              ],
+              "image_path": "images/page_4_table_3.jpg",
+              "content": "<table><tbody><tr><td>Mã chỉ số</td><td>Tần suất đo lường, báo cáo</td><td>Nguồn dữ liệu đo lường (tự động)</td><td>Đơn vị thực hiện đo</td><td>Đầu mối xác nhận kết quả</td><td>Xử lý khi không đạt</td></tr><tr><td colspan=\"6\">I. Nền tảng quản trị (Data Governance Foundation)</td></tr><tr><td>KPI-01</td><td>Theo dõi liên tục; báo cáo hằng quý</td><td>Siêu dữ liệu chung (coQuanChuQuan, nguonCoThamQuyen); siêu dữ liệu bảo mật (danhSachQuyenTruyCap); hệ thống quản lý định danh và quyền truy cập (IAM)</td><td>Cục KTHT</td><td>Cục KTHT</td><td>Cục KTHT bổ sung thông tin trách nhiệm, phân quyền còn thiếu; đối chiếu mục II Phụ lục XI</td></tr><tr><td>KPI-02</td><td>Theo kỳ báo cáo (tháng, quý)</td><td>Siêu dữ liệu dòng chảy dữ liệu của lớp TH (nguồn, đích, loại biến đổi); bảng điều khiển giám sát tập trung (IOC)</td><td>Cục KTHT</td><td>Cục KTHT</td><td>Cục KTHT xác định báo cáo còn tổng hợp thủ công, lộ trình tự động hóa</td></tr><tr><td colspan=\"6\">II. Kiểm soát chất lượng và tiêu chuẩn hóa (Data Quality &amp; Standardization)</td></tr><tr><td>KPI-03</td><td>Theo thời gian thực (chặn ngay khi nhập sai); tổng hợp hằng quý</td><td>Công cụ kiểm tra hợp lệ tự động theo Từ điển dữ liệu (Phụ lục XV); siêu dữ liệu chất lượng dữ liệu (KTHT_SDL_ChatLuongDuLieu)</td><td>Đơn vị tạo lập; Cục KTHT</td><td>Cục KTHT (toàn lĩnh vực); Sở NN&amp;MT (địa phương)</td><td>Bản ghi không đạt bị chặn, trả lại đơn vị tạo lập khắc phục theo mục 5 Phụ lục XII</td></tr><tr><td>KPI-04</td><td>Theo dõi liên tục; báo cáo hằng tháng</td><td>Hệ thống quản trị siêu dữ liệu; đối chiếu Phụ lục III, Phụ lục XVI</td><td>Cục KTHT</td><td>Cục KTHT</td><td>Cục KTHT bổ sung siêu dữ liệu còn thiếu trong kỳ báo cáo tiếp theo</td></tr><tr><td>KPI-05</td><td>Theo dõi liên tục; báo cáo hằng tuần</td><td>Siêu dữ liệu chất lượng dữ liệu (hanKhacPhuc, ketQuaDanhGia); cảnh báo tự động</td><td>Đơn vị tạo lập; Sở NN&amp;MT; Cục KTHT</td><td>Cục KTHT (toàn lĩnh vực); Sở NN&amp;MT (địa phương)</td><td>Sở NN&amp;MT đôn đốc đơn vị tạo lập; Cục KTHT thông báo kết quả, đưa vào đánh giá hằng năm</td></tr><tr><td colspan=\"6\">III. Hiệu năng vận hành, kết nối và chia sẻ (Data Operations)</td></tr><tr><td>KPI-06</td><td>Theo dõi liên tục; báo cáo hằng ngày</td><td>Nhật ký LDOP, NDOP, LGSP; siêu dữ liệu dòng chảy dữ liệu</td><td>Cục CĐS; Sở NN&amp;MT</td><td>Cục KTHT</td><td>Xử lý yêu cầu lỗi, đồng bộ lại; Cục CĐS xử lý lỗi kỹ thuật kết nối; Sở NN&amp;MT kiểm thử lại theo điểm c khoản 2 Điều 19</td></tr></tbody></table>"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 5,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.511,
+            0.063,
+            0.523,
+            0.083
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "6"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "index": 1,
+          "bbox": [
+            0.098,
+            0.093,
+            0.935,
+            0.9
+          ],
+          "content": [
+            {
+              "type": "table_body",
+              "index": 1,
+              "bbox": [
+                0.098,
+                0.093,
+                0.935,
+                0.9
+              ],
+              "image_path": "images/page_5_table_1.jpg",
+              "content": "<table><tbody><tr><td>Mã chỉ số</td><td>Tần suất đo lường, báo cáo</td><td>Nguồn dữ liệu đo lường (tự động)</td><td>Đơn vị thực hiện đo</td><td>Đầu mối xác nhận kết quả</td><td>Xử lý khi không đạt</td></tr><tr><td>KPI-07</td><td>Theo dõi liên tục; cảnh báo tức thời</td><td>Hệ thống giám sát luồng dữ liệu; nhật ký LDOP, NDOP</td><td>Cục CĐS</td><td>Cục CĐS</td><td>Cục CĐS phân tích nguyên nhân, điều chỉnh luồng đồng bộ; thông báo Cục KTHT</td></tr><tr><td>KPI-08</td><td>Theo dõi liên tục; báo cáo hằng tháng</td><td>Cổng kết nối API (API Gateway); hệ thống giám sát mạng; đối chiếu SLA tại mục III Phụ lục XI</td><td>Cục CĐS</td><td>Cục CĐS</td><td>Cục CĐS phân tích nguyên nhân, khắc phục, báo cáo Cục KTHT</td></tr><tr><td colspan=\"6\">IV. Hiệu quả ứng dụng và tạo giá trị (Business Value &amp; Service Delivery)</td></tr><tr><td>KPI-09</td><td>Theo dõi hằng ngày; báo cáo hằng tháng</td><td>Hệ thống thông tin giải quyết thủ tục hành chính (cấp bộ, cấp tỉnh); Cổng Dịch vụ công quốc gia</td><td>Cục KTHT; Sở NN&amp;MT</td><td>Cục KTHT</td><td>Cục KTHT rà soát dữ liệu chưa được kết nối, đề xuất bổ sung dịch vụ dữ liệu</td></tr><tr><td>KPI-10</td><td>Báo cáo hằng tháng, hằng quý</td><td>Nhật ký xử lý của hệ thống nghiệp vụ, Hệ thống thông tin giải quyết thủ tục hành chính</td><td>Cục KTHT; Sở NN&amp;MT</td><td>Cục KTHT</td><td>Cục KTHT rà soát quy trình, dữ liệu đầu vào còn phải nhập lại</td></tr><tr><td>KPI-11</td><td>Báo cáo hằng tháng, hằng năm</td><td>Nhật ký truy cập bảng điều khiển giám sát tập trung (IOC)</td><td>Cục CĐS</td><td>Cục KTHT</td><td>Cục KTHT rà soát nhu cầu khai thác, bổ sung chỉ tiêu trên bảng điều khiển</td></tr><tr><td colspan=\"6\">V. An toàn thông tin và bảo vệ dữ liệu (Data Security &amp; Protection)</td></tr><tr><td>KPI-12</td><td>Theo dõi liên tục; báo cáo ngay khi xảy ra</td><td>Hệ thống giám sát, điều hành an toàn, an ninh mạng (SOC); nhật ký kiểm toán</td><td>Cục CĐS</td><td>Cục CĐS</td><td>Ứng cứu, khôi phục theo quy định; rà soát biện pháp bảo vệ theo Điều 13</td></tr><tr><td>KPI-13</td><td>Đánh giá định kỳ hằng tháng, hằng quý</td><td>Hệ quản trị cơ sở dữ liệu; siêu dữ liệu chung (mucDoNhayCam, coDuLieuCaNhan)</td><td>Cục CĐS</td><td>Cục CĐS</td><td>Cục CĐS áp dụng mã hóa đối với trường còn thiếu; Cục KTHT rà soát phân loại</td></tr><tr><td>KPI-14</td><td>Theo dõi liên tục; báo cáo hằng tuần</td><td>Hệ thống giám sát an ninh, tường lửa; siêu dữ liệu nhật ký hoạt động</td><td>Cục CĐS</td><td>Cục CĐS</td><td>Cục CĐS điều tra, xử lý, rà soát chính sách kiểm soát truy cập</td></tr><tr><td colspan=\"6\">VI. Chỉ số đặc thù lĩnh vực kinh tế hợp tác và phát triển nông thôn</td></tr><tr><td>KPI-15</td><td>Tự động; tổng hợp hằng quý</td><td>Kiểm tra khóa, mã định danh trên cơ sở dữ liệu; siêu dữ liệu chất lượng dữ liệu</td><td>Cục KTHT</td><td>Cục KTHT</td><td>Tạm dừng đồng bộ bản ghi trùng, sai mã; xử lý như lỗi nghiêm trọng theo mục 5 Phụ lục XII</td></tr><tr><td>KPI-16</td><td>Tự động khi tiếp nhận; tổng hợp hằng năm</td><td>Siêu dữ liệu chi tiết loại hình dữ liệu (heQuyChieuKhongGian); dữ liệu gốc không gian (maHeToaDo)</td><td>Đơn vị tạo lập; Cục KTHT</td><td>Cục KTHT</td><td>Từ chối tiếp nhận lớp không đạt; đơn vị tạo lập chuyển đổi hệ tọa độ trước khi tiếp nhận lại</td></tr></tbody></table>"
+            }
+          ],
+          "continues_prev": true
+        }
+      ]
+    },
+    {
+      "page_idx": 6,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.51,
+            0.062,
+            0.522,
+            0.083
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "7"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "index": 1,
+          "bbox": [
+            0.099,
+            0.092,
+            0.934,
+            0.64
+          ],
+          "content": [
+            {
+              "type": "table_body",
+              "index": 1,
+              "bbox": [
+                0.099,
+                0.092,
+                0.934,
+                0.64
+              ],
+              "image_path": "images/page_6_table_1.jpg",
+              "content": "<table><tbody><tr><td>Mã chỉ số</td><td>Tần suất đo lường, báo cáo</td><td>Nguồn dữ liệu đo lường (tự động)</td><td>Đơn vị thực hiện đo</td><td>Đầu mối xác nhận kết quả</td><td>Xử lý khi không đạt</td></tr><tr><td>KPI-17</td><td>Tự động; tổng hợp hằng năm</td><td>Đối chiếu Từ điển dữ liệu (Phụ lục XV) với cấu trúc cơ sở dữ liệu</td><td>Cục KTHT; Cục CĐS</td><td>Cục KTHT</td><td>Điều chỉnh ánh xạ</td></tr><tr><td>KPI-18</td><td>Theo tần suất tập dữ liệu; tổng hợp hằng năm</td><td>Siêu dữ liệu nhật ký hoạt động, dòng chảy dữ liệu; cơ sở dữ liệu lĩnh vực</td><td>Cục KTHT</td><td>Sở NN&amp;MT (địa phương); Cục KTHT (toàn lĩnh vực)</td><td>Sở NN&amp;MT báo cáo nguyên nhân, kế hoạch bổ sung; Cục KTHT kiểm tra, hướng dẫn địa phương</td></tr><tr><td>KPI-19</td><td>Tự động; tổng hợp hằng năm</td><td>Đối soát với cơ sở dữ liệu nguồn qua kết nối; siêu dữ liệu dòng chảy dữ liệu</td><td>Cục KTHT</td><td>Cục KTHT</td><td>Bổ sung mã liên kết; phản ánh sai lệch với cơ quan quản lý cơ sở dữ liệu nguồn</td></tr><tr><td>KPI-20</td><td>Tự động; tổng hợp hằng năm</td><td>Nhật ký khai thác dịch vụ dữ liệu, API; siêu dữ liệu chung (mucDoChiaSe)</td><td>Cục CĐS</td><td>Cục KTHT</td><td>Cục KTHT rà soát nhu cầu khai thác, xây dựng dịch vụ dữ liệu bổ sung</td></tr><tr><td>KPI-21</td><td>Hằng năm</td><td>Siêu dữ liệu dữ liệu mở (ngayCongBo, ngayCapNhat, trangThaiCongKhai); Cổng dữ liệu của Bộ</td><td>Cục CĐS</td><td>Cục KTHT</td><td>Cục KTHT cung cấp, cập nhật dữ liệu; Cục CĐS công bố bổ sung trong quý tiếp theo</td></tr><tr><td>KPI-22</td><td>Tự động; tổng hợp hằng năm</td><td>Hồ sơ, nhật ký xử lý yêu cầu chia sẻ trên hệ thống</td><td>Cục KTHT</td><td>Cục KTHT</td><td>Cục KTHT rà soát quy trình xử lý yêu cầu chia sẻ</td></tr><tr><td>KPI-23</td><td>Tự động; tổng hợp hằng năm</td><td>Siêu dữ liệu phiên bản (KTHT_SDL_PhienBan); nhật ký hoạt động</td><td>Cục KTHT</td><td>Cục KTHT</td><td>Bổ sung hồ sơ phiên bản; thay đổi không có căn cứ phải được rà soát, khôi phục phiên bản trước</td></tr></tbody></table>"
+            }
+          ],
+          "continues_prev": true
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.096,
+            0.664,
+            0.936,
+            0.721
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Ghi chú: Cục KTHT: Cục Kinh tế hợp tác và Phát triển nông thôn; Cục CĐS: Cục Chuyển đổi số; Sở NN&MT: Sở Nông nghiệp và Môi trường."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 3,
+          "bbox": [
+            0.139,
+            0.726,
+            0.288,
+            0.756
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "3. Tổ chức đánh giá"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.095,
+            0.762,
+            0.935,
+            0.822
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Kỳ đánh giá: định kỳ hằng năm hoặc khi cần thiết theo yêu cầu quản lý, quy định tại khoản 2 Điều 12 Thông tư này; số liệu được theo dõi tự động theo kỳ theo dõi tại mục 2 Phụ lục này. Kết quả đánh giá năm được chốt theo năm dương lịch."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.095,
+            0.827,
+            0.935,
+            0.884
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Đơn vị đo được áp dụng thống nhất: theo cột Đơn vị đo tại mục 1 Phụ lục này; không cộng gộp chỉ số có đơn vị đo khác nhau."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 7,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.51,
+            0.062,
+            0.523,
+            0.083
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "8"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.095,
+            0.094,
+            0.936,
+            0.206
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Trình tự: (a) hệ thống tự động tổng hợp số liệu đo từ siêu dữ liệu, nhật ký; (b) Sở Nông nghiệp và Môi trường rà soát, xác nhận kết quả của địa phương; Cục Chuyển đổi số xác nhận kết quả các chỉ số về hạ tầng, nền tảng, an toàn thông tin; (c) Cục Kinh tế hợp tác và Phát triển nông thôn tổng hợp, xác nhận kết quả toàn lĩnh vực, thông báo cho các cơ quan, đơn vị liên quan."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.095,
+            0.211,
+            0.935,
+            0.271
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Kết quả đánh giá được ghi nhận, lưu vết trong siêu dữ liệu chất lượng dữ liệu; là căn cứ để rà soát chất lượng dữ liệu, xác định lộ trình chuẩn hóa, kết nối, chia sẻ và công bố dữ liệu mở theo khoản 2 Điều 12 Thông tư này."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.095,
+            0.276,
+            0.936,
+            0.362
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Bộ chỉ số được rà soát, cập nhật khi có thay đổi về yêu cầu quản lý, công nghệ hoặc quy định pháp luật liên quan theo khoản 1 Điều 12 Thông tư này. Việc đánh giá chỉ số không thay thế các yêu cầu về chất lượng, an toàn, bảo vệ dữ liệu và tuân thủ pháp luật có liên quan."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "is_full_document": true,
+  "schema": "docvortex.middle",
+  "schema_version": "2.0"
+}

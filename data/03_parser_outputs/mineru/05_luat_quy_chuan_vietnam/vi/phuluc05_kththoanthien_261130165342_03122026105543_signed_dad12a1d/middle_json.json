@@ -1,0 +1,1258 @@
+{
+  "metadata": {
+    "file_suffix": "pdf",
+    "producer": {
+      "name": "mineru",
+      "version": "4.4.3"
+    },
+    "document": {
+      "authors": [
+        "python-docx"
+      ],
+      "languages": [
+        "en-US"
+      ],
+      "created_at": "2026-11-30T16:53:13+07:00",
+      "modified_at": "2026-12-03T10:55:42+07:00",
+      "creator_application": "Microsoft® Word 2016",
+      "producer_application": "Microsoft® Word 2016; modified using iText® Core 7.2.3 (AGPL version) ©2000-2022 iText Group NV; modified using openPdf® Core 7.2.3 (AGPL version) ©2000-2020 openPdf",
+      "page_count": 18,
+      "page_count_kind": "physical"
+    }
+  },
+  "extensions": {
+    "mineru": {
+      "tier": "standard",
+      "parse_mode": "txt"
+    },
+    "docvortex_layout": {
+      "version": 1,
+      "pages": [
+        {
+          "page_idx": 0,
+          "width_pt": 595,
+          "height_pt": 842
+        },
+        {
+          "page_idx": 1,
+          "width_pt": 595,
+          "height_pt": 842
+        },
+        {
+          "page_idx": 2,
+          "width_pt": 595,
+          "height_pt": 842
+        },
+        {
+          "page_idx": 3,
+          "width_pt": 595,
+          "height_pt": 842
+        },
+        {
+          "page_idx": 4,
+          "width_pt": 595,
+          "height_pt": 842
+        },
+        {
+          "page_idx": 5,
+          "width_pt": 595,
+          "height_pt": 842
+        },
+        {
+          "page_idx": 6,
+          "width_pt": 595,
+          "height_pt": 842
+        },
+        {
+          "page_idx": 7,
+          "width_pt": 595,
+          "height_pt": 842
+        },
+        {
+          "page_idx": 8,
+          "width_pt": 595,
+          "height_pt": 842
+        },
+        {
+          "page_idx": 9,
+          "width_pt": 595,
+          "height_pt": 842
+        },
+        {
+          "page_idx": 10,
+          "width_pt": 595,
+          "height_pt": 842
+        },
+        {
+          "page_idx": 11,
+          "width_pt": 595,
+          "height_pt": 842
+        },
+        {
+          "page_idx": 12,
+          "width_pt": 595,
+          "height_pt": 842
+        },
+        {
+          "page_idx": 13,
+          "width_pt": 595,
+          "height_pt": 842
+        },
+        {
+          "page_idx": 14,
+          "width_pt": 595,
+          "height_pt": 842
+        },
+        {
+          "page_idx": 15,
+          "width_pt": 595,
+          "height_pt": 842
+        },
+        {
+          "page_idx": 16,
+          "width_pt": 595,
+          "height_pt": 842
+        },
+        {
+          "page_idx": 17,
+          "width_pt": 595,
+          "height_pt": 842
+        }
+      ]
+    }
+  },
+  "pages": [
+    {
+      "page_idx": 0,
+      "blocks": [
+        {
+          "type": "doc_title",
+          "index": 0,
+          "bbox": [
+            0.14,
+            0.067,
+            0.906,
+            0.124
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Phụ lục V MÔ HÌNH DỮ LIỆU MỨC KHÁI NIỆM LĨNH VỰC KINH TẾ HỢP TÁC VÀ PHÁT TRIỂN NÔNG THÔN"
+            }
+          ],
+          "level": 1
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.157,
+            0.124,
+            0.89,
+            0.165
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "(Ban hành kèm theo Thông tư số /2026/TT-BNNMT ngày tháng năm 2026 của Bộ trưởng Bộ Nông nghiệp và Môi trường)"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.136,
+            0.176,
+            0.909,
+            0.351
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Mô hình dữ liệu mức khái niệm lĩnh vực kinh tế hợp tác và phát triển nông thôn tại khoản 2 Điều 7 Thông tư này mô tả các đối tượng quản lý chính (thực thể dữ liệu) và mối quan hệ giữa các thực thể, giữa 10 nhóm dữ liệu (G01 đến G10) quy định tại khoản 1 Điều 5 Thông tư này; thể hiện quan hệ nhóm dữ liệu - lớp dữ liệu - thực thể dữ liệu, làm cơ sở xây dựng mô hình dữ liệu mức logic tại Phụ lục VI ban hành kèm theo Thông tư này. Mã thực thể và cấu trúc bảng dữ liệu được xác định thống nhất tại Phụ lục XV ban hành kèm theo Thông tư này; mối quan hệ giữa các lớp, nhóm dữ liệu được thể hiện tại Phụ lục IV ban hành kèm theo Thông tư này."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 3,
+          "bbox": [
+            0.198,
+            0.355,
+            0.576,
+            0.376
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "I. PHẠM VI CÁC NHÓM DỮ LIỆU"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "table",
+          "index": 5,
+          "bbox": [
+            0.144,
+            0.423,
+            0.9,
+            0.924
+          ],
+          "content": [
+            {
+              "type": "table_caption",
+              "index": 4,
+              "bbox": [
+                0.143,
+                0.381,
+                0.903,
+                0.419
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Bảng 1. PHẠM VI CÁC NHÓM DỮ LIỆU LĨNH VỰC KINH TẾ HỢP TÁC VÀ PHÁT TRIỂN NÔNG THÔN"
+                }
+              ]
+            },
+            {
+              "type": "table_body",
+              "index": 5,
+              "bbox": [
+                0.144,
+                0.423,
+                0.9,
+                0.924
+              ],
+              "image_path": "images/page_0_table_5.jpg",
+              "content": "<table><tbody><tr><td>STT</td><td>Mã nhóm</td><td>Nhóm dữ liệu</td><td>Căn cứ</td><td>Phạm vi dữ liệu</td></tr><tr><td>1</td><td>G01</td><td>Hợp tác xã nông nghiệp</td><td>Điểm a khoản 1 Điều 5</td><td>Hợp tác xã, liên hiệp hợp tác xã nông nghiệp, tổ hợp tác và thành viên; thông tin đăng ký đã có trong Hệ thống thông tin quốc gia về hợp tác xã được kết nối, khai thác, không tạo lập lại.</td></tr><tr><td>2</td><td>G02</td><td>Trang trại nông nghiệp</td><td>Điểm b khoản 1 Điều 5</td><td>Trang trại nông nghiệp, quy mô, loại hình, kết quả sản xuất; diện tích, loại đất tham chiếu cơ sở dữ liệu đất đai.</td></tr><tr><td>3</td><td>G03</td><td>Liên kết sản xuất và tiêu thụ sản phẩm nông nghiệp</td><td>Điểm c khoản 1 Điều 5</td><td>Chuỗi liên kết, hình thức liên kết, kết quả liên kết, tiêu chuẩn chứng nhận áp dụng trong chuỗi.</td></tr><tr><td>4</td><td>G04</td><td>Bố trí dân cư nông thôn</td><td>Điểm d khoản 1 Điều 5</td><td>Dự án, phương án, điểm bố trí ổn định dân cư; hộ, thành viên hộ được bố trí; kết quả thực hiện.</td></tr><tr><td>5</td><td>G05</td><td>Phát triển ngành muối</td><td>Điểm đ khoản 1 Điều 5</td><td>Vùng đất làm muối, diện tích sản xuất theo phương thức, sản xuất, chế biến, tiêu thụ muối.</td></tr><tr><td>6</td><td>G06</td><td>Cơ điện nông nghiệp, nông thôn</td><td>Điểm e khoản 1 Điều 5</td><td>Máy móc, thiết bị nông nghiệp; cơ sở sản xuất, cung ứng, nghiên cứu, đào tạo; kiểm định, công nhận tiến bộ kỹ thuật, nhập khẩu; mức độ cơ giới hóa; sử dụng năng lượng tái tạo.</td></tr><tr><td>7</td><td>G07</td><td>Bảo tồn và phát triển ngành nghề nông thôn</td><td>Điểm g khoản 1 Điều 5</td><td>Nghề, làng nghề, làng nghề truyền thống được công nhận; bảo tồn, khôi phục; cơ sở sản xuất, kinh doanh nông thôn; nghệ nhân, thợ giỏi; sản phẩm</td></tr></tbody></table>"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 1,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.516,
+            0.044,
+            0.531,
+            0.059
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "index": 1,
+          "bbox": [
+            0.144,
+            0.065,
+            0.899,
+            0.499
+          ],
+          "content": [
+            {
+              "type": "table_body",
+              "index": 1,
+              "bbox": [
+                0.144,
+                0.065,
+                0.899,
+                0.499
+              ],
+              "image_path": "images/page_1_table_1.jpg",
+              "content": "<table><tbody><tr><td>STT</td><td>Mã nhóm</td><td>Nhóm dữ liệu</td><td>Căn cứ</td><td>Phạm vi dữ liệu</td></tr><tr><td></td><td></td><td></td><td></td><td>OCOP, sản phẩm chủ lực của làng nghề được tham chiếu theo mã sản phẩm OCOP.</td></tr><tr><td>8</td><td>G08</td><td>Đào tạo nghề nông nghiệp cho lao động nông thôn</td><td>Điểm h khoản 1 Điều 5</td><td>Chương trình đào tạo, người dạy nghề, tổ chức, cơ sở hỗ trợ, cán bộ, lao động tham gia học nghề và kết quả đào tạo.</td></tr><tr><td>9</td><td>G09</td><td>Bảo hiểm nông nghiệp</td><td>Điểm i khoản 1 Điều 5</td><td>Đối tượng tham gia bảo hiểm nông nghiệp; loại hình bảo hiểm, hợp đồng bảo hiểm, đối tượng và diện tích sản xuất được bảo hiểm; thông tin về thực hiện chính sách hỗ trợ phí bảo hiểm nông nghiệp, mức hỗ trợ, kết quả thực hiện và tình hình chi trả bồi thường theo quy định.</td></tr><tr><td>10</td><td>G10</td><td>Hộ nông nghiệp, lâm nghiệp, ngư nghiệp, diêm nghiệp có mức sống trung bình</td><td>Điểm k khoản 1 Điều 5</td><td>Thông tin hộ nông nghiệp, lâm nghiệp, ngư nghiệp, diêm nghiệp có mức sống trung bình; thông tin định danh hộ và địa bàn cư trú; ngành sản xuất; kết quả xác định, công nhận hộ có mức sống trung bình, thời điểm công nhận và thời hạn hiệu lực (nếu có); thông tin phục vụ thực hiện chính sách hỗ trợ theo quy định.</td></tr></tbody></table>"
+            }
+          ],
+          "continues_prev": true
+        },
+        {
+          "type": "paragraph_title",
+          "index": 2,
+          "bbox": [
+            0.198,
+            0.524,
+            0.732,
+            0.546
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "II. SƠ ĐỒ MÔ HÌNH DỮ LIỆU MỨC KHÁI NIỆM"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.136,
+            0.551,
+            0.911,
+            0.708
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Hình 1 thể hiện quan hệ giữa 10 nhóm dữ liệu và các nguồn dữ liệu được tham chiếu; Hình 2 đến Hình 6 thể hiện các thực thể dữ liệu chính của từng nhóm, lớp dữ liệu của thực thể (ký hiệu trong ngoặc vuông) và quan hệ giữa các thực thể. Các đường liền thể hiện quan hệ nghiệp vụ ở mức khái niệm; bội số quan hệ được xác định tại mô hình dữ liệu mức logic tại Phụ lục VI; quan hệ tổng hợp, dẫn xuất được thể hiện bằng nét chấm; dữ liệu được tham chiếu từ cơ sở dữ liệu, hệ thống thông tin khác được thể hiện bằng khung nét đứt và không tạo lập lại."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 2,
+      "blocks": [
+        {
+          "type": "image",
+          "index": 0,
+          "bbox": [
+            0.156,
+            0.041,
+            0.901,
+            0.717
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 0,
+              "bbox": [
+                0.156,
+                0.041,
+                0.901,
+                0.717
+              ],
+              "image_path": "images/page_2_image_0.jpg",
+              "content": ""
+            },
+            {
+              "type": "image_caption",
+              "index": 1,
+              "bbox": [
+                0.159,
+                0.73,
+                0.887,
+                0.77
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Hình 1. Sơ đồ quan hệ giữa các nhóm dữ liệu lĩnh vực kinh tế hợp tác và phát triển nông thôn"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 3,
+      "blocks": [
+        {
+          "type": "image",
+          "index": 0,
+          "bbox": [
+            0.144,
+            0.065,
+            0.911,
+            0.704
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 0,
+              "bbox": [
+                0.144,
+                0.065,
+                0.911,
+                0.704
+              ],
+              "image_path": "images/page_3_image_0.jpg",
+              "content": ""
+            },
+            {
+              "type": "image_caption",
+              "index": 1,
+              "bbox": [
+                0.206,
+                0.72,
+                0.84,
+                0.741
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Hình 2. Mô hình dữ liệu mức khái niệm nhóm dữ liệu G01 đến G03"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 4,
+      "blocks": [
+        {
+          "type": "image",
+          "index": 0,
+          "bbox": [
+            0.145,
+            0.038,
+            0.911,
+            0.514
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 0,
+              "bbox": [
+                0.145,
+                0.038,
+                0.911,
+                0.514
+              ],
+              "image_path": "images/page_4_image_0.jpg",
+              "content": ""
+            },
+            {
+              "type": "image_caption",
+              "index": 1,
+              "bbox": [
+                0.222,
+                0.53,
+                0.823,
+                0.55
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Hình 3. Mô hình dữ liệu mức khái niệm nhóm dữ liệu G04, G05"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 5,
+      "blocks": [
+        {
+          "type": "image",
+          "index": 0,
+          "bbox": [
+            0.144,
+            0.056,
+            0.912,
+            0.703
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 0,
+              "bbox": [
+                0.144,
+                0.056,
+                0.912,
+                0.703
+              ],
+              "image_path": "images/page_5_image_0.jpg",
+              "content": ""
+            },
+            {
+              "type": "image_caption",
+              "index": 1,
+              "bbox": [
+                0.222,
+                0.718,
+                0.823,
+                0.738
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Hình 4. Mô hình dữ liệu mức khái niệm nhóm dữ liệu G06, G07"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 6,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.516,
+            0.044,
+            0.531,
+            0.059
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "7"
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 1,
+          "bbox": [
+            0.148,
+            0.071,
+            0.909,
+            0.4
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 1,
+              "bbox": [
+                0.148,
+                0.071,
+                0.909,
+                0.4
+              ],
+              "image_path": "images/page_6_image_1.jpg",
+              "content": ""
+            },
+            {
+              "type": "image_caption",
+              "index": 2,
+              "bbox": [
+                0.152,
+                0.404,
+                0.767,
+                0.417
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Ký hiu: DM - danh mc; DLC - d liu ch; GD - giao dch; TH - tng hp; MO - d liu m. Nét chm: tng hp, dn xut."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 4,
+          "bbox": [
+            0.147,
+            0.462,
+            0.909,
+            0.89
+          ],
+          "content": [
+            {
+              "type": "image_caption",
+              "index": 3,
+              "bbox": [
+                0.244,
+                0.434,
+                0.802,
+                0.453
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Hình 5. Mô hình dữ liệu mức khái niệm nhóm dữ liệu G08"
+                }
+              ]
+            },
+            {
+              "type": "image_body",
+              "index": 4,
+              "bbox": [
+                0.147,
+                0.462,
+                0.909,
+                0.89
+              ],
+              "image_path": "images/page_6_image_4.jpg",
+              "content": ""
+            },
+            {
+              "type": "image_footnote",
+              "index": 5,
+              "bbox": [
+                0.152,
+                0.893,
+                0.767,
+                0.905
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Ký hiu: DM - danh mc; DLC - d liu ch; GD - giao dch; TH - tng hp; MO - d liu m. Nét chm: tng hp, dn xut."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 7,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.516,
+            0.044,
+            0.531,
+            0.059
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "8"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "index": 2,
+          "bbox": [
+            0.14,
+            0.143,
+            0.896,
+            0.919
+          ],
+          "content": [
+            {
+              "type": "table_caption",
+              "index": 1,
+              "bbox": [
+                0.199,
+                0.067,
+                0.846,
+                0.14
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Hình 6. Mô hình dữ liệu mức khái niệm nhóm dữ liệu G09, G10 III. THỰC THỂ DỮ LIỆU THEO NHÓM DỮ LIỆU Bảng 2. THỰC THỂ DỮ LIỆU THEO 10 NHÓM DỮ LIỆU"
+                }
+              ]
+            },
+            {
+              "type": "table_body",
+              "index": 2,
+              "bbox": [
+                0.14,
+                0.143,
+                0.896,
+                0.919
+              ],
+              "image_path": "images/page_7_table_2.jpg",
+              "content": "<table><tbody><tr><td>STT</td><td>Mã nhóm</td><td>Nhóm dữ liệu</td><td>Thực thể dữ liệu chính</td><td>Quan hệ liên nhóm</td><td>Lớp DL trọng tâm</td><td>Phạm vi</td></tr><tr><td>1</td><td>G01</td><td>Hợp tác xã nông nghiệp</td><td>Loại hình tổ hợp tác; Liên hiệp hợp tác xã; Hợp tác xã nông nghiệp; Tổ hợp tác; Thành viên kinh tế hợp tác; Biến động thành viên; Thống kê hợp tác xã; Thống kê quy mô hợp tác xã (dữ liệu mở); Hợp tác xã kiểu mới, điển hình (dữ liệu mở)</td><td>Liên kết G02 (trang trại liên kết với hợp tác xã), G03 (hợp tác xã tham gia, chủ trì liên kết), G07 (cơ sở ngành nghề nông thôn là hợp tác xã, tổ hợp tác); tham chiếu Hệ thống thông tin quốc gia về hợp tác xã, mã sản phẩm OCOP</td><td>DLC, GD, DM, TH, MO</td><td>Toàn quốc</td></tr><tr><td>2</td><td>G02</td><td>Trang trại nông nghiệp</td><td>Trang trại nông nghiệp</td><td>Liên kết G01, G03; tham chiếu Cơ sở dữ liệu quốc gia về đất đai (mã thửa đất), dữ liệu lĩnh vực lâm nghiệp (chủ rừng)</td><td>DLC</td><td>Toàn quốc</td></tr><tr><td>3</td><td>G03</td><td>Liên kết sản xuất và tiêu thụ sản phẩm nông nghiệp</td><td>Hình thức liên kết; Chuỗi liên kết giá trị; Kết quả liên kết; Tiêu chuẩn áp dụng trong chuỗi; Bản đồ phân bố hợp tác xã, chuỗi liên kết (dữ liệu mở)</td><td>Liên kết G01, G02, G05 (chủ thể, sản phẩm tham gia liên kết); tham chiếu mã số vùng trồng, mã sản phẩm ngành</td><td>DLC, GD, DM, MO</td><td>Toàn quốc</td></tr><tr><td>4</td><td>G04</td><td>Bố trí dân cư nông thôn</td><td>Loại hình dự án bố trí dân cư; Chủ đầu tư dự án bố trí dân cư; Đối tượng bố trí dân</td><td>Liên kết G08 (loại hình tổ chức chủ đầu tư); tham chiếu dữ liệu</td><td>DLC, GD, DM, TH</td><td>Toàn quốc</td></tr></tbody></table>"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 8,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.515,
+            0.044,
+            0.531,
+            0.058
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "9"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "index": 1,
+          "bbox": [
+            0.14,
+            0.066,
+            0.897,
+            0.93
+          ],
+          "content": [
+            {
+              "type": "table_body",
+              "index": 1,
+              "bbox": [
+                0.14,
+                0.066,
+                0.897,
+                0.93
+              ],
+              "image_path": "images/page_8_table_1.jpg",
+              "content": "<table><tbody><tr><td>STT</td><td>Mã nhóm</td><td>Nhóm dữ liệu</td><td>Thực thể dữ liệu chính</td><td>Quan hệ liên nhóm</td><td>Lớp DL trọng tâm</td><td>Phạm vi</td></tr><tr><td></td><td></td><td></td><td>cư; Hình thức bố trí dân cư; Dự án bố trí dân cư; Điểm bố trí dân cư; Kết quả bố trí dân cư; Hộ được bố trí dân cư; Thành viên hộ được bố trí; Tổng hợp kết quả bố trí dân cư</td><td>lĩnh vực lâm nghiệp (loại rừng, chủ rừng); tham chiếu danh mục dùng chung cấp Bộ: Quan hệ với chủ hộ, Trình độ văn hóa.</td><td></td><td></td></tr><tr><td>5</td><td>G05</td><td>Phát triển ngành muối</td><td>Vùng đất làm muối; Sản xuất, chế biến muối</td><td>Liên kết G03 (liên kết sản xuất, tiêu thụ muối); tham chiếu Cơ sở dữ liệu quốc gia về đăng ký doanh nghiệp</td><td>DLC, GD</td><td>Toàn quốc</td></tr><tr><td>6</td><td>G06</td><td>Cơ điện nông nghiệp, nông thôn</td><td>Phân loại máy, thiết bị nông nghiệp; Tiêu chuẩn, quy chuẩn máy nông nghiệp; Máy móc, thiết bị nông nghiệp; Cơ sở sản xuất, cung ứng máy, thiết bị nông nghiệp; Cơ sở sản xuất nông nghiệp sử dụng năng lượng tái tạo; Cơ sở nghiên cứu, đào tạo nhân lực cơ điện; Tổ chức chứng nhận sự phù hợp; Kiểm định máy, thiết bị nông nghiệp; Công nhận tiến bộ kỹ thuật; Nhập</td><td>Liên kết G08 (tổ chức chứng nhận, kiểm định); tham chiếu danh mục quốc gia, định danh tổ chức</td><td>DLC, GD, DM, TH</td><td>Toàn quốc</td></tr></tbody></table>"
+            }
+          ],
+          "continues_prev": true
+        }
+      ]
+    },
+    {
+      "page_idx": 9,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.511,
+            0.044,
+            0.538,
+            0.059
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "10"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "index": 1,
+          "bbox": [
+            0.14,
+            0.066,
+            0.896,
+            0.92
+          ],
+          "content": [
+            {
+              "type": "table_body",
+              "index": 1,
+              "bbox": [
+                0.14,
+                0.066,
+                0.896,
+                0.92
+              ],
+              "image_path": "images/page_9_table_1.jpg",
+              "content": "<table><tbody><tr><td>STT</td><td>Mã nhóm</td><td>Nhóm dữ liệu</td><td>Thực thể dữ liệu chính</td><td>Quan hệ liên nhóm</td><td>Lớp DL trọng tâm</td><td>Phạm vi</td></tr><tr><td></td><td></td><td></td><td>khẩu máy, thiết bị nông nghiệp; Tỷ lệ cơ giới hóa theo khâu; Tỷ lệ diện tích cơ giới hóa</td><td></td><td></td><td></td></tr><tr><td>7</td><td>G07</td><td>Bảo tồn và phát triển ngành nghề nông thôn</td><td>Nghề truyền thống được công nhận; Làng nghề được công nhận; Làng nghề truyền thống được công nhận; Bảo tồn, khôi phục nghề truyền thống; Bảo tồn, khôi phục làng nghề truyền thống; Bảo tàng, không gian làng nghề; Tổng hợp nghề, làng nghề được công nhận; Kết quả hoạt động cơ sở ngành nghề nông thôn; Kết quả hoạt động làng nghề được công nhận; Nghệ nhân, thợ giỏi</td><td>Liên kết G01 (cơ sở ngành nghề là hợp tác xã, tổ hợp tác); tham chiếu mã sản phẩm OCOP (sản phẩm OCOP/sản phẩm chủ lực của làng nghề)</td><td>DLC, DM, TH</td><td>Toàn quốc</td></tr><tr><td>8</td><td>G08</td><td>Đào tạo nghề nông nghiệp cho lao động nông thôn</td><td>Loại hình tổ chức, cơ sở hỗ trợ; Nghề nông nghiệp; Cán bộ kinh tế hợp tác và phát triển nông thôn; Chương trình đào tạo nghề nông nghiệp; Người</td><td>Liên kết G04, G06 (tổ chức, loại hình tổ chức dùng chung)</td><td>DLC, GD, DM, TH</td><td>Toàn quốc</td></tr></tbody></table>"
+            }
+          ],
+          "continues_prev": true
+        }
+      ]
+    },
+    {
+      "page_idx": 10,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.511,
+            0.044,
+            0.536,
+            0.059
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "11"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "index": 1,
+          "bbox": [
+            0.14,
+            0.066,
+            0.901,
+            0.931
+          ],
+          "content": [
+            {
+              "type": "table_body",
+              "index": 1,
+              "bbox": [
+                0.14,
+                0.066,
+                0.901,
+                0.931
+              ],
+              "image_path": "images/page_10_table_1.jpg",
+              "content": "<table><tbody><tr><td>STT</td><td>Mã nhóm</td><td>Nhóm dữ liệu</td><td>Thực thể dữ liệu chính</td><td>Quan hệ liên nhóm</td><td>Lớp DL trọng tâm</td><td>Phạm vi</td></tr><tr><td></td><td></td><td></td><td>dạy nghề nông nghiệp; Tổ chức, cơ sở hỗ trợ kinh tế hợp tác; Lao động tham gia học nghề nông nghiệp; Kết quả đào tạo nghề; Thực trạng nhân lực nông thôn qua đào tạo</td><td></td><td></td><td></td></tr><tr><td>9</td><td>G09</td><td>Bảo hiểm nông nghiệp</td><td>Loại hình bảo hiểm nông nghiệp; Hợp đồng bảo hiểm nông nghiệp; Cơ sở sản xuất, đối tượng được bảo hiểm; Tham gia bảo hiểm và hỗ trợ phí bảo hiểm nông nghiệp; Hồ sơ tổn thất, yêu cầu bồi thường và chi trả; Kết quả thực hiện chính sách bảo hiểm nông nghiệp; Thống kê bảo hiểm nông nghiệp (dữ liệu mở)</td><td>Liên kết G01 (hợp tác xã, liên hiệp hợp tác xã tham gia bảo hiểm); G02 (trang trại là đối tượng được bảo hiểm); G03 (chủ thể, chuỗi liên kết khi có liên quan); tham chiếu danh mục đơn vị hành chính dùng chung và dữ liệu tổ chức bảo hiểm theo thẩm quyền; cung cấp dữ liệu tổng hợp, dữ liệu mở về bảo hiểm nông nghiệp theo quy định</td><td>DLC, GD, DM, TH, MO</td><td>Toàn quốc</td></tr><tr><td>10</td><td>G10</td><td>Hộ nông nghiệp, lâm nghiệp, ngư nghiệp, diêm nghiệp có mức sống trung bình</td><td>Lĩnh vực sản xuất của hộ gia đình; Nhóm tiêu chí xác định hộ có mức sống trung bình; Hộ nông nghiệp, lâm nghiệp, ngư</td><td>Liên kết G04 (địa bàn, đơn vị hành chính và dữ liệu hộ có liên quan); tham chiếu Cơ sở dữ liệu quốc gia về</td><td>DLC, GD, DM, TH, MO</td><td>Toàn quốc</td></tr></tbody></table>"
+            }
+          ],
+          "continues_prev": true
+        }
+      ]
+    },
+    {
+      "page_idx": 11,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.511,
+            0.044,
+            0.537,
+            0.059
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "12"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "index": 1,
+          "bbox": [
+            0.14,
+            0.065,
+            0.903,
+            0.548
+          ],
+          "content": [
+            {
+              "type": "table_body",
+              "index": 1,
+              "bbox": [
+                0.14,
+                0.065,
+                0.903,
+                0.548
+              ],
+              "image_path": "images/page_11_table_1.jpg",
+              "content": "<table><tbody><tr><td>STT</td><td>Mã nhóm</td><td>Nhóm dữ liệu</td><td>Thực thể dữ liệu chính</td><td>Quan hệ liên nhóm</td><td>Lớp DL trọng tâm</td><td>Phạm vi</td></tr><tr><td></td><td></td><td></td><td>nghiệp, diêm nghiệp có mức sống trung bình; Hồ sơ rà soát, xác định hộ có mức sống trung bình; Kết quả xác định, công nhận hộ có mức sống trung bình; Biến động thông tin hộ có mức sống trung bình; Thống kê hộ có mức sống trung bình theo địa bàn, lĩnh vực; Thống kê hộ có mức sống trung bình (dữ liệu mở)</td><td>dân cư để đối chiếu thông tin định danh theo thẩm quyền và các cơ sở dữ liệu chuyên ngành có liên quan; cung cấp dữ liệu tổng hợp, dữ liệu mở đã loại trừ thông tin định danh không được phép công khai; tham chiếu danh mục đơn vị hành chính dùng chung cấp Bộ.</td><td></td><td></td></tr></tbody></table>"
+            }
+          ],
+          "continues_prev": true
+        },
+        {
+          "type": "table",
+          "index": 3,
+          "bbox": [
+            0.14,
+            0.608,
+            0.897,
+            0.924
+          ],
+          "content": [
+            {
+              "type": "table_caption",
+              "index": 2,
+              "bbox": [
+                0.146,
+                0.566,
+                0.9,
+                0.605
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Bảng 3. DANH MỤC THỰC THỂ DỮ LIỆU THEO NHÓM DỮ LIỆU VÀ LỚP DỮ LIỆU"
+                }
+              ]
+            },
+            {
+              "type": "table_body",
+              "index": 3,
+              "bbox": [
+                0.14,
+                0.608,
+                0.897,
+                0.924
+              ],
+              "image_path": "images/page_11_table_3.jpg",
+              "content": "<table><tbody><tr><td>ST T</td><td>Mã thực thể</td><td>Tên thực thể dữ liệu</td><td>Lớp</td><td>Bảng dữ liệu</td></tr><tr><td colspan=\"5\">G01 - Hợp tác xã nông nghiệp</td></tr><tr><td>1</td><td>NNMT-KTHT-DM-TV-017</td><td>Loại hình tổ hợp tác</td><td>DM</td><td>KTHT_DM_LoaiHinhTo HopTac</td></tr><tr><td>2</td><td>NNMT-KTHT-DLC-TV-001</td><td>Liên hiệp hợp tác xã</td><td>DLC</td><td>KTHT_DLC_LienHiepH TX</td></tr><tr><td>3</td><td>NNMT-KTHT-DLC-TV-002</td><td>Hợp tác xã nông nghiệp</td><td>DLC</td><td>KTHT_DLC_HopTacXa</td></tr><tr><td>4</td><td>NNMT-KTHT-DLC-TV-003</td><td>Tổ hợp tác</td><td>DLC</td><td>KTHT_DLC_ToHopTac</td></tr><tr><td>5</td><td>NNMT-KTHT-DLC-TV-009</td><td>Thành viên kinh tế hợp tác</td><td>DLC</td><td>KTHT_DLC_NongDanH TX</td></tr><tr><td>6</td><td>NNMT-KTHT-GD-TV-001</td><td>Biến động thành viên</td><td>GD</td><td>KTHT_GD_ThanhVienH opTacXa</td></tr><tr><td>7</td><td>NNMT-KTHT-TH-TV-004</td><td>Thống kê hợp tác xã</td><td>TH</td><td>KTHT_TH_ThongKeHT X</td></tr><tr><td>8</td><td>NNMT-KTHT-MO-TV-001</td><td>Thống kê quy mô hợp tác xã</td><td>MO</td><td>KTHT_MO_ThongKeQu yMoHTX</td></tr></tbody></table>"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 12,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.511,
+            0.044,
+            0.536,
+            0.059
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "13"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "index": 1,
+          "bbox": [
+            0.139,
+            0.066,
+            0.897,
+            0.92
+          ],
+          "content": [
+            {
+              "type": "table_body",
+              "index": 1,
+              "bbox": [
+                0.139,
+                0.066,
+                0.897,
+                0.92
+              ],
+              "image_path": "images/page_12_table_1.jpg",
+              "content": "<table><tbody><tr><td>ST T</td><td>Mã thực thể</td><td>Tên thực thể dữ liệu</td><td>Lớp</td><td>Bảng dữ liệu</td></tr><tr><td></td><td></td><td>(dữ liệu mở)</td><td></td><td></td></tr><tr><td>9</td><td>NNMT-KTHT-MO-TV-002</td><td>Hợp tác xã kiểu mới, điển hình (dữ liệu mở)</td><td>MO</td><td>KTHT_MO_DanhMucH TXKieuMoi</td></tr><tr><td colspan=\"5\">G02 - Trang trại nông nghiệp</td></tr><tr><td>10</td><td>NNMT-KTHT-DLC-TV-010</td><td>Trang trại nông nghiệp</td><td>DLC</td><td>KTHT_DLC_TrangTrai</td></tr><tr><td colspan=\"5\">G03 - Liên kết sản xuất và tiêu thụ sản phẩm nông nghiệp</td></tr><tr><td>11</td><td>NNMT-KTHT-DM-TV-003</td><td>Hình thức liên kết</td><td>DM</td><td>KTHT_DM_HinhThucLi enKet</td></tr><tr><td>12</td><td>NNMT-KTHT-DLC-TV-008</td><td>Chuỗi liên kết giá trị</td><td>DLC</td><td>KTHT_DLC_ChuoiLien Ket</td></tr><tr><td>13</td><td>NNMT-KTHT-GD-TV-002</td><td>Kết quả liên kết</td><td>GD</td><td>KTHT_GD_KetQuaLien Ket</td></tr><tr><td>14</td><td>NNMT-KTHT-GD-TV-003</td><td>Tiêu chuẩn áp dụng trong chuỗi</td><td>GD</td><td>KTHT_GD_TieuChuanA pDung</td></tr><tr><td>15</td><td>NNMT-KTHT-MO-TV-003</td><td>Bản đồ phân bố hợp tác xã, chuỗi liên kết (dữ liệu mở)</td><td>MO</td><td>KTHT_MO_BanDoPhan BoHTXChuoi</td></tr><tr><td colspan=\"5\">G04 - Bố trí dân cư nông thôn</td></tr><tr><td>16</td><td>NNMT-KTHT-DM-TV-006</td><td>Loại hình dự án bố trí dân cư</td><td>DM</td><td>KTHT_DM_LoaiDuAnB oTri</td></tr><tr><td>17</td><td>NNMT-KTHT-DM-TV-008</td><td>Chủ đầu tư dự án bố trí dân cư</td><td>DM</td><td>KTHT_DM_ChuDauTu</td></tr><tr><td>18</td><td>NNMT-KTHT-DM-TV-009</td><td>Đối tượng bố trí dân cư</td><td>DM</td><td>KTHT_DM_DoiTuongB oTri</td></tr><tr><td>19</td><td>NNMT-KTHT-DM-TV-010</td><td>Hình thức bố trí dân cư</td><td>DM</td><td>KTHT_DM_HinhThucBo Tri</td></tr><tr><td>20</td><td>NNMT-KTHT-DLC-TV-013</td><td>Dự án bố trí dân cư</td><td>DLC</td><td>KTHT_DLC_DuAnBoTri DanCu</td></tr><tr><td>21</td><td>NNMT-KTHT-DLC-TV-014</td><td>Điểm bố trí dân cư</td><td>DLC</td><td>KTHT_DLC_DiemBoTri</td></tr><tr><td>22</td><td>NNMT-KTHT-GD-TV-008</td><td>Kết quả bố trí dân cư</td><td>GD</td><td>KTHT_GD_KetQuaBoTr iDanCu</td></tr><tr><td>23</td><td>NNMT-KTHT-GD-TV-009</td><td>Hộ được bố trí dân cư</td><td>GD</td><td>KTHT_GD_HoBoTriDan Cu</td></tr><tr><td>24</td><td>NNMT-KTHT-GD-TV-010</td><td>Thành viên hộ được bố trí</td><td>GD</td><td>Ko THT_GD_ThanhVienH</td></tr><tr><td>25</td><td>NNMT-KTHT-TH-TV-003</td><td>Tổng hợp kết quả bố trí dân cư</td><td>TH</td><td>KTHT_TH_KetQuaBoTri DanCu</td></tr><tr><td colspan=\"5\">G05 - Phát triển ngành muối</td></tr><tr><td>26</td><td>NNMT-KTHT-DLC-TV-012</td><td>Vùng đất làm muối</td><td>DLC</td><td>KTHT_DLC_VungDatLa mMuoi</td></tr></tbody></table>"
+            }
+          ],
+          "continues_prev": true
+        }
+      ]
+    },
+    {
+      "page_idx": 13,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.512,
+            0.044,
+            0.537,
+            0.059
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "14"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "index": 1,
+          "bbox": [
+            0.14,
+            0.066,
+            0.897,
+            0.918
+          ],
+          "content": [
+            {
+              "type": "table_body",
+              "index": 1,
+              "bbox": [
+                0.14,
+                0.066,
+                0.897,
+                0.918
+              ],
+              "image_path": "images/page_13_table_1.jpg",
+              "content": "<table><tbody><tr><td>ST T</td><td>Mã thực thể</td><td>Tên thực thể dữ liệu</td><td>Lớp</td><td>Bảng dữ liệu</td></tr><tr><td>27</td><td>NNMT-KTHT-GD-TV-007</td><td>Sản xuất, chế biến muối</td><td>GD</td><td>KTHT_GD_BaoCaoSXC BMuoi</td></tr><tr><td colspan=\"5\">G06 - Cơ điện nông nghiệp, nông thôn</td></tr><tr><td>28</td><td>NNMT-KTHT-DM-TV-001</td><td>Phân loại máy, thiết bị nông nghiệp</td><td>DM</td><td>KTHT_DM_PhanLoaiMa yThietBiNN</td></tr><tr><td>29</td><td>NNMT-KTHT-DM-TV-016</td><td>Tiêu chuẩn, quy chuẩn máy nông nghiệp</td><td>DM</td><td>KTHT_DM_QCTCVNT BMayNongNghiep</td></tr><tr><td>30</td><td>NNMT-KTHT-DLC-TV-011</td><td>Máy móc, thiết bị nông nghiệp</td><td>DLC</td><td>KTHT_DLC_MayMocTh ietBi</td></tr><tr><td>31</td><td>NNMT-KTHT-DLC-TV-020</td><td>Cơ sở sản xuất, cung ứng máy, thiết bị nông nghiệp</td><td>DLC</td><td>KTHT_DLC_CoSoSanX uatMayTBNongNghiep</td></tr><tr><td>32</td><td>NNMT-KTHT-DLC-TV-021</td><td>Cơ sở sản xuất nông nghiệp sử dụng năng lượng tái tạo</td><td>DLC</td><td>KTHT_DLC_CSSXNNS uDungNangLuongTaiTao</td></tr><tr><td>33</td><td>NNMT-KTHT-DLC-TV-022</td><td>Cơ sở nghiên cứu, đào tạo nhân lực cơ điện</td><td>DLC</td><td>KTHT_DLC_CoSoNCD TNguonNhanLucCoDien NNNT</td></tr><tr><td>34</td><td>NNMT-KTHT-DLC-TV-023</td><td>Tổ chức chứng nhận sự phù hợp</td><td>DLC</td><td>KTHT_DLC_ToChucCh ungNhanPhuHop</td></tr><tr><td>35</td><td>NNMT-KTHT-GD-TV-005</td><td>Kiểm định máy, thiết bị nông nghiệp</td><td>GD</td><td>KTHT_GD_KiemDinhM ayThietBiNN</td></tr><tr><td>36</td><td>NNMT-KTHT-GD-TV-012</td><td>Công nhận tiến bộ kỹ thuật</td><td>GD</td><td>KTHT_GD_CongNhanTi enBoKyThuat</td></tr><tr><td>37</td><td>NNMT-KTHT-GD-TV-013</td><td>Nhập khẩu máy, thiết bị nông nghiệp</td><td>GD</td><td>KTHT_GD_NhapKhauM ayTBNongNghiep</td></tr><tr><td>38</td><td>NNMT-KTHT-TH-TV-002</td><td>Tỷ lệ cơ giới hóa theo khâu</td><td>TH</td><td>KTHT_TH_TyLeCoGioi Hoa</td></tr><tr><td>39</td><td>NNMT-KTHT-TH-TV-009</td><td>Tỷ lệ diện tích cơ giới hóa</td><td>TH</td><td>KTHT_TH_TyLeDienTic hCoGioiHoa</td></tr><tr><td colspan=\"5\">G07 - Bảo tồn và phát triển ngành nghề nông thôn</td></tr><tr><td>40</td><td>NNMT-KTHT-DM-TV-013</td><td>Nghề truyền thống được công nhận</td><td>DM</td><td>KTHT_DM_DanhMucNg heTruyenThongDuocCon gNhan</td></tr><tr><td>41</td><td>NNMT-KTHT-DM-TV-014</td><td>Làng nghề được công nhận</td><td>DM</td><td>KTHT_DM_DanhMucLa ngNgheDuocCongNhan</td></tr><tr><td>42</td><td>NNMT-KTHT-DM-TV-015</td><td>Làng nghề truyền thống</td><td>DM</td><td>KTHT_DM_DanhMucLa ngNgheTTDuocCongNha</td></tr></tbody></table>"
+            }
+          ],
+          "continues_prev": true
+        }
+      ]
+    },
+    {
+      "page_idx": 14,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.512,
+            0.044,
+            0.537,
+            0.059
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "15"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "index": 1,
+          "bbox": [
+            0.14,
+            0.066,
+            0.897,
+            0.926
+          ],
+          "content": [
+            {
+              "type": "table_body",
+              "index": 1,
+              "bbox": [
+                0.14,
+                0.066,
+                0.897,
+                0.926
+              ],
+              "image_path": "images/page_14_table_1.jpg",
+              "content": "<table><tbody><tr><td>ST T</td><td>Mã thực thể</td><td>Tên thực thể dữ liệu</td><td>Lớp</td><td>Bảng dữ liệu</td></tr><tr><td></td><td></td><td>được công nhận</td><td></td><td>n</td></tr><tr><td>43</td><td>NNMT-KTHT-DLC-TV-016</td><td>Bảo tồn, khôi phục nghề truyền thống</td><td>DLC</td><td>KTHT_DLC_BaoTonKh oiPhucNgheTruyenThong</td></tr><tr><td>44</td><td>NNMT-KTHT-DLC-TV-017</td><td>Bảo tồn, khôi phục làng nghề truyền thống</td><td>DLC</td><td>KTHT_DLC_BaoTonKh oiPhucLangNgheTruyenT hong</td></tr><tr><td>45</td><td>NNMT-KTHT-DLC-TV-018</td><td>Bảo tàng, không gian làng nghề</td><td>DLC</td><td>KTHT_DLC_BaoTangK hongGianLangNgheNghe</td></tr><tr><td>46</td><td>NNMT-KTHT-TH-TV-005</td><td>Tổng hợp nghề, làng nghề được công nhận</td><td>TH</td><td>KTHT_TH_TongHopNg heLangNgheTTDuocCon gNhan</td></tr><tr><td>47</td><td>NNMT-KTHT-TH-TV-006</td><td>Kết quả hoạt động cơ sở ngành nghề nông thôn</td><td>TH</td><td>KTHT_TH_KQHoatDon gCSSXKDNongThon</td></tr><tr><td>48</td><td>NNMT-KTHT-TH-TV-007</td><td>Kết quả hoạt động làng nghề được công nhận</td><td>TH</td><td>KTHT_TH_KQHoatDon gCSSXKDNongThonDuo cCongNhan</td></tr><tr><td>49</td><td>NNMT-KTHT-TH-TV-008</td><td>Nghệ nhân, thợ giỏi</td><td>TH</td><td>KTHT_TH_NgheNhanTh oGioi</td></tr><tr><td colspan=\"5\">G08 - Đào tạo nghề nông nghiệp cho lao động nông thôn</td></tr><tr><td>50</td><td>NNMT-KTHT-DM-TV-002</td><td>Loại hình tổ chức, cơ sở hỗ trợ</td><td>DM</td><td>KTHT_DM_LoaiToChuc</td></tr><tr><td>51</td><td>NNMT-KTHT-DM-TV-004</td><td>Nghề nông nghiệp</td><td>DM</td><td>KTHT_DM_NgheNongN ghiep</td></tr><tr><td>52</td><td>NNMT-KTHT-DLC-TV-004</td><td>Cán bộ kinh tế hợp tác và phát triển nông thôn</td><td>DLC</td><td>KTHT_DLC_CanBo</td></tr><tr><td>53</td><td>NNMT-KTHT-DLC-TV-005</td><td>Chương trình đào tạo nghề nông nghiệp</td><td>DLC</td><td>KTHT_DLC_ChuongTri nhDaoTao</td></tr><tr><td>54</td><td>NNMT-KTHT-DLC-TV-006</td><td>Người dạy nghề nông nghiệp</td><td>DLC</td><td>KTHT_DLC_NguoiDay NgheNN</td></tr><tr><td>55</td><td>NNMT-KTHT-DLC-TV-007</td><td>Tổ chức, cơ sở hỗ trợ kinh tế hợp tác</td><td>DLC</td><td>KTHT_DLC_ToChucHo atDong</td></tr><tr><td>56</td><td>NNMT-KTHT-DLC-TV-024</td><td>Lao động tham gia học nghề nông nghiệp</td><td>DLC</td><td>KTHT_DLC_LaoDongH ocNgheNN</td></tr><tr><td>57</td><td>NNMT-KTHT-GD-TV-004</td><td>Kết quả đào</td><td>GD</td><td>KTHT_GD_KetQuaDaoT</td></tr></tbody></table>"
+            }
+          ],
+          "continues_prev": true
+        }
+      ]
+    },
+    {
+      "page_idx": 15,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.512,
+            0.044,
+            0.537,
+            0.059
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "16"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "index": 1,
+          "bbox": [
+            0.14,
+            0.065,
+            0.903,
+            0.932
+          ],
+          "content": [
+            {
+              "type": "table_body",
+              "index": 1,
+              "bbox": [
+                0.14,
+                0.065,
+                0.903,
+                0.932
+              ],
+              "image_path": "images/page_15_table_1.jpg",
+              "content": "<table><tbody><tr><td>ST T</td><td>Mã thực thể</td><td>Tên thực thể dữ liệu</td><td>Lớp</td><td>Bảng dữ liệu</td></tr><tr><td></td><td></td><td>tạo nghề</td><td></td><td>ao</td></tr><tr><td>58</td><td>NNMT-KTHT-TH-TV-001</td><td>Thực trạng nhân lực nông thôn qua đào tạo</td><td>TH</td><td>KTHT_TH_ThucTrangN guonNhanLuc</td></tr><tr><td colspan=\"5\">G09 - Bảo hiểm nông nghiệp</td></tr><tr><td>59</td><td>NNMT-KTHT-DM-TV-018</td><td>Loại hình bảo hiểm nông nghiệp</td><td>DM</td><td>KTHT_DM_LoaiHinhBao HiemNN</td></tr><tr><td>60</td><td>NNMT-KTHT-DLC-TV-025</td><td>Hợp đồng bảo hiểm nông nghiệp</td><td>DLC</td><td>KTHT_DLC_HopDongBa oHiemNN</td></tr><tr><td>61</td><td>NNMT-KTHT-DLC-TV-026</td><td>Cơ sở sản xuất, đối tượng được bảo hiểm</td><td>DLC</td><td>KTHT_DLC_DoiTuongBa oHiemNN</td></tr><tr><td>62</td><td>NNMT-KTHT-GD-TV-014</td><td>Tham gia bảo hiểm và hỗ trợ phí bảo hiểm nông nghiệp</td><td>GD</td><td>KTHT_GD_ThamGiaHoT roBaoHiemNN</td></tr><tr><td>63</td><td>NNMT-KTHT-GD-TV-015</td><td>Hồ sơ tổn thất, yêu cầu bồi thường và chi trả</td><td>GD</td><td>KTHT_GD_BoiThuongBa oHiemNN</td></tr><tr><td>64</td><td>NNMT-KTHT-TH-TV-010</td><td>Kết quả thực hiện chính sách bảo hiểm nông nghiệp</td><td>TH</td><td>KTHT_TH_KetQuaBaoHi emNN</td></tr><tr><td>65</td><td>NNMT-KTHT-MO-TV-006</td><td>Thống kê bảo hiểm nông nghiệp (dữ liệu mở)</td><td>MO</td><td>KTHT_MO_ThongKeBao HiemNN</td></tr><tr><td colspan=\"5\">G10 - Hộ nông nghiệp, lâm nghiệp, ngư nghiệp, diêm nghiệp có mức sống trung bình</td></tr><tr><td>66</td><td>NNMT-KTHT-DM-TV-019</td><td>Lĩnh vực sản xuất của hộ gia đình</td><td>DM</td><td>KTHT_DM_LinhVucSan XuatHo</td></tr><tr><td>67</td><td>NNMT-KTHT-DM-TV-020</td><td>Nhóm tiêu chí xác định hộ có mức sống trung bình</td><td>DM</td><td>KTHT_DM_TieuChiHoM ucSongTB</td></tr><tr><td>68</td><td>NNMT-KTHT-DLC-TV-027</td><td>Hộ nông nghiệp, lâm nghiệp, ngư nghiệp, diêm nghiệp có mức sống trung bình</td><td>DLC</td><td>KTHT_DLC_HoMucSong TrungBinh</td></tr><tr><td>69</td><td>NNMT-KTHT-GD-TV-016</td><td>Hồ sơ rà soát, xác định hộ có mức sống</td><td>GD</td><td>KTHT_GD_RaSoatHoMu cSongTB</td></tr></tbody></table>"
+            }
+          ],
+          "continues_prev": true
+        }
+      ]
+    },
+    {
+      "page_idx": 16,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.511,
+            0.044,
+            0.537,
+            0.059
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "17"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "index": 1,
+          "bbox": [
+            0.139,
+            0.066,
+            0.9,
+            0.927
+          ],
+          "content": [
+            {
+              "type": "table_body",
+              "index": 1,
+              "bbox": [
+                0.139,
+                0.066,
+                0.9,
+                0.927
+              ],
+              "image_path": "images/page_16_table_1.jpg",
+              "content": "<table><tbody><tr><td>ST T</td><td>Mã thực thể</td><td>Tên thực thể dữ liệu</td><td>Lớp</td><td>Bảng dữ liệu</td></tr><tr><td></td><td></td><td>trung bình</td><td></td><td></td></tr><tr><td>70</td><td>NNMT-KTHT-GD-TV-017</td><td>Kết quả xác định, công nhận hộ có mức sống trung bình</td><td>GD</td><td>KTHT_GD_CongNhanHo MucSongTB</td></tr><tr><td>71</td><td>NNMT-KTHT-GD-TV-018</td><td>Biến động thông tin hộ có mức sống trung bình</td><td>GD</td><td>KTHT_GD_BienDongHo MucSongTB</td></tr><tr><td>72</td><td>NNMT-KTHT-TH-TV-011</td><td>Thống kê hộ có mức sống trung bình theo địa bàn, lĩnh vực</td><td>TH</td><td>KTHT_TH_ThongKeHoM ucSongTB</td></tr><tr><td>73</td><td>NNMT-KTHT-MO-TV-007</td><td>Thống kê hộ có mức sống trung bình (dữ liệu mở)</td><td>MO</td><td>KTHT_MO_ThongKeHo MucSongTB</td></tr><tr><td colspan=\"5\">Thực thể dùng chung các nhóm dữ liệu (lớp DLG, SDL)</td></tr><tr><td>74</td><td>NNMT-KTHT-DLG-TV-001</td><td>Dữ liệu gốc thuộc tính</td><td>DLG</td><td>KTHT_DLG_ThuocTinh</td></tr><tr><td>75</td><td>NNMT-KTHT-DLG-TV-002</td><td>Dữ liệu gốc không gian</td><td>DLG</td><td>KTHT_DLG_KhongGian</td></tr><tr><td>76</td><td>NNMT-KTHT-DLG-TV-003</td><td>Dữ liệu gốc phi cấu trúc</td><td>DLG</td><td>Kc THT_DLG_PhiCauTru</td></tr><tr><td>77</td><td>NNMT-KTHT-SDL-TV-001</td><td>Siêu dữ liệu chung</td><td>SDL</td><td>KTHT_SDL_Chung</td></tr><tr><td>78</td><td>NNMT-KTHT-SDL-TV-002</td><td>Siêu dữ liệu chất lượng dữ liệu</td><td>SDL</td><td>KTHT_SDL_ChatLuong DuLieu</td></tr><tr><td>79</td><td>NNMT-KTHT-SDL-TV-003</td><td>Siêu dữ liệu nhật ký hoạt động</td><td>SDL</td><td>KTHT_SDL_NhatKyHoa tDong</td></tr><tr><td>80</td><td>NNMT-KTHT-SDL-TV-004</td><td>Siêu dữ liệu bảo mật, phân quyền</td><td>SDL</td><td>KTHT_SDL_BaoMat</td></tr><tr><td>81</td><td>NNMT-KTHT-SDL-TV-005</td><td>Siêu dữ liệu dữ liệu mở</td><td>SDL</td><td>KTHT_SDL_DuLieuMo</td></tr><tr><td>82</td><td>NNMT-KTHT-SDL-TV-006</td><td>Siêu dữ liệu chi tiết loại hình dữ liệu</td><td>SDL</td><td>KTHT_SDL_ChiTietDuL ieu</td></tr><tr><td>83</td><td>NNMT-KTHT-SDL-TV-007</td><td>Siêu dữ liệu dòng chảy dữ liệu</td><td>SDL</td><td>KTHT_SDL_DongChay DuLieu</td></tr><tr><td>84</td><td>NNMT-KTHT-SDL-TV-008</td><td>Siêu dữ liệu mối quan hệ thực thể</td><td>SDL</td><td>KTHT_SDL_MoiQuanH e</td></tr><tr><td>85</td><td>NNMT-KTHT-SDL-TV-009</td><td>Siêu dữ liệu</td><td>SDL</td><td>KTHT_SDL_PhienBan</td></tr></tbody></table>"
+            }
+          ],
+          "continues_prev": true
+        }
+      ]
+    },
+    {
+      "page_idx": 17,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.511,
+            0.044,
+            0.537,
+            0.059
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "18"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "index": 1,
+          "bbox": [
+            0.14,
+            0.065,
+            0.895,
+            0.121
+          ],
+          "content": [
+            {
+              "type": "table_body",
+              "index": 1,
+              "bbox": [
+                0.14,
+                0.065,
+                0.895,
+                0.121
+              ],
+              "image_path": "images/page_17_table_1.jpg",
+              "content": "<table><tbody><tr><td>ST T</td><td>Mã thực thể</td><td>Tên thực thể dữ liệu</td><td>Lớp</td><td>Bảng dữ liệu</td></tr><tr><td></td><td></td><td>phiên bản</td><td></td><td></td></tr></tbody></table>"
+            }
+          ],
+          "continues_prev": true
+        },
+        {
+          "type": "paragraph_title",
+          "index": 2,
+          "bbox": [
+            0.199,
+            0.141,
+            0.296,
+            0.159
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Ghi chú:"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.136,
+            0.165,
+            0.909,
+            0.245
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "1. Thông tin đăng ký của hợp tác xã, liên hiệp hợp tác xã được kết nối, khai thác từ Hệ thống thông tin quốc gia về hợp tác xã theo mã số hợp tác xã, không tạo lập lại; cơ sở dữ liệu lĩnh vực quản lý thông tin tình hình hoạt động, thành viên, kết quả sản xuất, kinh doanh."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.136,
+            0.249,
+            0.909,
+            0.329
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2. Dữ liệu sản phẩm OCOP do Văn phòng Điều phối Trung ương Chương trình mục tiêu quốc gia quản lý; cơ sở dữ liệu lĩnh vực chỉ tham chiếu mã sản phẩm OCOP để liên kết với hợp tác xã và làng nghề (sản phẩm OCOP/sản phẩm chủ lực của làng nghề), không tạo lập thực thể dữ liệu riêng."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.137,
+            0.333,
+            0.909,
+            0.394
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "3. Diện tích, loại đất của trang trại được tham chiếu từ Cơ sở dữ liệu quốc gia về đất đai thông qua mã thửa đất; thực thể \"Vùng đất làm muối\" được sử dụng thống nhất trong các Phụ lục ban hành kèm theo Thông tư này."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.136,
+            0.398,
+            0.91,
+            0.495
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "4. Các mã NNMT-KTHT-DM-TV-005, DM-TV-007, DLC-TV-015, DLC-TV-019, GD-TV-006, GD-TV-011, MO-TV-004, MO-TV-005 (cùng tiền tố NNMT-KTHT-) đã cấp, không sử dụng; giữ nguyên, không cấp lại. Hai mã DM-TV-011 và DM-TV-012 chuyển sang tham chiếu danh mục dùng chung cấp Bộ."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "is_full_document": true,
+  "schema": "docvortex.middle",
+  "schema_version": "2.0"
+}

@@ -1,0 +1,1411 @@
+{
+  "metadata": {
+    "file_suffix": "pdf",
+    "producer": {
+      "name": "mineru",
+      "version": "4.4.3"
+    },
+    "document": {
+      "modified_at": "2026-12-07T15:55:59+07:00",
+      "producer_application": "VGCASignService 1.0.11 ©2014 VGCA - Ban Co yeu Chinh phu",
+      "page_count": 25,
+      "page_count_kind": "physical"
+    }
+  },
+  "extensions": {
+    "mineru": {
+      "tier": "standard",
+      "parse_mode": "ocr"
+    },
+    "docvortex_layout": {
+      "version": 1,
+      "pages": [
+        {
+          "page_idx": 0,
+          "width_pt": 842,
+          "height_pt": 595
+        },
+        {
+          "page_idx": 1,
+          "width_pt": 838,
+          "height_pt": 595
+        },
+        {
+          "page_idx": 2,
+          "width_pt": 839,
+          "height_pt": 595
+        },
+        {
+          "page_idx": 3,
+          "width_pt": 839,
+          "height_pt": 595
+        },
+        {
+          "page_idx": 4,
+          "width_pt": 842,
+          "height_pt": 594
+        },
+        {
+          "page_idx": 5,
+          "width_pt": 839,
+          "height_pt": 595
+        },
+        {
+          "page_idx": 6,
+          "width_pt": 838,
+          "height_pt": 595
+        },
+        {
+          "page_idx": 7,
+          "width_pt": 839,
+          "height_pt": 595
+        },
+        {
+          "page_idx": 8,
+          "width_pt": 839,
+          "height_pt": 595
+        },
+        {
+          "page_idx": 9,
+          "width_pt": 839,
+          "height_pt": 595
+        },
+        {
+          "page_idx": 10,
+          "width_pt": 841,
+          "height_pt": 596
+        },
+        {
+          "page_idx": 11,
+          "width_pt": 839,
+          "height_pt": 594
+        },
+        {
+          "page_idx": 12,
+          "width_pt": 838,
+          "height_pt": 594
+        },
+        {
+          "page_idx": 13,
+          "width_pt": 839,
+          "height_pt": 594
+        },
+        {
+          "page_idx": 14,
+          "width_pt": 839,
+          "height_pt": 594
+        },
+        {
+          "page_idx": 15,
+          "width_pt": 838,
+          "height_pt": 594
+        },
+        {
+          "page_idx": 16,
+          "width_pt": 838,
+          "height_pt": 595
+        },
+        {
+          "page_idx": 17,
+          "width_pt": 838,
+          "height_pt": 590
+        },
+        {
+          "page_idx": 18,
+          "width_pt": 838,
+          "height_pt": 595
+        },
+        {
+          "page_idx": 19,
+          "width_pt": 838,
+          "height_pt": 595
+        },
+        {
+          "page_idx": 20,
+          "width_pt": 838,
+          "height_pt": 595
+        },
+        {
+          "page_idx": 21,
+          "width_pt": 839,
+          "height_pt": 594
+        },
+        {
+          "page_idx": 22,
+          "width_pt": 837,
+          "height_pt": 595
+        },
+        {
+          "page_idx": 23,
+          "width_pt": 836,
+          "height_pt": 595
+        },
+        {
+          "page_idx": 24,
+          "width_pt": 837,
+          "height_pt": 595
+        }
+      ]
+    }
+  },
+  "pages": [
+    {
+      "page_idx": 0,
+      "blocks": [
+        {
+          "type": "image",
+          "index": 0,
+          "bbox": [
+            0.23,
+            0.019,
+            0.373,
+            0.232
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 0,
+              "bbox": [
+                0.23,
+                0.019,
+                0.373,
+                0.232
+              ],
+              "image_path": "images/page_0_image_0.jpg",
+              "content": "ONG\n酒水\nUHY"
+            }
+          ],
+          "sub_type": "seal"
+        },
+        {
+          "type": "header",
+          "index": 1,
+          "bbox": [
+            0.496,
+            0.102,
+            0.552,
+            0.128
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Phụ lục"
+            }
+          ]
+        },
+        {
+          "type": "doc_title",
+          "index": 2,
+          "bbox": [
+            0.231,
+            0.132,
+            0.814,
+            0.199
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "CÁC VĂN BẢN QUY PHẠM PHÁP LUẬT CẦN XỬ LÝ TRƯỚC NGÀY 31/12/2026 ĐỂ THỰC HIỆN KẾT LUẬN SỐ 107-KL/TW NGÀY 17/10/2026 CỦA BỘ CHÍNH TRI"
+            }
+          ],
+          "level": 1
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.189,
+            0.204,
+            0.857,
+            0.234
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "(Kèm theo Kế hoạch tại Quyết định số 2386/QĐ-TTg ngày 07 tháng 12 năm 2026 của Thủ tướng Chính phủ)"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "index": 4,
+          "bbox": [
+            0.071,
+            0.263,
+            0.963,
+            0.781
+          ],
+          "content": [
+            {
+              "type": "table_body",
+              "index": 4,
+              "bbox": [
+                0.071,
+                0.263,
+                0.963,
+                0.781
+              ],
+              "image_path": "images/page_0_table_4.jpg",
+              "content": "<table><tr><td>STT</td><td>Tên văn bản cần xử lý</td><td>Nội dung đề xuất xử lý</td><td>Cơ quan chủ trì soạn thảo</td><td>Hình thức văn bản xử lý</td><td>Tiến độ, thời hạn thực hiện</td><td>Ghi chú</td></tr><tr><td>1.</td><td>Luật Cán bộ, công chức</td><td>Sửa đổi, bổ sung Điều 3; khoản 4 Điều 5; khoản 4 Điều 20; điểm b khoản 2 Điều 23; khoản 2, 3 Điều 24 (hoàn thiện quy định về vị trí việc làm, chức danh, ngạch công chức theo Kết luận số 107-KL/TW).</td><td rowspan=\"2\">Bộ Nội vụ</td><td rowspan=\"2\">Xây dựng 01 nghị quyết của Chính phủ theo cơ chế đặc biệt của Nghị quyết số 206/2025/QH15</td><td rowspan=\"2\">Trình Chính phủ trước ngày 25 tháng 12 năm 2026</td><td rowspan=\"2\">- Trường hợp ban hành nghị quyết của Chính phủ dẫn đến đồng thời phải sửa đổi, bổ sung luật, nghị quyết của Quốc hội, pháp lệnh, nghị quyết của Ủy ban Thường vụ Quốc hội không do Chính phủ trình thì cơ quan chủ trì soạn thảo</td></tr><tr><td>2.</td><td>Luật Viên chức</td><td>Sửa đổi, bổ sung Điều 3; khoản 5 Điều 4; khoản 2 Điều 23; khoản 3 Điều 43 (hoàn thiện quy định về vị trí việc làm, nguyên tắc quản lý và xếp lương viên chức theo Kết luận số 107-KL/TW).</td></tr></table>"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 1,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.516,
+            0.06,
+            0.531,
+            0.082
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "index": 1,
+          "bbox": [
+            0.069,
+            0.089,
+            0.967,
+            0.852
+          ],
+          "content": [
+            {
+              "type": "table_body",
+              "index": 1,
+              "bbox": [
+                0.069,
+                0.089,
+                0.967,
+                0.852
+              ],
+              "image_path": "images/page_1_table_1.jpg",
+              "content": "<table><tr><td>STT</td><td>Tên văn bản cần xử lý</td><td>Nội dung đề xuất xử lý</td><td>Cơ quan chủ trì soạn thảo</td><td>Hình thức văn bản xử lý</td><td>Tiến độ, thời hạn thực hiện</td><td>Ghi chú</td></tr><tr><td>3.</td><td>Luật Thanh tra</td><td>Sửa đổi, bổ sung các quy định có liên quan để đồng bộ với Luật Cán bộ, công chức và Luật Viên chức (theo đề xuất của Bộ Nội vụ):- Điều 8: thanh tra viên gồm 3 ngạch (thanh tra viên, thanh tra viên chính, thanh tra viên cao cấp); khoản 2: tiêu chuẩn chung bổ nhiệm vào ngạch; khoản 6: Chính phủ quy định chi tiết.- Tiêu chuẩn từng ngạch (gắn thời gian giữ ngạch) nay quy định tại Điều 10, 11 Nghị định số 216/2025/NĐ-CP.</td><td rowspan=\"2\"></td><td rowspan=\"2\"></td><td rowspan=\"2\"></td><td rowspan=\"2\">phải xin ý kiến của cơ quan trình luật, pháp lệnh, nghị quyết đó và Chính phủ báo cáo Ủy ban Thường vụ Quốc hội trước khi ban hành.- Trường hợp ban hành nghị quyết của Chính phủ dẫn đến đồng thời phải sửa đổi, bổ sung nghị định của Chính phủ, quyết định của Thủ tướng Chính phủ, thông tư của Bộ trưởng, Thủ trưởng cơ quan ngang Bộ thì quy định nội</td></tr><tr><td>4.</td><td>Luật Thi hành án dân sự</td><td>Sửa đổi, bổ sung các quy định có liên quan để đồng bộ với Luật Cán bộ, công chức và Luật Viên chức (theo đề xuất của Bộ Nội vụ): Quy định về Chấp hành viên (sơ cấp, trung cấp, cao cấp) và tiêu chuẩn bổ nhiệm gắn thâm niên.</td></tr></table>"
+            }
+          ],
+          "continues_prev": true
+        }
+      ]
+    },
+    {
+      "page_idx": 2,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.518,
+            0.059,
+            0.531,
+            0.081
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "3"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "index": 1,
+          "bbox": [
+            0.07,
+            0.089,
+            0.967,
+            0.897
+          ],
+          "content": [
+            {
+              "type": "table_body",
+              "index": 1,
+              "bbox": [
+                0.07,
+                0.089,
+                0.967,
+                0.897
+              ],
+              "image_path": "images/page_2_table_1.jpg",
+              "content": "<table><tr><td>STT</td><td>Tên văn bản cần xử lý</td><td>Nội dung đề xuất xử lý</td><td>Cơ quan chủ trì soạn thảo</td><td>Hình thức văn bản xử lý</td><td>Tiến độ, thời hạn thực hiện</td><td>Ghi chú</td></tr><tr><td>5.</td><td>Luật Thủy sản</td><td>Sửa đổi, bổ sung các quy định có liên quan để đồng bộ với Luật Cán bộ, công chức và Luật Viên chức (theo đề xuất của Bộ Nội vụ): Khoản 2 Điều 91: ngạch kiểm negư viên và tiêu chuẩn bổ nhiệm gắn thâm niên.</td><td rowspan=\"3\"></td><td rowspan=\"3\"></td><td rowspan=\"3\"></td><td rowspan=\"3\">dung sửa đổi, bổ sung đó ngay trong nghị quyết của Chính phủ.</td></tr><tr><td>6.</td><td>Luật Kiểm toán nhà nước</td><td>Sửa đổi, bổ sung các quy định có liên quan để đồng bộ với Luật Cán bộ, công chức và Luật Viên chức (theo đề xuất của Bộ Nội vụ):- Khoản 2 Điều 21: tiêu chuẩn chung của Kiểm toán viên nhà nước gắn với ngạch.- Điều 23, 24, 25: 3 ngạch kiểm toán viên, kiểm toán viên chính, kiểm toán viên cao cấp; tiêu chuẩn bổ nhiệm gắn thời gian giữ ngạch.</td></tr><tr><td>7.</td><td>Nghị định số 361/2025/NĐ-CP ngày 31/12/2025 của Chính phủ quy định về vị trí việc làm công chức</td><td>Sửa đổi, bổ sung các Điều 2, 4, 8, 12 (bổ sung điều kiện thực hiện quy định về vị trí việc làm công chức).</td></tr></table>"
+            }
+          ],
+          "continues_prev": true
+        }
+      ]
+    },
+    {
+      "page_idx": 3,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.518,
+            0.06,
+            0.532,
+            0.081
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "4"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "index": 1,
+          "bbox": [
+            0.071,
+            0.089,
+            0.968,
+            0.823
+          ],
+          "content": [
+            {
+              "type": "table_body",
+              "index": 1,
+              "bbox": [
+                0.071,
+                0.089,
+                0.968,
+                0.823
+              ],
+              "image_path": "images/page_3_table_1.jpg",
+              "content": "<table><tr><td>STT</td><td>Tên văn bản cần xử lý</td><td>Nội dung đề xuất xử lý</td><td>Cơ quan chủ trì soạn thảo</td><td>Hình thức văn bản xử lý</td><td>Tiến độ, thời hạn thực hiện</td><td>Ghi chú</td></tr><tr><td>8.</td><td>Nghị định số 232/2026/NĐ-CP ngày 26/6/2026 của Chính phủ quy định về vị trí việc làm viên chức</td><td>Sửa đổi, bổ sung quy định liên quan đến vị trí việc làm viên chức, tự chủ và xã hội hóa (rà soát cụ thể điều, khoản khi xây dựng dự thảo).</td><td rowspan=\"4\"></td><td rowspan=\"4\"></td><td rowspan=\"4\"></td><td rowspan=\"4\"></td></tr><tr><td>9.</td><td>Nghị định số 170/2025/NĐ-CP ngày 30/6/2025 của Chính phủ về tuyển dụng, sử dụng, quản lý công chức (sửa đổi, bổ sung tại Nghị định số 300/2026/NĐ-CP)</td><td>Sửa đổi, bổ sung khoản 1–4 Điều 9; Điều 13, 18; khoản 1 Điều 19; Điều 20; khoản 2 Điều 22; khoản 3, 4 Điều 23; Điều 24 (tuyển dụng, xếp ngạch, xếp lương, thay đổi vị trí việc làm công chức).</td></tr><tr><td>10.</td><td>Nghị định số 259/2026/NĐ-CP ngày 30/6/2026 của Chính phủ về tuyển dụng, sử dụng, quản lý viên chức</td><td>Sửa đổi, bổ sung khoản 3, 4, 5, 8 Điều 25; Điều 26 và quy định gắn vị trí việc làm với chức danh nghề nghiệp, hồ sơ tuyển dụng viên chức.</td></tr><tr><td>11.</td><td>Nghị định số 204/2004/NĐ-CP ngày 14/12/2004 của Chính phủ về chế độ tiền lương đối với cán bộ, công chức, viên chức và lực lương vũ trang</td><td>Sửa đổi, bổ sung Bảng 1, Bảng 2, Bảng 3 kèm theo Nghị định về chế độ tiền lương để đồng bộ với hệ thống vị trí việc làm.</td></tr></table>"
+            }
+          ],
+          "continues_prev": true
+        }
+      ]
+    },
+    {
+      "page_idx": 4,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.518,
+            0.059,
+            0.531,
+            0.081
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "5"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "index": 1,
+          "bbox": [
+            0.072,
+            0.088,
+            0.965,
+            0.804
+          ],
+          "content": [
+            {
+              "type": "table_body",
+              "index": 1,
+              "bbox": [
+                0.072,
+                0.088,
+                0.965,
+                0.804
+              ],
+              "image_path": "images/page_4_table_1.jpg",
+              "content": "<table><tr><td>STT</td><td>Tên văn bản cần xử lý</td><td>Nội dung đề xuất xử lý</td><td>Cơ quan chủ trì soạn thảo</td><td>Hình thức văn bản xử lý</td><td>Tiến độ, thời hạn thực hiện</td><td>Ghi chú</td></tr><tr><td></td><td>Các luật, nghị quyết của Quốc hội, nghị định của Chính phủ, quyết định của Thủ tướng Chính phủ, thông tư của Bộ trưởng, Thủ trưởng cơ quan ngang Bộ có liên quan cần sửa đổi theo kết quả rà soát của Bộ Nội vụ</td><td>Rà soát, sửa đổi, bổ sung đồng bộ các luật, nghị quyết, nghị định, quyết định, thông tư có liên quan chịu tác động từ việc sửa đổi pháp luật về cán bộ, công chức, viên chức.</td><td></td><td></td><td></td><td rowspan=\"3\"></td></tr><tr><td>12.</td><td>Luật Tổ chức chính quyền địa phương và các văn bản quy phạm pháp luật có liên quan theo kết quả rà soát của Bộ Nội vụ</td><td>Sửa đổi, bổ sung các nội dung cấp bách (điểm h khoản 2 Điều 11; khoản 1, 6 Điều 14; khoản 5 Điều 22; điểm b khoản 2 Điều 40) và tiếp tục rà soát các điều, khoản liên quan theo khoản 1 Điều 54.</td><td>Bộ Nội vụ</td><td>Xây dựng 01 nghị quyết của Chính phủ theo cơ chế đặc biệt của Nghị quyết số 206/2025/QH15</td><td>Trình Chính phủ trước ngày 25 tháng 12 năm 2026</td></tr><tr><td>13.</td><td>Luật An toàn thực phẩm và các văn bản quy phạm pháp luật có liên quan theo kết quả rà soát của Bộ Y tế</td><td>Xử lý các quy định liên quan (Điều 9, 33, 38, 51, 52, 53, 60, 61, 64, 65 và văn bản liên quan) để chuyển thống nhất một đầu mối quản lý nhà nước về an toàn thực phẩm về Bộ Y tế, Sở Y tế từ ngày 01/01/2027 (theo Kết luận số 114-KL/TW).</td><td>Bộ Y tế</td><td>Xây dựng 01 nghị quyết của Chính phủ theo cơ chế đặc biệt của Nghị quyết số 206/2025/QH15</td><td>Trình Chính phủ trước ngày 25 tháng 12 năm 2026</td></tr></table>"
+            }
+          ],
+          "continues_prev": true
+        }
+      ]
+    },
+    {
+      "page_idx": 5,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.519,
+            0.06,
+            0.533,
+            0.082
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "6"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "index": 1,
+          "bbox": [
+            0.071,
+            0.09,
+            0.967,
+            0.878
+          ],
+          "content": [
+            {
+              "type": "table_body",
+              "index": 1,
+              "bbox": [
+                0.071,
+                0.09,
+                0.967,
+                0.878
+              ],
+              "image_path": "images/page_5_table_1.jpg",
+              "content": "<table><tr><td>STT</td><td>Tên văn bản cần xử lý</td><td>Nội dung đề xuất xử lý</td><td>Cơ quan chủ trì soạn thảo</td><td>Hình thức văn bản xử lý</td><td>Tiến độ, thời hạn thực hiện</td><td>Ghi chú</td></tr><tr><td>14.</td><td>Pháp lệnh Quản lý thị trường</td><td>Sửa đổi, bổ sung các quy định có liên quan để đồng bộ với việc sửa đổi Luật Cán bộ, công chức (theo đề xuất của Bộ Nội vụ): Điều 10: 4 ngạch kiểm soát viên cao cấp thị trường, kiểm soát viên chính thị trường, kiểm soát viên thị trường, kiểm soát viên trung cấp thị trường; Bộ Nội vụ quy định mã ngạch.</td><td>Bộ Công Thương</td><td>Xây dựng Pháp lệnh sửa đổi</td><td>Trình Chính phủ trước ngày 18 tháng 12 năm 2026; trình Ủy ban Thường vụ Quốc hội trước ngày 24 tháng 12 năm 2026</td><td>Bộ Nội vụ đề xuất sửa Pháp lệnh này để đồng bộ với việc sửa đổi Luật Cán bộ, công chức</td></tr><tr><td>15.</td><td>Nghị quyết số 26/2026/NQ-CP ngày 06/5/2026 của Chính phủ về cơ chế, chính sách đặc thù nhằm tháo gỗ khó khăn trong tổ chức lấy mẫu, giám định và xác định danh tính hài cốt liệt sĩ còn thiếu thông tin bằng phương pháp giám định ADN</td><td>Sửa đổi, bổ sung Điều 4 Nghị quyết số 26/2026/NQ-CP.</td><td>Bộ Nội vụ</td><td>Đã trình Chính phủ</td><td>Hoàn thành trước 31 tháng 12 năm 2026</td><td></td></tr><tr><td>16.</td><td>Nghị định số 113/2025/NĐ-CP ngày 03/06/2025 của Chính phủ Quy định chi tiết một số điều của Luật Lưu trữ</td><td>Sửa đổi, bổ sung khoản 5 Điều 1, khoản 5 Điều 32, Chương VII, khoản 4 Điều 43 và các Mẫu số 03–10 Phụ lục (cất giảm, đơn giản hóa TTHC, điều kiện kinh doanh dịch vụ lưu trữ).</td><td>Bộ Nội vụ</td><td>Đã trình Chính phủ</td><td>Hoàn thành trước 31 tháng 12 năm 2026</td><td></td></tr></table>"
+            }
+          ],
+          "continues_prev": true
+        }
+      ]
+    },
+    {
+      "page_idx": 6,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.519,
+            0.06,
+            0.533,
+            0.082
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "7"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "index": 1,
+          "bbox": [
+            0.071,
+            0.089,
+            0.969,
+            0.799
+          ],
+          "content": [
+            {
+              "type": "table_body",
+              "index": 1,
+              "bbox": [
+                0.071,
+                0.089,
+                0.969,
+                0.799
+              ],
+              "image_path": "images/page_6_table_1.jpg",
+              "content": "<table><tr><td>STT</td><td>Tên văn bản cần xử lý</td><td>Nội dung đề xuất xử lý</td><td>Cơ quan chủ trì soạn thảo</td><td>Hình thức văn bản xử lý</td><td>Tiến độ, thời hạn thực hiện</td><td>Ghi chú</td></tr><tr><td>17.</td><td>Nghị định số 126/2024/NĐ-CP ngày 08/10/2024 của Chính phủ quy định về tổ chức, hoạt động và quản lý hội</td><td>Sửa đổi, bổ sung 12 điều (Điều 8, 9, 12, 15, 16, 19, 21, 30, 33, 39, 49, 50) để khắc phục chồng chéo, đầy mạnh phân cấp và thay thế hồ sơ bằng dữ liệu.</td><td>Bộ Nội vụ</td><td>Đã trình Chính phủ</td><td>Hoàn thành trước 31 tháng 12 năm 2026</td><td></td></tr><tr><td>18.</td><td>Nghị định số 352/2025/NĐ-CP ngày 30/12/2025 của Chính phủ quy định chi tiết một số điều của Luật Việc làm về dịch vụ việc làm</td><td>Sửa đổi, bổ sung quy định về thủ tục hành chính trong lĩnh vực dịch vụ việc làm.</td><td>Bộ Nội vụ</td><td>Đã gửi đề nghị Bộ Tư pháp thẩm định</td><td>Trình Chính phủ trước ngày 25 tháng 12 năm 2026</td><td></td></tr><tr><td>19.</td><td>Nghị định số 112/2021/NĐ-CP ngày 10/12/2021 của Chính phủ Quy định chi tiết một số điều và biện pháp thi hành Luật Người lao động Việt Nam đi làm việc ở nước ngoài theo hợp đồng</td><td>Thay thế (xử lý nội dung tại Điều 8 và các quy định về thủ tục hành chính).</td><td>Bộ Nội vụ</td><td>Đã được Bộ Tư pháp thẩm định</td><td>Trình Chính phủ trước ngày 25 tháng 12 năm 2026</td><td></td></tr><tr><td>20.</td><td>Nghị định số 131/2021/NĐ-CP ngày 30/12/2021 của Chính phủ quy định chi tiết và biện pháp thi hành Pháp lệnh Ủy đãi người có công với cách mạng</td><td>Thay thế toàn bộ Nghị định số 131/2021/NĐ-CP (tiếp thu đầy đủ các nội dung rà soát vào dự thảo Nghị định thay thế).</td><td>Bộ Nội vụ</td><td>Đã được Bộ Tư pháp thẩm định</td><td>Trình Chính phủ trước ngày 25 tháng 12 năm 2026</td><td></td></tr></table>"
+            }
+          ],
+          "continues_prev": true
+        }
+      ]
+    },
+    {
+      "page_idx": 7,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.517,
+            0.06,
+            0.53,
+            0.081
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "8"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "index": 1,
+          "bbox": [
+            0.07,
+            0.089,
+            0.966,
+            0.848
+          ],
+          "content": [
+            {
+              "type": "table_body",
+              "index": 1,
+              "bbox": [
+                0.07,
+                0.089,
+                0.966,
+                0.848
+              ],
+              "image_path": "images/page_7_table_1.jpg",
+              "content": "<table><tr><td>STT</td><td>Tên văn bản cần xử lý</td><td>Nội dung đề xuất xử lý</td><td>Cơ quan chủ trì soạn thảo</td><td>Hình thức văn bản xử lý</td><td>Tiến độ, thời hạn thực hiện</td><td>Ghi chú</td></tr><tr><td>21.</td><td>Nghị định số 39/2016/NĐ-CP ngày 15/5/2016 của Chính phủ quy định chi tiết thi hành một số điều của Luật An toàn, vệ sinh lao động</td><td>Sửa đổi, bổ sung Điều 20, 21, 27 và các Phụ lục XVIII, XIX, XX (xử lý giao thoa, thay thế bằng dữ liệu, chuyển đổi số).</td><td>Bộ Nội vụ</td><td>Xây dựng văn bản theo trình tự, thủ tục rút gọn</td><td>Trình Chính phủ trước ngày 25 tháng 12 năm 2026</td><td></td></tr><tr><td>22.</td><td>Nghị định số 44/2016/NĐ-CP ngày 15/5/2016 của Chính phủ quy định chi tiết một số điều của Luật An toàn, vệ sinh lao động về hoạt động kiểm định kỹ thuật an toàn lao động, huấn luyện an toàn, vệ sinh lao động và quan trắc môi trường lao động</td><td>Sửa đổi, bổ sung 11 điều (Điều 26–32, 39, 42–44) và Phụ lục IB, II (xử lý chồng chéo, trùng lắp, đơn giản hóa TTHC và chuyển đổi số).</td><td>Bộ Nội vụ</td><td>Xây dựng văn bản theo trình tự, thủ tục rút gọn</td><td>Trình Chính phủ trước ngày 25 tháng 12 năm 2026</td><td></td></tr><tr><td>23.</td><td>Quyết định số 34/2025/QĐ-TTg ngày 15/9/2025 của Thủ tướng Chính phủ về Quỹ Hỗ trợ việc làm ngoài nước</td><td>Sửa đổi, bổ sung 09 điều (Điều 10–15, 17–19) theo 05 chuyên đề trọng điểm của Kết luận số 107-KL/TW.</td><td>Bộ Nội vụ</td><td>Xây dựng văn bản theo trình tự, thủ tục rút gọn</td><td>Trình Thủ tướng Chính phủ trước ngày 25 tháng 12 năm 2026</td><td></td></tr><tr><td>24.</td><td>Nghị định số 26/2022/NĐ-CP ngày 14/4/2022 của Chính phủ về viên chức lãnh sự danh dự nước ngoài tại Việt Nam</td><td>Thay thế toàn bộ Nghị định (bảo đảm không phát sinh khoảng trống thẩm quyền, kế thừa phân cấp cho Bộ Ngoại giao).</td><td>Bộ Ngoại giao</td><td>Đã trình Chính phủ</td><td>Hoàn thành trước ngày 31 tháng 12 năm 2026</td><td></td></tr></table>"
+            }
+          ],
+          "continues_prev": true
+        }
+      ]
+    },
+    {
+      "page_idx": 8,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.517,
+            0.059,
+            0.531,
+            0.08
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "9"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "index": 1,
+          "bbox": [
+            0.071,
+            0.089,
+            0.968,
+            0.823
+          ],
+          "content": [
+            {
+              "type": "table_body",
+              "index": 1,
+              "bbox": [
+                0.071,
+                0.089,
+                0.968,
+                0.823
+              ],
+              "image_path": "images/page_8_table_1.jpg",
+              "content": "<table><tr><td>STT</td><td>Tên văn bản cần xử lý</td><td>Nội dung đề xuất xử lý</td><td>Cơ quan chủ trì soạn thảo</td><td>Hình thức văn bản xử lý</td><td>Tiến độ, thời hạn thực hiện</td><td>Ghi chú</td></tr><tr><td>25.</td><td>Nghị định số 58/2022/NĐ-CP ngày 31/8/2022 của Chính phủ về đăng ký và quản lý hoạt động của tổ chức phi chính phủ nước ngoài tại Việt Nam</td><td>Thay thế toàn bộ Nghị định (cập nhật tên gọi, chức năng các bộ, ngành; cắt giảm TTHC trên cơ sở dữ liệu; điều chỉnh cơ chế quản lý).</td><td>Bộ Ngoại giao</td><td>Đã trình Chính phủ</td><td>Hoàn thành trước ngày 31 tháng 12 năm 2026</td><td></td></tr><tr><td>26.</td><td>Nghị định số 73/2026/NĐ-CP ngày 10/3/2026 của Chính phủ quy định chi tiết và hướng dẫn thi hành một số điều của Luật Ngân sách nhà nước</td><td>Thay thế toàn bộ tại Nghị định quy định chi tiết Luật Ngân sách nhà nước số 59/2026/QH16 (xử lý Điều 4, 21, 22, 25–27, 39, 48, 49).</td><td>Bộ Tài chính</td><td rowspan=\"3\">Xây dựng văn bản theo trình tự, thủ tục rút gọn, ưu tiên áp dụng hình thức một văn bản sửa đổi, bổ sung nhiều văn bản</td><td rowspan=\"3\">Trình Chính phủ trước ngày 25 tháng 12 năm 2026</td><td></td></tr><tr><td>27.</td><td>Nghị định số 236/2025/NĐ-CP ngày 29/8/2025 của Chính phủ quy định chi tiết một số điều của Nghị quyết số 107/2023/QH15 ngày 29 tháng 11 năm 2023 của Quốc hội về việc áp dụng thuế thu nhập doanh nghiệp bổ sung theo quy định chống xói mòn cơ sở thuế toàn cầu</td><td>Sửa đổi, bổ sung theo hướng bãi bỏ điểm a.5 khoản 1 Điều 16 để cắt giảm thành phần hồ sơ khai thuế tối thiểu toàn cầu.</td><td>Bộ Tài chính</td><td></td></tr><tr><td>28.</td><td>Nghị định số 275/2025/NĐ-CP ngày 18/10/2025 của Chính phủ sửa đổi, bổ sung một số điều của Nghị định số 85/2025/NĐ-CP quy định chi tiết thi hành một số điều của Luật Đầu tư công</td><td>Thay thế toàn bộ tại Nghị định quy định chi tiết Luật Ngân sách nhà nước số 59/2026/QH16 (xử lý Điều 46).</td><td>Bộ Tài chính</td><td></td></tr></table>"
+            }
+          ],
+          "continues_prev": true
+        }
+      ]
+    },
+    {
+      "page_idx": 9,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.515,
+            0.059,
+            0.536,
+            0.081
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "10"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "index": 1,
+          "bbox": [
+            0.072,
+            0.088,
+            0.968,
+            0.777
+          ],
+          "content": [
+            {
+              "type": "table_body",
+              "index": 1,
+              "bbox": [
+                0.072,
+                0.088,
+                0.968,
+                0.777
+              ],
+              "image_path": "images/page_9_table_1.jpg",
+              "content": "<table><tr><td>STT</td><td>Tên văn bản cần xử lý</td><td>Nội dung đề xuất xử lý</td><td>Cơ quan chủ trì soạn thảo</td><td>Hình thức văn bản xử lý</td><td>Tiến độ, thời hạn thực hiện</td><td>Ghi chú</td></tr><tr><td>29.</td><td>Nghị định số 85/2025/NĐ-CP ngày 08/4/2025 của Chính phủ quy định chi tiết thi hành một số điều của Luật Đầu tư công</td><td>Thay thế toàn bộ tại Nghị định quy định chi tiết Luật Ngân sách nhà nước số 59/2026/QH16 (xử lý Điều 43, 46, 49, 50, 52).</td><td>Bộ Tài chính</td><td rowspan=\"3\"></td><td rowspan=\"3\"></td><td></td></tr><tr><td>30.</td><td>Nghị định số 31/2017/NĐ-CP ngày 23/3/2017 của Chính phủ ban hành Quy chế lập, thẩm tra, quyết định kế hoạch tài chính 05 năm địa phương, kế hoạch đầu tư công trung hạn 05 năm địa phương, kế hoạch tài chính - ngân sách nhà nước 03 năm địa phương, dự toán và phân bổ ngân sách địa phương, phê chuẩn quyết toán ngân sách địa phương hằng năm</td><td>Thay thế toàn bộ văn bản tại Nghị định quy định chi tiết Luật Ngân sách nhà nước số 59/2026/QH16.</td><td>Bộ Tài chính</td><td></td></tr><tr><td>31.</td><td>Nghị định số 24/2016/NĐ-CP ngày 05/4/2016 của Chính phủ quy định chế độ quản lý ngân quỹ nhà nước tập trung trong hệ thống Kho bạc nhà nước (được sửa đổi, bổ sung bởi Nghị định số 14/2025/NĐ-CP)</td><td>Thay thế toàn bộ văn bản tại Nghị định quy định chi tiết Luật Ngân sách nhà nước số 59/2026/QH16.</td><td>Bộ Tài chính</td><td></td></tr></table>"
+            }
+          ],
+          "continues_prev": true
+        }
+      ]
+    },
+    {
+      "page_idx": 10,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.515,
+            0.062,
+            0.534,
+            0.084
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "11"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "index": 1,
+          "bbox": [
+            0.071,
+            0.09,
+            0.965,
+            0.807
+          ],
+          "content": [
+            {
+              "type": "table_body",
+              "index": 1,
+              "bbox": [
+                0.071,
+                0.09,
+                0.965,
+                0.807
+              ],
+              "image_path": "images/page_10_table_1.jpg",
+              "content": "<table><tr><td>STT</td><td>Tên văn bản cần xử lý</td><td>Nội dung đề xuất xử lý</td><td>Cơ quan chủ trì soạn thảo</td><td>Hình thức văn bản xử lý</td><td>Tiến độ, thời hạn thực hiện</td><td>Ghi chú</td></tr><tr><td>32.</td><td>Nghị định số 14/2025/NĐ-CP ngày 24/01/2025 của Chính phủ sửa đổi, bổ sung một số điều của Nghị định số 24/2016/NĐ-CP ngày 05 tháng 4 năm 2016 của Chính phủ quy định chế độ quản lý ngân quỹ nhà nước</td><td>Thay thế toàn bộ văn bản tại Nghị định quy định chi tiết Luật Ngân sách nhà nước số 59/2026/QH16.</td><td>Bộ Tài chính</td><td></td><td></td><td></td></tr><tr><td>33.</td><td>Nghị định khung về cơ chế tự chủ, xã hội hóa</td><td>Ban hành mới Nghị định khung về cơ chế tự chủ, xã hội hóa làm cơ sở cho các bộ, ngành, địa phương hướng dẫn chi tiết (theo Công văn số 230/BCĐCP ngày 01/12/2026).</td><td>Bộ Tài chính</td><td>Xây dựng mới</td><td>Trình Chính phủ trước ngày 10/12/2026</td><td>Theo chỉ đạo của Ban Chỉ đạo rà soát, hoàn thiện hệ thống vị trí việc làm gắn với xây dựng đội ngũ cán bộ và quản lý biên chế thuộc phạm vi quản lý của Chính phủ tại Công văn số 230/BCĐCP ngày 01/12/2026</td></tr></table>"
+            }
+          ],
+          "continues_prev": true
+        }
+      ]
+    },
+    {
+      "page_idx": 11,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.514,
+            0.059,
+            0.536,
+            0.082
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "12"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "index": 1,
+          "bbox": [
+            0.071,
+            0.088,
+            0.967,
+            0.773
+          ],
+          "content": [
+            {
+              "type": "table_body",
+              "index": 1,
+              "bbox": [
+                0.071,
+                0.088,
+                0.967,
+                0.773
+              ],
+              "image_path": "images/page_11_table_1.jpg",
+              "content": "<table><tr><td>STT</td><td>Tên văn bản cần xử lý</td><td>Nội dung đề xuất xử lý</td><td>Cơ quan chủ trì soạn thảo</td><td>Hình thức văn bản xử lý</td><td>Tiến độ, thời hạn thực hiện</td><td>Ghi chú</td></tr><tr><td>34.</td><td>Quyết định số 192/2004/QĐ-TTg ngày 16/11/2004 của Thủ tướng Chính phủ ban hành Quy chế công khai tài chính đối với các cấp ngân sách nhà nước, các đơn vị dự toán ngân sách, các tổ chức được ngân sách nhà nước hỗ trợ, các dự án</td><td>Thay thế toàn bộ tại Nghị định quy định chi tiết Luật Ngân sách nhà nước số 59/2026/QH16 (xử lý Điều 3, 5, 18, 19, 20).</td><td>Bộ Tài chính</td><td>Áp dụng trình tự, thủ tục rút gọn</td><td>Trình Thủ tướng Chính phủ trước ngày 25 tháng 12 năm 2026</td><td></td></tr><tr><td>35.</td><td>Nghị định số 43/2026/NĐ-CP ngày 26/01/2026 của Chính phủ sửa đổi, bổ sung một số điều của các nghị định trong lĩnh vực bảo tồn thiên nhiên và đa dạng sinh học</td><td>Sửa đổi, bổ sung Điều 32.</td><td>Bộ Nông nghiệp và Môi trường</td><td rowspan=\"3\">Xây dựng văn bản theo trình tự, thủ tục rút gọn; ưu tiên áp dụng hình thức một văn bản sửa đổi, bổ sung nhiều văn bản</td><td rowspan=\"3\">Trình Chính phủ trước ngày 25 tháng 12 năm 2026</td><td></td></tr><tr><td>36.</td><td>Nghị định số 106/2024/NĐ-CP ngày 01/8/2024 của Chính phủ quy định chính sách hỗ trợ nâng cao hiệu quả chăn nuôi</td><td>Sửa đổi, bổ sung Điều 7, Điều 14 (bỏ quy định về cấp huyện).</td><td>Bộ Nông nghiệp và Môi trường</td><td rowspan=\"2\"></td></tr><tr><td>37.</td><td>Nghị định số 53/2024/NĐ-CP ngày 16/5/2024 của Chính phủ quy định chi tiết thi hành một số điều của Luật Tài nguyên nước</td><td>Sửa đổi, bổ sung Điều 47.</td><td>Bộ Nông nghiệp và Môi trường</td></tr></table>"
+            }
+          ],
+          "continues_prev": true
+        }
+      ]
+    },
+    {
+      "page_idx": 12,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.515,
+            0.06,
+            0.536,
+            0.082
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "13"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "index": 1,
+          "bbox": [
+            0.07,
+            0.089,
+            0.968,
+            0.845
+          ],
+          "content": [
+            {
+              "type": "table_body",
+              "index": 1,
+              "bbox": [
+                0.07,
+                0.089,
+                0.968,
+                0.845
+              ],
+              "image_path": "images/page_12_table_1.jpg",
+              "content": "<table><tr><td>STT</td><td>Tên văn bản cần xử lý</td><td>Nội dung đề xuất xử lý</td><td>Cơ quan chủ trì soạn thảo</td><td>Hình thức văn bản xử lý</td><td>Tiến độ, thời hạn thực hiện</td><td>Ghi chú</td></tr><tr><td>38.</td><td>Nghị định số 54/2024/NĐ-CP ngày 16/5/2024 của Chính phủ quy định việc hành nghề khoan nước dưới đất, kê khai, đăng ký, cấp phép, dịch vụ tài nguyên nước và tiền cấp quyền khai thác tài nguyên nước</td><td>Sửa đổi, bổ sung 06 điều (Điều 15, 22, 23, 24, 25, 26).</td><td>Bộ Nông nghiệp và Môi trường</td><td rowspan=\"5\"></td><td rowspan=\"5\"></td><td rowspan=\"5\"></td></tr><tr><td>39.</td><td>Nghị định số 67/2014/NĐ-CP ngày 07/7/2014 của Chính phủ về một số chính sách phát triển thủy sản</td><td>Sửa đổi, bổ sung khoản 2 Điều 10 (đã được sửa đổi, bổ sung tại khoản 16 Điều 1 Nghị định số 17/2018/NĐ-CP) để phân định thẩm quyền của UBND cấp huyện.</td><td>Bộ Nông nghiệp và Môi trường</td></tr><tr><td>40.</td><td>Nghị định số 103/2020/NĐ-CP ngày 04/9/2020 của Chính phủ quy định về chứng nhận chủng loại gạo thơm xuất khẩu sang Liên minh châu Âu</td><td>Sửa đổi, bổ sung Điều 5.</td><td>Bộ Nông nghiệp và Môi trường</td></tr><tr><td>41.</td><td>Nghị định số 01/2019/NĐ-CP ngày 01/01/2019 của Chính phủ về Kiểm lâm và Lực lượng chuyên trách bảo vệ rừng</td><td>Sửa đổi, bổ sung điểm a, b, c khoản 1 Điều 18.</td><td>Bộ Nông nghiệp và Môi trường</td></tr><tr><td>42.</td><td>Nghị định số 03/2019/NĐ-CP ngày 04/01/2019 của Chính phủ về hoạt động viễn thám</td><td>Bãi bỏ một phần (bãi bỏ khoản 3 Điều 27 nhằm bỏ khâu trung gian ở trung ương).</td><td>Bộ Nông nghiệp và Môi trường</td></tr></table>"
+            }
+          ],
+          "continues_prev": true
+        }
+      ]
+    },
+    {
+      "page_idx": 13,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.514,
+            0.06,
+            0.535,
+            0.082
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "14"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "index": 1,
+          "bbox": [
+            0.07,
+            0.089,
+            0.967,
+            0.724
+          ],
+          "content": [
+            {
+              "type": "table_body",
+              "index": 1,
+              "bbox": [
+                0.07,
+                0.089,
+                0.967,
+                0.724
+              ],
+              "image_path": "images/page_13_table_1.jpg",
+              "content": "<table><tr><td>STT</td><td>Tên văn bản cần xử lý</td><td>Nội dung đề xuất xử lý</td><td>Cơ quan chủ trì soạn thảo</td><td>Hình thức văn bản xử lý</td><td>Tiến độ, thời hạn thực hiện</td><td>Ghi chú</td></tr><tr><td>43.</td><td>Nghị định số 27/2019/NĐ-CP ngày 13/3/2019 của Chính phủ quy định chi tiết một số điều của Luật Đo đạc và bản đồ</td><td>Sửa đổi, bổ sung khoản 2 Điều 6; khoản 4 Điều 13; điểm c khoản 1 Điều 25; điểm d, đ khoản 3 Điều 33; Điều 47 (phân cấp thẩm quyền cho Bộ trưởng, đơn giản hóa TTHC).</td><td>Bộ Nông nghiệp và Môi trường</td><td rowspan=\"4\"></td><td rowspan=\"4\"></td><td rowspan=\"4\"></td></tr><tr><td>44.</td><td>Nghị định số 66/2019/NĐ-CP ngày 29/7/2019 của Chính phủ về bảo tồn và sử dụng bền vững các vùng đất ngập nước</td><td>Sửa đổi, bổ sung Điều 13, 14, 18 (bổ khâu trung gian không cần thiết; rà soát lộ trình đồng bộ với Luật Đa dạng sinh học sửa đổi).</td><td>Bộ Nông nghiệp và Môi trường</td></tr><tr><td>45.</td><td>Nghị định số 84/2019/NĐ-CP ngày 14/11/2019 của Chính phủ quy định về quản lý phân bón</td><td>Sửa đổi, bổ sung Điều 21.</td><td>Bộ Nông nghiệp và Môi trường</td></tr><tr><td>46.</td><td>Nghị định số 94/2019/NĐ-CP ngày 13/12/2019 của Chính phủ quy định chi tiết một số điều của Luật Trồng trọt về giống cây trồng và canh tác</td><td>Sửa đổi, bổ sung Điều 7.</td><td>Bộ Nông nghiệp và Môi trường</td></tr></table>"
+            }
+          ],
+          "continues_prev": true
+        }
+      ]
+    },
+    {
+      "page_idx": 14,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.514,
+            0.059,
+            0.535,
+            0.081
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "15"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "index": 1,
+          "bbox": [
+            0.071,
+            0.088,
+            0.967,
+            0.773
+          ],
+          "content": [
+            {
+              "type": "table_body",
+              "index": 1,
+              "bbox": [
+                0.071,
+                0.088,
+                0.967,
+                0.773
+              ],
+              "image_path": "images/page_14_table_1.jpg",
+              "content": "<table><tr><td>STT</td><td>Tên văn bản cần xử lý</td><td>Nội dung đề xuất xử lý</td><td>Cơ quan chủ trì soạn thảo</td><td>Hình thức văn bản xử lý</td><td>Tiến độ, thời hạn thực hiện</td><td>Ghi chú</td></tr><tr><td>47.</td><td>Nghị định số 156/2018/NĐ-CP ngày 16/11/2018 của Chính phủ quy định chi tiết thi hành một số điều của Luật Lâm nghiệp</td><td>Sửa đổi, bổ sung đoạn 2 điểm c khoản 3, đoạn 2 điểm c khoản 4 Điều 15; đoạn 2 điểm c khoản 1 Điều 24; điểm c khoản 3 Điều 33; điểm đ khoản 3 và khoản 5 Điều 41; điểm đ khoản 2 Điều 75.</td><td>Bộ Nông nghiệp và Môi trường</td><td rowspan=\"4\"></td><td rowspan=\"4\"></td><td rowspan=\"4\"></td></tr><tr><td>48.</td><td>Nghị định số 116/2014/NĐ-CP ngày 04/12/2014 của Chính phủ quy định chi tiết một số điều của Luật Bảo vệ và kiểm dịch thực vật</td><td>Sửa đổi, bổ sung Điều 3, 5, 7 (xử lý chồng chéo, trùng lặp; đầy mạnh phân cấp, tự chủ, xã hội hóa).</td><td>Bộ Nông nghiệp và Môi trường</td></tr><tr><td>49.</td><td>Nghị định số 81/2007/NĐ-CP ngày 23/5/2007 của Chính phủ quy định tổ chức, bộ phận chuyên môn về bảo vệ môi trường tại cơ quan nhà nước và doanh nghiệp nhà nước</td><td>Bãi bỏ toàn bộ văn bản.</td><td>Bộ Nông nghiệp và Môi trường</td></tr><tr><td>50.</td><td>Nghị định số 58/2024/NĐ-CP ngày 24/5/2024 của Chính phủ về một số chính sách đầu tư trong lâm nghiệp</td><td>Sửa đổi, bổ sung điểm đ khoản 2 Điều 15; điểm b khoản 3 Điều 20; điểm a khoản 6 Điều 21.</td><td>Bộ Nông nghiệp và Môi trường</td></tr></table>"
+            }
+          ],
+          "continues_prev": true
+        }
+      ]
+    },
+    {
+      "page_idx": 15,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.515,
+            0.06,
+            0.537,
+            0.082
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "16"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "index": 1,
+          "bbox": [
+            0.071,
+            0.089,
+            0.969,
+            0.808
+          ],
+          "content": [
+            {
+              "type": "table_body",
+              "index": 1,
+              "bbox": [
+                0.071,
+                0.089,
+                0.969,
+                0.808
+              ],
+              "image_path": "images/page_15_table_1.jpg",
+              "content": "<table><tr><td>STT</td><td>Tên văn bản cần xử lý</td><td>Nội dung đề xuất xử lý</td><td>Cơ quan chủ trì soạn thảo</td><td>Hình thức văn bản xử lý</td><td>Tiến độ, thời hạn thực hiện</td><td>Ghi chú</td></tr><tr><td>51.</td><td>Quyết định số 11/2025/QĐ-TTg ngày 23/4/2025 của Thủ tướng Chính phủ ban hành Quy chế ứng phó sự cố chất thải</td><td>Sửa đổi, bổ sung 11 điều (Điều 3, 4, 6–9, 13–15, 21, 22).</td><td>Bộ Nông nghiệp và Môi trường</td><td rowspan=\"3\">Xây dựng văn bản theo trình tự, thủ tục rút gọn; ưu tiên áp dụng hình thức một văn bản sửa đổi, bổ sung nhiều văn bản</td><td rowspan=\"3\">Trình Thủ tướng Chính phủ trước ngày 25 tháng 12 năm 2026</td><td rowspan=\"3\"></td></tr><tr><td>52.</td><td>Quyết định số 07/2022/QĐ-TTg ngày 25/3/2022 của Thủ tướng Chính phủ quy định nguyên tắc, tiêu chí, định mức phân bổ vốn ngân sách trung ương và tỷ lệ vốn đối ứng của ngân sách địa phương thực hiện Chương trình mục tiêu quốc gia</td><td>Bãi bổ toàn bộ văn bản.</td><td>Bộ Nông nghiệp và Môi trường</td></tr><tr><td>53.</td><td>Quyết định số 24/2021/QĐ-TTg ngày 16/7/2021 của Thủ tướng Chính phủ quy định quy trình rà soát hộ nghèo, hộ cận nghèo hằng năm và quy trình xác định hộ làm nông nghiệp, lâm nghiệp, ngư nghiệp và điểm nghiệp có mức sống trung bình giai đoạn 2022 - 2025</td><td>Bãi bổ toàn bộ văn bản.</td><td>Bộ Nông nghiệp và Môi trường</td></tr></table>"
+            }
+          ],
+          "continues_prev": true
+        }
+      ]
+    },
+    {
+      "page_idx": 16,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.515,
+            0.06,
+            0.536,
+            0.082
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "17"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "index": 1,
+          "bbox": [
+            0.07,
+            0.09,
+            0.969,
+            0.759
+          ],
+          "content": [
+            {
+              "type": "table_body",
+              "index": 1,
+              "bbox": [
+                0.07,
+                0.09,
+                0.969,
+                0.759
+              ],
+              "image_path": "images/page_16_table_1.jpg",
+              "content": "<table><tr><td>STT</td><td>Tên văn bản cần xử lý</td><td>Nội dung đề xuất xử lý</td><td>Cơ quan chủ trì soạn thảo</td><td>Hình thức văn bản xử lý</td><td>Tiến độ, thời hạn thực hiện</td><td>Ghi chú</td></tr><tr><td>54.</td><td>Quyết định số 64/2014/QĐ-TTg ngày 18/11/2014 của Thủ tướng Chính phủ về chính sách đặc thù về di dân, tái định cư các dự án thủy lợi, thủy điện</td><td>Bãi bỏ toàn bộ văn bản.</td><td>Bộ Nông nghiệp và Môi trường</td><td rowspan=\"4\"></td><td rowspan=\"4\"></td><td rowspan=\"4\"></td></tr><tr><td>55.</td><td>Quyết định số 162/2008/QĐ-TTg ngày 04/12/2008 của Thủ tướng Chính phủ về chính sách khuyến nông, khuyến ngư ở địa bàn khó khăn</td><td>Bãi bỏ toàn bộ văn bản (do trùng lập).</td><td>Bộ Nông nghiệp và Môi trường</td></tr><tr><td>56.</td><td>Quyết định số 29/2007/QĐ-TTg ngày 28/02/2007 của Thủ tướng Chính phủ về việc thành lập và quy định về tổ chức, hoạt động của Quỹ Tái tạo nguồn lợi thủy sản Việt Nam</td><td>Bãi bỏ toàn bộ văn bản (do trùng lập, chưa rõ chủ thể).</td><td>Bộ Nông nghiệp và Môi trường</td></tr><tr><td>57.</td><td>Quyết định số 174/2006/QĐ-TTg ngày 28/7/2006 của Thủ tướng Chính phủ phê duyệt Đề án Tổng thể bảo vệ và phát triển bền vững môi trường sinh thái, cảnh quan lưu vực sông Cầu</td><td>Bãi bỏ toàn bộ văn bản.</td><td>Bộ Nông nghiệp và Môi trường</td></tr></table>"
+            }
+          ],
+          "continues_prev": true
+        }
+      ]
+    },
+    {
+      "page_idx": 17,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.516,
+            0.062,
+            0.537,
+            0.084
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "18"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "index": 1,
+          "bbox": [
+            0.07,
+            0.091,
+            0.969,
+            0.782
+          ],
+          "content": [
+            {
+              "type": "table_body",
+              "index": 1,
+              "bbox": [
+                0.07,
+                0.091,
+                0.969,
+                0.782
+              ],
+              "image_path": "images/page_17_table_1.jpg",
+              "content": "<table><tr><td>STT</td><td>Tên văn bản cần xử lý</td><td>Nội dung đề xuất xử lý</td><td>Cơ quan chủ trì soạn thảo</td><td>Hình thức văn bản xử lý</td><td>Tiến độ, thời hạn thực hiện</td><td>Ghi chú</td></tr><tr><td>58.</td><td>Quyết định số 102/2002/QĐ-TTg ngày 30/7/2002 của Thủ tướng Chính phủ về việc chuyển Khu bảo tồn thiên nhiên Vũ Quang thành Vườn quốc gia Vũ Quang, tỉnh Hà Tĩnh</td><td>Bãi bỏ một phần (bãi bỏ Điều 3).</td><td>Bộ Nông nghiệp và Môi trường</td><td rowspan=\"4\"></td><td rowspan=\"4\"></td><td rowspan=\"4\"></td></tr><tr><td>59.</td><td>Quyết định số 103/2002/QĐ-TTg ngày 30/7/2002 của Thủ tướng Chính phủ về việc chuyển Khu bảo tồn thiên nhiên Chư Mom Ray thành vườn quốc gia Chư Mom Ray, tỉnh Kon Tum</td><td>Bãi bỏ một phần (bãi bỏ Điều 3).</td><td>Bộ Nông nghiệp và Môi trường</td></tr><tr><td>60.</td><td>Quyết định số 11/2002/QĐ-TTg ngày 14/01/2002 của Thủ tướng Chính phủ về việc chuyển hạng Khu bảo tồn thiên nhiên U Minh Thượng, tỉnh Kiên Giang thành Vườn quốc gia</td><td>Bãi bỏ một phần (bãi bỏ Điều 5).</td><td>Bộ Nông nghiệp và Môi trường</td></tr><tr><td>61.</td><td>Quyết định số 12/2002/QĐ-TTg ngày 14/01/2002 của Thủ tướng Chính phủ về việc thành lập Khu rừng Văn hóa-Lịch sử Chàng Riệc, huyện Tân Biên, tỉnh Tây Ninh</td><td>Bãi bỏ một phần (bãi bỏ Điều 5).</td><td>Bộ Nông nghiệp và Môi trường</td></tr></table>"
+            }
+          ],
+          "continues_prev": true
+        }
+      ]
+    },
+    {
+      "page_idx": 18,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.515,
+            0.059,
+            0.536,
+            0.082
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "19"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "index": 1,
+          "bbox": [
+            0.07,
+            0.089,
+            0.969,
+            0.774
+          ],
+          "content": [
+            {
+              "type": "table_body",
+              "index": 1,
+              "bbox": [
+                0.07,
+                0.089,
+                0.969,
+                0.774
+              ],
+              "image_path": "images/page_18_table_1.jpg",
+              "content": "<table><tr><td>STT</td><td>Tên văn bản cần xử lý</td><td>Nội dung đề xuất xử lý</td><td>Cơ quan chủ trì soạn thảo</td><td>Hình thức văn bản xử lý</td><td>Tiến độ, thời hạn thực hiện</td><td>Ghi chú</td></tr><tr><td>62.</td><td>Quyết định số 13/2002/QĐ-TTg ngày 14/01/2002 của Thủ tướng Chính phủ về việc thành lập Khu bảo tồn thiên nhiên đất ngập nước Lung Ngọc Hoàng tỉnh Cần Thơ</td><td>Bãi bỏ một phần (bãi bỏ Điều 5).</td><td>Bộ Nông nghiệp và Môi trường</td><td rowspan=\"4\"></td><td rowspan=\"4\"></td><td rowspan=\"4\"></td></tr><tr><td>63.</td><td>Quyết định số 49/2002/QĐ-TTg ngày 17/4/2002 của Thủ tướng Chính phủ về việc chuyển hạng Khu bảo tồn thiên nhiên Xuân Sơn thành Vườn quốc gia Xuân Sơn, tỉnh Phú Thọ</td><td>Bãi bỏ một phần (bãi bỏ Điều 5).</td><td>Bộ Nông nghiệp và Môi trường</td></tr><tr><td>64.</td><td>Quyết định số 89/2002/QĐ-TTg ngày 12/7/2002 của Thủ tướng Chính phủ về việc thành lập Khu rừng quốc gia Đền Hùng và xây dựng Dự án đầu tư Khu rừng quốc gia Đền Hùng, tỉnh Phú Thọ</td><td>Bãi bỏ một phần (bãi bỏ gạch đầu dòng thứ nhất khoản 2 Điều 2).</td><td>Bộ Nông nghiệp và Môi trường</td></tr><tr><td>65.</td><td>Quyết định số 91/2002/QĐ-TTg ngày 12/7/2002 của Thủ tướng Chính phủ về việc chuyển Khu bảo tồn thiên nhiên Lò Gò - Xa Mát thành Vườn quốc gia Lò Gò - Xa Mát, tỉnh Tây Ninh</td><td>Bãi bỏ một phần (bãi bỏ Điều 3).</td><td>Bộ Nông nghiệp và Môi trường</td></tr></table>"
+            }
+          ],
+          "continues_prev": true
+        }
+      ]
+    },
+    {
+      "page_idx": 19,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.513,
+            0.06,
+            0.536,
+            0.082
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "20"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "index": 1,
+          "bbox": [
+            0.07,
+            0.089,
+            0.967,
+            0.778
+          ],
+          "content": [
+            {
+              "type": "table_body",
+              "index": 1,
+              "bbox": [
+                0.07,
+                0.089,
+                0.967,
+                0.778
+              ],
+              "image_path": "images/page_19_table_1.jpg",
+              "content": "<table><tr><td>STT</td><td>Tên văn bản cần xử lý</td><td>Nội dung đề xuất xử lý</td><td>Cơ quan chủ trì soạn thảo</td><td>Hình thức văn bản xử lý</td><td>Tiến độ, thời hạn thực hiện</td><td>Ghi chú</td></tr><tr><td>66.</td><td>Quyết định số 92/2002/QĐ-TTg ngày 12/7/2002 của Thủ tướng Chính phủ về việc chuyển Khu bảo tồn thiên nhiên Chư Yang Sin thành Vườn quốc gia Chư Yang Sin, tỉnh Đắk Lắk</td><td>Bãi bỏ một phần (bãi bỏ Điều 3).</td><td>Bộ Nông nghiệp và Môi trường</td><td rowspan=\"3\"></td><td rowspan=\"3\"></td><td rowspan=\"3\"></td></tr><tr><td>67.</td><td>Quyết định số 89/2003/QĐ-TTg ngày 08/5/2003 của Thủ tướng Chính phủ về một số biện pháp xử lý nợ vay vốn đầu tư phát triển để đóng mới, cải hoán tàu đánh bắt và tàu dịch vụ đánh bắt hải sản xa bờ theo Quyết định số 393/TTg, Quyết định số 159/1998/QĐ-TTg và Quyết định số 64/2000/QĐ-TTg của Thủ tướng Chính phủ</td><td>Bãi bỏ toàn bộ văn bản.</td><td>Bộ Nông nghiệp và Môi trường</td></tr><tr><td>68.</td><td>Quyết định số 14/2018/QĐ-TTg ngày 12/3/2018 của Thủ tướng Chính phủ ban hành quy chế phối hợp cấp phép, kiểm tra, kiểm soát và xử lý vi phạm đối với tổ chức, cá nhân nước ngoài tiến hành nghiên cứu khoa học trong vùng biển Việt Nam</td><td>Bãi bỏ toàn bộ văn bản.</td><td>Bộ Nông nghiệp và Môi trường</td></tr></table>"
+            }
+          ],
+          "continues_prev": true
+        }
+      ]
+    },
+    {
+      "page_idx": 20,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.514,
+            0.059,
+            0.535,
+            0.082
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "21"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "index": 1,
+          "bbox": [
+            0.07,
+            0.09,
+            0.968,
+            0.898
+          ],
+          "content": [
+            {
+              "type": "table_body",
+              "index": 1,
+              "bbox": [
+                0.07,
+                0.09,
+                0.968,
+                0.898
+              ],
+              "image_path": "images/page_20_table_1.jpg",
+              "content": "<table><tr><td>STT</td><td>Tên văn bản cần xử lý</td><td>Nội dung đề xuất xử lý</td><td>Cơ quan chủ trì soạn thảo</td><td>Hình thức văn bản xử lý</td><td>Tiến độ, thời hạn thực hiện</td><td>Ghi chú</td></tr><tr><td>69.</td><td>Nghị định số 261/2026/NĐ-CP ngày 30/6/2026 của Chính phủ quy định về phụ cấp ưu đãi nghề, chế độ bồi dưỡng luyện tập và biểu diễn đối với viên chức, người lao động hoạt động đặc thù về nghề nghiệp trong các đơn vị sự nghiệp công lập nghệ thuật biểu diễn, đơn vị nghệ thuật biểu diễn thuộc lực lượng vũ trang</td><td>Sửa đổi, bổ sung khoản 7 Điều 9.</td><td>Bộ Văn hóa, Thể thao và Du lịch</td><td rowspan=\"4\">Xây dựng văn bản theo trình tự, thủ tục rút gọn; ưu tiên áp dụng hình thức một văn bản sửa đổi, bổ sung nhiều văn bản</td><td rowspan=\"4\">Trình Chính phủ trước ngày 25 tháng 12 năm 2026</td><td rowspan=\"4\"></td></tr><tr><td>70.</td><td>Nghị định số 269/2026/NĐ-CP ngày 01/7/2026 của Chính phủ quy định một số cơ chế, chính sách bảo tồn và phát huy văn hóa truyền thống các dân tộc thiểu số</td><td>Sửa đổi, bổ sung khoản 4 Điều 11; điểm đ khoản 3 Điều 13.</td><td>Bộ Văn hóa, Thể thao và Du lịch</td></tr><tr><td>71.</td><td>Nghị định số 342/2025/NĐ-CP ngày 26/12/2025 của Chính phủ quy định chi tiết một số điều của Luật Quảng cáo</td><td>Sửa đổi, bổ sung Điều 14, 15, 16; khoản 3, 4 Điều 18; khoản 1, 3 Điều 19; khoản 4, 6 Điều 24.</td><td>Bộ Văn hóa, Thể thao và Du lịch</td></tr><tr><td>72.</td><td>Nghị định số 30/2022/NĐ-CP ngày 19/5/2022 của Chính phủ quy định mô hình quản lý khu du lịch quốc gia</td><td>Sửa đổi, bổ sung điểm c khoản 2 Điều 11; khoản 2 Điều 12; điểm đ khoản 1 và khoản 2 Điều 14; điểm a, b khoản 1 và khoản 2 Điều 15; điểm đ khoản 1 và điểm a khoản 2 Điều 16; Điều 19.</td><td>Bộ Văn hóa, Thể thao và Du lịch</td></tr></table>"
+            }
+          ],
+          "continues_prev": true
+        }
+      ]
+    },
+    {
+      "page_idx": 21,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.514,
+            0.059,
+            0.536,
+            0.081
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "22"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "index": 1,
+          "bbox": [
+            0.07,
+            0.088,
+            0.967,
+            0.894
+          ],
+          "content": [
+            {
+              "type": "table_body",
+              "index": 1,
+              "bbox": [
+                0.07,
+                0.088,
+                0.967,
+                0.894
+              ],
+              "image_path": "images/page_21_table_1.jpg",
+              "content": "<table><tr><td>STT</td><td>Tên văn bản cần xử lý</td><td>Nội dung đề xuất xử lý</td><td>Cơ quan chủ trì soạn thảo</td><td>Hình thức văn bản xử lý</td><td>Tiến độ, thời hạn thực hiện</td><td>Ghi chú</td></tr><tr><td>73.</td><td>Nghị định số 36/2019/NĐ-CP ngày 29/4/2019 của Chính phủ quy định chi tiết một số điều của Luật sửa đổi, bổ sung một số điều của Luật Thế dục, thể thao</td><td>Sửa đổi, bổ sung Điều 14; khoản 2 Điều 24.</td><td>Bộ Văn hóa, Thể thao và Du lịch</td><td></td><td></td><td></td></tr><tr><td>74.</td><td>Quyết định số 41/2014/QĐ-TTg ngày 21/7/2014 của Thủ tướng Chính phủ chế độ ưu đãi đối với học sinh, sinh viên các ngành nghệ thuật truyền thống và đặc thù trong các trường văn hóa - nghệ thuật</td><td>Sửa đổi, bổ sung khoản 2 Điều 7.</td><td>Bộ Văn hóa, Thể thao và Du lịch</td><td>Xây dựng văn bản theo trình tự, thủ tục rút gọn</td><td>Trình Thủ tướng Chính phủ trước ngày 25 tháng 12 năm 2026</td><td></td></tr><tr><td>75.</td><td>Nghị định số 162/2025/NĐ-CP ngày 29/6/2025 của Chính phủ quy định chi tiết thi hành một số điều và biện pháp thi hành Luật Phòng, chống mua bán người</td><td>Thay thế (xử lý 18 điều: Điều 6, 7, 13, 17, 18, 20, 22, 24, 31–36, 39–42 nhằm đầy mạnh phân cấp, chuyển đổi số và bổ sung điều kiện thực hiện).</td><td>Bộ Y tế</td><td>Đã trình Chính phủ</td><td>Hoàn thành trước ngày 31 tháng 12 năm 2026</td><td></td></tr><tr><td>76.</td><td>Nghị định số 25/2024/NĐ-CP ngày 27/02/2024 của Chính phủ quy định về xét tăng danh hiệu “Thầy thuốc nhân dân”, “Thầy thuốc ưu tú”</td><td>Sửa đổi Điều 6 (bỏ khâu trung gian không cần thiết).</td><td>Bộ Y tế</td><td>Đã trình Chính phủ</td><td>Hoàn thành trước ngày 31 tháng 12 năm 2026</td><td></td></tr><tr><td>77.</td><td>Nghị định số 04/2021/NĐ-CP ngày 22/01/2021 của Chính phủ quy định xử phạt vi phạm hành chính trong lĩnh vực giáo dục</td><td>Sửa đổi, bổ sung Điều 1, 2, 5, 21, 35, 36, 37, 39 (bỏ cấp huyện, phân định thẩm quyền xử phạt của cấp tỉnh, cấp xã).</td><td>Bộ Giáo dục và Đào tạo</td><td>Đã trình Chính phủ</td><td>Hoàn thành trước ngày 31 tháng 12 năm 2026</td><td></td></tr></table>"
+            }
+          ],
+          "continues_prev": true
+        }
+      ]
+    },
+    {
+      "page_idx": 22,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.513,
+            0.059,
+            0.535,
+            0.081
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "23"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "index": 1,
+          "bbox": [
+            0.069,
+            0.088,
+            0.969,
+            0.826
+          ],
+          "content": [
+            {
+              "type": "table_body",
+              "index": 1,
+              "bbox": [
+                0.069,
+                0.088,
+                0.969,
+                0.826
+              ],
+              "image_path": "images/page_22_table_1.jpg",
+              "content": "<table><tr><td>STT</td><td>Tên văn bản cần xử lý</td><td>Nội dung đề xuất xử lý</td><td>Cơ quan chủ trì soạn thảo</td><td>Hình thức văn bản xử lý</td><td>Tiến độ, thời hạn thực hiện</td><td>Ghi chú</td></tr><tr><td>78.</td><td>Nghị định số 105/2020/NĐ-CP ngày 08/9/2020 của Chính phủ quy định chính sách phát triển giáo dục mầm non</td><td>Sửa đổi, bổ sung để khắc phục trùng lập chính sách trẻ em 3–5 tuổi với Nghị định số 277/2025/NĐ-CP; đầy mạnh phân cấp và thay thể hồ sơ bằng dữ liệu.</td><td>Bộ Giáo dục và Đào tạo</td><td>Đã trình Chính phủ</td><td>Hoàn thành trước ngày 31 tháng 12 năm 2026</td><td></td></tr><tr><td>79.</td><td>Nghị định số 238/2025/NĐ-CP ngày 03/9/2025 của Chính phủ quy định về chính sách học phí, miễn, giảm, hỗ trợ học phí, hỗ trợ chi phí học tập và giá dịch vụ trong lĩnh vực giáo dục, đào tạo</td><td>Sửa đổi, bổ sung khoản 3, 4, 7–9 Điều 18; khoản 2, 3, 5–9 Điều 19; Điều 21; khoản 2–4 Điều 22; khoản 2 Điều 25; khoản 2 Điều 27 (phân định rõ thẩm quyền HĐND/UBND, thay giấy tờ bằng dữ liệu điện tử).</td><td>Bộ Giáo dục và Đào tạo</td><td>Đã được Bộ Tư pháp thẩm định</td><td>Trình Chính phủ trước ngày 25 tháng 12 năm 2026</td><td></td></tr><tr><td>80.</td><td>Quyết định số 145/2006/QĐ-TTg ngày 20/6/2006 của Thủ tướng Chính phủ về chủ trương và những định hướng lớn xây dựng trường đại học đẳng cấp quốc tế của Việt Nam</td><td>Bãi bỏ toàn bộ văn bản (chủ trương, định hướng đã được thay thế bởi Luật Giáo dục đại học số 125/2025/QH15).</td><td>Bộ Giáo dục và Đào tạo</td><td>Xây dựng văn bản theo trình tự, thủ tục rút gọn, ưu tiên áp dụng hình thức một văn bản sửa đổi, bổ sung, bãi bỏ nhiều văn bản</td><td>Trình Thủ tướng Chính phủ trước ngày 25 tháng 12 năm 2026</td><td></td></tr></table>"
+            }
+          ],
+          "continues_prev": true
+        }
+      ]
+    },
+    {
+      "page_idx": 23,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.513,
+            0.059,
+            0.536,
+            0.081
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "24"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "index": 1,
+          "bbox": [
+            0.068,
+            0.088,
+            0.969,
+            0.827
+          ],
+          "content": [
+            {
+              "type": "table_body",
+              "index": 1,
+              "bbox": [
+                0.068,
+                0.088,
+                0.969,
+                0.827
+              ],
+              "image_path": "images/page_23_table_1.jpg",
+              "content": "<table><tr><td>STT</td><td>Tên văn bản cần xử lý</td><td>Nội dung đề xuất xử lý</td><td>Cơ quan chủ trì soạn thảo</td><td>Hình thức văn bản xử lý</td><td>Tiến độ, thời hạn thực hiện</td><td>Ghi chú</td></tr><tr><td>81.</td><td>Nghị định số 05/2011/NĐ-CP ngày 14/01/2011 của Chính phủ về công tác dân tộc (được sửa đổi, bổ sung bởi Nghị định số 127/2024/NĐ-CP)</td><td>Thay thế toàn bộ Nghị định số 05/2011/NĐ-CP và Nghị định số 127/2024/NĐ-CP (xử lý khoản 2 Điều 6, khoản 9 Điều 9 NĐ 05; điểm c khoản 8 Điều 1, khoản 4 Điều 18 NĐ 127).</td><td>Bộ Dân tộc và Tôn giáo</td><td>Đã trình Chính phủ</td><td>Hoàn thành trước ngày 31 tháng 12 năm 2026</td><td></td></tr><tr><td>82.</td><td>Quyết định số 197/1999/QĐ-TTg ngày 30/9/1999 của Thủ tướng Chính phủ về quản lý Chương trình xây dựng Trung tâm cụm xã miền núi, vùng cao.</td><td>Bãi bỏ toàn bộ văn bản (không còn áp dụng trên thực tế do đã tích hợp vào Quyết định số 138/2000/QĐ-TTg và đã bị bãi bỏ bởi Quyết định số 44/2025/QĐ-TTg).</td><td>Bộ Dân tộc và Tôn giáo</td><td rowspan=\"2\">Xây dựng văn bản theo trình tự, thủ tục rút gọn, ưu tiên áp dụng hình thức một văn bản sửa đổi, bổ sung, bãi bỏ nhiều văn bản</td><td rowspan=\"2\">Trình Thủ tướng Chính phủ trước ngày 25 tháng 12 năm 2026</td><td rowspan=\"2\"></td></tr><tr><td>83.</td><td>Quyết định số 39/2021/QĐ-TTg ngày 30/12/2021 của Thủ tướng Chính phủ quy định nguyên tắc, tiêu chí, định mức phân bổ vốn ngân sách trung ương trình mục tiêu quốc gia phát triển kinh tế - xã hội vùng đồng bào dân tộc thiểu số và miền núi giai đoạn 2021 - 2030, giai đoạn I: 2021 - 2025 (được sửa đổi, bổ sung bởi Quyết định 18/2023/QĐ-TTg)</td><td>Bãi bỏ toàn bộ văn bản (hết thời hạn áp dụng sau ngày 31/12/2026).</td><td>Bộ Dân tộc và Tôn giáo</td></tr></table>"
+            }
+          ],
+          "continues_prev": true
+        }
+      ]
+    },
+    {
+      "page_idx": 24,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.513,
+            0.059,
+            0.535,
+            0.081
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "25"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "index": 1,
+          "bbox": [
+            0.069,
+            0.087,
+            0.968,
+            0.419
+          ],
+          "content": [
+            {
+              "type": "table_body",
+              "index": 1,
+              "bbox": [
+                0.069,
+                0.087,
+                0.968,
+                0.419
+              ],
+              "image_path": "images/page_24_table_1.jpg",
+              "content": "<table><tr><td>STT</td><td>Tên văn bản cần xử lý</td><td>Nội dung đề xuất xử lý</td><td>Cơ quan chủ trì soạn thảo</td><td>Hình thức văn bản xử lý</td><td>Tiến độ, thời hạn thực hiện</td><td>Ghi chú</td></tr><tr><td>84.</td><td>Quyết định số 04/2023/QĐ-TTg ngày 23/02/2023 của Thủ tướng Chính phủ về mức hỗ trợ và cơ chế hỗ trợ sử dụng vốn đầu tư công thực hiện một số nội dung thuộc Dự án 1 và Tiểu dự án 1, Dự án 4 của Chương trình mục tiêu quốc gia giai đoạn I: 2021 - 2025</td><td>Bãi bổ toàn bộ văn bản (hết thời hạn áp dụng sau ngày 31/12/2026).</td><td>Bộ Dân tộc và Tôn giáo</td><td></td><td></td><td></td></tr></table>"
+            }
+          ],
+          "continues_prev": true
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.1,
+            0.442,
+            0.933,
+            0.504
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Tổng hợp: 08 Luật, 01 Pháp lệnh, 50 Nghị định, Nghị quyết của Chính phủ, 25 Quyết định của Thủ tướng Chính phủ = 84 văn bản cần xử lý trước ngày 31/12/2026¹ (chưa bao gồm các văn bản của cấp Bộ²)."
+            }
+          ]
+        },
+        {
+          "type": "page_footnote",
+          "index": 3,
+          "bbox": [
+            0.1,
+            0.762,
+            0.946,
+            0.862
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "¹ Trong đó có 77 văn bản đã được tổng hợp từ số liệu của các Bộ, cơ quan ngang Bộ tại Phụ lục 2 kèm theo Tờ trình số 193/TTr-BTP ngày 05/12/2026 của Bộ Tư pháp về Dự thảo Quyết định ban hành Kế hoạch hoàn thiện hệ thống văn bản quy phạm pháp luật để thực hiện Kết luận số 107-KL/TW ngày 17/10/2026 của Bộ Chính trị về hoàn thiện hệ thống vị trí việc làm trong hệ thống chính trị gắn với xây dựng đội ngũ cán bộ và quản lý biên chế, 05 văn bản do Bộ Nội vụ đề xuất (Luật Thanh tra, Luật Thi hành án dân sự, Luật Thủy sản, Luật Kiểm toán nhà nước và Pháp lệnh Quản lý thị trường), 02 văn bản do Bộ Tư pháp đề xuất (Luật An toàn thực phẩm và Nghị định khung về cơ chế tự chủ, xã hội hóa)"
+            }
+          ]
+        },
+        {
+          "type": "page_footnote",
+          "index": 4,
+          "bbox": [
+            0.1,
+            0.859,
+            0.945,
+            0.904
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "² Bước đầu tổng hợp số liệu từ các Bộ, cơ quan ngang Bộ xác định có 36 thông tư, thông tư liên tịch của Bộ trưởng, Thủ trưởng cơ quan ngang Bộ và văn bản khác của cấp Bộ cần xử lý trước ngày 31/12/2026 để thực hiện Kết luận số 107-KL/TW (Phụ lục 2 kèm theo Tờ trình số 193/TTr-BTP ngày 05/12/2026 của Bộ Tư pháp)"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "is_full_document": true,
+  "schema": "docvortex.middle",
+  "schema_version": "2.0"
+}

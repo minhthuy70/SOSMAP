@@ -1,0 +1,508 @@
+{
+  "pages": [
+    {
+      "page_idx": 0,
+      "blocks": [
+        {
+          "type": "doc_title",
+          "bbox": [
+            0.169,
+            0.068,
+            0.877,
+            0.125
+          ],
+          "level": 1,
+          "content": "Phụ lục II SƠ ĐỒ KIẾN TRÚC DỮ LIỆU LĨNH VỰC KINH TẾ HỢP TÁC VÀ PHÁT TRIỂN NÔNG THÔN"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.163,
+            0.124,
+            0.883,
+            0.165
+          ],
+          "content": "(Ban hành kèm theo Thông tư số /2026/TT-BNNMT ngày tháng năm 2026 của Bộ trưởng Bộ Nông nghiệp và Môi trường)"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.136,
+            0.176,
+            0.909,
+            0.314
+          ],
+          "content": "Sơ đồ kiến trúc dữ liệu lĩnh vực kinh tế hợp tác và phát triển nông thôn quy định tại Điều 4 Thông tư này thể hiện 07 thành phần kiến trúc (a), (b), (c), (d), (đ), (e), (g) và mối quan hệ với 10 nhóm dữ liệu (G01 đến G10) quy định tại khoản 1 Điều 5 Thông tư này, bảo đảm thống nhất với Khung kiến trúc dữ liệu quốc gia và Khung kiến trúc dữ liệu ngành nông nghiệp và môi trường ban hành kèm theo Quyết định số 1805/QĐ-BNNMT ngày 19/5/2026 của Bộ trưởng Bộ Nông nghiệp và Môi trường."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.135,
+            0.317,
+            0.909,
+            0.417
+          ],
+          "content": "Phụ lục này giới hạn ở kiến trúc dữ liệu. Nội dung kiến trúc hệ thống thông tin (thành phần ứng dụng, nền tảng, hạ tầng) thực hiện theo Khung kiến trúc của Bộ Nông nghiệp và Môi trường; mô hình ứng dụng lĩnh vực tại Phụ lục VIII, mô hình triển khai và hạ tầng kỹ thuật dùng chung tại Phụ lục IX ban hành kèm theo Thông tư này."
+        }
+      ]
+    },
+    {
+      "page_idx": 1,
+      "blocks": [
+        {
+          "type": "page_number",
+          "bbox": [
+            0.516,
+            0.044,
+            0.531,
+            0.059
+          ],
+          "content": "2"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.139,
+            0.066,
+            0.907,
+            0.107
+          ],
+          "content": "**1. Sơ đồ tổng quát kiến trúc dữ liệu ngành nông nghiệp và môi trường**"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.145,
+            0.107,
+            0.9,
+            0.579
+          ],
+          "content": "",
+          "captions": [
+            {
+              "bbox": [
+                0.14,
+                0.59,
+                0.906,
+                0.612
+              ],
+              "content": "Hình 1. Sơ đồ tổng quát kiến trúc dữ liệu ngành nông nghiệp và môi trường"
+            }
+          ],
+          "footnotes": [],
+          "image_source": "images/page_1_image_2.jpg"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.138,
+            0.616,
+            0.907,
+            0.657
+          ],
+          "level": 2,
+          "content": "2. Vị trí kiến trúc dữ liệu lĩnh vực kinh tế hợp tác và phát triển nông thôn trong Khung kiến trúc ngành"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.136,
+            0.661,
+            0.909,
+            0.779
+          ],
+          "content": "Dữ liệu lĩnh vực kinh tế hợp tác và phát triển nông thôn nằm ở 03 vị trí trong kiến trúc dữ liệu ngành nông nghiệp và môi trường: (1) Hệ thống thông tin lĩnh vực thuộc lớp ứng dụng và nghiệp vụ; (2) Cơ sở dữ liệu lĩnh vực kinh tế hợp tác và phát triển nông thôn, gồm 10 nhóm dữ liệu G01 đến G10, thuộc nhóm các cơ sở dữ liệu chuyên ngành của lớp dữ liệu; (3) Cơ sở dữ liệu cấp tỉnh (nếu có), đồng bộ với cơ sở dữ liệu lĩnh vực."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.136,
+            0.783,
+            0.91,
+            0.902
+          ],
+          "content": "Mọi luồng kết nối, chia sẻ dữ liệu giữa cơ sở dữ liệu lĩnh vực với cơ sở dữ liệu quốc gia, cơ sở dữ liệu chuyên ngành và hệ thống thông tin bên ngoài được thực hiện thông qua Nền tảng chia sẻ, điều phối dữ liệu của Bộ (LDOP). Nền tảng chia sẻ, điều phối dữ liệu quốc gia (NDOP) và Nền tảng tích hợp, chia sẻ dữ liệu quốc gia (NDXP) là hệ thống bên ngoài mà cơ sở dữ liệu lĩnh vực kết nối tới thông qua LDOP, không phải thành phần của kiến trúc dữ liệu lĩnh vực."
+        }
+      ]
+    },
+    {
+      "page_idx": 2,
+      "blocks": [
+        {
+          "type": "page_number",
+          "bbox": [
+            0.516,
+            0.044,
+            0.531,
+            0.059
+          ],
+          "content": "3"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.153,
+            0.069,
+            0.894,
+            0.612
+          ],
+          "content": "",
+          "captions": [
+            {
+              "bbox": [
+                0.152,
+                0.619,
+                0.894,
+                0.657
+              ],
+              "content": "Hình 2. Vị trí kiến trúc dữ liệu lĩnh vực kinh tế hợp tác và phát triển nông thôn trong Khung kiến trúc dữ liệu ngành nông nghiệp và môi trường"
+            },
+            {
+              "bbox": [
+                0.197,
+                0.661,
+                0.888,
+                0.683
+              ],
+              "content": "3. Kiến trúc dữ liệu lĩnh vực kinh tế hợp tác và phát triển nông thôn"
+            }
+          ],
+          "footnotes": [],
+          "image_source": "images/page_2_image_1.jpg"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.137,
+            0.687,
+            0.909,
+            0.786
+          ],
+          "content": "Kiến trúc dữ liệu lĩnh vực gồm: các chủ thể tham gia theo khoản 3 Điều 10 Thông tư này; 10 nhóm dữ liệu; 05 tầng xử lý dữ liệu từ thu thập, tạo lập, cập nhật đến khai thác, sử dụng; khối an toàn và giám sát xuyên suốt; nhóm cơ sở dữ liệu quốc gia, cơ sở dữ liệu chuyên ngành và hệ thống bên ngoài được kết nối, tham chiếu qua LDOP."
+        }
+      ]
+    },
+    {
+      "page_idx": 3,
+      "blocks": [
+        {
+          "type": "page_number",
+          "bbox": [
+            0.515,
+            0.044,
+            0.532,
+            0.059
+          ],
+          "content": "4"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.172,
+            0.073,
+            0.877,
+            0.655
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_3_image_1.jpg"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.151,
+            0.655,
+            0.896,
+            0.699
+          ],
+          "level": 2,
+          "content": "Hình 3. Sơ đồ kiến trúc dữ liệu lĩnh vực kinh tế hợp tác và phát triển nông thôn 4. Mô tả thành phần kiến trúc và liên kết dữ liệu"
+        },
+        {
+          "type": "table",
+          "bbox": [
+            0.14,
+            0.703,
+            0.906,
+            0.923
+          ],
+          "content": "| TT | Thành phần | Mô tả | Phụ lục liên quan |\n| --- | --- | --- | --- |\n| 1 | (a) Nghiệp vụ và quản trị dữ liệu | Dẫn dắt toàn bộ vòng đời dữ liệu; quản trị 10 nhóm dữ liệu (G01 đến G10): hợp tác xã nông nghiệp; trang trại nông nghiệp; liên kết sản xuất và tiêu thụ sản phẩm nông nghiệp; bố trí dân cư nông thôn; phát triển ngành muối; cơ điện nông nghiệp, nông thôn; bảo tồn và phát triển ngành nghề nông thôn; đào tạo nghề nông nghiệp cho lao động nông thôn; bảo hiểm nông nghiệp; hộ nông nghiệp, lâm nghiệp, ngư nghiệp, diêm nghiệp có mức sống trung bình. Mỗi dữ liệu chủ, dữ liệu danh mục dùng chung, dữ liệu gốc xác định nguồn dữ liệu có thẩm quyền và cơ quan | Phụ lục VII, X, XI, XII |",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_3_table_3.jpg"
+        }
+      ]
+    },
+    {
+      "page_idx": 4,
+      "blocks": [
+        {
+          "type": "page_number",
+          "bbox": [
+            0.516,
+            0.044,
+            0.531,
+            0.059
+          ],
+          "content": "5"
+        },
+        {
+          "type": "table",
+          "bbox": [
+            0.139,
+            0.066,
+            0.906,
+            0.928
+          ],
+          "continues_prev": true,
+          "content": "| TT | Thành phần | Mô tả | Phụ lục liên quan |\n| --- | --- | --- | --- |\n|  |  | chịu trách nhiệm tạo lập, cập nhật. |  |\n| 2 | (b) Thu thập, tạo lập, cập nhật dữ liệu | Thu thập từ: (1) hồ sơ, báo cáo của cơ quan chuyên môn thuộc Bộ, Sở Nông nghiệp và Môi trường, cơ quan, đơn vị được Sở Nông nghiệp và Môi trường giao, Ủy ban nhân dân cấp xã; (2) hồ sơ thủ tục hành chính; (3) kết quả điều tra, thống kê, báo cáo chuyên ngành; (4) hợp tác xã, tổ hợp tác, trang trại, doanh nghiệp, tổ chức, cá nhân; (5) dữ liệu kết nối, chia sẻ từ cơ sở dữ liệu quốc gia, cơ sở dữ liệu chuyên ngành (khoản 2 Điều 18). Dữ liệu được tạo lập một lần tại nguồn, lưu nguyên trạng bản thu nhận tại lớp DLG. | Phụ lục III (Bảng 1), IV, XVI |\n| 3 | (c) Tổ chức dữ liệu | Gán mã định danh cho hợp tác xã, liên hiệp hợp tác xã, tổ hợp tác, trang trại, chuỗi liên kết, dự án và điểm bố trí dân cư, vùng đất làm muối, máy móc thiết bị; sử dụng mã định danh quốc gia, mã do cơ quan có thẩm quyền cấp khi đã có (điểm b khoản 1 Điều 7); áp dụng danh mục dùng chung; chuẩn hóa, làm sạch, kiểm duyệt theo Từ điển dữ liệu; dữ liệu không gian theo Hệ quy chiếu và hệ tọa độ quốc gia VN-2000, dùng cơ sở dữ liệu nền địa lý quốc gia làm nền tham chiếu. | Phụ lục III (Bảng 2, 3), IV, V, VI, XIV, XV |\n| 4 | (d) Lưu trữ, phân tích, xử lý | Triển khai theo 02 mô hình: Mô hình 01 - tập trung tại hạ tầng của Bộ, địa phương cập nhật trực tiếp theo phân quyền; Mô hình 02 - kết hợp giữa cơ sở dữ liệu lĩnh vực với cơ sở dữ liệu cấp tỉnh, đồng bộ dữ liệu về cơ sở dữ liệu lĩnh vực. Lớp TH phục vụ báo cáo, thống kê, phân tích điều hành. | Phụ lục VI, IX |\n| 5 | (đ) Kết nối, tích hợp, chia sẻ, đồng bộ | Luồng: hệ thống nguồn địa phương - nền tảng tích hợp, chia sẻ dữ liệu cấp tỉnh (LGSP) - Cổng tích hợp địa phương (LIG) - Nền tảng chia sẻ, điều phối dữ liệu của Bộ (LDOP) - cơ sở dữ liệu lĩnh vực; LDOP kết nối NDOP, NDXP và cơ sở dữ liệu quốc gia, chuyên ngành. Phương thức: dịch vụ API, đồng bộ theo lịch hoặc theo thay đổi (CDC); JSON, XML cho dữ liệu thuộc tính, GML, GeoJSON hoặc dịch vụ bản đồ cho dữ liệu không gian; thực hiện theo Nghị định số 278/2025/NĐ-CP và khoản 2 Điều 19 Thông tư này. | Phụ lục IX, X, XI |\n| 6 | (e) Khai thác, sử dụng dữ liệu | Cấp Bộ, Cục: quản lý nhà nước, chỉ đạo, điều hành, thống kê, báo cáo, dữ liệu mở. Cấp tỉnh, cấp xã: tác nghiệp chuyên môn, thủ tục hành chính, khai thác dữ liệu được cấp quyền trên địa bàn. Tổ chức, cá nhân: dữ liệu mở và dữ liệu được cung cấp theo quy định (Điều 20). | Phụ lục III (Bảng 4), VIII, XIII |\n| 7 | (g) An toàn và giám sát | An toàn, an ninh dữ liệu xuyên suốt vòng đời; phân loại dữ liệu theo Điều 13 Luật Dữ liệu; bảo vệ dữ liệu cá nhân (thành viên hợp tác xã, hộ và thành viên hộ được bố trí dân cư, lao động học nghề, hộ có mức sống trung bình, cá nhân tham gia bảo hiểm nông nghiệp) theo Luật Bảo vệ dữ liệu cá nhân và văn bản | Phụ lục X, XI, XII, XVI |",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_4_table_1.jpg"
+        }
+      ]
+    },
+    {
+      "page_idx": 5,
+      "blocks": [
+        {
+          "type": "page_number",
+          "bbox": [
+            0.516,
+            0.044,
+            0.531,
+            0.059
+          ],
+          "content": "6"
+        },
+        {
+          "type": "table",
+          "bbox": [
+            0.14,
+            0.065,
+            0.906,
+            0.17
+          ],
+          "continues_prev": true,
+          "content": "| TT | Thành phần | Mô tả | Phụ lục liên quan |\n| --- | --- | --- | --- |\n|  |  | hướng dẫn; phân quyền theo nguyên tắc quyền truy cập tối thiểu; mã hóa khi có yêu cầu; ghi nhật ký, giám sát, cảnh báo, sao lưu, khôi phục và ứng cứu sự cố (Điều 13). |  |",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_5_table_1.jpg"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.198,
+            0.196,
+            0.615,
+            0.216
+          ],
+          "level": 2,
+          "content": "5. Liên kết 10 nhóm dữ liệu với kiến trúc"
+        },
+        {
+          "type": "table",
+          "bbox": [
+            0.139,
+            0.221,
+            0.906,
+            0.918
+          ],
+          "content": "| Mã | Nhóm dữ liệu | Thành phần kiến trúc chủ đạo |\n| --- | --- | --- |\n| G01 | Hợp tác xã nông nghiệp | (a) quản trị; (b) thông tin đăng ký hợp tác xã kết nối, khai thác, không tạo lập lại; (c) mã hợp tác xã, liên hiệp hợp tác xã, tổ hợp tác, thành viên; (e) thống kê, dữ liệu mở; (g) dữ liệu cá nhân thành viên; (đ) kết nối, tham chiếu qua LDOP: Hệ thống thông tin quốc gia về hợp tác xã, cơ sở dữ liệu quốc gia về dân cư, Hệ thống định danh và xác thực điện tử đối với tổ chức, Hệ thống thông tin quản lý Chương trình OCOP |\n| G02 | Trang trại nông nghiệp | (b) Ủy ban nhân dân cấp xã, Sở cập nhật; (c) mã trang trại; diện tích, loại đất tham chiếu, không tạo lập lại; (d) lớp TH; (đ) kết nối, tham chiếu qua LDOP: cơ sở dữ liệu quốc gia về dân cư, cơ sở dữ liệu quốc gia về đất đai, cơ sở dữ liệu lĩnh vực lâm nghiệp |\n| G03 | Liên kết sản xuất và tiêu thụ sản phẩm nông nghiệp | (b) Sở cập nhật chuỗi liên kết, kết quả liên kết; (c) danh mục hình thức liên kết, liên kết mã hợp tác xã, tổ chức; (e) bản đồ phân bố chuỗi liên kết (dữ liệu mở); (đ) kết nối, tham chiếu qua LDOP: cơ sở dữ liệu quốc gia về dân cư, Hệ thống định danh và xác thực điện tử đối với tổ chức, cơ sở dữ liệu lĩnh vực trồng trọt (mã số vùng trồng) |\n| G04 | Bố trí dân cư nông thôn | (b) dự án, điểm bố trí, hộ được bố trí; (c) danh mục đối tượng, hình thức bố trí; dữ liệu không gian VN-2000; đối chiếu loại rừng, chủ rừng (điểm b khoản 3 Điều 18); (g) dữ liệu cá nhân hộ, thành viên hộ; (đ) kết nối, tham chiếu qua LDOP: cơ sở dữ liệu quốc gia về dân cư, cơ sở dữ liệu lĩnh vực lâm nghiệp |\n| G05 | Phát triển ngành muối | (b) Sở cập nhật vùng đất làm muối, sản xuất, chế biến, tiêu thụ muối; (c) dữ liệu không gian vùng đất làm muối; (d) lớp TH; (đ) kết nối, tham chiếu qua LDOP: cơ sở dữ liệu quốc gia về đăng ký doanh nghiệp, cơ sở dữ liệu lĩnh vực thủy lợi, đê điều |\n| G06 | Cơ điện nông nghiệp, nông thôn | (b) máy móc, thiết bị, kiểm định, nhập khẩu, công nhận tiến bộ kỹ thuật; (c) danh mục phân loại máy, tiêu chuẩn, quy chuẩn; (d) tỷ lệ cơ giới hóa (TH); tiếp nhận hồ sơ thủ tục hành chính; (đ) kết nối, tham chiếu qua LDOP: cơ sở dữ liệu quốc gia về đăng ký doanh nghiệp, cơ sở dữ liệu quốc gia về dân cư, Hệ thống định danh và xác thực điện tử đối với tổ chức, Hệ thống thông tin giải quyết thủ tục hành chính |\n| G07 | Bảo tồn và phát triển ngành nghề nông thôn | (b) bảo tồn, khôi phục nghề, làng nghề; (c) danh mục nghề, làng nghề được công nhận; tham chiếu mã sản |",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_5_table_3.jpg"
+        }
+      ]
+    },
+    {
+      "page_idx": 6,
+      "blocks": [
+        {
+          "type": "page_number",
+          "bbox": [
+            0.516,
+            0.044,
+            0.531,
+            0.059
+          ],
+          "content": "7"
+        },
+        {
+          "type": "table",
+          "bbox": [
+            0.14,
+            0.065,
+            0.904,
+            0.433
+          ],
+          "continues_prev": true,
+          "content": "| Mã | Nhóm dữ liệu | Thành phần kiến trúc chủ đạo |\n| --- | --- | --- |\n|  |  | phẩm OCOP; (d) tổng hợp cơ sở sản xuất, kinh doanh, nghệ nhân, thợ giỏi (TH); (đ) kết nối, tham chiếu qua LDOP: cơ sở dữ liệu lĩnh vực lâm nghiệp, Hệ thống thông tin quản lý Chương trình OCOP |\n| G08 | Đào tạo nghề nông nghiệp cho lao động nông thôn | (b) cơ sở đào tạo cung cấp kết quả đào tạo; (c) chương trình đào tạo, người dạy nghề, danh mục nghề nông nghiệp; (d) tổng hợp nguồn nhân lực qua đào tạo (TH); (g) dữ liệu cá nhân lao động học nghề; (đ) kết nối, tham chiếu qua LDOP: cơ sở dữ liệu quốc gia về dân cư, Hệ thống định danh và xác thực điện tử đối với tổ chức |\n| G09 | Bảo hiểm nông nghiệp | (b) thu thập, cập nhật thông tin tham gia bảo hiểm nông nghiệp, kết quả thực hiện chính sách hỗ trợ; (c) chuẩn hóa thông tin đối tượng, hợp đồng bảo hiểm; (d) tổng hợp, thống kê (TH); (g) bảo vệ dữ liệu cá nhân; (đ) kết nối, tham chiếu qua LDOP theo Bảng 6 Phụ lục III. |\n| G10 | Hộ nông nghiệp, lâm nghiệp, ngư nghiệp, diêm nghiệp có mức sống trung bình | (b) thu thập, cập nhật kết quả xác định hộ có mức sống trung bình; (c) chuẩn hóa thông tin hộ, địa bàn; (d) thống kê, đánh giá theo địa bàn, lĩnh vực (TH); (e) công khai dữ liệu tổng hợp được phép công khai; (g) bảo vệ dữ liệu cá nhân; (đ) kết nối, tham chiếu qua LDOP theo Bảng 6 Phụ lục III. |",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_6_table_1.jpg"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.137,
+            0.459,
+            0.906,
+            0.5
+          ],
+          "level": 2,
+          "content": "6. Cơ sở dữ liệu quốc gia, cơ sở dữ liệu chuyên ngành và hệ thống bên ngoài có liên quan"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.137,
+            0.504,
+            0.909,
+            0.602
+          ],
+          "content": "Dữ liệu đã được quản lý tại cơ sở dữ liệu quốc gia, cơ sở dữ liệu chuyên ngành khác được kết nối, tham chiếu, khai thác thông qua mã định danh, mã liên kết qua LDOP; không tạo lập lại trong cơ sở dữ liệu lĩnh vực (khoản 1 Điều 18 Thông tư này). Cơ quan quản lý cơ sở dữ liệu nguồn chịu trách nhiệm về tính chính xác của dữ liệu nguồn."
+        },
+        {
+          "type": "table",
+          "bbox": [
+            0.14,
+            0.605,
+            0.906,
+            0.926
+          ],
+          "content": "| T T | Cơ sở dữ liệu, hệ thống thông tin | Cơ quan quản lý | Dữ liệu kết nối, tham chiếu | Nhóm dữ liệu |\n| --- | --- | --- | --- | --- |\n| 1 | Hệ thống thông tin quốc gia về hợp tác xã | Bộ Tài chính | Mã số, thông tin đăng ký hợp tác xã, liên hiệp hợp tác xã | G01 |\n| 2 | Cơ sở dữ liệu quốc gia về đăng ký doanh nghiệp | Bộ Tài chính | Mã số doanh nghiệp, thông tin đăng ký của tổ chức, cơ sở có liên quan | G05, G06 |\n| 3 | Cơ sở dữ liệu quốc gia về dân cư | Bộ Công an | Số định danh cá nhân, thông tin công dân | G01, G02, G03, G04, G06, G08, G09, G10 |\n| 4 | Hệ thống định danh và xác thực điện tử đối với tổ chức | Bộ Công an | Mã định danh điện tử của tổ chức | G01, G03, G06, G08 |\n| 5 | Cơ sở dữ liệu quốc gia về đất đai | Bộ Nông nghiệp và Môi trường | Thửa đất, loại đất, diện tích | G02 |\n| 6 | Cơ sở dữ liệu lĩnh vực | Cục Lâm nghiệp và | Chủ rừng, loại rừng; cơ | G02, G04, |",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_6_table_4.jpg"
+        }
+      ]
+    },
+    {
+      "page_idx": 7,
+      "blocks": [
+        {
+          "type": "page_number",
+          "bbox": [
+            0.516,
+            0.044,
+            0.531,
+            0.059
+          ],
+          "content": "8"
+        },
+        {
+          "type": "table",
+          "bbox": [
+            0.14,
+            0.065,
+            0.906,
+            0.553
+          ],
+          "continues_prev": true,
+          "content": "| T T | Cơ sở dữ liệu, hệ thống thông tin | Cơ quan quản lý | Dữ liệu kết nối, tham chiếu | Nhóm dữ liệu |\n| --- | --- | --- | --- | --- |\n|  | lâm nghiệp | Kiểm lâm | sở chế biến lâm sản | G07 |\n| 7 | Hệ thống thông tin quản lý Chương trình mỗi xã một sản phẩm (OCOP) | Văn phòng Điều phối Trung ương Chương trình mục tiêu quốc gia | Mã sản phẩm OCOP | G01, G07 |\n| 8 | Cơ sở dữ liệu lĩnh vực trồng trọt (mã số vùng trồng) | Cục Trồng trọt và Bảo vệ thực vật | Mã số vùng trồng | G03 |\n| 9 | Hệ thống thông tin giải quyết thủ tục hành chính (cấp bộ, cấp tỉnh) | Bộ Nông nghiệp và Môi trường; Ủy ban nhân dân cấp tỉnh | Hồ sơ, kết quả giải quyết thủ tục hành chính | G06 |\n| 10 | Cơ sở dữ liệu lĩnh vực thủy lợi, đê điều | Cục Quản lý và Xây dựng công trình thủy lợi; Cục Quản lý đê điều và Phòng, chống thiên tai | Hạ tầng thủy lợi, đê điều phục vụ sản xuất muối (tham chiếu) | G05 |\n| 11 | Nguồn dữ liệu về bảo hiểm nông nghiệp (dòng 11, Bảng 6 Phụ lục III) | Đối chiếu Phụ lục III | Thông tin phục vụ quản lý bảo hiểm nông nghiệp | G09 |\n| 12 | Nguồn dữ liệu về hộ có mức sống trung bình (dòng 12, Bảng 6 Phụ lục III) | Đối chiếu Phụ lục III | Thông tin phục vụ xác định hộ có mức sống trung bình | G10 |",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_7_table_1.jpg"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.138,
+            0.572,
+            0.907,
+            0.614
+          ],
+          "content": "Các nền tảng, hệ thống của Nhà nước phục vụ kết nối, chia sẻ, công bố dữ liệu và hạ tầng (không phải nguồn dữ liệu của lĩnh vực):"
+        },
+        {
+          "type": "table",
+          "bbox": [
+            0.14,
+            0.618,
+            0.905,
+            0.823
+          ],
+          "content": "| T T | Nền tảng, hệ thống | Vai trò đối với cơ sở dữ liệu lĩnh vực |\n| --- | --- | --- |\n| 1 | Nền tảng chia sẻ, điều phối dữ liệu của Bộ (LDOP) | Đầu mối kết nối, chia sẻ dữ liệu của Bộ; mọi luồng kết nối của cơ sở dữ liệu lĩnh vực với bên ngoài đi qua LDOP |\n| 2 | Nền tảng chia sẻ, điều phối dữ liệu quốc gia (NDOP) | Điều phối dữ liệu với cơ sở dữ liệu quốc gia, bộ, ngành, địa phương; kết nối qua LDOP |\n| 3 | Nền tảng tích hợp, chia sẻ dữ liệu quốc gia (NDXP) | Tích hợp, chia sẻ dữ liệu giữa các bộ, ngành, địa phương; kết nối qua LDOP |\n| 4 | Cổng Dịch vụ công quốc gia | Tiếp nhận, trả kết quả dịch vụ công trực tuyến |\n| 5 | Cổng Dữ liệu quốc gia | Công bố, cung cấp dữ liệu mở |\n| 6 | Trung tâm dữ liệu quốc gia | Hạ tầng lưu trữ, xử lý dữ liệu (khoản 2 Điều 9) |",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_7_table_3.jpg"
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "file_suffix": "pdf",
+    "producer": {
+      "name": "mineru",
+      "version": "4.4.3"
+    },
+    "document": {
+      "authors": [
+        "python-docx"
+      ],
+      "languages": [
+        "en-US"
+      ],
+      "created_at": "2026-11-30T16:52:05+07:00",
+      "modified_at": "2026-12-03T10:55:20+07:00",
+      "creator_application": "Microsoft® Word 2016",
+      "producer_application": "Microsoft® Word 2016; modified using iText® Core 7.2.3 (AGPL version) ©2000-2022 iText Group NV; modified using openPdf® Core 7.2.3 (AGPL version) ©2000-2020 openPdf",
+      "page_count": 8,
+      "page_count_kind": "physical"
+    }
+  },
+  "extensions": {
+    "mineru": {
+      "tier": "standard",
+      "parse_mode": "txt"
+    },
+    "docvortex_layout": {
+      "version": 1,
+      "pages": [
+        {
+          "page_idx": 0,
+          "width_pt": 595,
+          "height_pt": 842
+        },
+        {
+          "page_idx": 1,
+          "width_pt": 595,
+          "height_pt": 842
+        },
+        {
+          "page_idx": 2,
+          "width_pt": 595,
+          "height_pt": 842
+        },
+        {
+          "page_idx": 3,
+          "width_pt": 595,
+          "height_pt": 842
+        },
+        {
+          "page_idx": 4,
+          "width_pt": 595,
+          "height_pt": 842
+        },
+        {
+          "page_idx": 5,
+          "width_pt": 595,
+          "height_pt": 842
+        },
+        {
+          "page_idx": 6,
+          "width_pt": 595,
+          "height_pt": 842
+        },
+        {
+          "page_idx": 7,
+          "width_pt": 595,
+          "height_pt": 842
+        }
+      ]
+    }
+  },
+  "is_full_document": true
+}

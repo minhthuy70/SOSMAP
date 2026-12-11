@@ -1,0 +1,1128 @@
+{
+  "metadata": {
+    "file_suffix": "pdf",
+    "producer": {
+      "name": "mineru",
+      "version": "4.4.3"
+    },
+    "document": {
+      "modified_at": "2026-12-07T16:28:39+07:00",
+      "producer_application": "VGCASignService 1.0.11 ©2014 VGCA - Ban Co yeu Chinh phu; modified using iTextSharp™ 5.5.5 ©2000-2014 iText Group NV (AGPL-version)",
+      "page_count": 5,
+      "page_count_kind": "physical"
+    }
+  },
+  "extensions": {
+    "mineru": {
+      "tier": "standard",
+      "parse_mode": "ocr"
+    },
+    "docvortex_layout": {
+      "version": 1,
+      "pages": [
+        {
+          "page_idx": 0,
+          "width_pt": 595,
+          "height_pt": 833
+        },
+        {
+          "page_idx": 1,
+          "width_pt": 596,
+          "height_pt": 837
+        },
+        {
+          "page_idx": 2,
+          "width_pt": 595,
+          "height_pt": 833
+        },
+        {
+          "page_idx": 3,
+          "width_pt": 595,
+          "height_pt": 834
+        },
+        {
+          "page_idx": 4,
+          "width_pt": 595,
+          "height_pt": 833
+        }
+      ]
+    }
+  },
+  "pages": [
+    {
+      "page_idx": 0,
+      "blocks": [
+        {
+          "type": "doc_title",
+          "index": 0,
+          "bbox": [
+            0.143,
+            0.049,
+            0.895,
+            0.097
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "THỦ TƯỚNG CHÍNH PHỦ CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc"
+            }
+          ],
+          "level": 1
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.184,
+            0.115,
+            0.376,
+            0.14
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Số: 41 /CT-TTg"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.485,
+            0.118,
+            0.841,
+            0.141
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Hà Nội, ngày 07 tháng 12 năm 2026"
+            }
+          ]
+        },
+        {
+          "type": "doc_title",
+          "index": 3,
+          "bbox": [
+            0.326,
+            0.169,
+            0.709,
+            0.215
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "CHỈ THỊ Về công tác cấp nước sạch nông thôn"
+            }
+          ],
+          "level": 1
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.128,
+            0.243,
+            0.907,
+            0.326
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Trong nhiều năm qua, lĩnh vực cấp nước sinh hoạt nông thôn ở nước ta đạt được kết quả tích cực¹, góp phần thức đầy phát triển kinh tế - xã hội, nâng cao chất lượng cuộc sống và sức khỏe của người dân nông thôn, đóng góp quan trọng vào việc thực hiện các cam kết quốc tế và mục tiêu phát triển Chính phủ đặt ra."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.128,
+            0.328,
+            0.906,
+            0.449
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Tuy nhiên, công tác cấp nước sạch nông thôn còn một số tôn tại, hạn chế: Nguồn lực đầu tư chưa đáp ứng nhu cầu; nhiều công trình cấp nước hoạt động kém bền vững, chưa hiệu quả; tỷ lệ hộ dân sử dụng nước sạch đạt quy chuẩn còn thấp, đặc biệt là vùng miền núi, vùng sâu, vùng xa, vùng dân tộc thiểu số, vùng chịu ảnh hưởng của thiên tai, biến đổi khí hậu; diễn biến khó lường của khí hậu, nguồn nước tác động mạnh đến cấp nước sạch nông thôn."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.127,
+            0.45,
+            0.906,
+            0.53
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Đề phát triển bền vững cấp nước sạch nông thôn, phân đấu đến năm 2030 đạt mục tiêu 80% hộ dân nông thôn được sử dụng nước sạch đạt quy chuẩn theo các nghị quyết của Ban Chấp hành Trung ương Đảng khóa XIII², Thủ tướng Chính phủ yêu cầu:"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 7,
+          "bbox": [
+            0.177,
+            0.535,
+            0.644,
+            0.558
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "1. Chủ tịch Ủy ban nhân dân các tỉnh, thành phố"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.126,
+            0.562,
+            0.906,
+            0.663
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "a) Khẩn trương rà soát, cập nhật phương án phát triển hệ thống cấp nước sạch nông thôn trong quy hoạch của địa phương, phù hợp với điều kiện dân cư, nguồn nước, đảm bảo chỉ tiêu cấp nước sạch nông thôn được cấp có thẩm quyền giao nhằm triển khai thực hiện các nghị quyết số 19-NQ/TW và số 42-NQ/TW của Ban Chấp hành Trung ương Đắng khóa XIII."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.126,
+            0.667,
+            0.905,
+            0.769
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "b) Đánh giá hiện trạng các công trình, hệ thống cấp nước sạch nông thôn, phân loại theo tình trạng hoạt động, khả năng phục hồi và hiệu quả khai thác; xây dựng phương án giao, chuyển giao quản lý tài sản, chuyển đổi mô hình quản lý, khai thác, vận hành đối với công trình hoạt động kém bền vững, không hiệu quả; tổ chức phục hồi công trình có khả năng khắc phục; thanh lý công trình cấp nước"
+            }
+          ]
+        },
+        {
+          "type": "page_footnote",
+          "index": 10,
+          "bbox": [
+            0.125,
+            0.809,
+            0.904,
+            0.866
+          ],
+          "content": [
+            {
+              "type": "equation_inline",
+              "content": "^{1}"
+            },
+            {
+              "type": "text",
+              "content": "  Tỷ lệ hộ dân nông thôn được sử dụng nước hợp vệ sinh tăng từ 36% năm 1999 lên 97,9% năm 2025, tỷ lệ hộ dân nông thôn được sử dụng nước sạch đạt quy chuẩn kỹ thuật từ công trình cấp nước nông thôn tập trung đạt 54,4%, từ công trình cấp nước quy mô hộ gia đình 13,5%."
+            }
+          ]
+        },
+        {
+          "type": "page_footnote",
+          "index": 11,
+          "bbox": [
+            0.125,
+            0.863,
+            0.904,
+            0.933
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "² Nghị quyết số 19-NQ/TW ngày 16/6/2022 về nông nghiệp, nông dân, nông thôn đến năm 2030, tầm nhìn đến năm 2045; Nghị quyết số 42-NQ/TW ngày 24/11/2023 về tiếp tục đổi mới, nâng cao chất lượng chính sách xã hội, đáp ứng yêu cầu sự nghiệp xây dựng và bảo vệ Tổ quốc trong giai đoạn mới."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 1,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.522,
+            0.031,
+            0.539,
+            0.047
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.144,
+            0.054,
+            0.918,
+            0.097
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "hư hổng, không thể phục hồi theo quy định; khắc phục tình trạng công trình đã đầu tư nhưng không có đơn vị quản lý, vận hành hoặc không phát huy hiệu quả."
+            }
+          ],
+          "continues_prev": true
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.143,
+            0.099,
+            0.918,
+            0.315
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "c) Phân bổ, bổ trí nguồn vốn ngân sách trung ương kế hoạch đầu tư công trung hạn giai đoạn 2026 - 2030, ngân sách địa phương, vốn Chương trình mục tiêu quốc gia phát triển văn hóa - xã hội, nông thôn, dân tộc và miền núi giai đoạn 2026 - 2035, đồng thời huy động nguồn lực xã hội hóa và các nguồn vốn hợp pháp khác để đầu tư, sửa chữa, nâng cấp, mở rộng, xây mới các công trình, hệ thống cấp nước sinh hoạt; ưu tiên nguồn lực đầu tư xây mới công trình, dự án cấp nước cho khu vực, khu dân cư chưa được cấp nước hợp vệ sinh, tỷ lệ sử dụng nước sạch đạt quy chuẩn thấp, đặc biệt là vùng sâu, vùng xa, vùng đồng bào dân tộc thiểu số và miền núi, hải đảo, vùng khó khăn về nguồn nước, vùng bị ảnh hưởng bởi hạn hán, thiếu nước, xâm nhập mặn; hỗ trợ người dân xây dựng, lắp đặt, quản lý, sử dụng công trình cấp nước hộ gia đình phù hợp điều kiện thực tế."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.143,
+            0.319,
+            0.917,
+            0.4
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Đối với các công trình trọng điểm, quy mô lớn, liên xã tại địa bàn khó khăn vượt khả năng thực hiện của địa phương, Ủy ban nhân dân cấp tỉnh chủ động rà soát, xác định rõ nhu cầu, tính cấp thiết, báo cáo cấp có thẩm quyền xem xét hỗ trợ theo quy định."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.141,
+            0.404,
+            0.917,
+            0.562
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "d) Khẩn trương rà soát, hoàn thiện chức năng, nhiệm vụ của cơ quan quản lý nhà nước, đơn vị sự nghiệp công lập liên quan đến cấp nước sạch nông thôn; phân định rõ nhiệm vụ quản lý nhà nước và cung ứng dịch vụ sự nghiệp công. Tổ chức xây dựng, ban hành: Cơ chế, chính sách hỗ trợ cấp nước sạch cho vùng có điều kiện kinh tế - xã hội khó khăn; cơ chế giá và hỗ trợ giá nước, bảo đảm kinh phí duy tu, bảo dưỡng, sửa chữa và quản lý khai thác, vận hành công trình; định mức kinh tế - kỹ thuật trong quản lý khai thác, vận hành công trình phù hợp điều kiện địa phương; cơ chế thu hút nguồn lực xã hội theo thẩm quyền được giao."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.141,
+            0.565,
+            0.917,
+            0.742
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "đ) Tăng cường quản lý nhà nước về nước sạch nông thôn gắn với quản lý tài nguyên nước, thuỷ lợi, phòng chống thiên tai thích ứng với biến đổi khí hậu, môi trường; bảo đảm an ninh nguồn nước, an toàn cấp nước và phát triển bền vững cấp nước sạch nông thôn. Tổ chức thực hiện quy định về cấp nước an toàn khu vực nông thôn; kiểm tra, giám sát quản lý, khai thác, vận hành công trình; nâng cao năng lực dự báo, cảnh báo, chủ động phương án ứng phó khẩn cấp và huy động các nguồn lực hỗ trợ cấp nước khi xảy ra thiên tai, thiếu nước sinh hoạt. Có phương án bổ trí nguồn lực định kỳ kiểm soát chất lượng nước tại công trình cấp nước sạch nông thôn tập trung và hộ gia đình."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.141,
+            0.745,
+            0.917,
+            0.845
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "e) Đầy mạnh ứng dụng khoa học, công nghệ, chuyển đổi số trong quản lý, khai thác, vận hành, bảo vệ công trình cấp nước; nhân rộng các mô hình, giải pháp công nghệ cấp, trữ, xử lý nước thích ứng biến đổi khí hậu; hoàn thiện, cập nhật cơ sở dữ liệu cấp nước sạch nông thôn, kết nối liên thông với cơ sở dữ liệu nông nghiệp và môi trường."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.142,
+            0.849,
+            0.918,
+            0.911
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "g) Tăng cường thông tin, tuyên truyền, vận động người dân sử dụng nước tiết kiệm, an toàn, hiệu quả, bảo vệ môi trường, nguồn nước và trách nhiệm chi trả tiền sử dụng nước (nếu có); hướng dẫn, hỗ trợ thu, trữ, xử lý nước hộ gia đình phù"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 2,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.512,
+            0.032,
+            0.528,
+            0.047
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "3"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.132,
+            0.054,
+            0.908,
+            0.095
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "hop ở những địa bàn chưa có điều kiện tiếp cận cấp nước tập trung và khi xảy ra thiên tai."
+            }
+          ],
+          "continues_prev": true
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.131,
+            0.101,
+            0.909,
+            0.239
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "h) Chỉ đạo xây dựng, ban hành kế hoạch triển khai thực hiện Chỉ thị, giải pháp, lộ trình thực hiện, bảo đảm đến năm 2030 hoàn thành chỉ tiêu tỷ lệ hộ dân nông thôn được sử dụng nước sạch đạt quy chuẩn (Phụ lục kèm theo), hoàn thành trước ngày 31 tháng 12 năm 2026; hằng năm báo cáo kết quả thực hiện Chỉ thị, mức độ hoàn thành mục tiêu, khó khăn, vướng mắc và kiến nghị, đề xuất cấp có thẩm quyền xem xét, giải quyết, gửi Bộ Nông nghiệp và Môi trường trước ngày 31 tháng 12 để tổng hợp, báo cáo cấp có thẩm quyền."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 3,
+          "bbox": [
+            0.179,
+            0.243,
+            0.513,
+            0.265
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2. Bộ Nông nghiệp và Môi trường"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.131,
+            0.271,
+            0.909,
+            0.369
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "a) Chủ trì, phối hợp với các bộ, ngành và địa phương rà soát, hoàn thiện cơ chế, chính sách, tiêu chuẩn, quy chuẩn và định mức kinh tế - kỹ thuật về cấp nước sạch nông thôn; tổng hợp, báo cáo kết quả thực hiện Chiến lược quốc gia về cấp nước sạch và vệ sinh nông thôn đến năm 2030, tầm nhìn đến năm 2045 theo quy định."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.131,
+            0.374,
+            0.909,
+            0.474
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "b) Chủ trì, phối hợp với Bộ Dân tộc và Tôn giáo, các bộ, ngành liên quan đề xuất các giải pháp, tổ chức triển khai cấp nước sạch nông thôn; ưu tiên đầu tư công trình tạo nguồn cấp nước tại vùng sâu, vùng xa, vùng đồng bào dân tộc thiểu số và miền núi, bãi ngang, ven biển, hải đảo, vùng thường xuyên chịu ảnh hưởng thiên tai, hạn hán, xâm nhập mặn, ô nhiễm nguồn nước."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.131,
+            0.479,
+            0.908,
+            0.538
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "c) Xây dựng, phân cấp, hướng dẫn địa phương cập nhật, kết nối cơ sở dữ liệu cấp nước sạch nông thôn; hệ thống giám sát nguồn nước, cảnh báo sớm hạn hán, thiếu nước, xâm nhập mặn và ô nhiễm nguồn nước."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.131,
+            0.543,
+            0.908,
+            0.624
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "d) Hướng dẫn, kiểm tra, đánh giá việc thực hiện các quy định về cấp nước an toàn khu vực nông thôn; hướng dẫn xây dựng, lắp đặt, trữ và xử lý nước đối với công trình cấp nước hộ gia đình phù hợp tại những địa bàn chưa có điều kiện tiếp cận cấp nước tập trung và khi xây ra thiên tai."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.131,
+            0.628,
+            0.909,
+            0.688
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "đ) Theo dõi, đơn đốc, tổng kết đánh giá kết quả thực hiện Chỉ thị; kịp thời báo cáo Thủ tướng Chính phủ những khó khăn, vướng mắc, vấn đề phát sinh vượt thẩm quyền để xem xét, chỉ đạo."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.131,
+            0.693,
+            0.909,
+            0.793
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "3. Bộ Xây dựng: Chủ trì, phối hợp với các bộ, ngành và địa phương tiếp tục hoàn thiện hồ sơ dự án Luật Cấp, Thoát nước, chú trọng việc xây dựng cơ chế, chính sách ưu tiên hỗ trợ cấp nước sạch nông thôn; triển khai giải pháp kết nối đồng bộ, mở rộng mạng lưới cấp nước sạch đô thị phục vụ cấp nước cho khu vực nông thôn lân cận theo quy định."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.13,
+            0.797,
+            0.91,
+            0.918
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "4. Bộ Tài chính: Chủ trì, phối hợp với Bộ Nông nghiệp và Môi trường, các bộ, địa phương cơ quan liên quan rà soát, tổng hợp nhu cầu hỗ trợ ngân sách trung ương đầu tư các công trình cấp nước sạch nông thôn trọng điểm, cấp thiết, quy mô lớn, liên xã tại khu vực, địa phương có điều kiện kinh tế - xã hội khó khăn, vùng khó khăn về nguồn nước, vùng chịu ảnh hưởng hạn hán, thiếu nước, xây nhập mặn vượt khả năng cân đối ngân sách địa phương; tham mưu cấp có thẩm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 3,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.518,
+            0.033,
+            0.535,
+            0.047
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "4"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.139,
+            0.054,
+            0.913,
+            0.096
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "quyền xem xét, quyết định hỗ trợ theo quy định của pháp luật và phù hợp với khả năng cân đối ngân sách nhà nước."
+            }
+          ],
+          "continues_prev": true
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.138,
+            0.101,
+            0.915,
+            0.201
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "5. Bộ Y tế: Rà soát, xây dựng, trình cấp có thẩm quyền ban hành văn bản quy phạm pháp luật, quy chuẩn kỹ thuật, hướng dẫn quản lý chất lượng nước sạch sử dụng cho mục đích sinh hoạt; chỉ đạo, hướng dẫn, kiểm tra, giám sát việc tuân thủ quy chuẩn kỹ thuật về chất lượng nước sạch và tuyên truyền, phổ biến các quy định về quản lý chất lượng nước sạch sử dụng cho mục đích sinh hoạt."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.138,
+            0.205,
+            0.913,
+            0.265
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "6. Bộ Giáo dục và Đào tạo: Chỉ đạo tăng cường giáo dục, truyền thông nâng cao nhận thức cho học sinh, giáo viên và cộng đồng về sử dụng nước sạch, giữ gìn vệ sinh, bảo vệ môi trường và nguồn nước."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.137,
+            0.27,
+            0.913,
+            0.329
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "7. Bộ Dân tộc và Tôn giáo: Phối hợp với Bộ Nông nghiệp và Môi trường đề xuất các giải pháp và tổ chức triển khai cấp nước sạch vùng đồng bào dân tộc thiểu số và miền núi."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.138,
+            0.336,
+            0.912,
+            0.376
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "8. Ngân hàng Chính sách xã hội: Đầy mạnh thực hiện chính sách tín dụng cấp nước sạch quy mô hộ gia đình."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 6,
+          "bbox": [
+            0.185,
+            0.38,
+            0.391,
+            0.401
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "9. Tổ chức thực hiện"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.137,
+            0.408,
+            0.913,
+            0.469
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố chịu trách nhiệm chủ động tổ chức thực hiện nghiệm tức, quyết liệt, hiệu quả Chỉ thị theo thẩm quyền, kịp thời báo cáo vấn đề vượt thẩm quyền."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.136,
+            0.473,
+            0.913,
+            0.553
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Văn phòng Chính phủ theo chức năng, nhiệm vụ được giao, phối hợp với Bộ Nông nghiệp và Môi trường theo dõi, đơn đốc việc thực hiện Chỉ thị này; kịp thời báo cáo Thủ tướng Chính phủ, Phó Thự tương Chính phủ phụ trách những vấn đề đột xuất, phát sinh theo quy định./."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 9,
+          "bbox": [
+            0.139,
+            0.57,
+            0.232,
+            0.586
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Nơi nhận:"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.138,
+            0.586,
+            0.382,
+            0.602
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Ban Bí thư Trung ương Đắng;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.138,
+            0.602,
+            0.474,
+            0.617
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Thủ tướng, các Phó Thủ tướng Chính phủ;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.138,
+            0.616,
+            0.355,
+            0.632
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Các bộ, cơ quan ngang bộ;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 13,
+          "bbox": [
+            0.138,
+            0.631,
+            0.569,
+            0.648
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Tỉnh ủy, Thành ủy, HĐND, UBND các tỉnh, thành phố;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 14,
+          "bbox": [
+            0.139,
+            0.647,
+            0.382,
+            0.663
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Văn phòng Trung ương Đắng;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 15,
+          "bbox": [
+            0.139,
+            0.662,
+            0.341,
+            0.678
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Văn phòng Tổng Bí thư;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 16,
+          "bbox": [
+            0.139,
+            0.678,
+            0.355,
+            0.693
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Văn phòng Chủ tịch nước;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 17,
+          "bbox": [
+            0.139,
+            0.693,
+            0.318,
+            0.708
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Văn phòng Quốc hội;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 18,
+          "bbox": [
+            0.139,
+            0.708,
+            0.342,
+            0.723
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Đài Tiếng nói Việt Nam;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 19,
+          "bbox": [
+            0.139,
+            0.723,
+            0.361,
+            0.738
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Đài Truyền hình Việt Nam;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 20,
+          "bbox": [
+            0.138,
+            0.738,
+            0.521,
+            0.754
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Ủy ban Trung ương Mặt trận Tổ quốc Việt Nam;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 21,
+          "bbox": [
+            0.138,
+            0.753,
+            0.523,
+            0.784
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- VPCP: BTCN, các PCN, Trợ lý TTg, Cục TTCP, các Vụ: KTTH, CN, KGVX, NC;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 22,
+          "bbox": [
+            0.139,
+            0.783,
+            0.312,
+            0.803
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Luru: VT, NN (2) 13"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 23,
+          "bbox": [
+            0.656,
+            0.569,
+            0.855,
+            0.59
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "KT. THỦ TƯỚNG"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 24,
+          "bbox": [
+            0.649,
+            0.59,
+            0.859,
+            0.609
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "PHÓ THỦ TƯỚNG"
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 25,
+          "bbox": [
+            0.589,
+            0.569,
+            0.984,
+            0.725
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 25,
+              "bbox": [
+                0.589,
+                0.569,
+                0.984,
+                0.725
+              ],
+              "image_path": "images/page_3_image_25.jpg",
+              "content": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 4,
+      "blocks": [
+        {
+          "type": "header",
+          "index": 0,
+          "bbox": [
+            0.48,
+            0.053,
+            0.563,
+            0.073
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Phụ lục"
+            }
+          ]
+        },
+        {
+          "type": "doc_title",
+          "index": 1,
+          "bbox": [
+            0.206,
+            0.075,
+            0.842,
+            0.119
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "CHỈ TIÊU CẤP NƯỚC SẠCH NÔNG THÔN ĐẾN NĂM 2030 TẠI CÁC TỈNH, THÀNH PHỐ"
+            }
+          ],
+          "level": 1
+        },
+        {
+          "type": "image",
+          "index": 2,
+          "bbox": [
+            0.26,
+            0.032,
+            0.466,
+            0.179
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 2,
+              "bbox": [
+                0.26,
+                0.032,
+                0.466,
+                0.179
+              ],
+              "image_path": "images/page_4_image_2.jpg",
+              "content": "HINS\nBE\n记\nPN\nH\nHI"
+            }
+          ],
+          "sub_type": "seal"
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.23,
+            0.122,
+            0.813,
+            0.142
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "(Kèm theo Chí thì sǒ 51 /CT-TTg ngày 07tháng 12 năm 2026"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.394,
+            0.122,
+            0.813,
+            0.163
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "t số ẢI /CT-TTg ngày 07tháng 12 năm 2026 của Thủ tướng Chính phủ)"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "index": 5,
+          "bbox": [
+            0.134,
+            0.179,
+            0.903,
+            0.92
+          ],
+          "content": [
+            {
+              "type": "table_body",
+              "index": 5,
+              "bbox": [
+                0.134,
+                0.179,
+                0.903,
+                0.92
+              ],
+              "image_path": "images/page_4_table_5.jpg",
+              "content": "<table><tr><td>TT</td><td>Tỉnh/thành phố</td><td>Tỷ lệ hộ dân nông thôn sử dụng nước sạch đạt quy chuẩn (%) đến năm 2030</td></tr><tr><td>I</td><td>Trung du và miền núi phía Bắc</td><td></td></tr><tr><td>1</td><td>Tuyên Quang</td><td>56,9</td></tr><tr><td>2</td><td>Cao Bằng</td><td>65</td></tr><tr><td>3</td><td>Lai Châu</td><td>80</td></tr><tr><td>4</td><td>Lào Cai</td><td>50</td></tr><tr><td>5</td><td>Thái Nguyên</td><td>80</td></tr><tr><td>6</td><td>Điện Biên</td><td>55</td></tr><tr><td>7</td><td>Lạng Sơn</td><td>80</td></tr><tr><td>8</td><td>Sơn La</td><td>60</td></tr><tr><td>9</td><td>Phú Thọ</td><td>95</td></tr><tr><td>II</td><td>Đồng bằng sông Hồng</td><td></td></tr><tr><td>10</td><td>Tp. Hà Nội</td><td>100</td></tr><tr><td>11</td><td>Tp. Hải Phòng</td><td>100</td></tr><tr><td>12</td><td>Tp. Bắc Ninh</td><td>93,8</td></tr><tr><td>13</td><td>Tp. Quảng Ninh</td><td>85</td></tr><tr><td>14</td><td>Hưng Yên</td><td>100</td></tr><tr><td>15</td><td>Ninh Bình</td><td>95</td></tr><tr><td>III</td><td>Bắc Trung Bộ</td><td></td></tr><tr><td>16</td><td>Thanh Hóa</td><td>75</td></tr><tr><td>17</td><td>Nghệ An</td><td>60</td></tr><tr><td>18</td><td>Hà Tĩnh</td><td>80</td></tr><tr><td>19</td><td>Quảng Trị</td><td>80</td></tr><tr><td>20</td><td>Tp. Huế</td><td>98</td></tr><tr><td>IV</td><td>Duyên hải Nam Trung Bộ và Tây Nguyên</td><td></td></tr><tr><td>21</td><td>Tp. Đà Nẵng</td><td>80</td></tr><tr><td>22</td><td>Quảng Ngãi</td><td>70</td></tr><tr><td>23</td><td>Khánh Hòa</td><td>90,2</td></tr><tr><td>24</td><td>Gia Lai</td><td>67,5</td></tr><tr><td>25</td><td>Đắc Lắk</td><td>65</td></tr><tr><td>26</td><td>Lâm Đồng</td><td>65</td></tr><tr><td>V</td><td>Đông Nam Bộ</td><td></td></tr><tr><td>27</td><td>Tp. Đồng Nai</td><td>85</td></tr><tr><td>28</td><td>Tây Ninh</td><td>80</td></tr><tr><td>29</td><td>Tp. Hồ Chí Minh</td><td>100</td></tr><tr><td>VI</td><td>Đồng bằng sông Cửu Long</td><td></td></tr><tr><td>30</td><td>An Giang</td><td>89,5</td></tr><tr><td>31</td><td>Vĩnh Long</td><td>92</td></tr><tr><td>32</td><td>Cà Mau</td><td>65</td></tr><tr><td>33</td><td>Tp. Cần Thơ</td><td>85</td></tr><tr><td>34</td><td>Đồng Tháp</td><td>99</td></tr></table>"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "is_full_document": true,
+  "schema": "docvortex.middle",
+  "schema_version": "2.0"
+}

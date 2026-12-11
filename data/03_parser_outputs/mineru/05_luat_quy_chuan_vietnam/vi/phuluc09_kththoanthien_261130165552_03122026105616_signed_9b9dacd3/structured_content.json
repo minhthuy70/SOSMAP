@@ -1,0 +1,502 @@
+{
+  "pages": [
+    {
+      "page_idx": 0,
+      "blocks": [
+        {
+          "type": "doc_title",
+          "bbox": [
+            0.151,
+            0.068,
+            0.893,
+            0.125
+          ],
+          "level": 1,
+          "content": "Phụ lục IX SƠ ĐỒ MÔ HÌNH TRIỂN KHAI KIẾN TRÚC DỮ LIỆU VÀ HẠ TẦNG KỸ THUẬT DÙNG CHUNG"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.156,
+            0.124,
+            0.89,
+            0.165
+          ],
+          "content": "(Ban hành kèm theo Thông tư số /2026/TT-BNNMT ngày tháng năm 2026 của Bộ trưởng Bộ Nông nghiệp và Môi trường)"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.136,
+            0.176,
+            0.909,
+            0.275
+          ],
+          "content": "Phụ lục này quy định sơ đồ mô hình triển khai kiến trúc dữ liệu và hạ tầng kỹ thuật dùng chung phục vụ quản trị, quản lý dữ liệu lĩnh vực kinh tế hợp tác và phát triển nông thôn, theo quy định tại Điều 9 Thông tư này; đồng thời thể hiện sơ đồ kết nối, tích hợp, chia sẻ và đồng bộ dữ liệu theo quy định tại Điều 19 Thông tư này."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.135,
+            0.277,
+            0.909,
+            0.398
+          ],
+          "content": "Mô hình triển khai gồm các thành phần hạ tầng kỹ thuật, nền tảng kết nối và chia sẻ dữ liệu, cơ sở dữ liệu và hệ thống thông tin khai thác dữ liệu. Việc triển khai, vận hành và kết nối giữa các thành phần phải tuân thủ Khung kiến trúc dữ liệu của Bộ Nông nghiệp và Môi trường, quy định pháp luật về dữ liệu, kết nối và chia sẻ dữ liệu, an toàn thông tin mạng và các tiêu chuẩn, quy chuẩn kỹ thuật có liên quan."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.135,
+            0.401,
+            0.909,
+            0.481
+          ],
+          "content": "Sơ đồ và bảng trong Phụ lục này thể hiện mô hình kiến trúc mục tiêu và nguyên tắc tổ chức kết nối; không thay thế hồ sơ thiết kế, phương án kết nối, phân quyền khai thác hoặc thỏa thuận kỹ thuật được cấp có thẩm quyền phê duyệt đối với từng hệ thống, cơ sở dữ liệu và dịch vụ dữ liệu."
+        }
+      ]
+    },
+    {
+      "page_idx": 1,
+      "blocks": [
+        {
+          "type": "page_number",
+          "bbox": [
+            0.515,
+            0.043,
+            0.533,
+            0.059
+          ],
+          "content": "2"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.076,
+            0.099,
+            0.933,
+            0.497
+          ],
+          "content": "",
+          "captions": [],
+          "footnotes": [],
+          "image_source": "images/page_1_image_1.jpg"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.135,
+            0.505,
+            0.91,
+            0.607
+          ],
+          "content": "**Chú giải:** Các thành phần trong sơ đồ được phân biệt theo phạm vi quản lý, vận hành và chức năng. Đường nối thể hiện quan hệ kết nối theo kiến trúc; không mặc nhiên xác nhận trạng thái triển khai hoặc kết nối thực tế. API Gateway và các dịch vụ xác thực, phân quyền, ghi nhật ký, giám sát là các thành phần kỹ thuật, có thể được tích hợp trong nền tảng tương ứng. Việc kết nối, sử dụng nền tảng dùng chung bên ngoài và nền tảng tại địa phương thực hiện theo quy định và phương án được phê duyệt."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.135,
+            0.611,
+            0.911,
+            0.767
+          ],
+          "content": "**Tầng hạ tầng:** Hạ tầng phục vụ triển khai kiến trúc dữ liệu và cơ sở dữ liệu lĩnh vực được bố trí trên hạ tầng kỹ thuật của Bộ Nông nghiệp và Môi trường hoặc hạ tầng kỹ thuật khác đáp ứng yêu cầu quản lý dữ liệu theo khoản 2 Điều 9 Thông tư này. Việc sử dụng hạ tầng dùng chung bên ngoài, bao gồm Trung tâm dữ liệu quốc gia, thực hiện theo phạm vi, điều kiện và thẩm quyền quy định. Hạ tầng kỹ thuật tại địa phương do Ủy ban nhân dân cấp tỉnh bố trí theo điểm a khoản 2 Điều 21 Thông tư này, phục vụ tạo lập, cập nhật hoặc lưu trữ dữ liệu theo mô hình triển khai và phương án kết nối được phê duyệt."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.135,
+            0.77,
+            0.912,
+            0.929
+          ],
+          "content": "**Tầng nền tảng:** Thể hiện các nền tảng kết nối, chia sẻ và điều phối dữ liệu theo cấp quản lý, gồm: (i) nền tảng do Bộ Nông nghiệp và Môi trường quản lý hoặc được giao vận hành; (ii) nền tảng tích hợp, chia sẻ dữ liệu do địa phương quản lý; và (iii) nền tảng dùng chung cấp quốc gia. Các nền tảng và thành phần kết nối được thể hiện theo chức năng, phạm vi quản lý và phương án kết nối được phê duyệt. Cổng kết nối dịch vụ (API Gateway), dịch vụ xác thực, phân quyền, ghi nhật ký và giám sát là các thành phần kỹ thuật có thể được tích hợp trong nền tảng tương ứng, không mặc nhiên được hiểu là các hệ thống độc lập."
+        }
+      ]
+    },
+    {
+      "page_idx": 2,
+      "blocks": [
+        {
+          "type": "page_number",
+          "bbox": [
+            0.516,
+            0.044,
+            0.531,
+            0.059
+          ],
+          "content": "3"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.136,
+            0.066,
+            0.908,
+            0.127
+          ],
+          "continues_prev": true,
+          "content": "Nền tảng chia sẻ, điều phối dữ liệu quốc gia (NDOP) và Nền tảng tích hợp, chia sẻ dữ liệu quốc gia (NDXP) là các nền tảng dùng chung bên ngoài, được kết nối, khai thác theo quy định và phương án kết nối được phê duyệt."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.136,
+            0.131,
+            0.909,
+            0.191
+          ],
+          "content": "**Tầng dữ liệu:** Gồm cơ sở dữ liệu lĩnh vực với 10 nhóm dữ liệu, tổ chức theo 07 lớp dữ liệu theo Phụ lục IV; nguồn dữ liệu chính thức và phương thức đồng bộ được xác định đối với từng tập dữ liệu theo Phụ lục III."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.137,
+            0.195,
+            0.909,
+            0.256
+          ],
+          "content": "**Tầng ứng dụng:** Gồm hệ thống thông tin lĩnh vực, cổng dữ liệu, dịch vụ cung cấp dữ liệu mở, dịch vụ dữ liệu (API), dịch vụ bản đồ (WMS, WFS) và các công cụ phân tích, báo cáo theo Phụ lục VIII."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.197,
+            0.26,
+            0.732,
+            0.28
+          ],
+          "content": "Cơ sở dữ liệu lĩnh vực được triển khai theo 02 mô hình:"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.136,
+            0.287,
+            0.909,
+            0.423
+          ],
+          "content": "\\- Mô hình 01 (tập trung): cơ sở dữ liệu lĩnh vực được triển khai tập trung trên hạ tầng của Bộ; Sở Nông nghiệp và Môi trường tổ chức tạo lập, thu thập, cập nhật dữ liệu theo phân quyền (điểm c khoản 3 Điều 10 Thông tư này); Ủy ban nhân dân cấp xã tạo lập, thu thập, cập nhật, kiểm tra, xác minh, hiệu chỉnh dữ liệu theo phân quyền và chịu trách nhiệm về tính chính xác, đầy đủ, kịp thời của dữ liệu do mình tạo lập, cập nhật hoặc cung cấp (điểm d khoản 3 Điều 10 Thông tư này). Đây là mô hình áp dụng mặc định."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.136,
+            0.428,
+            0.909,
+            0.526
+          ],
+          "content": "\\- Mô hình 02 (kết hợp): áp dụng đối với địa phương đã xây dựng cơ sở dữ liệu, hệ thống thông tin cấp tỉnh có dữ liệu thuộc lĩnh vực; dữ liệu được đồng bộ với cơ sở dữ liệu lĩnh vực qua LGSP cấp tỉnh, Cổng tích hợp địa phương (LIG) và LDOP theo phương án kết nối, đồng bộ do Sở Nông nghiệp và Môi trường xây dựng (điểm b khoản 2 Điều 21)."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.136,
+            0.53,
+            0.909,
+            0.59
+          ],
+          "content": "Phương án triển khai đối với từng tập dữ liệu xác định: mô hình áp dụng, nơi lưu trữ, hệ thống nguồn, đầu mối tạo lập, cập nhật, phạm vi, chiều và lịch đồng bộ."
+        },
+        {
+          "type": "table",
+          "bbox": [
+            0.14,
+            0.617,
+            0.906,
+            0.921
+          ],
+          "content": "| Thành phần | Vai trò | Đơn vị vận hành chính |\n| --- | --- | --- |\n| Hệ thống nguồn tại | Tạo lập, cập nhật dữ liệu nghiệp | Sở Nông nghiệp và Môi trường; |\n| địa phương | vụ; cung cấp dữ liệu theo phạm vi quản lý | Ủy ban nhân dân cấp xã |\n| Cơ sở dữ liệu lĩnh | Lưu trữ tập trung, quản trị 10 | Cục Kinh tế hợp tác và Phát |\n| vực | nhóm dữ liệu, 07 lớp dữ liệu | triển nông thôn (quản trị dữ liệu); Cục Chuyển đổi số (hạ tầng, nền tảng) |\n| Hệ thống thông tin | Tác nghiệp, tạo lập, cập nhật, | Cục Kinh tế hợp tác và Phát |\n| lĩnh vực | khai thác dữ liệu | triển nông thôn |\n| Nền tảng chia sẻ, | Kết nối, chia sẻ, điều phối dữ | Đơn vị được Bộ giao quản lý, |\n| điều phối dữ liệu của | liệu trong phạm vi được giao; hỗ | vận hành nền tảng (Cục Chuyển |\n| Bộ (LDOP) | trợ kết nối với các hệ thống bên ngoài theo phương án được phê duyệt. | đổi số) |\n| Cổng kết nối dịch vụ | Thực hiện chức năng quản lý | Cục Chuyển đổi số; Cục Kinh tế |\n| (API Gateway) | truy cập dịch vụ/API, xác thực, phân quyền, ghi nhật ký, giám | hợp tác và Phát triển nông thôn (Đơn vị quản lý, vận hành nền |",
+          "captions": [
+            {
+              "bbox": [
+                0.284,
+                0.595,
+                0.762,
+                0.614
+              ],
+              "content": "Bảng 1. Thành phần triển khai và đơn vị vận hành"
+            }
+          ],
+          "footnotes": [],
+          "image_source": "images/page_2_table_9.jpg"
+        }
+      ]
+    },
+    {
+      "page_idx": 3,
+      "blocks": [
+        {
+          "type": "table",
+          "bbox": [
+            0.14,
+            0.064,
+            0.906,
+            0.335
+          ],
+          "content": "| Thành phần | Vai trò | Đơn vị vận hành chính |\n| --- | --- | --- |\n|  | sát theo thiết kế triển khai | tảng hoặc thành phần kỹ thuật tương ứng theo phân công) |\n| Nền tảng tích hợp, chia sẻ dữ liệu cấp tỉnh (LGSP); Cổng tích hợp địa phương (LIG) | Kết nối, tích hợp, chia sẻ dữ liệu giữa các hệ thống của địa phương và với hệ thống cấp Bộ theo phương án được phê duyệt. | Cơ quan được Ủy ban nhân dân cấp tỉnh giao quản lý, vận hành tại địa phương |\n| Nền tảng chia sẻ, điều phối dữ liệu quốc gia (NDOP); Nền tảng tích hợp, chia sẻ dữ liệu quốc gia (NDXP) | Hỗ trợ điều phối, tích hợp, chia sẻ dữ liệu theo chức năng và phạm vi được quy định | Cơ quan, đơn vị có thẩm quyền quản lý, vận hành các nền tảng tương ứng. |\n| Trung tâm dữ liệu quốc gia | Hạ tầng lưu trữ, xử lý dữ liệu theo phân công (khoản 2 Điều 9) | Trung tâm dữ liệu quốc gia |",
+          "captions": [
+            {
+              "bbox": [
+                0.515,
+                0.044,
+                0.532,
+                0.059
+              ],
+              "content": "4"
+            }
+          ],
+          "footnotes": [],
+          "image_source": "images/page_3_table_1.jpg"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.198,
+            0.36,
+            0.602,
+            0.382
+          ],
+          "level": 2,
+          "content": "2. Mô hình kết nối, tích hợp và đồng bộ"
+        },
+        {
+          "type": "image",
+          "bbox": [
+            0.103,
+            0.405,
+            0.934,
+            0.779
+          ],
+          "content": "",
+          "captions": [
+            {
+              "bbox": [
+                0.135,
+                0.788,
+                0.911,
+                0.908
+              ],
+              "content": "- Kết nối, chia sẻ dữ liệu thực hiện theo Nghị định số 278/2025/NĐ-CP và quy định tại Điều 19 Thông tư này. Luồng liên thông giữa địa phương, Bộ và các cơ quan quốc gia, bộ, ngành thực hiện qua LGSP cấp tỉnh, Cổng tích hợp địa phương (LIG), Nền tảng chia sẻ, điều phối dữ liệu của Bộ (LDOP) và NDOP, NDXP; kết nối trực tiếp điểm - điểm chỉ thực hiện khi được cơ quan có thẩm quyền cho phép."
+            }
+          ],
+          "footnotes": [],
+          "image_source": "images/page_3_image_3.jpg"
+        }
+      ]
+    },
+    {
+      "page_idx": 4,
+      "blocks": [
+        {
+          "type": "page_number",
+          "bbox": [
+            0.515,
+            0.044,
+            0.531,
+            0.059
+          ],
+          "content": "5"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.135,
+            0.067,
+            0.909,
+            0.146
+          ],
+          "content": "\\- Phương thức trao đổi: dịch vụ dữ liệu (API) hoặc đồng bộ được phê duyệt (theo lịch hoặc theo thay đổi dữ liệu - CDC); JSON, XML cho dữ liệu thuộc tính; GML, GeoJSON hoặc dịch vụ bản đồ cho dữ liệu không gian, có thông tin hệ quy chiếu VN-2000."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.136,
+            0.15,
+            0.909,
+            0.267
+          ],
+          "content": "\\- Đồng bộ theo Mô hình 02: dữ liệu thay đổi tại cơ sở dữ liệu cấp tỉnh được ghi nhận (CDC) và chuyển về cơ sở dữ liệu lĩnh vực; mỗi bản ghi có mã định danh, phiên bản, thời điểm cập nhật để đối soát; việc kết nối, đồng bộ phải được kiểm thử, đối soát, xác nhận trước khi vận hành chính thức và kiểm thử lại khi thay đổi cấu trúc dữ liệu hoặc phương thức kết nối (điểm c khoản 2 Điều 19)."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.136,
+            0.271,
+            0.909,
+            0.351
+          ],
+          "content": "\\- Mỗi luồng kết nối xác định: nguồn, đích, mã tập dữ liệu, quyền đọc, ghi, tần suất, phiên bản, kiểm tra mã độc, nhật ký, xử lý lỗi và đối soát. Cơ quan tiếp nhận dữ liệu kiểm tra, kiểm soát an toàn dữ liệu, mã độc theo điểm b khoản 2 Điều 19 Thông tư này."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.137,
+            0.355,
+            0.909,
+            0.397
+          ],
+          "content": "Nguồn dữ liệu ngoài lĩnh vực được kết nối, tham chiếu qua LDOP (không tạo lập lại trong cơ sở dữ liệu lĩnh vực theo khoản 1 Điều 18 Thông tư này):"
+        },
+        {
+          "type": "table",
+          "bbox": [
+            0.139,
+            0.425,
+            0.906,
+            0.929
+          ],
+          "content": "| TT | Cơ sở dữ liệu, hệ thống thông tin | Cơ quan quản lý | Nhóm dữ liệu |\n| --- | --- | --- | --- |\n| 1 | Hệ thống thông tin quốc gia về hợp tác xã | Bộ Tài chính | G01 |\n| 2 | Cơ sở dữ liệu quốc gia về đăng ký doanh nghiệp | Bộ Tài chính | G05, G06 |\n| 3 | Cơ sở dữ liệu quốc gia về dân cư | Bộ Công an | G01, G02, G03, G04, G06, G08, G09, G10 |\n| 4 | Hệ thống định danh và xác thực điện tử đối với tổ chức | Bộ Công an | G01, G03, G06, G08 |\n| 5 | Cơ sở dữ liệu quốc gia về đất đai | Bộ Nông nghiệp và Môi trường | G02 |\n| 6 | Cơ sở dữ liệu lĩnh vực lâm nghiệp | Cục Lâm nghiệp và Kiểm lâm | G02, G04, G07 |\n| 7 | Hệ thống thông tin quản lý Chương trình mỗi xã một sản phẩm (OCOP) | Văn phòng Điều phối Trung ương Chương trình mục tiêu quốc gia | G01, G07 |\n| 8 | Cơ sở dữ liệu lĩnh vực trồng trọt (mã số vùng trồng) | Cục Trồng trọt và Bảo vệ thực vật | G03 |\n| 9 | Hệ thống thông tin giải quyết thủ tục hành chính (cấp bộ, cấp tỉnh) | Bộ Nông nghiệp và Môi trường; Ủy ban nhân dân cấp tỉnh | G06 |\n| 10 | Cơ sở dữ liệu lĩnh vực thủy lợi, đê điều | Cục Quản lý và Xây dựng công trình thủy lợi; Cục Quản lý đê điều và Phòng, chống thiên tai | G05 |\n| 11 | Cơ sở dữ liệu, hệ thống thông tin về bảo hiểm nông nghiệp | Bộ Tài chính và các cơ quan, tổ chức có thẩm | G09 |",
+          "captions": [
+            {
+              "bbox": [
+                0.227,
+                0.401,
+                0.818,
+                0.422
+              ],
+              "content": "Bảng 2. Nguồn dữ liệu ngoài lĩnh vực được kết nối, tham chiếu"
+            }
+          ],
+          "footnotes": [],
+          "image_source": "images/page_4_table_6.jpg"
+        }
+      ]
+    },
+    {
+      "page_idx": 5,
+      "blocks": [
+        {
+          "type": "table",
+          "bbox": [
+            0.14,
+            0.065,
+            0.905,
+            0.219
+          ],
+          "content": "| TT | Cơ sở dữ liệu, hệ thống thông tin | Cơ quan quản lý | Nhóm dữ liệu |\n| --- | --- | --- | --- |\n|  |  | quyền theo quy định |  |\n| 12 | Cơ sở dữ liệu, hệ thống thông tin về hộ gia đình làm nông nghiệp, lâm nghiệp, ngư nghiệp, diêm nghiệp có mức sống trung bình | Cơ quan có thẩm quyền quản lý dữ liệu về hộ có mức sống trung bình theo quy định | G10 |",
+          "captions": [
+            {
+              "bbox": [
+                0.516,
+                0.044,
+                0.532,
+                0.059
+              ],
+              "content": "6"
+            }
+          ],
+          "footnotes": [],
+          "image_source": "images/page_5_table_1.jpg"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.197,
+            0.246,
+            0.608,
+            0.267
+          ],
+          "level": 2,
+          "content": "3. Yêu cầu quản trị dịch vụ dữ liệu, API"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.137,
+            0.272,
+            0.909,
+            0.331
+          ],
+          "content": "Dịch vụ dữ liệu, API cung cấp dữ liệu lĩnh vực kinh tế hợp tác và phát triển nông thôn được đăng ký, quản lý trên LDOP theo Nghị định số 278/2025/NĐ-CP, bảo đảm tối thiểu các yêu cầu sau:"
+        },
+        {
+          "type": "table",
+          "bbox": [
+            0.14,
+            0.359,
+            0.906,
+            0.763
+          ],
+          "content": "| TT | Yêu cầu | Nội dung tối thiểu |\n| --- | --- | --- |\n| 1 | Cơ quan cung cấp | Cơ quan, đơn vị chủ quản dữ liệu và đơn vị vận hành dịch vụ; đầu mối hỗ trợ kỹ thuật. |\n| 2 | Phạm vi dữ liệu | Nhóm dữ liệu, lớp dữ liệu, tập dữ liệu, trường dữ liệu được cung cấp; mã thực thể theo Từ điển dữ liệu (Phụ lục XV). |\n| 3 | Đối tượng khai thác | Cơ quan, tổ chức, cá nhân, hệ thống được cấp quyền khai thác; danh sách được phê duyệt. |\n| 4 | Mục đích sử dụng | Mục đích khai thác, sử dụng theo quy định; không sử dụng ngoài phạm vi được cấp (Điều 20). |\n| 5 | Xác thực, phân quyền | Xác thực hệ thống, người dùng; phân quyền theo vai trò và nguyên tắc quyền truy cập tối thiểu; mã hóa đường truyền. |\n| 6 | Phiên bản | Định danh phiên bản dịch vụ, API; thông báo trước khi thay đổi; duy trì phiên bản cũ trong thời gian chuyển đổi. |\n| 7 | Tần suất | Tần suất cập nhật, đồng bộ theo từng tập dữ liệu (Phụ lục III); giới hạn tần suất truy cập. |\n| 8 | Chỉ tiêu chất lượng dịch vụ | Áp dụng chỉ tiêu mức dịch vụ đối với cập nhật, đồng bộ, kết nối dữ liệu tại Phụ lục XI; thời gian đáp ứng chi tiết của từng dịch vụ được xác định trong tài liệu kỹ thuật của dịch vụ. |\n| 9 | Giám sát, nhật ký truy cập | Ghi nhật ký truy cập, khai thác; giám sát, cảnh báo bất thường; lưu vết trong lớp siêu dữ liệu (nhật ký hoạt động, dòng chảy dữ liệu). |",
+          "captions": [
+            {
+              "bbox": [
+                0.307,
+                0.337,
+                0.741,
+                0.357
+              ],
+              "content": "Bảng 3. Yêu cầu quản trị dịch vụ dữ liệu, API"
+            }
+          ],
+          "footnotes": [],
+          "image_source": "images/page_5_table_5.jpg"
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "file_suffix": "pdf",
+    "producer": {
+      "name": "mineru",
+      "version": "4.4.3"
+    },
+    "document": {
+      "authors": [
+        "python-docx"
+      ],
+      "languages": [
+        "en-US"
+      ],
+      "created_at": "2026-11-30T16:55:38+07:00",
+      "modified_at": "2026-12-03T10:56:15+07:00",
+      "creator_application": "Microsoft® Word 2016",
+      "producer_application": "Microsoft® Word 2016; modified using iText® Core 7.2.3 (AGPL version) ©2000-2022 iText Group NV; modified using openPdf® Core 7.2.3 (AGPL version) ©2000-2020 openPdf",
+      "page_count": 6,
+      "page_count_kind": "physical"
+    }
+  },
+  "extensions": {
+    "mineru": {
+      "tier": "standard",
+      "parse_mode": "txt"
+    },
+    "docvortex_layout": {
+      "version": 1,
+      "pages": [
+        {
+          "page_idx": 0,
+          "width_pt": 595,
+          "height_pt": 842
+        },
+        {
+          "page_idx": 1,
+          "width_pt": 595,
+          "height_pt": 842
+        },
+        {
+          "page_idx": 2,
+          "width_pt": 595,
+          "height_pt": 842
+        },
+        {
+          "page_idx": 3,
+          "width_pt": 595,
+          "height_pt": 842
+        },
+        {
+          "page_idx": 4,
+          "width_pt": 595,
+          "height_pt": 842
+        },
+        {
+          "page_idx": 5,
+          "width_pt": 595,
+          "height_pt": 842
+        }
+      ]
+    }
+  },
+  "is_full_document": true
+}

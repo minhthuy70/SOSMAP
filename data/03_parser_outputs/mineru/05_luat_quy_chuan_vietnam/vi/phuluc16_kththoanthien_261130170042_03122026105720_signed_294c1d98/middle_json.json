@@ -1,0 +1,1469 @@
+{
+  "metadata": {
+    "file_suffix": "pdf",
+    "producer": {
+      "name": "mineru",
+      "version": "4.4.3"
+    },
+    "document": {
+      "authors": [
+        "python-docx"
+      ],
+      "languages": [
+        "en-US"
+      ],
+      "created_at": "2026-11-30T17:00:29+07:00",
+      "modified_at": "2026-12-03T10:57:18+07:00",
+      "creator_application": "Microsoft® Word 2016",
+      "producer_application": "Microsoft® Word 2016; modified using iText® Core 7.2.3 (AGPL version) ©2000-2022 iText Group NV; modified using openPdf® Core 7.2.3 (AGPL version) ©2000-2020 openPdf",
+      "page_count": 10,
+      "page_count_kind": "physical"
+    }
+  },
+  "extensions": {
+    "mineru": {
+      "tier": "standard",
+      "parse_mode": "txt"
+    },
+    "docvortex_layout": {
+      "version": 1,
+      "pages": [
+        {
+          "page_idx": 0,
+          "width_pt": 595,
+          "height_pt": 842
+        },
+        {
+          "page_idx": 1,
+          "width_pt": 595,
+          "height_pt": 842
+        },
+        {
+          "page_idx": 2,
+          "width_pt": 595,
+          "height_pt": 842
+        },
+        {
+          "page_idx": 3,
+          "width_pt": 595,
+          "height_pt": 842
+        },
+        {
+          "page_idx": 4,
+          "width_pt": 595,
+          "height_pt": 842
+        },
+        {
+          "page_idx": 5,
+          "width_pt": 595,
+          "height_pt": 842
+        },
+        {
+          "page_idx": 6,
+          "width_pt": 595,
+          "height_pt": 842
+        },
+        {
+          "page_idx": 7,
+          "width_pt": 595,
+          "height_pt": 842
+        },
+        {
+          "page_idx": 8,
+          "width_pt": 595,
+          "height_pt": 842
+        },
+        {
+          "page_idx": 9,
+          "width_pt": 595,
+          "height_pt": 842
+        }
+      ]
+    }
+  },
+  "pages": [
+    {
+      "page_idx": 0,
+      "blocks": [
+        {
+          "type": "doc_title",
+          "index": 0,
+          "bbox": [
+            0.147,
+            0.067,
+            0.898,
+            0.124
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Phụ lục XVI CẤU TRÚC SIÊU DỮ LIỆU LĨNH VỰC KINH TẾ HỢP TÁC VÀ PHÁT TRIỂN NÔNG THÔN"
+            }
+          ],
+          "level": 1
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.155,
+            0.124,
+            0.891,
+            0.165
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "(Ban hành kèm theo Thông tư số /2026/TT-BNNMT ngày tháng năm 2026 của Bộ trưởng Bộ Nông nghiệp và Môi trường)"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.135,
+            0.176,
+            0.909,
+            0.276
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Cấu trúc siêu dữ liệu lĩnh vực kinh tế hợp tác và phát triển nông thôn tại khoản 1 Điều 17 Thông tư này gồm 09 bảng KTHT_SDL_*, được tổ chức theo hướng dẫn tại Khung kiến trúc dữ liệu, Khung quản trị, quản lý dữ liệu, Từ điển dữ liệu ngành nông nghiệp và môi trường và áp dụng chuẩn ISO 19115. Mã phần tử của từng trường theo Phụ lục XV; danh mục tập dữ liệu theo Phụ lục III."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 3,
+          "bbox": [
+            0.197,
+            0.278,
+            0.653,
+            0.3
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "I. MÔ HÌNH TỔNG QUÁT SIÊU DỮ LIỆU"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.135,
+            0.306,
+            0.91,
+            0.424
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Siêu dữ liệu được tổ chức theo 06 nhóm thông tin, triển khai thành 09 bảng (mục II). Khi có biến động dữ liệu (thêm mới, cập nhật, xóa), hệ thống tự động ghi nhận vào lớp siêu dữ liệu, không nhập thủ công, không sửa trực tiếp bản ghi siêu dữ liệu đã có; thay đổi được quản lý qua bảng phiên bản. Siêu dữ liệu của miền KTHT được đồng bộ với siêu dữ liệu cấp ngành thông qua nền tảng chia sẻ, điều phối dữ liệu của Bộ."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.154,
+            0.435,
+            0.89,
+            0.472
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "SO ĐÖ QUAN H LÓP SIÊU D LIU LÎNH V'C KINH T HP TÁC VÀ PHÁT TRIÊN NÔNG THÔN"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.17,
+            0.494,
+            0.371,
+            0.55
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "KTHT_SDL_ChiTietDuLieu Đc t d liu có cu trúc, không gian, phi cu trúc (1-1) Nhóm 2, 6"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.163,
+            0.566,
+            0.378,
+            0.622
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "KTHT_SDL_ChatLuongDuLieu Chi s, ngưng, kt qu kim tra cht lưng (1-N) Nhóm 4"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.166,
+            0.639,
+            0.375,
+            0.693
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "KTHT_SDL_NhatKyHoatDong Nht ký thêm mi, cp nht, xóa, truy vn, kt xut (1-N) Nhóm 5"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.161,
+            0.709,
+            0.379,
+            0.767
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "KTHT_SDL_BaoMat Mc đ bo mt, quyn truy cp (1- N) Nhóm 5"
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 10,
+          "bbox": [
+            0.152,
+            0.556,
+            0.893,
+            0.837
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 10,
+              "bbox": [
+                0.152,
+                0.556,
+                0.893,
+                0.837
+              ],
+              "image_path": "images/page_0_image_10.jpg",
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.161,
+            0.792,
+            0.392,
+            0.829
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Các bng d liu lóp DLG, DM, DLC, GD, TH, MO liên kt qua trưòng maSieuDuLieu"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.444,
+            0.57,
+            0.606,
+            0.587
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "KTHT_SDL_Chung"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 13,
+          "bbox": [
+            0.414,
+            0.587,
+            0.637,
+            0.614
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Hồ sơ k thut trung tâm ca bng, trưng d liu"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 14,
+          "bbox": [
+            0.416,
+            0.612,
+            0.635,
+            0.627
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "(Nhóm 1, 3: thông tin chung, nhn"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 15,
+          "bbox": [
+            0.413,
+            0.639,
+            0.638,
+            0.693
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "maSieuDuLieu; maTuDien -> KTHT_TD_PhanTuDuLieu (Ph lc XV); mc đ chia sě, có d liu cá nhân, nguồn có thm quyn, tn sut cp nht, thi hn lưu tr, hiu c"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 16,
+          "bbox": [
+            0.407,
+            0.791,
+            0.64,
+            0.828
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Danh mc h ta đ dùng chung NNMT_DM_HeToaDo (VN-2000) - Nhóm 2"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 17,
+          "bbox": [
+            0.673,
+            0.48,
+            0.887,
+            0.551
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "KTHT SDL DuLieuMo Đc t d liu m: điu kin khai thác, x lý d liu cá nhân, phê duyt, công b, thu hồi (1-1) Nhóm 5"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 18,
+          "bbox": [
+            0.674,
+            0.568,
+            0.882,
+            0.633
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "KTHT_SDL_DongChayDuLieu Nguồn hình thành, co quan cung cp, phương thc, thi đim thu nhn, bin đi (nguồn - đích) Nhóm 6"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 19,
+          "bbox": [
+            0.69,
+            0.651,
+            0.865,
+            0.666
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "KTHT_SDL_MoiQuanHe"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 20,
+          "bbox": [
+            0.674,
+            0.664,
+            0.881,
+            0.706
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Quan h thc th cha - con (1-1, 1- N, N-N) Nhóm 6"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 21,
+          "bbox": [
+            0.68,
+            0.722,
+            0.877,
+            0.777
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "KTHT_SDL_PhienBan Phiên bn, ni dung, căn c thay đi, ngày hiu lc Nhóm 6"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 22,
+          "bbox": [
+            0.66,
+            0.792,
+            0.881,
+            0.829
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Đồng b siu d liu cp ngành (NNMT_SDL_Chung) qua nn tng chia s, điu phi d liu ca B (LDOP)"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 23,
+          "bbox": [
+            0.14,
+            0.845,
+            0.907,
+            0.882
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Hình 1. Sơ đồ quan hệ lớp siêu dữ liệu lĩnh vực kinh tế hợp tác và phát triển nông thôn"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 1,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.516,
+            0.044,
+            0.531,
+            0.059
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "index": 2,
+          "bbox": [
+            0.14,
+            0.091,
+            0.906,
+            0.658
+          ],
+          "content": [
+            {
+              "type": "table_caption",
+              "index": 1,
+              "bbox": [
+                0.34,
+                0.068,
+                0.706,
+                0.088
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Bảng 1. Nhóm thông tin siêu dữ liệu"
+                }
+              ]
+            },
+            {
+              "type": "table_body",
+              "index": 2,
+              "bbox": [
+                0.14,
+                0.091,
+                0.906,
+                0.658
+              ],
+              "image_path": "images/page_1_table_2.jpg",
+              "content": "<table><tbody><tr><td>STT</td><td>Tên nhóm</td><td>Nội dung chính</td><td>Bảng siêu dữ liệu tương ứng</td></tr><tr><td>1</td><td>Thông tin chung về siêu dữ liệu</td><td>Định danh bản ghi siêu dữ liệu, liên kết Từ điển dữ liệu, loại đối tượng bảng/trường, hiệu lực, cơ quan chủ quản, nguồn có thẩm quyền, mức độ chia sẻ, có dữ liệu cá nhân, tần suất cập nhật, thời hạn lưu trữ, phương pháp lưu trữ.</td><td>KTHT_SDL_Chung</td></tr><tr><td>2</td><td>Thông tin mô tả hệ quy chiếu không gian</td><td>Hệ quy chiếu, hệ tọa độ (VN-2000), kinh tuyến trục, múi chiếu.</td><td>KTHT_SDL_ChiTietDu Lieu (heQuyChieuKhongGia n); danh mục NNMT_DM_HeToaDo</td></tr><tr><td>3</td><td>Nhận dạng và mô tả dữ liệu</td><td>Tên đối tượng, kiểu dữ liệu, khóa chính, khóa ngoại, bắt buộc, duy nhất, mức độ nhạy cảm.</td><td>KTHT_SDL_Chung</td></tr><tr><td>4</td><td>Chất lượng dữ liệu</td><td>Chỉ số, ngưỡng đạt, kết quả, ngày và người kiểm tra, đơn vị chịu trách nhiệm, hạn khắc phục.</td><td>KTHT_SDL_ChatLuon gDuLieu</td></tr><tr><td>5</td><td>Phân phối và chia sẻ dữ liệu</td><td>Nhật ký hoạt động, bảo mật và quyền truy cập, dữ liệu mở.</td><td>KTHT_SDL_NhatKyHo atDong; KTHT_SDL_BaoMat; KTHT_SDL_DuLieuM o</td></tr><tr><td>6</td><td>Đặc tả chi tiết, quan hệ, phiên bản, dòng chảy dữ liệu</td><td>Đặc tả dữ liệu thuộc tính, không gian, phi cấu trúc; quan hệ bảng; phiên bản; nguồn hình thành và dòng chảy dữ liệu.</td><td>KTHT_SDL_ChiTietDu Lieu; KTHT_SDL_MoiQuan He; KTHT_SDL_PhienBan; KTHT_SDL_DongChay DuLieu</td></tr></tbody></table>"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 3,
+          "bbox": [
+            0.198,
+            0.683,
+            0.637,
+            0.704
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "II. DANH MỤC 09 BẢNG SIÊU DỮ LIỆU"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.137,
+            0.71,
+            0.907,
+            0.77
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Mỗi bản ghi siêu dữ liệu mô tả bảng hoặc trường phải bảo đảm điền đầy đủ các trường bắt buộc của bảng KTHT_SDL_Chung; tỷ lệ điền đầy đủ được đánh giá theo Phụ lục XIII."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "index": 5,
+          "bbox": [
+            0.14,
+            0.774,
+            0.905,
+            0.927
+          ],
+          "content": [
+            {
+              "type": "table_body",
+              "index": 5,
+              "bbox": [
+                0.14,
+                0.774,
+                0.905,
+                0.927
+              ],
+              "image_path": "images/page_1_table_5.jpg",
+              "content": "<table><tbody><tr><td>STT</td><td>Tên bảng</td><td>Mục đích</td><td>Nhóm trường thông tin tối thiểu (bắt buộc)</td></tr><tr><td>1</td><td>KTHT_SDL_Chung</td><td>Hồ sơ kỹ thuật trung tâm mô tả bảng, trường dữ liệu của miền KTHT: định danh, liên kết từ điển, kiểu dữ liệu, khóa, mức độ nhạy cảm, mức độ chia sẻ, chứa dữ liệu cá nhân, thời hạn lưu trữ, hiệu lực.</td><td>maSieuDuLieu, maTuDien, loaiDoiTuong, tenDoiTuong, batBuoc, duyNhat, khoaChinh, mucDoChiaSe, coDuLieuCaNhan, coQuanChuQuan,</td></tr></tbody></table>"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 2,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.516,
+            0.044,
+            0.531,
+            0.059
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "3"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "index": 1,
+          "bbox": [
+            0.139,
+            0.066,
+            0.906,
+            0.928
+          ],
+          "content": [
+            {
+              "type": "table_body",
+              "index": 1,
+              "bbox": [
+                0.139,
+                0.066,
+                0.906,
+                0.928
+              ],
+              "image_path": "images/page_2_table_1.jpg",
+              "content": "<table><tbody><tr><td>STT</td><td>Tên bảng</td><td>Mục đích</td><td>Nhóm trường thông tin tối thiểu (bắt buộc)</td></tr><tr><td></td><td></td><td></td><td>tanSuatCapNhat, thoiHanLuuTru, ngayHieuLuc, nguoiTao, ngayTao, phuongPhapLuuTru</td></tr><tr><td>2</td><td>KTHT_SDL_ChatL uongDuLieu</td><td>Kết quả kiểm tra chất lượng dữ liệu theo chỉ số, ngưỡng, đơn vị kiểm tra, thời hạn khắc phục.</td><td>maChatLuong, maSieuDuLieu, chiSoChatLuong, nguongDat, ketQuaDanhGia, ngayKiemTra, nguoiKiemTra</td></tr><tr><td>3</td><td>KTHT_SDL_NhatK yHoatDong</td><td>Nhật ký các hoạt động thêm mới, cập nhật, xóa, truy vấn, kết xuất dữ liệu phục vụ truy vết, kiểm toán.</td><td>maNhatKy, maSieuDuLieu, maDoiTuong, loaiHoatDong, nguoiThucHien, thoiGianThucHien, ketQua</td></tr><tr><td>4</td><td>KTHT_SDL_BaoMa t</td><td>Mức độ bảo mật và quyền truy cập theo vai trò đối với bảng, trường dữ liệu.</td><td>maBaoMat, maSieuDuLieu, mucDoBaoMat</td></tr><tr><td>5</td><td>KTHT_SDL_DuLie uMo</td><td>Đặc tả tập dữ liệu mở: định dạng, điều kiện khai thác, xử lý dữ liệu cá nhân, phê duyệt, công bố, cập nhật, thu hồi.</td><td>maDuLieuMo, maSieuDuLieu, dieuKienKhaiThac, dinhDangCongBo, bienPhapXuLyDLCN, nguoiXacNhanCongBo, ngayXacNhanCongBo, ngayCongBo, trangThaiCongKhai, nguoiCongBo, ngayCapNhat, nguoiCapNhat</td></tr><tr><td>6</td><td>KTHT_SDL_ChiTie tDuLieu</td><td>Đặc tả chi tiết dữ liệu có cấu trúc, không gian, phi cấu trúc; hệ quy chiếu, định dạng, phương pháp, vị trí lưu trữ.</td><td>maChiTietDuLieu, maSieuDuLieu, kieuDuLieuChinh, phuongPhapLuuTru</td></tr><tr><td>7</td><td>KTHT_SDL_DongC hayDuLieu</td><td>Dòng chảy dữ liệu từ nguồn đến đích: nguồn hình thành, cơ quan cung cấp, phương thức thu nhận, phép biến đổi, thời điểm.</td><td>maLineage, maNguon, maDich, nguonHinhThanh, coQuanCungCap, phuongThucThuNhan, thoiDiemThuNhan, loaiBienDoi, ngayThucHien, nguoiThucHien</td></tr><tr><td>8</td><td>KTHT_SDL_MoiQu anHe</td><td>Quan hệ giữa các thực thể (1-1, 1-N, N-N).</td><td>maQuanHe, maThucTheCha, maThucTheCon, loaiQuanHe</td></tr></tbody></table>"
+            }
+          ],
+          "continues_prev": true
+        }
+      ]
+    },
+    {
+      "page_idx": 3,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.515,
+            0.044,
+            0.531,
+            0.059
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "4"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "index": 1,
+          "bbox": [
+            0.14,
+            0.065,
+            0.905,
+            0.219
+          ],
+          "content": [
+            {
+              "type": "table_body",
+              "index": 1,
+              "bbox": [
+                0.14,
+                0.065,
+                0.905,
+                0.219
+              ],
+              "image_path": "images/page_3_table_1.jpg",
+              "content": "<table><tbody><tr><td>STT</td><td>Tên bảng</td><td>Mục đích</td><td>Nhóm trường thông tin tối thiểu (bắt buộc)</td></tr><tr><td>9</td><td>KTHT_SDL_PhienB an</td><td>Phiên bản cấu trúc, siêu dữ liệu, Từ điển dữ liệu; nội dung, căn cứ thay đổi; không sửa trực tiếp bản ghi cũ.</td><td>maPhienBan, maSieuDuLieu, soPhienBan, ngayPhatHanh, noiDungThayDoi, ngayHieuLuc, trangThai, nguoiThucHien</td></tr></tbody></table>"
+            }
+          ],
+          "continues_prev": true
+        },
+        {
+          "type": "paragraph_title",
+          "index": 2,
+          "bbox": [
+            0.137,
+            0.244,
+            0.907,
+            0.284
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "III. CẤU TRÚC BẢNG KTHT_SDL_Chung (NNMT-KTHT-SDL-TV-001)"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.137,
+            0.291,
+            0.908,
+            0.351
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Siêu dữ liệu chung: Hồ sơ kỹ thuật trung tâm mô tả bảng, trường dữ liệu của miền KTHT: định danh, liên kết từ điển, kiểu dữ liệu, khóa, mức độ nhạy cảm, mức độ chia sẻ, chứa dữ liệu cá nhân, thời hạn lưu trữ, hiệu lực."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "index": 4,
+          "bbox": [
+            0.14,
+            0.354,
+            0.906,
+            0.926
+          ],
+          "content": [
+            {
+              "type": "table_body",
+              "index": 4,
+              "bbox": [
+                0.14,
+                0.354,
+                0.906,
+                0.926
+              ],
+              "image_path": "images/page_3_table_4.jpg",
+              "content": "<table><tbody><tr><td>Trường thông tin</td><td>Tên trường (vật lý)</td><td>Kiểu</td><td>Mô tả chi tiết</td></tr><tr><td>Mã siêu dữ liệu</td><td>maSieuDuLieu</td><td>String(30)</td><td>PK; Mã siêu dữ liệu trong miền.</td></tr><tr><td>Mã từ điển</td><td>maTuDien</td><td>String(50)</td><td>FK -&gt; KTHT_TD_PhanTuDuLieu, bắt buộc; Liên kết định nghĩa thực thể, phần tử trong Từ điển dữ liệu lĩnh vực (KTHT_TD_PhanTuDuLieu), đăng ký tích hợp vào Hệ thống Từ điển dữ liệu dùng chung.</td></tr><tr><td>Loại đối tượng</td><td>loaiDoiTuong</td><td>String(10)</td><td>bắt buộc; BANG / TRUONG.</td></tr><tr><td>Mã cha</td><td>maCha</td><td>String(30)</td><td>FK -&gt; (chính bảng); Mã SDL của bảng cha (dùng cho trường).</td></tr><tr><td>Tên đối tượng</td><td>tenDoiTuong</td><td>String(100)</td><td>bắt buộc; Tên bảng/trường vật lý.</td></tr><tr><td>Kiểu dữ liệu</td><td>kieuDuLieu</td><td>String(50)</td><td>Kiểu dữ liệu kỹ thuật.</td></tr><tr><td>Bắt buộc</td><td>batBuoc</td><td>Boolean</td><td>bắt buộc; 1 = bắt buộc nhập.</td></tr><tr><td>Duy nhất</td><td>duyNhat</td><td>Boolean</td><td>bắt buộc; 1 = duy nhất.</td></tr><tr><td>Khóa chính</td><td>khoaChinh</td><td>Boolean</td><td>bắt buộc; 1 = là khóa chính.</td></tr><tr><td>Tham chiếu khóa ngoại</td><td>thamChieuKhoaNg oai</td><td>String(100)</td><td>Tham chiếu bảng/CSDL đích.</td></tr><tr><td>Mức độ nhạy cảm</td><td>mucDoNhayCam</td><td>String(20)</td><td>Thấp/Trung bình/Cao.</td></tr><tr><td>Mức độ chia sẻ</td><td>mucDoChiaSe</td><td>String(20)</td><td>bắt buộc; Dùng chung / Dùng riêng / Mở (phân loại theo Điều 13 Luật Dữ liệu).</td></tr><tr><td>Mức độ quan trọng</td><td>mucDoQuanTrong</td><td>String(20)</td><td>Cốt lõi / Quan trọng / Khác, theo danh mục do cấp có thẩm quyền ban hành.</td></tr><tr><td>Có chứa dữ liệu cá nhân</td><td>coDuLieuCaNhan</td><td>Boolean</td><td>bắt buộc; 1 = có chứa dữ liệu cá nhân.</td></tr><tr><td>Cơ quan chủ quản</td><td>coQuanChuQuan</td><td>String(255)</td><td>bắt buộc; Cơ quan chủ quản dữ</td></tr></tbody></table>"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 4,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.516,
+            0.044,
+            0.531,
+            0.059
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "5"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "index": 1,
+          "bbox": [
+            0.14,
+            0.065,
+            0.906,
+            0.44
+          ],
+          "content": [
+            {
+              "type": "table_body",
+              "index": 1,
+              "bbox": [
+                0.14,
+                0.065,
+                0.906,
+                0.44
+              ],
+              "image_path": "images/page_4_table_1.jpg",
+              "content": "<table><tbody><tr><td>Trường thông tin</td><td>Tên trường (vật lý)</td><td>Kiểu</td><td>Mô tả chi tiết</td></tr><tr><td>dữ liệu</td><td></td><td></td><td>liệu.</td></tr><tr><td>Nguồn dữ liệu có thẩm quyền</td><td>nguonCoThamQuy en</td><td>String(255)</td><td>Hệ thống, cơ sở dữ liệu là nguồn có thẩm quyền.</td></tr><tr><td>Tần suất cập nhật</td><td>tanSuatCapNhat</td><td>String(50)</td><td>bắt buộc; Tần suất cập nhật theo Phụ lục III.</td></tr><tr><td>Thời hạn lưu trữ</td><td>thoiHanLuuTru</td><td>String(50)</td><td>bắt buộc; Thời hạn lưu giữ theo loại dữ liệu, mục đích xử lý và pháp luật về lưu trữ.</td></tr><tr><td>Ngày hiệu lực</td><td>ngayHieuLuc</td><td>Date</td><td>bắt buộc; Ngày hiệu lực.</td></tr><tr><td>Ngày hết hiệu lực</td><td>ngayHetHieuLuc</td><td>Date</td><td>Ngày hết hiệu lực.</td></tr><tr><td>Người tạo</td><td>nguoiTao</td><td>String(50)</td><td>bắt buộc; Người tạo.</td></tr><tr><td>Ngày tạo</td><td>ngayTao</td><td>DateTime</td><td>bắt buộc; Ngày tạo.</td></tr><tr><td>Người sửa</td><td>nguoiSua</td><td>String(50)</td><td>Người sửa.</td></tr><tr><td>Ngày sửa</td><td>ngaySua</td><td>DateTime</td><td>Ngày sửa.</td></tr><tr><td>Lý do xóa</td><td>lyDoXoa</td><td>String(500)</td><td>Lý do xóa (bắt buộc khi xóa).</td></tr><tr><td>Phương pháp lưu trữ</td><td>phuongPhapLuuTru</td><td>String(30)</td><td>bắt buộc; RDBMS/GIS_DB/OBJECT_S TORAGE/DATA_LAKE.</td></tr><tr><td>Dung lượng ước tính</td><td>dungLuongUocTin h</td><td>Integer</td><td>Dung lượng ước tính (MByte).</td></tr></tbody></table>"
+            }
+          ],
+          "continues_prev": true
+        },
+        {
+          "type": "paragraph_title",
+          "index": 2,
+          "bbox": [
+            0.138,
+            0.465,
+            0.907,
+            0.504
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "IV. CẤU TRÚC BẢNG KTHT_SDL_ChatLuongDuLieu (NNMT-KTHT-SDL-TV-002)"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.137,
+            0.51,
+            0.907,
+            0.552
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Siêu dữ liệu chất lượng dữ liệu: Kết quả kiểm tra chất lượng dữ liệu theo chỉ số, ngưỡng, đơn vị kiểm tra, thời hạn khắc phục."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "index": 4,
+          "bbox": [
+            0.14,
+            0.555,
+            0.906,
+            0.912
+          ],
+          "content": [
+            {
+              "type": "table_body",
+              "index": 4,
+              "bbox": [
+                0.14,
+                0.555,
+                0.906,
+                0.912
+              ],
+              "image_path": "images/page_4_table_4.jpg",
+              "content": "<table><tbody><tr><td>Trường thông tin</td><td>Tên trường (vật lý)</td><td>Kiểu</td><td>Mô tả chi tiết</td></tr><tr><td>Mã chất lượng</td><td>maChatLuong</td><td>String(30)</td><td>PK; Mã bản ghi chất lượng.</td></tr><tr><td>Mã siêu dữ liệu</td><td>maSieuDuLieu</td><td>String(30)</td><td>FK -&gt; KTHT_SDL_Chung, bắt buộc; Liên kết siêu dữ liệu.</td></tr><tr><td>Chỉ số chất lượng</td><td>chiSoChatLuong</td><td>String(50)</td><td>bắt buộc; Độ chính xác/Đầy đủ/Kịp thời/Nhất quán/Duy nhất/Hợp lệ.</td></tr><tr><td>Ngưỡng đạt</td><td>nguongDat</td><td>String(50)</td><td>bắt buộc; Ngưỡng đạt của chỉ số theo Phụ lục XIII.</td></tr><tr><td>Kết quả đánh giá</td><td>ketQuaDanhGia</td><td>String(200)</td><td>bắt buộc; Đạt/Không đạt/Sai số...</td></tr><tr><td>Ngày kiểm tra</td><td>ngayKiemTra</td><td>Date</td><td>bắt buộc; Ngày đánh giá chất lượng.</td></tr><tr><td>Người kiểm tra</td><td>nguoiKiemTra</td><td>String(50)</td><td>bắt buộc; Người/đơn vị đánh giá.</td></tr><tr><td>Đơn vị chịu trách nhiệm khắc phục</td><td>donViChiuTrachNh iem</td><td>String(255)</td><td>Đơn vị tạo lập chịu trách nhiệm khắc phục.</td></tr><tr><td>Hạn khắc phục</td><td>hanKhacPhuc</td><td>Date</td><td>Thời hạn khắc phục dữ liệu không đạt.</td></tr><tr><td>Mô tả kết quả</td><td>moTaKetQua</td><td>String(500)</td><td>Diễn giải kết quả đánh giá.</td></tr></tbody></table>"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 5,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.516,
+            0.044,
+            0.532,
+            0.059
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "6"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 1,
+          "bbox": [
+            0.137,
+            0.066,
+            0.907,
+            0.106
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "V. CẤU TRÚC BẢNG KTHT_SDL_NhatKyHoatDong (NNMT-KTHT-SDL-TV-003)"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.137,
+            0.112,
+            0.907,
+            0.153
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Siêu dữ liệu nhật ký hoạt động: Nhật ký các hoạt động thêm mới, cập nhật, xóa, truy vấn, kết xuất dữ liệu phục vụ truy vết, kiểm toán."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "index": 3,
+          "bbox": [
+            0.14,
+            0.156,
+            0.906,
+            0.514
+          ],
+          "content": [
+            {
+              "type": "table_body",
+              "index": 3,
+              "bbox": [
+                0.14,
+                0.156,
+                0.906,
+                0.514
+              ],
+              "image_path": "images/page_5_table_3.jpg",
+              "content": "<table><tbody><tr><td>Trường thông tin</td><td>Tên trường (vật lý)</td><td>Kiểu</td><td>Mô tả chi tiết</td></tr><tr><td>Mã nhật ký</td><td>maNhatKy</td><td>String(36)</td><td>PK; Mã định danh duy nhất.</td></tr><tr><td>Mã siêu dữ liệu</td><td>maSieuDuLieu</td><td>String(30)</td><td>FK -&gt; KTHT_SDL_Chung, bắt buộc; Liên kết siêu dữ liệu.</td></tr><tr><td>Mã đối tượng</td><td>maDoiTuong</td><td>String(50)</td><td>bắt buộc; Mã bản ghi bị tác động.</td></tr><tr><td>Loại hoạt động</td><td>loaiHoatDong</td><td>String(30)</td><td>bắt buộc; INSERT/UPDATE/DELETE/S ELECT/EXPORT.</td></tr><tr><td>Người thực hiện</td><td>nguoiThucHien</td><td>String(50)</td><td>bắt buộc; Người dùng hoặc service.</td></tr><tr><td>Thời gian thực hiện</td><td>thoiGianThucHien</td><td>DateTime</td><td>bắt buộc; Chính xác đến mili-giây.</td></tr><tr><td>Giá trị cũ</td><td>giaTriCu</td><td>String</td><td>JSON giá trị trước thay đổi.</td></tr><tr><td>Giá trị mới</td><td>giaTriMoi</td><td>String</td><td>JSON giá trị sau thay đổi.</td></tr><tr><td>Lý do</td><td>lyDo</td><td>String(500)</td><td>Bắt buộc khi DELETE.</td></tr><tr><td>Địa chỉ IP</td><td>ipAddress</td><td>String(45)</td><td>Địa chỉ IP thực hiện.</td></tr><tr><td>Kết quả</td><td>ketQua</td><td>String(20)</td><td>bắt buộc; SUCCESS / FAILED.</td></tr><tr><td>Mô tả lỗi</td><td>moTaLoi</td><td>String(500)</td><td>Mô tả lỗi (nếu có).</td></tr></tbody></table>"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 4,
+          "bbox": [
+            0.137,
+            0.539,
+            0.907,
+            0.578
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "VI. CẤU TRÚC BẢNG KTHT_SDL_BaoMat (NNMT-KTHT-SDL-TV-004)"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.137,
+            0.584,
+            0.907,
+            0.625
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Siêu dữ liệu bảo mật, phân quyền: Mức độ bảo mật và quyền truy cập theo vai trò đối với bảng, trường dữ liệu."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "index": 6,
+          "bbox": [
+            0.14,
+            0.628,
+            0.906,
+            0.867
+          ],
+          "content": [
+            {
+              "type": "table_body",
+              "index": 6,
+              "bbox": [
+                0.14,
+                0.628,
+                0.906,
+                0.867
+              ],
+              "image_path": "images/page_5_table_6.jpg",
+              "content": "<table><tbody><tr><td>Trường thông tin</td><td>Tên trường (vật lý)</td><td>Kiểu</td><td>Mô tả chi tiết</td></tr><tr><td>Mã bảo mật</td><td>maBaoMat</td><td>String(30)</td><td>PK; Mã bản ghi bảo mật.</td></tr><tr><td>Mã siêu dữ liệu</td><td>maSieuDuLieu</td><td>String(30)</td><td>FK -&gt; KTHT_SDL_Chung, bắt buộc; Liên kết siêu dữ liệu.</td></tr><tr><td>Mức độ bảo mật</td><td>mucDoBaoMat</td><td>String(20)</td><td>bắt buộc; Công khai / Nội bộ cơ quan nhà nước / Hạn chế (có dữ liệu cá nhân); thông tin thuộc bí mật nhà nước quản lý theo pháp luật về bảo vệ bí mật nhà nước.</td></tr><tr><td>Danh sách quyền truy cập</td><td>danhSachQuyenTru yCap</td><td>String(500)</td><td>Vai trò/đơn vị được phép truy cập.</td></tr><tr><td>Ngày hết hạn</td><td>ngayHetHan</td><td>Date</td><td>Ngày hết hạn quyền truy cập.</td></tr></tbody></table>"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 6,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.516,
+            0.044,
+            0.531,
+            0.059
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "7"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 1,
+          "bbox": [
+            0.137,
+            0.066,
+            0.907,
+            0.106
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "VII. CẤU TRÚC BẢNG KTHT_SDL_DuLieuMo (NNMT-KTHT-SDL-TV-005)"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.137,
+            0.112,
+            0.907,
+            0.153
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Siêu dữ liệu dữ liệu mở: Đặc tả tập dữ liệu mở: định dạng, điều kiện khai thác, xử lý dữ liệu cá nhân, phê duyệt, công bố, cập nhật, thu hồi."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "index": 3,
+          "bbox": [
+            0.14,
+            0.156,
+            0.906,
+            0.745
+          ],
+          "content": [
+            {
+              "type": "table_body",
+              "index": 3,
+              "bbox": [
+                0.14,
+                0.156,
+                0.906,
+                0.745
+              ],
+              "image_path": "images/page_6_table_3.jpg",
+              "content": "<table><tbody><tr><td>Trường thông tin</td><td>Tên trường (vật lý)</td><td>Kiểu</td><td>Mô tả chi tiết</td></tr><tr><td>Mã dữ liệu mở</td><td>maDuLieuMo</td><td>String(30)</td><td>PK; Mã siêu dữ liệu dữ liệu mở.</td></tr><tr><td>Mã siêu dữ liệu</td><td>maSieuDuLieu</td><td>String(30)</td><td>FK -&gt; KTHT_SDL_Chung, bắt buộc; Liên kết 1-1 với siêu dữ liệu.</td></tr><tr><td>Điều kiện khai thác, sử dụng</td><td>dieuKienKhaiThac</td><td>String(300)</td><td>bắt buộc; Điều kiện khai thác, sử dụng dữ liệu mở theo quy định của pháp luật về dữ liệu.</td></tr><tr><td>Định dạng công bố</td><td>dinhDangCongBo</td><td>String(50)</td><td>bắt buộc; Định dạng máy có thể đọc được (CSV, JSON, GeoJSON, XML, Shapefile...).</td></tr><tr><td>Biện pháp xử lý dữ liệu cá nhân</td><td>bienPhapXuLyDLC N</td><td>String(500)</td><td>bắt buộc; Biện pháp rà soát, loại bỏ hoặc xử lý dữ liệu cá nhân, thông tin hạn chế tiếp cận trước khi công bố.</td></tr><tr><td>Người xác nhận công bố</td><td>nguoiXacNhanCon gBo</td><td>String(100)</td><td>bắt buộc; Người, đơn vị xác nhận nội dung công bố theo phân công (điểm c khoản 2 Điều 20 Thông tư này).</td></tr><tr><td>Ngày xác nhận công bố</td><td>ngayXacNhanCong Bo</td><td>Date</td><td>bắt buộc; Ngày xác nhận nội dung công bố.</td></tr><tr><td>Lý do tạm dừng, ngừng công bố</td><td>lyDoTamDungCon gBo</td><td>String(500)</td><td>Lý do tạm dừng hoặc ngừng công bố (nếu có).</td></tr><tr><td>Ngày công bố</td><td>ngayCongBo</td><td>Date</td><td>bắt buộc; Ngày công bố.</td></tr><tr><td>Mô tả công khai</td><td>moTaCongKhai</td><td>String(500)</td><td>Mô tả tập dữ liệu công khai.</td></tr><tr><td>URL công khai</td><td>urlCongKhai</td><td>String(300)</td><td>Đường dẫn công khai.</td></tr><tr><td>Trạng thái công khai</td><td>trangThaiCongKhai</td><td>String(20)</td><td>bắt buộc; XUAT_BAN/LUU_TRU.</td></tr><tr><td>Người công bố</td><td>nguoiCongBo</td><td>String(50)</td><td>bắt buộc; Người/đơn vị công bố.</td></tr><tr><td>Ngày cập nhật</td><td>ngayCapNhat</td><td>DateTime</td><td>bắt buộc; Ngày cập nhật gần nhất.</td></tr><tr><td>Người cập nhật</td><td>nguoiCapNhat</td><td>String(50)</td><td>bắt buộc; Người cập nhật.</td></tr></tbody></table>"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 4,
+          "bbox": [
+            0.137,
+            0.77,
+            0.907,
+            0.81
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "VIII. CẤU TRÚC BẢNG KTHT_SDL_ChiTietDuLieu (NNMT-KTHT-SDL-TV-006)"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.137,
+            0.815,
+            0.907,
+            0.856
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Siêu dữ liệu chi tiết loại hình dữ liệu: Đặc tả chi tiết dữ liệu có cấu trúc, không gian, phi cấu trúc; hệ quy chiếu, định dạng, phương pháp, vị trí lưu trữ."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "index": 6,
+          "bbox": [
+            0.14,
+            0.86,
+            0.906,
+            0.932
+          ],
+          "content": [
+            {
+              "type": "table_body",
+              "index": 6,
+              "bbox": [
+                0.14,
+                0.86,
+                0.906,
+                0.932
+              ],
+              "image_path": "images/page_6_table_6.jpg",
+              "content": "<table><tbody><tr><td>Trường thông tin</td><td>Tên trường (vật lý)</td><td>Kiểu</td><td>Mô tả chi tiết</td></tr><tr><td>Mã chi tiết dữ liệu</td><td>maChiTietDuLieu</td><td>String(30)</td><td>PK; Mã bản ghi chi tiết.</td></tr><tr><td>Mã siêu dữ liệu</td><td>maSieuDuLieu</td><td>String(30)</td><td>FK -&gt; KTHT_SDL_Chung, bắt</td></tr></tbody></table>"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 7,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.516,
+            0.044,
+            0.531,
+            0.059
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "8"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "index": 1,
+          "bbox": [
+            0.14,
+            0.065,
+            0.906,
+            0.372
+          ],
+          "content": [
+            {
+              "type": "table_body",
+              "index": 1,
+              "bbox": [
+                0.14,
+                0.065,
+                0.906,
+                0.372
+              ],
+              "image_path": "images/page_7_table_1.jpg",
+              "content": "<table><tbody><tr><td>Trường thông tin</td><td>Tên trường (vật lý)</td><td>Kiểu</td><td>Mô tả chi tiết</td></tr><tr><td></td><td></td><td></td><td>buộc; Liên kết 1-1 với siêu dữ liệu.</td></tr><tr><td>Kiểu dữ liệu chính</td><td>kieuDuLieuChinh</td><td>String(20)</td><td>bắt buộc; CO_CAU_TRUC/KHONG_GI AN/PHI_CAU_TRUC.</td></tr><tr><td>Kiểu dữ liệu không gian</td><td>kieuDuLieuKhong Gian</td><td>String(30)</td><td>Point/Line/Polygon/Raster.</td></tr><tr><td>Hệ quy chiếu không gian</td><td>heQuyChieuKhong Gian</td><td>String(20)</td><td>VN-2000/WGS84/UTM.</td></tr><tr><td>Định dạng file</td><td>dinhDangFile</td><td>String(50)</td><td>PDF/TIFF/JPG/MP4.</td></tr><tr><td>Phương pháp lưu trữ</td><td>phuongPhapLuuTru</td><td>String(30)</td><td>bắt buộc; RDBMS/GIS_DB/OBJECT_S TORAGE/DATA_LAKE.</td></tr><tr><td>Dung lượng ước tính</td><td>dungLuongUocTin h</td><td>Integer</td><td>Dung lượng ước tính (MByte).</td></tr><tr><td>Vị trí lưu trữ</td><td>viTriLuuTru</td><td>String(500)</td><td>Vị trí lưu trữ vật lý/logic.</td></tr></tbody></table>"
+            }
+          ],
+          "continues_prev": true
+        },
+        {
+          "type": "paragraph_title",
+          "index": 2,
+          "bbox": [
+            0.138,
+            0.396,
+            0.907,
+            0.437
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "IX. CẤU TRÚC BẢNG KTHT_SDL_DongChayDuLieu (NNMT-KTHT-SDL-TV-007)"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.137,
+            0.442,
+            0.907,
+            0.5
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Siêu dữ liệu dòng chảy dữ liệu: Dòng chảy dữ liệu từ nguồn đến đích: nguồn hình thành, cơ quan cung cấp, phương thức thu nhận, phép biến đổi, thời điểm."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "index": 4,
+          "bbox": [
+            0.14,
+            0.505,
+            0.906,
+            0.894
+          ],
+          "content": [
+            {
+              "type": "table_body",
+              "index": 4,
+              "bbox": [
+                0.14,
+                0.505,
+                0.906,
+                0.894
+              ],
+              "image_path": "images/page_7_table_4.jpg",
+              "content": "<table><tbody><tr><td>Trường thông tin</td><td>Tên trường (vật lý)</td><td>Kiểu</td><td>Mô tả chi tiết</td></tr><tr><td>Mã dòng chảy</td><td>maLineage</td><td>String(36)</td><td>PK; Mã định danh duy nhất.</td></tr><tr><td>Mã nguồn</td><td>maNguon</td><td>String(30)</td><td>FK -&gt; KTHT_SDL_Chung, bắt buộc; Đối tượng nguồn.</td></tr><tr><td>Mã đích</td><td>maDich</td><td>String(30)</td><td>FK -&gt; KTHT_SDL_Chung, bắt buộc; Đối tượng đích.</td></tr><tr><td>Nguồn hình thành</td><td>nguonHinhThanh</td><td>String(255)</td><td>bắt buộc; Hệ thống, hồ sơ, biểu mẫu là nguồn hình thành dữ liệu.</td></tr><tr><td>Cơ quan cung cấp</td><td>coQuanCungCap</td><td>String(255)</td><td>bắt buộc; Cơ quan, đơn vị cung cấp dữ liệu.</td></tr><tr><td>Phương thức thu nhận</td><td>phuongThucThuNh an</td><td>String(50)</td><td>bắt buộc; Kết nối API / Đồng bộ / Nhập liệu / Tệp.</td></tr><tr><td>Thời điểm thu nhận</td><td>thoiDiemThuNhan</td><td>DateTime</td><td>bắt buộc; Thời điểm thu nhận dữ liệu.</td></tr><tr><td>Loại biến đổi</td><td>loaiBienDoi</td><td>String(50)</td><td>bắt buộc; COPY/TRANSFORM/AGGRE GATE/JOIN.</td></tr><tr><td>Mô tả biến đổi</td><td>moTaBienDoi</td><td>String(500)</td><td>Diễn giải phép biến đổi.</td></tr><tr><td>Ngày thực hiện</td><td>ngayThucHien</td><td>Date</td><td>bắt buộc; Thời điểm thực hiện.</td></tr><tr><td>Người thực hiện</td><td>nguoiThucHien</td><td>String(50)</td><td>bắt buộc; Người/service thực hiện.</td></tr></tbody></table>"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 8,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.515,
+            0.044,
+            0.531,
+            0.058
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "9"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 1,
+          "bbox": [
+            0.137,
+            0.066,
+            0.907,
+            0.106
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "X. CẤU TRÚC BẢNG KTHT_SDL_MoiQuanHe (NNMT-KTHT-SDL-TV-008)"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.137,
+            0.112,
+            0.908,
+            0.153
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Siêu dữ liệu mối quan hệ thực thể: Quan hệ giữa các thực thể (1-1, 1-N, N-N)."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "index": 3,
+          "bbox": [
+            0.14,
+            0.156,
+            0.906,
+            0.313
+          ],
+          "content": [
+            {
+              "type": "table_body",
+              "index": 3,
+              "bbox": [
+                0.14,
+                0.156,
+                0.906,
+                0.313
+              ],
+              "image_path": "images/page_8_table_3.jpg",
+              "content": "<table><tbody><tr><td>Trường thông tin</td><td>Tên trường (vật lý)</td><td>Kiểu</td><td>Mô tả chi tiết</td></tr><tr><td>Mã quan hệ</td><td>maQuanHe</td><td>String(30)</td><td>PK; Mã bản ghi quan hệ.</td></tr><tr><td>Mã thực thể cha</td><td>maThucTheCha</td><td>String(30)</td><td>FK -&gt; KTHT_SDL_Chung, bắt buộc; Thực thể cha.</td></tr><tr><td>Mã thực thể con</td><td>maThucTheCon</td><td>String(30)</td><td>FK -&gt; KTHT_SDL_Chung, bắt buộc; Thực thể con.</td></tr><tr><td>Loại quan hệ</td><td>loaiQuanHe</td><td>String(10)</td><td>bắt buộc; 1-1 / 1-N / N-N.</td></tr><tr><td>Mô tả quan hệ</td><td>moTaQuanHe</td><td>String(300)</td><td>Diễn giải quan hệ ngữ nghĩa.</td></tr></tbody></table>"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 4,
+          "bbox": [
+            0.137,
+            0.338,
+            0.907,
+            0.378
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "XI. CẤU TRÚC BẢNG KTHT_SDL_PhienBan (NNMT-KTHT-SDL-TV-009)"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.137,
+            0.383,
+            0.906,
+            0.425
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Siêu dữ liệu phiên bản: Phiên bản cấu trúc, siêu dữ liệu, Từ điển dữ liệu; nội dung, căn cứ thay đổi; không sửa trực tiếp bản ghi cũ."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "index": 6,
+          "bbox": [
+            0.14,
+            0.427,
+            0.906,
+            0.734
+          ],
+          "content": [
+            {
+              "type": "table_body",
+              "index": 6,
+              "bbox": [
+                0.14,
+                0.427,
+                0.906,
+                0.734
+              ],
+              "image_path": "images/page_8_table_6.jpg",
+              "content": "<table><tbody><tr><td>Trường thông tin</td><td>Tên trường (vật lý)</td><td>Kiểu</td><td>Mô tả chi tiết</td></tr><tr><td>Mã phiên bản</td><td>maPhienBan</td><td>String(30)</td><td>PK; Mã bản ghi phiên bản.</td></tr><tr><td>Mã siêu dữ liệu</td><td>maSieuDuLieu</td><td>String(30)</td><td>FK -&gt; KTHT_SDL_Chung, bắt buộc; Liên kết siêu dữ liệu.</td></tr><tr><td>Số phiên bản</td><td>soPhienBan</td><td>String(20)</td><td>bắt buộc; 1.0, 1.1...</td></tr><tr><td>Ngày phát hành</td><td>ngayPhatHanh</td><td>Date</td><td>bắt buộc; Ngày phát hành phiên bản.</td></tr><tr><td>Nội dung thay đổi</td><td>noiDungThayDoi</td><td>String(1000)</td><td>bắt buộc; Mô tả thay đổi (hỗ trợ rollback).</td></tr><tr><td>Căn cứ phê duyệt</td><td>canCuPheDuyet</td><td>String(255)</td><td>Văn bản, quyết định làm căn cứ thay đổi.</td></tr><tr><td>Ngày hiệu lực</td><td>ngayHieuLuc</td><td>Date</td><td>bắt buộc; Ngày hiệu lực của phiên bản.</td></tr><tr><td>Trạng thái</td><td>trangThai</td><td>String(20)</td><td>bắt buộc; Hiệu lực / Ngừng sử dụng / Được thay thế.</td></tr><tr><td>Người thực hiện</td><td>nguoiThucHien</td><td>String(50)</td><td>bắt buộc; Người, đơn vị thực hiện thay đổi.</td></tr></tbody></table>"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 7,
+          "bbox": [
+            0.198,
+            0.759,
+            0.891,
+            0.78
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "XII. DANH MỤC HỆ QUY CHIẾU - BẢNG NNMT_DM_HeToaDo"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.136,
+            0.786,
+            0.909,
+            0.884
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Danh mục dùng chung của Bộ phục vụ tham chiếu hệ quy chiếu không gian (Nhóm 2), không thuộc 09 bảng KTHT_SDL_*. Hệ quy chiếu và Hệ tọa độ quốc gia VN-2000 bắt buộc đối với dữ liệu không gian lĩnh vực kinh tế hợp tác và phát triển nông thôn; dữ liệu nền địa lý sử dụng cơ sở dữ liệu nền địa lý quốc gia làm nền tham chiếu (khoản 2 Điều 5 Thông tư này)."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "index": 9,
+          "bbox": [
+            0.141,
+            0.888,
+            0.906,
+            0.926
+          ],
+          "content": [
+            {
+              "type": "table_body",
+              "index": 9,
+              "bbox": [
+                0.141,
+                0.888,
+                0.906,
+                0.926
+              ],
+              "image_path": "images/page_8_table_9.jpg",
+              "content": "<table><tbody><tr><td>Trường thông tin</td><td>Tên trường (vật lý)</td><td>Kiểu</td><td>Mô tả chi tiết</td></tr></tbody></table>"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 9,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.513,
+            0.044,
+            0.537,
+            0.059
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "10"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "index": 1,
+          "bbox": [
+            0.141,
+            0.065,
+            0.906,
+            0.371
+          ],
+          "content": [
+            {
+              "type": "table_body",
+              "index": 1,
+              "bbox": [
+                0.141,
+                0.065,
+                0.906,
+                0.371
+              ],
+              "image_path": "images/page_9_table_1.jpg",
+              "content": "<table><tbody><tr><td>Trường thông tin</td><td>Tên trường (vật lý)</td><td>Kiểu</td><td>Mô tả chi tiết</td></tr><tr><td>Mã hệ tọa độ</td><td>maHeToaDo</td><td>String(50)</td><td>PK; mã định danh hệ tham chiếu.</td></tr><tr><td>Tên hệ quy chiếu</td><td>tenHeQuyChieu</td><td>String(255)</td><td>Tên đầy đủ của hệ quy chiếu tọa độ, độ cao (ví dụ: Hệ tọa độ quốc gia VN-2000).</td></tr><tr><td>Loại hệ tham chiếu</td><td>loaiHeThamChieu</td><td>String(50)</td><td>Tọa độ / Độ cao / Trọng lực / Độ sâu.</td></tr><tr><td>Mã EPSG</td><td>maEPSG</td><td>String(50)</td><td>Mã chuẩn quốc tế EPSG (nếu có).</td></tr><tr><td>Kinh tuyến trục</td><td>kinhTuyenTruc</td><td>Decimal</td><td>Giá trị kinh tuyến trục áp dụng.</td></tr><tr><td>Múi chiếu</td><td>muiChieu</td><td>Decimal</td><td>Múi chiếu (6 độ, 3 độ) hoặc hệ số biến dạng.</td></tr><tr><td>Cơ quan ban hành</td><td>coQuanBanHanh</td><td>String(150)</td><td>Cơ quan ban hành hệ quy chiếu.</td></tr><tr><td>Ngày ban hành áp dụng</td><td>ngayBanHanh</td><td>Date</td><td>Ngày ban hành áp dụng hệ quy chiếu.</td></tr></tbody></table>"
+            }
+          ],
+          "continues_prev": true
+        }
+      ]
+    }
+  ],
+  "is_full_document": true,
+  "schema": "docvortex.middle",
+  "schema_version": "2.0"
+}

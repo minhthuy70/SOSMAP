@@ -1,0 +1,258 @@
+# Phụ lục XVI CẤU TRÚC SIÊU DỮ LIỆU LĨNH VỰC KINH TẾ HỢP TÁC VÀ PHÁT TRIỂN NÔNG THÔN
+
+(Ban hành kèm theo Thông tư số /2026/TT-BNNMT ngày tháng năm 2026 của Bộ trưởng Bộ Nông nghiệp và Môi trường)
+
+Cấu trúc siêu dữ liệu lĩnh vực kinh tế hợp tác và phát triển nông thôn tại khoản 1 Điều 17 Thông tư này gồm 09 bảng KTHT\_SDL\_\*, được tổ chức theo hướng dẫn tại Khung kiến trúc dữ liệu, Khung quản trị, quản lý dữ liệu, Từ điển dữ liệu ngành nông nghiệp và môi trường và áp dụng chuẩn ISO 19115. Mã phần tử của từng trường theo Phụ lục XV; danh mục tập dữ liệu theo Phụ lục III.
+
+## I. MÔ HÌNH TỔNG QUÁT SIÊU DỮ LIỆU
+
+Siêu dữ liệu được tổ chức theo 06 nhóm thông tin, triển khai thành 09 bảng (mục II). Khi có biến động dữ liệu (thêm mới, cập nhật, xóa), hệ thống tự động ghi nhận vào lớp siêu dữ liệu, không nhập thủ công, không sửa trực tiếp bản ghi siêu dữ liệu đã có; thay đổi được quản lý qua bảng phiên bản. Siêu dữ liệu của miền KTHT được đồng bộ với siêu dữ liệu cấp ngành thông qua nền tảng chia sẻ, điều phối dữ liệu của Bộ.
+
+SO ĐÖ QUAN H LÓP SIÊU D LIU LÎNH V'C KINH T HP TÁC VÀ PHÁT TRIÊN NÔNG THÔN
+
+KTHT\_SDL\_ChiTietDuLieu Đc t d liu có cu trúc, không gian, phi cu trúc (1-1) Nhóm 2, 6
+
+KTHT\_SDL\_ChatLuongDuLieu Chi s, ngưng, kt qu kim tra cht lưng (1-N) Nhóm 4
+
+KTHT\_SDL\_NhatKyHoatDong Nht ký thêm mi, cp nht, xóa, truy vn, kt xut (1-N) Nhóm 5
+
+KTHT\_SDL\_BaoMat Mc đ bo mt, quyn truy cp (1- N) Nhóm 5
+
+![](images/page_0_image_10.jpg)
+
+Các bng d liu lóp DLG, DM, DLC, GD, TH, MO liên kt qua trưòng maSieuDuLieu
+
+KTHT\_SDL\_Chung
+
+Hồ sơ k thut trung tâm ca bng, trưng d liu
+
+(Nhóm 1, 3: thông tin chung, nhn
+
+maSieuDuLieu; maTuDien -> KTHT\_TD\_PhanTuDuLieu (Ph lc XV); mc đ chia sě, có d liu cá nhân, nguồn có thm quyn, tn sut cp nht, thi hn lưu tr, hiu c
+
+Danh mc h ta đ dùng chung NNMT\_DM\_HeToaDo (VN-2000) - Nhóm 2
+
+KTHT SDL DuLieuMo Đc t d liu m: điu kin khai thác, x lý d liu cá nhân, phê duyt, công b, thu hồi (1-1) Nhóm 5
+
+KTHT\_SDL\_DongChayDuLieu Nguồn hình thành, co quan cung cp, phương thc, thi đim thu nhn, bin đi (nguồn - đích) Nhóm 6
+
+KTHT\_SDL\_MoiQuanHe
+
+Quan h thc th cha - con (1-1, 1- N, N-N) Nhóm 6
+
+KTHT\_SDL\_PhienBan Phiên bn, ni dung, căn c thay đi, ngày hiu lc Nhóm 6
+
+Đồng b siu d liu cp ngành (NNMT\_SDL\_Chung) qua nn tng chia s, điu phi d liu ca B (LDOP)
+
+Hình 1. Sơ đồ quan hệ lớp siêu dữ liệu lĩnh vực kinh tế hợp tác và phát triển nông thôn
+
+Bảng 1. Nhóm thông tin siêu dữ liệu
+
+| STT | Tên nhóm | Nội dung chính | Bảng siêu dữ liệu tương ứng |
+| --- | --- | --- | --- |
+| 1 | Thông tin chung về siêu dữ liệu | Định danh bản ghi siêu dữ liệu, liên kết Từ điển dữ liệu, loại đối tượng bảng/trường, hiệu lực, cơ quan chủ quản, nguồn có thẩm quyền, mức độ chia sẻ, có dữ liệu cá nhân, tần suất cập nhật, thời hạn lưu trữ, phương pháp lưu trữ. | KTHT_SDL_Chung |
+| 2 | Thông tin mô tả hệ quy chiếu không gian | Hệ quy chiếu, hệ tọa độ (VN-2000), kinh tuyến trục, múi chiếu. | KTHT_SDL_ChiTietDu Lieu (heQuyChieuKhongGia n); danh mục NNMT_DM_HeToaDo |
+| 3 | Nhận dạng và mô tả dữ liệu | Tên đối tượng, kiểu dữ liệu, khóa chính, khóa ngoại, bắt buộc, duy nhất, mức độ nhạy cảm. | KTHT_SDL_Chung |
+| 4 | Chất lượng dữ liệu | Chỉ số, ngưỡng đạt, kết quả, ngày và người kiểm tra, đơn vị chịu trách nhiệm, hạn khắc phục. | KTHT_SDL_ChatLuon gDuLieu |
+| 5 | Phân phối và chia sẻ dữ liệu | Nhật ký hoạt động, bảo mật và quyền truy cập, dữ liệu mở. | KTHT_SDL_NhatKyHo atDong; KTHT_SDL_BaoMat; KTHT_SDL_DuLieuM o |
+| 6 | Đặc tả chi tiết, quan hệ, phiên bản, dòng chảy dữ liệu | Đặc tả dữ liệu thuộc tính, không gian, phi cấu trúc; quan hệ bảng; phiên bản; nguồn hình thành và dòng chảy dữ liệu. | KTHT_SDL_ChiTietDu Lieu; KTHT_SDL_MoiQuan He; KTHT_SDL_PhienBan; KTHT_SDL_DongChay DuLieu |
+
+## II. DANH MỤC 09 BẢNG SIÊU DỮ LIỆU
+
+Mỗi bản ghi siêu dữ liệu mô tả bảng hoặc trường phải bảo đảm điền đầy đủ các trường bắt buộc của bảng KTHT\_SDL\_Chung; tỷ lệ điền đầy đủ được đánh giá theo Phụ lục XIII.
+
+| STT | Tên bảng | Mục đích | Nhóm trường thông tin tối thiểu (bắt buộc) |
+| --- | --- | --- | --- |
+| 1 | KTHT_SDL_Chung | Hồ sơ kỹ thuật trung tâm mô tả bảng, trường dữ liệu của miền KTHT: định danh, liên kết từ điển, kiểu dữ liệu, khóa, mức độ nhạy cảm, mức độ chia sẻ, chứa dữ liệu cá nhân, thời hạn lưu trữ, hiệu lực. | maSieuDuLieu, maTuDien, loaiDoiTuong, tenDoiTuong, batBuoc, duyNhat, khoaChinh, mucDoChiaSe, coDuLieuCaNhan, coQuanChuQuan, |
+|  |  |  | tanSuatCapNhat, thoiHanLuuTru, ngayHieuLuc, nguoiTao, ngayTao, phuongPhapLuuTru |
+| 2 | KTHT_SDL_ChatL uongDuLieu | Kết quả kiểm tra chất lượng dữ liệu theo chỉ số, ngưỡng, đơn vị kiểm tra, thời hạn khắc phục. | maChatLuong, maSieuDuLieu, chiSoChatLuong, nguongDat, ketQuaDanhGia, ngayKiemTra, nguoiKiemTra |
+| 3 | KTHT_SDL_NhatK yHoatDong | Nhật ký các hoạt động thêm mới, cập nhật, xóa, truy vấn, kết xuất dữ liệu phục vụ truy vết, kiểm toán. | maNhatKy, maSieuDuLieu, maDoiTuong, loaiHoatDong, nguoiThucHien, thoiGianThucHien, ketQua |
+| 4 | KTHT_SDL_BaoMa t | Mức độ bảo mật và quyền truy cập theo vai trò đối với bảng, trường dữ liệu. | maBaoMat, maSieuDuLieu, mucDoBaoMat |
+| 5 | KTHT_SDL_DuLie uMo | Đặc tả tập dữ liệu mở: định dạng, điều kiện khai thác, xử lý dữ liệu cá nhân, phê duyệt, công bố, cập nhật, thu hồi. | maDuLieuMo, maSieuDuLieu, dieuKienKhaiThac, dinhDangCongBo, bienPhapXuLyDLCN, nguoiXacNhanCongBo, ngayXacNhanCongBo, ngayCongBo, trangThaiCongKhai, nguoiCongBo, ngayCapNhat, nguoiCapNhat |
+| 6 | KTHT_SDL_ChiTie tDuLieu | Đặc tả chi tiết dữ liệu có cấu trúc, không gian, phi cấu trúc; hệ quy chiếu, định dạng, phương pháp, vị trí lưu trữ. | maChiTietDuLieu, maSieuDuLieu, kieuDuLieuChinh, phuongPhapLuuTru |
+| 7 | KTHT_SDL_DongC hayDuLieu | Dòng chảy dữ liệu từ nguồn đến đích: nguồn hình thành, cơ quan cung cấp, phương thức thu nhận, phép biến đổi, thời điểm. | maLineage, maNguon, maDich, nguonHinhThanh, coQuanCungCap, phuongThucThuNhan, thoiDiemThuNhan, loaiBienDoi, ngayThucHien, nguoiThucHien |
+| 8 | KTHT_SDL_MoiQu anHe | Quan hệ giữa các thực thể (1-1, 1-N, N-N). | maQuanHe, maThucTheCha, maThucTheCon, loaiQuanHe |
+| 9 | KTHT_SDL_PhienB an | Phiên bản cấu trúc, siêu dữ liệu, Từ điển dữ liệu; nội dung, căn cứ thay đổi; không sửa trực tiếp bản ghi cũ. | maPhienBan, maSieuDuLieu, soPhienBan, ngayPhatHanh, noiDungThayDoi, ngayHieuLuc, trangThai, nguoiThucHien |
+
+## III. CẤU TRÚC BẢNG KTHT\_SDL\_Chung (NNMT-KTHT-SDL-TV-001)
+
+Siêu dữ liệu chung: Hồ sơ kỹ thuật trung tâm mô tả bảng, trường dữ liệu của miền KTHT: định danh, liên kết từ điển, kiểu dữ liệu, khóa, mức độ nhạy cảm, mức độ chia sẻ, chứa dữ liệu cá nhân, thời hạn lưu trữ, hiệu lực.
+
+| Trường thông tin | Tên trường (vật lý) | Kiểu | Mô tả chi tiết |
+| --- | --- | --- | --- |
+| Mã siêu dữ liệu | maSieuDuLieu | String(30) | PK; Mã siêu dữ liệu trong miền. |
+| Mã từ điển | maTuDien | String(50) | FK -> KTHT_TD_PhanTuDuLieu, bắt buộc; Liên kết định nghĩa thực thể, phần tử trong Từ điển dữ liệu lĩnh vực (KTHT_TD_PhanTuDuLieu), đăng ký tích hợp vào Hệ thống Từ điển dữ liệu dùng chung. |
+| Loại đối tượng | loaiDoiTuong | String(10) | bắt buộc; BANG / TRUONG. |
+| Mã cha | maCha | String(30) | FK -> (chính bảng); Mã SDL của bảng cha (dùng cho trường). |
+| Tên đối tượng | tenDoiTuong | String(100) | bắt buộc; Tên bảng/trường vật lý. |
+| Kiểu dữ liệu | kieuDuLieu | String(50) | Kiểu dữ liệu kỹ thuật. |
+| Bắt buộc | batBuoc | Boolean | bắt buộc; 1 = bắt buộc nhập. |
+| Duy nhất | duyNhat | Boolean | bắt buộc; 1 = duy nhất. |
+| Khóa chính | khoaChinh | Boolean | bắt buộc; 1 = là khóa chính. |
+| Tham chiếu khóa ngoại | thamChieuKhoaNg oai | String(100) | Tham chiếu bảng/CSDL đích. |
+| Mức độ nhạy cảm | mucDoNhayCam | String(20) | Thấp/Trung bình/Cao. |
+| Mức độ chia sẻ | mucDoChiaSe | String(20) | bắt buộc; Dùng chung / Dùng riêng / Mở (phân loại theo Điều 13 Luật Dữ liệu). |
+| Mức độ quan trọng | mucDoQuanTrong | String(20) | Cốt lõi / Quan trọng / Khác, theo danh mục do cấp có thẩm quyền ban hành. |
+| Có chứa dữ liệu cá nhân | coDuLieuCaNhan | Boolean | bắt buộc; 1 = có chứa dữ liệu cá nhân. |
+| Cơ quan chủ quản | coQuanChuQuan | String(255) | bắt buộc; Cơ quan chủ quản dữ |
+| dữ liệu |  |  | liệu. |
+| Nguồn dữ liệu có thẩm quyền | nguonCoThamQuy en | String(255) | Hệ thống, cơ sở dữ liệu là nguồn có thẩm quyền. |
+| Tần suất cập nhật | tanSuatCapNhat | String(50) | bắt buộc; Tần suất cập nhật theo Phụ lục III. |
+| Thời hạn lưu trữ | thoiHanLuuTru | String(50) | bắt buộc; Thời hạn lưu giữ theo loại dữ liệu, mục đích xử lý và pháp luật về lưu trữ. |
+| Ngày hiệu lực | ngayHieuLuc | Date | bắt buộc; Ngày hiệu lực. |
+| Ngày hết hiệu lực | ngayHetHieuLuc | Date | Ngày hết hiệu lực. |
+| Người tạo | nguoiTao | String(50) | bắt buộc; Người tạo. |
+| Ngày tạo | ngayTao | DateTime | bắt buộc; Ngày tạo. |
+| Người sửa | nguoiSua | String(50) | Người sửa. |
+| Ngày sửa | ngaySua | DateTime | Ngày sửa. |
+| Lý do xóa | lyDoXoa | String(500) | Lý do xóa (bắt buộc khi xóa). |
+| Phương pháp lưu trữ | phuongPhapLuuTru | String(30) | bắt buộc; RDBMS/GIS_DB/OBJECT_S TORAGE/DATA_LAKE. |
+| Dung lượng ước tính | dungLuongUocTin h | Integer | Dung lượng ước tính (MByte). |
+
+## IV. CẤU TRÚC BẢNG KTHT\_SDL\_ChatLuongDuLieu (NNMT-KTHT-SDL-TV-002)
+
+Siêu dữ liệu chất lượng dữ liệu: Kết quả kiểm tra chất lượng dữ liệu theo chỉ số, ngưỡng, đơn vị kiểm tra, thời hạn khắc phục.
+
+| Trường thông tin | Tên trường (vật lý) | Kiểu | Mô tả chi tiết |
+| --- | --- | --- | --- |
+| Mã chất lượng | maChatLuong | String(30) | PK; Mã bản ghi chất lượng. |
+| Mã siêu dữ liệu | maSieuDuLieu | String(30) | FK -> KTHT_SDL_Chung, bắt buộc; Liên kết siêu dữ liệu. |
+| Chỉ số chất lượng | chiSoChatLuong | String(50) | bắt buộc; Độ chính xác/Đầy đủ/Kịp thời/Nhất quán/Duy nhất/Hợp lệ. |
+| Ngưỡng đạt | nguongDat | String(50) | bắt buộc; Ngưỡng đạt của chỉ số theo Phụ lục XIII. |
+| Kết quả đánh giá | ketQuaDanhGia | String(200) | bắt buộc; Đạt/Không đạt/Sai số... |
+| Ngày kiểm tra | ngayKiemTra | Date | bắt buộc; Ngày đánh giá chất lượng. |
+| Người kiểm tra | nguoiKiemTra | String(50) | bắt buộc; Người/đơn vị đánh giá. |
+| Đơn vị chịu trách nhiệm khắc phục | donViChiuTrachNh iem | String(255) | Đơn vị tạo lập chịu trách nhiệm khắc phục. |
+| Hạn khắc phục | hanKhacPhuc | Date | Thời hạn khắc phục dữ liệu không đạt. |
+| Mô tả kết quả | moTaKetQua | String(500) | Diễn giải kết quả đánh giá. |
+
+## V. CẤU TRÚC BẢNG KTHT\_SDL\_NhatKyHoatDong (NNMT-KTHT-SDL-TV-003)
+
+Siêu dữ liệu nhật ký hoạt động: Nhật ký các hoạt động thêm mới, cập nhật, xóa, truy vấn, kết xuất dữ liệu phục vụ truy vết, kiểm toán.
+
+| Trường thông tin | Tên trường (vật lý) | Kiểu | Mô tả chi tiết |
+| --- | --- | --- | --- |
+| Mã nhật ký | maNhatKy | String(36) | PK; Mã định danh duy nhất. |
+| Mã siêu dữ liệu | maSieuDuLieu | String(30) | FK -> KTHT_SDL_Chung, bắt buộc; Liên kết siêu dữ liệu. |
+| Mã đối tượng | maDoiTuong | String(50) | bắt buộc; Mã bản ghi bị tác động. |
+| Loại hoạt động | loaiHoatDong | String(30) | bắt buộc; INSERT/UPDATE/DELETE/S ELECT/EXPORT. |
+| Người thực hiện | nguoiThucHien | String(50) | bắt buộc; Người dùng hoặc service. |
+| Thời gian thực hiện | thoiGianThucHien | DateTime | bắt buộc; Chính xác đến mili-giây. |
+| Giá trị cũ | giaTriCu | String | JSON giá trị trước thay đổi. |
+| Giá trị mới | giaTriMoi | String | JSON giá trị sau thay đổi. |
+| Lý do | lyDo | String(500) | Bắt buộc khi DELETE. |
+| Địa chỉ IP | ipAddress | String(45) | Địa chỉ IP thực hiện. |
+| Kết quả | ketQua | String(20) | bắt buộc; SUCCESS / FAILED. |
+| Mô tả lỗi | moTaLoi | String(500) | Mô tả lỗi (nếu có). |
+
+## VI. CẤU TRÚC BẢNG KTHT\_SDL\_BaoMat (NNMT-KTHT-SDL-TV-004)
+
+Siêu dữ liệu bảo mật, phân quyền: Mức độ bảo mật và quyền truy cập theo vai trò đối với bảng, trường dữ liệu.
+
+| Trường thông tin | Tên trường (vật lý) | Kiểu | Mô tả chi tiết |
+| --- | --- | --- | --- |
+| Mã bảo mật | maBaoMat | String(30) | PK; Mã bản ghi bảo mật. |
+| Mã siêu dữ liệu | maSieuDuLieu | String(30) | FK -> KTHT_SDL_Chung, bắt buộc; Liên kết siêu dữ liệu. |
+| Mức độ bảo mật | mucDoBaoMat | String(20) | bắt buộc; Công khai / Nội bộ cơ quan nhà nước / Hạn chế (có dữ liệu cá nhân); thông tin thuộc bí mật nhà nước quản lý theo pháp luật về bảo vệ bí mật nhà nước. |
+| Danh sách quyền truy cập | danhSachQuyenTru yCap | String(500) | Vai trò/đơn vị được phép truy cập. |
+| Ngày hết hạn | ngayHetHan | Date | Ngày hết hạn quyền truy cập. |
+
+## VII. CẤU TRÚC BẢNG KTHT\_SDL\_DuLieuMo (NNMT-KTHT-SDL-TV-005)
+
+Siêu dữ liệu dữ liệu mở: Đặc tả tập dữ liệu mở: định dạng, điều kiện khai thác, xử lý dữ liệu cá nhân, phê duyệt, công bố, cập nhật, thu hồi.
+
+| Trường thông tin | Tên trường (vật lý) | Kiểu | Mô tả chi tiết |
+| --- | --- | --- | --- |
+| Mã dữ liệu mở | maDuLieuMo | String(30) | PK; Mã siêu dữ liệu dữ liệu mở. |
+| Mã siêu dữ liệu | maSieuDuLieu | String(30) | FK -> KTHT_SDL_Chung, bắt buộc; Liên kết 1-1 với siêu dữ liệu. |
+| Điều kiện khai thác, sử dụng | dieuKienKhaiThac | String(300) | bắt buộc; Điều kiện khai thác, sử dụng dữ liệu mở theo quy định của pháp luật về dữ liệu. |
+| Định dạng công bố | dinhDangCongBo | String(50) | bắt buộc; Định dạng máy có thể đọc được (CSV, JSON, GeoJSON, XML, Shapefile...). |
+| Biện pháp xử lý dữ liệu cá nhân | bienPhapXuLyDLC N | String(500) | bắt buộc; Biện pháp rà soát, loại bỏ hoặc xử lý dữ liệu cá nhân, thông tin hạn chế tiếp cận trước khi công bố. |
+| Người xác nhận công bố | nguoiXacNhanCon gBo | String(100) | bắt buộc; Người, đơn vị xác nhận nội dung công bố theo phân công (điểm c khoản 2 Điều 20 Thông tư này). |
+| Ngày xác nhận công bố | ngayXacNhanCong Bo | Date | bắt buộc; Ngày xác nhận nội dung công bố. |
+| Lý do tạm dừng, ngừng công bố | lyDoTamDungCon gBo | String(500) | Lý do tạm dừng hoặc ngừng công bố (nếu có). |
+| Ngày công bố | ngayCongBo | Date | bắt buộc; Ngày công bố. |
+| Mô tả công khai | moTaCongKhai | String(500) | Mô tả tập dữ liệu công khai. |
+| URL công khai | urlCongKhai | String(300) | Đường dẫn công khai. |
+| Trạng thái công khai | trangThaiCongKhai | String(20) | bắt buộc; XUAT_BAN/LUU_TRU. |
+| Người công bố | nguoiCongBo | String(50) | bắt buộc; Người/đơn vị công bố. |
+| Ngày cập nhật | ngayCapNhat | DateTime | bắt buộc; Ngày cập nhật gần nhất. |
+| Người cập nhật | nguoiCapNhat | String(50) | bắt buộc; Người cập nhật. |
+
+## VIII. CẤU TRÚC BẢNG KTHT\_SDL\_ChiTietDuLieu (NNMT-KTHT-SDL-TV-006)
+
+Siêu dữ liệu chi tiết loại hình dữ liệu: Đặc tả chi tiết dữ liệu có cấu trúc, không gian, phi cấu trúc; hệ quy chiếu, định dạng, phương pháp, vị trí lưu trữ.
+
+| Trường thông tin | Tên trường (vật lý) | Kiểu | Mô tả chi tiết |
+| --- | --- | --- | --- |
+| Mã chi tiết dữ liệu | maChiTietDuLieu | String(30) | PK; Mã bản ghi chi tiết. |
+| Mã siêu dữ liệu | maSieuDuLieu | String(30) | FK -> KTHT_SDL_Chung, bắt |
+|  |  |  | buộc; Liên kết 1-1 với siêu dữ liệu. |
+| Kiểu dữ liệu chính | kieuDuLieuChinh | String(20) | bắt buộc; CO_CAU_TRUC/KHONG_GI AN/PHI_CAU_TRUC. |
+| Kiểu dữ liệu không gian | kieuDuLieuKhong Gian | String(30) | Point/Line/Polygon/Raster. |
+| Hệ quy chiếu không gian | heQuyChieuKhong Gian | String(20) | VN-2000/WGS84/UTM. |
+| Định dạng file | dinhDangFile | String(50) | PDF/TIFF/JPG/MP4. |
+| Phương pháp lưu trữ | phuongPhapLuuTru | String(30) | bắt buộc; RDBMS/GIS_DB/OBJECT_S TORAGE/DATA_LAKE. |
+| Dung lượng ước tính | dungLuongUocTin h | Integer | Dung lượng ước tính (MByte). |
+| Vị trí lưu trữ | viTriLuuTru | String(500) | Vị trí lưu trữ vật lý/logic. |
+
+## IX. CẤU TRÚC BẢNG KTHT\_SDL\_DongChayDuLieu (NNMT-KTHT-SDL-TV-007)
+
+Siêu dữ liệu dòng chảy dữ liệu: Dòng chảy dữ liệu từ nguồn đến đích: nguồn hình thành, cơ quan cung cấp, phương thức thu nhận, phép biến đổi, thời điểm.
+
+| Trường thông tin | Tên trường (vật lý) | Kiểu | Mô tả chi tiết |
+| --- | --- | --- | --- |
+| Mã dòng chảy | maLineage | String(36) | PK; Mã định danh duy nhất. |
+| Mã nguồn | maNguon | String(30) | FK -> KTHT_SDL_Chung, bắt buộc; Đối tượng nguồn. |
+| Mã đích | maDich | String(30) | FK -> KTHT_SDL_Chung, bắt buộc; Đối tượng đích. |
+| Nguồn hình thành | nguonHinhThanh | String(255) | bắt buộc; Hệ thống, hồ sơ, biểu mẫu là nguồn hình thành dữ liệu. |
+| Cơ quan cung cấp | coQuanCungCap | String(255) | bắt buộc; Cơ quan, đơn vị cung cấp dữ liệu. |
+| Phương thức thu nhận | phuongThucThuNh an | String(50) | bắt buộc; Kết nối API / Đồng bộ / Nhập liệu / Tệp. |
+| Thời điểm thu nhận | thoiDiemThuNhan | DateTime | bắt buộc; Thời điểm thu nhận dữ liệu. |
+| Loại biến đổi | loaiBienDoi | String(50) | bắt buộc; COPY/TRANSFORM/AGGRE GATE/JOIN. |
+| Mô tả biến đổi | moTaBienDoi | String(500) | Diễn giải phép biến đổi. |
+| Ngày thực hiện | ngayThucHien | Date | bắt buộc; Thời điểm thực hiện. |
+| Người thực hiện | nguoiThucHien | String(50) | bắt buộc; Người/service thực hiện. |
+
+## X. CẤU TRÚC BẢNG KTHT\_SDL\_MoiQuanHe (NNMT-KTHT-SDL-TV-008)
+
+Siêu dữ liệu mối quan hệ thực thể: Quan hệ giữa các thực thể (1-1, 1-N, N-N).
+
+| Trường thông tin | Tên trường (vật lý) | Kiểu | Mô tả chi tiết |
+| --- | --- | --- | --- |
+| Mã quan hệ | maQuanHe | String(30) | PK; Mã bản ghi quan hệ. |
+| Mã thực thể cha | maThucTheCha | String(30) | FK -> KTHT_SDL_Chung, bắt buộc; Thực thể cha. |
+| Mã thực thể con | maThucTheCon | String(30) | FK -> KTHT_SDL_Chung, bắt buộc; Thực thể con. |
+| Loại quan hệ | loaiQuanHe | String(10) | bắt buộc; 1-1 / 1-N / N-N. |
+| Mô tả quan hệ | moTaQuanHe | String(300) | Diễn giải quan hệ ngữ nghĩa. |
+
+## XI. CẤU TRÚC BẢNG KTHT\_SDL\_PhienBan (NNMT-KTHT-SDL-TV-009)
+
+Siêu dữ liệu phiên bản: Phiên bản cấu trúc, siêu dữ liệu, Từ điển dữ liệu; nội dung, căn cứ thay đổi; không sửa trực tiếp bản ghi cũ.
+
+| Trường thông tin | Tên trường (vật lý) | Kiểu | Mô tả chi tiết |
+| --- | --- | --- | --- |
+| Mã phiên bản | maPhienBan | String(30) | PK; Mã bản ghi phiên bản. |
+| Mã siêu dữ liệu | maSieuDuLieu | String(30) | FK -> KTHT_SDL_Chung, bắt buộc; Liên kết siêu dữ liệu. |
+| Số phiên bản | soPhienBan | String(20) | bắt buộc; 1.0, 1.1... |
+| Ngày phát hành | ngayPhatHanh | Date | bắt buộc; Ngày phát hành phiên bản. |
+| Nội dung thay đổi | noiDungThayDoi | String(1000) | bắt buộc; Mô tả thay đổi (hỗ trợ rollback). |
+| Căn cứ phê duyệt | canCuPheDuyet | String(255) | Văn bản, quyết định làm căn cứ thay đổi. |
+| Ngày hiệu lực | ngayHieuLuc | Date | bắt buộc; Ngày hiệu lực của phiên bản. |
+| Trạng thái | trangThai | String(20) | bắt buộc; Hiệu lực / Ngừng sử dụng / Được thay thế. |
+| Người thực hiện | nguoiThucHien | String(50) | bắt buộc; Người, đơn vị thực hiện thay đổi. |
+
+## XII. DANH MỤC HỆ QUY CHIẾU - BẢNG NNMT\_DM\_HeToaDo
+
+Danh mục dùng chung của Bộ phục vụ tham chiếu hệ quy chiếu không gian (Nhóm 2), không thuộc 09 bảng KTHT\_SDL\_\*. Hệ quy chiếu và Hệ tọa độ quốc gia VN-2000 bắt buộc đối với dữ liệu không gian lĩnh vực kinh tế hợp tác và phát triển nông thôn; dữ liệu nền địa lý sử dụng cơ sở dữ liệu nền địa lý quốc gia làm nền tham chiếu (khoản 2 Điều 5 Thông tư này).
+
+| Trường thông tin | Tên trường (vật lý) | Kiểu | Mô tả chi tiết |
+| --- | --- | --- | --- |
+| Mã hệ tọa độ | maHeToaDo | String(50) | PK; mã định danh hệ tham chiếu. |
+| Tên hệ quy chiếu | tenHeQuyChieu | String(255) | Tên đầy đủ của hệ quy chiếu tọa độ, độ cao (ví dụ: Hệ tọa độ quốc gia VN-2000). |
+| Loại hệ tham chiếu | loaiHeThamChieu | String(50) | Tọa độ / Độ cao / Trọng lực / Độ sâu. |
+| Mã EPSG | maEPSG | String(50) | Mã chuẩn quốc tế EPSG (nếu có). |
+| Kinh tuyến trục | kinhTuyenTruc | Decimal | Giá trị kinh tuyến trục áp dụng. |
+| Múi chiếu | muiChieu | Decimal | Múi chiếu (6 độ, 3 độ) hoặc hệ số biến dạng. |
+| Cơ quan ban hành | coQuanBanHanh | String(150) | Cơ quan ban hành hệ quy chiếu. |
+| Ngày ban hành áp dụng | ngayBanHanh | Date | Ngày ban hành áp dụng hệ quy chiếu. |

@@ -1,0 +1,666 @@
+{
+  "metadata": {
+    "file_suffix": "pdf",
+    "producer": {
+      "name": "mineru",
+      "version": "4.4.3"
+    },
+    "document": {
+      "authors": [
+        "python-docx"
+      ],
+      "languages": [
+        "en-US"
+      ],
+      "created_at": "2026-11-30T16:55:58+07:00",
+      "modified_at": "2026-12-03T10:56:22+07:00",
+      "creator_application": "Microsoft® Word 2016",
+      "producer_application": "Microsoft® Word 2016; modified using iText® Core 7.2.3 (AGPL version) ©2000-2022 iText Group NV; modified using openPdf® Core 7.2.3 (AGPL version) ©2000-2020 openPdf",
+      "page_count": 6,
+      "page_count_kind": "physical"
+    }
+  },
+  "extensions": {
+    "mineru": {
+      "tier": "standard",
+      "parse_mode": "txt"
+    },
+    "docvortex_layout": {
+      "version": 1,
+      "pages": [
+        {
+          "page_idx": 0,
+          "width_pt": 595,
+          "height_pt": 842
+        },
+        {
+          "page_idx": 1,
+          "width_pt": 595,
+          "height_pt": 842
+        },
+        {
+          "page_idx": 2,
+          "width_pt": 595,
+          "height_pt": 842
+        },
+        {
+          "page_idx": 3,
+          "width_pt": 595,
+          "height_pt": 842
+        },
+        {
+          "page_idx": 4,
+          "width_pt": 595,
+          "height_pt": 842
+        },
+        {
+          "page_idx": 5,
+          "width_pt": 595,
+          "height_pt": 842
+        }
+      ]
+    }
+  },
+  "pages": [
+    {
+      "page_idx": 0,
+      "blocks": [
+        {
+          "type": "doc_title",
+          "index": 0,
+          "bbox": [
+            0.157,
+            0.068,
+            0.888,
+            0.124
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Phụ lục X KHUNG QUẢN TRỊ, QUẢN LÝ DỮ LIỆU LĨNH VỰC KINH TẾ HỢP TÁC VÀ PHÁT TRIỂN NÔNG THÔN"
+            }
+          ],
+          "level": 1
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.156,
+            0.124,
+            0.89,
+            0.165
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "(Ban hành kèm theo Thông tư số /2026/TT-BNNMT ngày tháng năm 2026 của Bộ trưởng Bộ Nông nghiệp và Môi trường)"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.136,
+            0.177,
+            0.909,
+            0.351
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Khung quản trị, quản lý dữ liệu lĩnh vực kinh tế hợp tác và phát triển nông thôn tại Điều 10 Thông tư này quy định 06 lớp khung, vai trò quản trị, quản lý dữ liệu và nguyên tắc tổ chức, thực hiện quản trị, quản lý, tạo lập, thu thập, cập nhật, lưu trữ, kết nối, chia sẻ, khai thác, sử dụng dữ liệu, trên cơ sở các nguyên tắc tại Điều 3 Thông tư này và Khung quản trị, quản lý dữ liệu ngành nông nghiệp và môi trường. Trách nhiệm quản trị, quản lý dữ liệu theo từng cấp, từng đơn vị và theo từng tập dữ liệu tại Phụ lục XI; quy trình quản lý vòng đời dữ liệu tại Phụ lục XII; chỉ số hiệu suất dữ liệu tại Phụ lục XIII ban hành kèm theo Thông tư này."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "index": 4,
+          "bbox": [
+            0.14,
+            0.381,
+            0.906,
+            0.93
+          ],
+          "content": [
+            {
+              "type": "table_caption",
+              "index": 3,
+              "bbox": [
+                0.199,
+                0.357,
+                0.669,
+                0.378
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "1. Các lớp của khung quản trị, quản lý dữ liệu"
+                }
+              ]
+            },
+            {
+              "type": "table_body",
+              "index": 4,
+              "bbox": [
+                0.14,
+                0.381,
+                0.906,
+                0.93
+              ],
+              "image_path": "images/page_0_table_4.jpg",
+              "content": "<table><tbody><tr><td>Lớp khung</td><td>Nội dung chính</td><td>Căn cứ tại Thông tư</td><td>Phụ lục liên quan</td></tr><tr><td>Chính sách và quy chế</td><td>Nguyên tắc quản trị, quản lý dữ liệu; quy chế quản trị, quản lý, vận hành nền tảng số lĩnh vực do Bộ trưởng ban hành theo đề nghị của Cục Kinh tế hợp tác và Phát triển nông thôn; hướng dẫn kỹ thuật do Cục Kinh tế hợp tác và Phát triển nông thôn ban hành</td><td>Điều 3; điểm a khoản 3 Điều 10</td><td>Phụ lục I, XI</td></tr><tr><td>Tổ chức và trách nhiệm</td><td>Vai trò quản trị, quản lý dữ liệu; phân công trách nhiệm theo cấp trung ương, cấp tỉnh, cấp xã và tổ chức, cá nhân; ma trận trách nhiệm (RACI); trách nhiệm theo từng tập dữ liệu</td><td>Khoản 3 Điều 10; Điều 21</td><td>Phụ lục XI</td></tr><tr><td>Quy trình và vòng đời</td><td>07 giai đoạn quản lý vòng đời dữ liệu; đối soát, cập nhật dữ liệu địa phương; rà soát, đề xuất, công bố, cập nhật dữ liệu mở; lưu trữ lịch sử, xóa, hủy dữ liệu; chuyển đổi dữ liệu lịch sử</td><td>Điều 11, Điều 14, Điều 18, Điều 19, Điều 20</td><td>Phụ lục XII</td></tr><tr><td>Tiêu chuẩn và danh mục</td><td>Kiến trúc dữ liệu, danh mục dữ liệu, mô hình dữ liệu, mô hình nghiệp vụ, mô hình ứng dụng, Từ điển dữ liệu, siêu dữ liệu; mã định danh, mã từ vựng</td><td>Điều 4 đến Điều 9; Điều 15 đến Điều 17</td><td>Phụ lục II đến IX, XIV đến XVI</td></tr><tr><td>Đo lường và cải tiến</td><td>Bộ chỉ số hiệu suất dữ liệu đánh giá định kỳ hằng năm; chỉ tiêu mức dịch vụ (SLA) vận hành dữ liệu; cải tiến chất lượng dữ liệu</td><td>Điều 11, Điều 12</td><td>Phụ lục XI (mục III), Phụ lục XIII</td></tr><tr><td>An toàn và tuân thủ</td><td>Phân loại dữ liệu; phân quyền, kiểm soát truy cập theo vai trò; mã hóa khi có yêu cầu; nhật ký; sao lưu, khôi phục; bảo vệ dữ liệu cá nhân, bí mật nhà nước</td><td>Khoản 6 Điều 3; Điều 13</td><td>Phụ lục XI, XII, XVI</td></tr></tbody></table>"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 1,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.516,
+            0.044,
+            0.531,
+            0.059
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 1,
+          "bbox": [
+            0.198,
+            0.094,
+            0.552,
+            0.115
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2. Vai trò quản trị, quản lý dữ liệu"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.136,
+            0.119,
+            0.909,
+            0.275
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Mỗi tập dữ liệu lĩnh vực kinh tế hợp tác và phát triển nông thôn được xác định tối thiểu các vai trò sau đây, thống nhất với Khung quản trị, quản lý dữ liệu ngành nông nghiệp và môi trường. Trách nhiệm quản lý nội dung dữ liệu, xác nhận chất lượng, tổ chức chia sẻ, cung cấp dữ liệu và công bố dữ liệu mở được phân định với trách nhiệm vận hành kỹ thuật, hạ tầng, nền tảng, an toàn và bảo mật hệ thống. Vai trò đối với từng tập dữ liệu được xác định tại mục II Phụ lục XI và được ghi nhận trong siêu dữ liệu (cơ quan chủ quản dữ liệu, nguồn dữ liệu có thẩm quyền) theo khoản 1 Điều 15 Thông tư này."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "index": 3,
+          "bbox": [
+            0.14,
+            0.279,
+            0.906,
+            0.925
+          ],
+          "content": [
+            {
+              "type": "table_body",
+              "index": 3,
+              "bbox": [
+                0.14,
+                0.279,
+                0.906,
+                0.925
+              ],
+              "image_path": "images/page_1_table_3.jpg",
+              "content": "<table><tbody><tr><td>Vai trò</td><td>Nội dung trách nhiệm</td><td>Chủ thể đảm nhiệm</td><td>Căn cứ</td></tr><tr><td>1. Cơ quan chủ quản dữ liệu</td><td>Chịu trách nhiệm cuối cùng về dữ liệu thuộc cơ sở dữ liệu, hệ thống thông tin do mình quản lý; quyết định các vấn đề thuộc thẩm quyền theo quy định của pháp luật về dữ liệu</td><td>Bộ Nông nghiệp và Môi trường (Cục Kinh tế hợp tác và Phát triển nông thôn được giao quản lý) đối với cơ sở dữ liệu lĩnh vực. Ủy ban nhân dân cấp tỉnh đối với hệ thống thông tin, cơ sở dữ liệu do địa phương đầu tư, quản lý</td><td>Điểm a khoản 3 Điều 10; điểm a khoản 2 Điều 21</td></tr><tr><td>2. Nguồn dữ liệu có thẩm quyền</td><td>Nơi dữ liệu được tạo lập, xác nhận chính thức; các hệ thống khác tham chiếu, khai thác, không tạo lập trùng lặp</td><td>Xác định cho từng tập dữ liệu tại mục II Phụ lục XI; đối với dữ liệu tham chiếu từ cơ sở dữ liệu quốc gia, chuyên ngành khác là cơ sở dữ liệu nguồn</td><td>Khoản 3 Điều 3; khoản 1, khoản 3 Điều 18</td></tr><tr><td>3. Đơn vị quản lý dữ liệu (quản lý nghiệp vụ)</td><td>Quản lý nội dung nghiệp vụ của dữ liệu; tổ chức tạo lập, thu thập, cập nhật, khai thác theo phạm vi được giao</td><td>Cục Kinh tế hợp tác và Phát triển nông thôn ở trung ương; Sở Nông nghiệp và Môi trường tại địa phương</td><td>Điểm a, điểm c khoản 3 Điều 10</td></tr><tr><td>4. Đơn vị quản trị dữ liệu</td><td>Quản trị Từ điển dữ liệu, danh mục dùng chung, siêu dữ liệu, mã định danh; xác định quy tắc chất lượng; quản lý phiên bản; hướng dẫn kỹ thuật; kiểm tra, đánh giá tuân thủ</td><td>Cục Kinh tế hợp tác và Phát triển nông thôn</td><td>Điểm a khoản 3 Điều 10; điểm a khoản 1 Điều 21</td></tr><tr><td>5. Đơn vị tạo lập dữ liệu</td><td>Trực tiếp tạo lập, thu thập, cập nhật dữ liệu tại nguồn; cung cấp dữ liệu theo phạm vi quản lý</td><td>Sở Nông nghiệp và Môi trường; Ủy ban nhân dân cấp xã; tổ chức, cá nhân cung cấp dữ liệu</td><td>Điểm c, điểm d khoản 3 Điều 10; khoản 3 Điều 21</td></tr><tr><td>6. Đơn vị chịu trách nhiệm chất lượng dữ liệu</td><td>Chịu trách nhiệm về chất lượng dữ liệu do mình tạo lập, kể cả khi dữ liệu được lưu trữ tập trung tại hệ thống của Bộ; khắc phục dữ liệu không đạt chất</td><td>Đơn vị tạo lập dữ liệu; Sở Nông nghiệp và Môi trường bảo đảm dữ liệu tại địa phương đáp ứng tiêu chí chất lượng; Cục Kinh tế hợp tác và Phát triển</td><td>Điểm c, điểm d khoản 3 Điều 10; điểm b khoản 2 Điều 21; khoản 3 Điều</td></tr></tbody></table>"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 2,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.516,
+            0.044,
+            0.531,
+            0.059
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "3"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "index": 1,
+          "bbox": [
+            0.14,
+            0.065,
+            0.905,
+            0.563
+          ],
+          "content": [
+            {
+              "type": "table_body",
+              "index": 1,
+              "bbox": [
+                0.14,
+                0.065,
+                0.905,
+                0.563
+              ],
+              "image_path": "images/page_2_table_1.jpg",
+              "content": "<table><tbody><tr><td>Vai trò</td><td>Nội dung trách nhiệm</td><td>Chủ thể đảm nhiệm</td><td>Căn cứ</td></tr><tr><td></td><td>lượng</td><td>nông thôn đối với dữ liệu do Cục tạo lập; cơ quan quản lý cơ sở dữ liệu nguồn đối với dữ liệu nguồn</td><td>18</td></tr><tr><td>7. Đơn vị vận hành hệ thống</td><td>Vận hành, bảo đảm hạ tầng số, nền tảng dùng chung, an toàn thông tin, an ninh mạng; sao lưu, khôi phục; thực hiện kỹ thuật theo quyết định của cơ quan có thẩm quyền; không quyết định nội dung dữ liệu</td><td>Cục Chuyển đổi số đối với hạ tầng, nền tảng dùng chung của Bộ; cơ quan, đơn vị được giao đối với hệ thống thông tin của địa phương</td><td>Điểm b khoản 3 Điều 10; điểm b khoản 1 Điều 21; điểm a khoản 2 Điều 21</td></tr><tr><td>8. Tổ chức kết nối, chia sẻ, cung cấp dữ liệu và công bố dữ liệu mở</td><td>Tổ chức thực hiện kết nối, chia sẻ, cung cấp dữ liệu theo quy định của pháp luật về kết nối, chia sẻ dữ liệu; rà soát, xác định, đề xuất danh mục dữ liệu mở thuộc phạm vi quản lý; cung cấp, cập nhật dữ liệu mở thuộc Danh mục dữ liệu mở, chịu trách nhiệm về nội dung, chất lượng dữ liệu mở (Cục Chuyển đổi số tiếp nhận, kiểm tra, công bố trên Cổng dữ liệu của Bộ)</td><td>Cục Kinh tế hợp tác và Phát triển nông thôn đối với cơ sở dữ liệu lĩnh vực ở trung ương; cơ quan, đơn vị quản lý dữ liệu tại địa phương đối với dữ liệu thuộc phạm vi quản lý</td><td>Khoản 1 Điều 19; điểm c, điểm d khoản 2 Điều 20; điểm a khoản 1 Điều 21</td></tr></tbody></table>"
+            },
+            {
+              "type": "table_footnote",
+              "index": 2,
+              "bbox": [
+                0.137,
+                0.582,
+                0.908,
+                0.642
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Vai trò Data Owner tương ứng với cơ quan chủ quản dữ liệu; Data Steward tương ứng với đơn vị quản lý dữ liệu và đơn vị quản trị dữ liệu; Data Custodian tương ứng với đơn vị vận hành hệ thống (Phụ lục I)."
+                }
+              ]
+            }
+          ],
+          "continues_prev": true
+        },
+        {
+          "type": "paragraph_title",
+          "index": 3,
+          "bbox": [
+            0.198,
+            0.647,
+            0.514,
+            0.668
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "3. Nguyên tắc vận hành khung"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.137,
+            0.672,
+            0.908,
+            0.733
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Thống nhất với Khung kiến trúc dữ liệu quốc gia, Khung quản trị, quản lý dữ liệu quốc gia và Khung kiến trúc dữ liệu, Khung quản trị, quản lý dữ liệu, Từ điển dữ liệu nông nghiệp và môi trường."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.135,
+            0.737,
+            0.91,
+            0.855
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Việc tổ chức quản trị, quản lý dữ liệu bảo đảm phân công người chịu trách nhiệm quản trị, quản lý dữ liệu và các bộ phận chức năng theo Khung quản trị, quản lý dữ liệu quốc gia, gồm: bộ phận tuân thủ; bộ phận quản trị dữ liệu; bộ phận kỹ thuật dữ liệu; bộ phận tạo lập dữ liệu; bộ phận đổi mới sáng tạo. Việc phân công chức năng không mặc nhiên thành lập đơn vị mới; quyền phê duyệt và nhiệm vụ trình Bộ trưởng thực hiện theo Điều 10, Điều 21 Thông tư này."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.136,
+            0.859,
+            0.909,
+            0.92
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Phân định trách nhiệm nội dung và trách nhiệm kỹ thuật: Cục Kinh tế hợp tác và Phát triển nông thôn, Sở Nông nghiệp và Môi trường và đơn vị tạo lập chịu trách nhiệm nội dung, chất lượng dữ liệu; Cục Chuyển đổi số chịu trách"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 3,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.515,
+            0.044,
+            0.532,
+            0.059
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "4"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.136,
+            0.066,
+            0.908,
+            0.127
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "nhiệm hạ tầng, nền tảng dùng chung, an toàn thông tin, an ninh mạng và phối hợp kỹ thuật; Ủy ban nhân dân cấp tỉnh bảo đảm nguồn lực, hạ tầng tại địa phương."
+            }
+          ],
+          "continues_prev": true
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.136,
+            0.131,
+            0.908,
+            0.192
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Mỗi hoạt động quản trị, quản lý dữ liệu chỉ có một chủ thể chịu trách nhiệm cuối cùng; mỗi dữ liệu chủ, dữ liệu danh mục dùng chung, dữ liệu gốc có một nguồn dữ liệu có thẩm quyền và cơ quan chịu trách nhiệm tạo lập, cập nhật."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.136,
+            0.196,
+            0.909,
+            0.275
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Dữ liệu tham chiếu từ cơ sở dữ liệu quốc gia, cơ sở dữ liệu chuyên ngành khác được kết nối, khai thác thông qua mã định danh, mã liên kết; việc tham chiếu không làm thay đổi thẩm quyền của cơ quan quản lý cơ sở dữ liệu nguồn đối với dữ liệu nguồn."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.136,
+            0.279,
+            0.909,
+            0.378
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Lộ trình kiện toàn tổ chức quản trị, quản lý dữ liệu gồm: (a) rà soát, phân công người chịu trách nhiệm và các bộ phận chức năng; (b) chuẩn hóa năng lực và cơ chế phối hợp; (c) vận hành, đánh giá và cải tiến thường xuyên. Lộ trình chuyển đổi dữ liệu lịch sử thực hiện theo Điều 14; quản lý an ninh, an toàn dữ liệu thực hiện theo Điều 13 Thông tư này."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.136,
+            0.382,
+            0.909,
+            0.519
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Nội dung tại các Phụ lục ban hành kèm theo Thông tư này được sửa đổi, bổ sung theo quy định của pháp luật về ban hành văn bản quy phạm pháp luật; hướng dẫn kỹ thuật do Cục Kinh tế hợp tác và Phát triển nông thôn ban hành; yêu cầu kỹ thuật trong quá trình khai thác, sử dụng do Bộ trưởng Bộ Nông nghiệp và Môi trường quy định theo điểm a khoản 3 Điều 10 Thông tư này. Thay đổi danh mục, Từ điển dữ liệu, siêu dữ liệu phải được rà soát, quản lý phiên bản và thực hiện đúng thẩm quyền."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.137,
+            0.522,
+            0.908,
+            0.565
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Kết quả đánh giá chỉ số hiệu suất dữ liệu là căn cứ rà soát chất lượng dữ liệu, điều chỉnh lộ trình chuẩn hóa, kết nối, chia sẻ và công bố dữ liệu mở."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 4,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.516,
+            0.044,
+            0.531,
+            0.059
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "5"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 1,
+          "bbox": [
+            0.198,
+            0.066,
+            0.612,
+            0.089
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "4. Sơ đồ Khung quản trị, quản lý dữ liệu"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "image",
+          "index": 2,
+          "bbox": [
+            0.152,
+            0.1,
+            0.893,
+            0.465
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 2,
+              "bbox": [
+                0.152,
+                0.1,
+                0.893,
+                0.465
+              ],
+              "image_path": "images/page_4_image_2.jpg",
+              "content": ""
+            },
+            {
+              "type": "image_caption",
+              "index": 3,
+              "bbox": [
+                0.154,
+                0.478,
+                0.893,
+                0.515
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Hình 1. Sơ đồ Khung quản trị, quản lý dữ liệu lĩnh vực kinh tế hợp tác và phát triển nông thôn"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 4,
+          "bbox": [
+            0.198,
+            0.52,
+            0.55,
+            0.542
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "5. Khung chiều chất lượng dữ liệu"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.136,
+            0.546,
+            0.909,
+            0.624
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Các chiều chất lượng dữ liệu áp dụng theo khoản 1 Điều 11 Thông tư này, thống nhất với tiêu chí chất lượng dữ liệu theo quy định của Luật Dữ liệu; quy tắc, ngưỡng, tần suất kiểm tra và thời hạn khắc phục tại Phụ lục XII, Phụ lục XIII."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "index": 6,
+          "bbox": [
+            0.139,
+            0.628,
+            0.906,
+            0.917
+          ],
+          "content": [
+            {
+              "type": "table_body",
+              "index": 6,
+              "bbox": [
+                0.139,
+                0.628,
+                0.906,
+                0.917
+              ],
+              "image_path": "images/page_4_table_6.jpg",
+              "content": "<table><tbody><tr><td>Chiều chất lượng</td><td>Định nghĩa áp dụng</td><td>Liên kết đo lường</td></tr><tr><td>Chính xác</td><td>Dữ liệu phản ánh đúng thực tế nghiệp vụ và nguồn dữ liệu có thẩm quyền</td><td>Đối soát với nguồn chính thức, cơ sở dữ liệu nguồn; KPI-03, KPI-15</td></tr><tr><td>Hợp lệ</td><td>Dữ liệu tuân thủ kiểu dữ liệu, độ dài, miền giá trị, danh mục dùng chung và quy tắc nghiệp vụ</td><td>Quy tắc tại Phụ lục XV; danh mục lớp DM; KPI-03, KPI-16, KPI-17</td></tr><tr><td>Toàn vẹn</td><td>Bảo đảm ràng buộc khóa chính, khóa ngoại, quan hệ giữa các thực thể; mã định danh duy nhất, không trùng lặp</td><td>Khóa chính, khóa ngoại tại Phụ lục VI, XV; KPI-15</td></tr><tr><td>Đầy đủ</td><td>Có đủ trường bắt buộc, bản ghi và tập dữ liệu thuộc kỳ, phạm vi quản lý</td><td>Kiểm tra trường bắt buộc; KPI-04, KPI-18</td></tr><tr><td>Cập nhật kịp thời</td><td>Dữ liệu được cập nhật, đồng bộ đúng tần suất và thời hạn quy định</td><td>Tần suất tại Phụ lục III; SLA tại Phụ lục XI; KPI-06, KPI-07, KPI-18</td></tr><tr><td>Thống nhất</td><td>Dữ liệu thống nhất giữa các hệ thống,</td><td>Đối soát dữ liệu chủ, danh mục</td></tr></tbody></table>"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 5,
+      "blocks": [
+        {
+          "type": "table",
+          "index": 1,
+          "bbox": [
+            0.141,
+            0.065,
+            0.905,
+            0.187
+          ],
+          "content": [
+            {
+              "type": "table_caption",
+              "index": 0,
+              "bbox": [
+                0.516,
+                0.044,
+                0.531,
+                0.059
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "6"
+                }
+              ]
+            },
+            {
+              "type": "table_body",
+              "index": 1,
+              "bbox": [
+                0.141,
+                0.065,
+                0.905,
+                0.187
+              ],
+              "image_path": "images/page_5_table_1.jpg",
+              "content": "<table><tr><td>Chiều chất lượng</td><td>Định nghĩa áp dụng</td><td>Liên kết đo lường</td></tr><tr><td></td><td>cấp quản lý và thời điểm; cùng đối tượng, cùng phiên bản</td><td>giữa nguồn và bản đồng bộ; KPI-19, KPI-23</td></tr><tr><td>Truy xuất nguồn gốc</td><td>Xác định được nguồn hình thành, cơ quan cung cấp, thời điểm, phương thức thu nhận và lịch sử thay đổi</td><td>Siêu dữ liệu dòng chảy, phiên bản, nhật ký (Phụ lục XVI); KPI-04, KPI-23</td></tr></table>"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "is_full_document": true,
+  "schema": "docvortex.middle",
+  "schema_version": "2.0"
+}
